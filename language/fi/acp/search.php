@@ -49,7 +49,7 @@ $lang = array_merge($lang, array(
 	'DEFAULT_SEARCH_RETURN_CHARS'			=> 'Palautettujen merkkien oletuslukumäärä',
 	'DEFAULT_SEARCH_RETURN_CHARS_EXPLAIN'	=> 'Oletusarvo palautettujen merkkien määrälle. Arvo 0 palauttaa koko viestin.',
 	'DELETE_INDEX'							=> 'Poista sisällysluettelo',
-	'DELETING_INDEX_IN_PROGRESS'			=> 'Sisällysluettelon poisto on käynnissä',
+	'DELETING_INDEX_IN_PROGRESS'			=> 'Sisällysluettelon poisto on käynnissä…',
 	'DELETING_INDEX_IN_PROGRESS_EXPLAIN'	=> 'Hakukone siivoaa sisällysluetteloaan. Tähän voi mennä muutama minuutti.',
 
 	'FULLTEXT_MYSQL_INCOMPATIBLE_DATABASE'	=> 'MySQL fulltext -hakukonetta voidaan käyttää vain MySQL:n version 4 ja sitä uudempien versioiden kanssa.',
@@ -89,7 +89,7 @@ $lang = array_merge($lang, array(
 	'GO_TO_SEARCH_INDEX'					=> 'Mene hakutoiminnon etusivulle',
 
 	'INDEX_STATS'							=> 'Etusivun tilastot',
-	'INDEXING_IN_PROGRESS'					=> 'Sisällysluetteloa luodaan',
+	'INDEXING_IN_PROGRESS'					=> 'Sisällysluetteloa luodaan…',
 	'INDEXING_IN_PROGRESS_EXPLAIN'			=> 'Hakukone rakentaa sisällysluetteloa keskustelufoorumin viesteistä. Tämä saattaa kestää muutamasta minuutista tunteihin riippuen keskustelufoorumisi koosta.',
 
 	'LIMIT_SEARCH_LOAD'						=> 'Hakusivun kuormituksen rajoitus',
@@ -109,16 +109,16 @@ $lang = array_merge($lang, array(
 	'SEARCH_GUEST_INTERVAL'					=> 'Hakutoiminnon rajoitus vieraiden käyttämänä',
 	'SEARCH_GUEST_INTERVAL_EXPLAIN'			=> 'Kuinka monta sekuntia vierailijan on odotettava hakujensa välillä. Mikäli yksi vieras on etsimässä tietoa, muiden on odotettava, kunnes aikaraja on täytynyt.',
 	'SEARCH_INDEX_CREATE_REDIRECT'			=> array(
-		2	=> 'Kaikki viestit id-arvoon %2$d asti on luetteloitu, joista %1$d viestiä oli mukana tässä vaiheessa.<br />',
+		2	=> 'Kaikki viestit id-arvoon %2$d asti on luetteloitu, joista %1$d viestiä oli mukana tässä vaiheessa.',
 	),
 	'SEARCH_INDEX_CREATE_REDIRECT_RATE'		=> array(
-		2	=> 'Tämänhetkinen sisällysluettelon rakentamisen nopeus on noin %1$.1f viestiä sekunnissa.<br />Sisällysluettelon rakennus on käynnissä…',
+		2	=> 'Tämänhetkinen sisällysluettelon rakentamisen nopeus on noin %1$.1f viestiä sekunnissa.',
 	),
 	'SEARCH_INDEX_DELETE_REDIRECT'			=> array(
-		2	=> 'Kaikki viestit id-arvoon %2$d on poistettu luettelosta, joista %1$d viestiä oli mukana tässä vaiheessa <br />',
+		2	=> 'Kaikki viestit id-arvoon %2$d on poistettu luettelosta, joista %1$d viestiä oli mukana tässä vaiheessa.',
 	),
 	'SEARCH_INDEX_DELETE_REDIRECT_RATE'		=> array(
-		2	=> 'Tämän hetkinen poistotahti on noin %1$.1f viestiä sekunnissa.<br />Poisto kesken…',
+		2	=> 'Tämän hetkinen poistotahti on noin %1$.1f viestiä sekunnissa.',
 	),
 	'SEARCH_INDEX_CREATED'					=> 'Kaikki keskustelufoorumin viestit ovat sisällysluettelossa',
 	'SEARCH_INDEX_REMOVED'					=> 'Tämän hakukoneen sisällysluettelo on poistettu',

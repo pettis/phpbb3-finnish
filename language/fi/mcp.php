@@ -256,7 +256,7 @@ $lang = array_merge($lang, array(
 	'ONLY_TOPIC'			=> 'Vain viestiketjussa “%s”',
 	'OTHER_USERS'			=> 'Muut käyttäjät, jotka kirjoittavat tästä IP-osoitteesta',
 
-	'QUICKMOD_ACTION_NOT_ALLOWED' => "%s ei sallittu quickmod",
+	'QUICKMOD_ACTION_NOT_ALLOWED' => '%s ei sallittu quickmod',
 
 	'PM_REPORT_CLOSED_SUCCESS'	=> 'Valitsemasi YV-ilmoitus on suljettu.',
 	'PM_REPORT_DELETED_SUCCESS'	=> 'Valitsemasi YV-ilmoitus on poistettu.',

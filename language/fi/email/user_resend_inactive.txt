@@ -1,4 +1,4 @@
-Subject: Tervetuloa "{SITENAME}" - {U_BOARD}
+Subject: Tervetuloa "{SITENAME}"
 
 {WELCOME_MSG}
 

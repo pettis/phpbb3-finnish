@@ -42,11 +42,11 @@ $lang = array_merge($lang, array(
 
 	// Introduction page
 	'INTRODUCTION_TITLE'	=> 'Johdanto',
-	'INTRODUCTION_BODY'		=> 'Tervetuloa käyttämään phpBB3!<br /><br />phpBB® on laajimmin käytetty avoimen lähdekoodin foorumisovellus maailmassa. phpBB3 on tämän sovelluksen viimeisin versio. Ensimmäiset versiot julkaistiin vuonna 2000. Kuten sen edeltävät versiot, phpBB3 on täynnä ominaisuuksia, käyttäjäystävällinen ja täysin phpBB-tiimin tukema. phpBB3 parantaa niitä asioita, jotka tekivät phpBB2:sta niin suositun ja lisää toivottuja ominaisuuksia, jotka puuttuivat aiemmista versioista. Toivomme, että se ylittää odotuksesi.<br /><br />Tämä asennusjärjestelmä opastaa sinut phpBB3:n asennuksen läpi, viimeisimpään versioon päivityksessä aiemmista julkaisuista tai foorumin tuonnissa muista foorumisovelluksista (sisältäen phpBB2). Lisätietoja saadaksesi, suosittelemme lukemaan <a href="../docs/INSTALL.html">asennusoppaan</a>.<br /><br />Lukeaksesi phpBB3:n lisenssin tai tukeen liittyvissä asioissa tai meidän tuen lähtökohtiin tutustuaksesi, valitse sopiva kohta vasemman laidan valikosta. Jatkaaksesi, valitse haluamasi välilehti ylhäältä.',
+	'INTRODUCTION_BODY'		=> 'Tervetuloa käyttämään phpBB3!<br /><br />phpBB® on laajimmin käytetty avoimen lähdekoodin foorumisovellus maailmassa. phpBB3 on tämän sovelluksen viimeisin versio. Ensimmäiset versiot julkaistiin vuonna 2000. Kuten sen edeltävät versiot, phpBB3 on täynnä ominaisuuksia, käyttäjäystävällinen ja täysin phpBB-tiimin tukema. phpBB3 parantaa niitä asioita, jotka tekivät phpBB2:sta niin suositun ja lisää toivottuja ominaisuuksia, jotka puuttuivat aiemmista versioista. Toivomme, että se ylittää odotuksesi.<br /><br />Tämä asennusjärjestelmä opastaa sinut phpBB3:n asennuksen läpi, viimeisimpään versioon päivityksessä aiemmista julkaisuista tai foorumin tuonnissa muista foorumisovelluksista (sisältäen phpBB2). Lisätietoja saadaksesi, suosittelemme lukemaan <a href="%1$s">asennusoppaan</a>.<br /><br />Lukeaksesi phpBB3:n lisenssin tai tukeen liittyvissä asioissa tai meidän tuen lähtökohtiin tutustuaksesi, valitse sopiva kohta vasemman laidan valikosta. Jatkaaksesi, valitse haluamasi välilehti ylhäältä.',
 
 	// Support page
 	'SUPPORT_TITLE'		=> 'Tuki',
-	'SUPPORT_BODY'		=> 'phpBB3:lle tarjotaan ilmaiseksi täydellinen tuotetuki viimeisimmälle stabiilille versiolle. Tähän kuuluu:</p><ul><li>asennus</li><li>konfigurointi</li><li>tekniset kysymykset</li><li>mahdolliset ongelmat ohjemistovirheiden kanssa</li><li>päivittäminen julkaisukandidaateista (RC) uusimpaan vakaaseen versioon</li><li>muunnos phpBB 2.0.x -versiosta phpBB3-versioon</li><li>muunnos toisista ohjelmista phpBB3-versioon (ole hyvä ja katso <a href="https://www.phpbb.com/community/viewforum.php?f=486">muuntajien foorumi</a>)</li></ul><p>Suosittelemme käyttäjille, jotka käyttävät phpBB3-betaversioita poistamaan asennuksensa ja korvaamaan sen puhtaalla asennuksella uusimmasta phpBB3-versiosta.</p><h2>MODit / tyylit</h2><p>MODeihin liittyvistä ongelmista olkaa hyvä ja kirjoittakaa viesti <a href="https://www.phpbb.com/community/viewforum.php?f=451">laajennosten foorumille</a>.<br />Tyyleihin liittyvissä ongelmissa, teemoissa, mallineissa ja kuvapaketeissa olkaa hyvä ja kirjoittakaa <a href="https://www.phpbb.com/community/viewforum.php?f=471">tyylien foorumille</a>.<br /><br />Mikäli kysymys koskee jotain tiettyä pakettia, olkaa hyvä ja kirjoittakaa suoraan sen paketin omaan viestiketjuun.</p><h2>Lisätietoa käyttötuesta</h2><p><a href="https://www.phpbb.com/support/">Tukialue</a><br /><a href="https://www.phpbb.com/support/docs/en/3.3/ug/quickstart/">pikaopas aloitukseen</a><br /><br />Varmistaaksesi, että foorumisi pysyy ajan tasalla ja saadaksesi uutiset uusimmista versioista, seuraa meitä <a href="https://www.twitter.com/phpbb/">Twitterissä</a> ja <a href="https://www.facebook.com/phpbb/">Facebookissa</a><br /><br />',
+	'SUPPORT_BODY'		=> 'phpBB3:lle tarjotaan ilmaiseksi täydellinen tuotetuki viimeisimmälle stabiilille versiolle. Tähän kuuluu:</p><ul><li>asennus</li><li>konfigurointi</li><li>tekniset kysymykset</li><li>mahdolliset ongelmat ohjemistovirheiden kanssa</li><li>päivittäminen julkaisukandidaateista (RC) uusimpaan vakaaseen versioon</li><li>muunnos phpBB 2.0.x -versiosta phpBB3-versioon</li><li>muunnos toisista ohjelmista phpBB3-versioon (ole hyvä ja katso <a href="https://www.phpbb.com/community/viewforum.php?f=486">muuntajien foorumi</a>)</li></ul><p>Suosittelemme käyttäjille, jotka käyttävät phpBB3-betaversioita poistamaan asennuksensa ja korvaamaan sen puhtaalla asennuksella uusimmasta phpBB3-versiosta.</p><h2>MODit / tyylit</h2><p>MODeihin liittyvistä ongelmista olkaa hyvä ja kirjoittakaa viesti <a href="https://www.phpbb.com/community/viewforum.php?f=451">laajennosten foorumille</a>.<br />Tyyleihin liittyvissä ongelmissa, teemoissa, mallineissa ja kuvapaketeissa olkaa hyvä ja kirjoittakaa <a href="https://www.phpbb.com/community/viewforum.php?f=471">tyylien foorumille</a>.<br /><br />Mikäli kysymys koskee jotain tiettyä pakettia, olkaa hyvä ja kirjoittakaa suoraan sen paketin omaan viestiketjuun.</p><h2>Lisätietoa käyttötuesta</h2><p><a href="https://www.phpbb.com/support/">Tukialue</a><br /><a href="https://www.phpbb.com/support/docs/en/3.3/ug/quickstart/">pikaopas aloitukseen</a><br /><br />Varmistaaksesi, että foorumisi pysyy ajan tasalla ja saadaksesi uutiset uusimmista versioista, seuraa meitä <a href="https://www.x.com/phpbb/">X:ssä</a> ja <a href="https://www.facebook.com/phpbb/">Facebookissa</a><br /><br />',
 
 	// License
 	'LICENSE_TITLE'		=> 'General Public License',
@@ -67,10 +67,10 @@ $lang = array_merge($lang, array(
 
 	<p>phpBB3 tukee seuraavia tietokantoja:</p>
 	<ul>
-		<li>MySQL 3.23 tai uudempi (MySQLi tuettu)</li>
+		<li>MySQL 4.1.3 tai uudempi (MySQLi vaaditaan)</li>
 		<li>PostgreSQL 8.3+</li>
 		<li>SQLite 3.6.15+</li>
-		<li>MS SQL Server 2000 or above (suoraan tai ODBC:n kautta)</li>
+		<li>MS SQL Server 2000 tai uudempi (suoraan tai ODBC:n kautta)</li>
 		<li>MS SQL Server 2005 tai uudempi (natiivi)</li>
 		<li>Oracle</li>
 	</ul>
@@ -102,7 +102,7 @@ $lang = array_merge($lang, array(
 
 	// Server requirements
 	'PHP_VERSION_REQD'					=> 'PHP versio',
-	'PHP_VERSION_REQD_EXPLAIN'			=> 'phpBB tarvitsee PHP-version 5.4.0 tai uudempi.',
+	'PHP_VERSION_REQD_EXPLAIN'			=> 'phpBB tarvitsee PHP-version 7.2.0 tai uudempi.',
 	'PHP_GETIMAGESIZE_SUPPORT'			=> 'PHP:n getimagesize() -funktio tarvitaan',
 	'PHP_GETIMAGESIZE_SUPPORT_EXPLAIN'	=> 'Jotta phpBB toimisi oikein, getimagesize funktion tulee olla käytettävissä.',
 	'PCRE_UTF_SUPPORT'					=> 'PCRE UTF-8 tuki',
@@ -234,7 +234,7 @@ $lang = array_merge($lang, array(
 	'CONFIG_SITE_DESC'				=> 'Lyhyt kuvaus foorumistasi',
 	'CONFIG_SITENAME'				=> 'verkkotunnuksesi.com',
 
-	'DEFAULT_INSTALL_POST'			=> 'Tämä on malli phpBB3-viestistä. Voit halutessasi poistaa tämän viestin, viestiketjun tai vaikka koko alueen, koska kaikki näyttäisi toimivan oikein! Asennuksen aikana ensimmäiselle ketegorialle ja alueelle annettiin yleisesti toimivat oikeudet. Mikäli poistat nämä alueet, joudut antamaan oikeudet käsin luomillesi alueille. Alue ja kategoria kannattaa vain nimetä uudelleen ja kopioida siitä toimivat oikeudet ja asetukset uusille alueille. Pidä hauskaa!',
+	'DEFAULT_INSTALL_POST'			=> '<t>Tämä on malli phpBB3-viestistä. Voit halutessasi poistaa tämän viestin, viestiketjun tai vaikka koko alueen, koska kaikki näyttäisi toimivan oikein! Asennuksen aikana ensimmäiselle ketegorialle ja alueelle annettiin yleisesti toimivat oikeudet. Mikäli poistat nämä alueet, joudut antamaan oikeudet käsin luomillesi alueille. Alue ja kategoria kannattaa vain nimetä uudelleen ja kopioida siitä toimivat oikeudet ja asetukset uusille alueille. Pidä hauskaa!</t>',
 
 	'FORUMS_FIRST_CATEGORY'			=> 'Ensimmäinen kategoriasi',
 	'FORUMS_TEST_FORUM_DESC'		=> 'Ensimmäisen foorumin kuvaus.',
@@ -561,7 +561,7 @@ $lang = array_merge($lang, array(
 
 	// Finish conversion
 	'CONVERT_COMPLETE'			=> 'Muunto suoritettu',
-	'CONVERT_COMPLETE_EXPLAIN'	=> 'Olet onnistuneesti muuntanut foorumisi phpBB3.2 foorumiksi. Voit nyt kirjautua sisään ja <a href="../">siirtyä foorumillesi</a>. Varmista, että asetukset siirtyivät oikein ennen kuin otat foorumin käyttöön poistamalla install-hakemiston. Muista että apua phpBB:n käyttämisessä on saatavilla verkosta <a href="https://www.phpbb.com/support/docs/en/3.3/ug/">dokumentaatiossa</a> ja <a href="https://www.phpbb.com/community/viewforum.php?f=661">tukifoorumilla</a>.',
+	'CONVERT_COMPLETE_EXPLAIN'	=> 'Olet onnistuneesti muuntanut foorumisi phpBB3.3 foorumiksi. Voit nyt kirjautua sisään ja <a href="../">siirtyä foorumillesi</a>. Varmista, että asetukset siirtyivät oikein ennen kuin otat foorumin käyttöön poistamalla install-hakemiston. Muista että apua phpBB:n käyttämisessä on saatavilla verkosta <a href="https://www.phpbb.com/support/docs/en/3.3/ug/">dokumentaatiossa</a> ja <a href="https://www.phpbb.com/community/viewforum.php?f=661">tukifoorumilla</a>.',
 
 	'CONV_ERROR_ATTACH_FTP_DIR'			=> 'FTP-siirtotapa liitetiedostoille on käytössä vanhalla keskustelufoorumillasi. Ole hyvä ja kopioi kaikki liitetiedostot pääsyn sallivaan hakemistoon. Poista FTP-siirto käytöstä ja varmista, että annoit oikean hakemiston. Kun olet tehnyt tämän, aloita muuntaminen uudelleen.',
 	'CONV_ERROR_CONFIG_EMPTY'			=> 'Asetustietoja ei ole saatavilla muunnosta varten.',

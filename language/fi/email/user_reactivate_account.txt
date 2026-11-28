@@ -1,4 +1,4 @@
-Subject: Käyttäjätunnuksesi uudelleenaktivointi "{SITENAME}" - {U_BOARD}
+Subject: Käyttäjätunnuksesi uudelleenaktivointi "{SITENAME}"
 
 Keskustelufoorumin ylläpitäjä on pakottanut käyttäjätunnuksesi uudelleenaktivoitavaksi. Tunnuksesi on tällä hetkellä suljettu.
 Ole hyvä ja seuraa näitä ohjeita aktivoidaksesi tunnuksesi uudelleen.

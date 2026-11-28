@@ -156,9 +156,9 @@ $lang = array_merge($lang, array(
 	'ACL_M_MERGE'	=> 'Voi yhdistää viestiketjuja',
 
 	'ACL_M_INFO'		=> 'Voi tarkastella viestin tietoja',
-	'ACL_M_WARN'		=> 'Voi antaa varoituksia<br /><em>Tämä asetus asetetaan koko foorumin tasolla. Se ei ole aluekohtainen.</em>',
-	'ACL_M_PM_REPORT'	=> 'Voi sulkea ja poistaa yksityisviestien raportteja<br /><em>Tämä asetus asetetaan koko foorumin tasolla. Se ei ole aluekohtainen.</em>',
-	'ACL_M_BAN'			=> 'Voi hallinnoida porttikieltoja<br /><em>Tämä asetus asetetaan koko foorumin tasolla. Se ei ole aluekohtainen.</em>',
+	'ACL_M_WARN'		=> 'Voi antaa varoituksia',
+	'ACL_M_PM_REPORT'	=> 'Voi sulkea ja poistaa yksityisviestien raportteja',
+	'ACL_M_BAN'			=> 'Voi hallinnoida porttikieltoja',
 ));
 
 // Admin Permissions
