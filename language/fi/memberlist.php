@@ -143,8 +143,8 @@ $lang = array_merge($lang, array(
 	'USERS_PER_PAGE'		=> 'Käyttäjiä sivulla',
 
 	'VIEWING_PROFILE'		=> '%s - Profiili',
-	'VIEW_FACEBOOK_PROFILE'	=> 'Katso Facebook tietoja',
-	'VIEW_SKYPE_PROFILE'	=> 'Katso Skype tietoja',
-	'VIEW_TWITTER_PROFILE'	=> 'Katso Twitter tietoja',
-	'VIEW_YOUTUBE_PROFILE'	=> 'Katso YouTube tietoja',
+	'VIEW_FACEBOOK_PROFILE'	=> 'Katso Facebook-profiili',
+	'VIEW_SKYPE_PROFILE'	=> 'Katso Skype-profiili',
+	'VIEW_TWITTER_PROFILE'	=> 'Katso X-profiili',
+	'VIEW_YOUTUBE_PROFILE'	=> 'Katso YouTube-profiili',
 ));
