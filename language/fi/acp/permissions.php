@@ -21,7 +21,7 @@ if (empty($lang) || !is_array($lang))
 	$lang = array();
 }
 
-// DEVELOPERS PLEASE NOTE 
+// DEVELOPERS PLEASE NOTE
 //
 // All language files should use UTF-8 as their encoding and the files must not contain a BOM.
 //
@@ -181,30 +181,30 @@ $lang = array_merge($lang, array(
 	'ROLE_USER_STANDARD'		=> 'Normaalit toiminnot',
 	'ROLE_USER_NEW_MEMBER'		=> 'Uuden käyttäjän toiminnot',
 
-	'ROLE_DESCRIPTION_ADMIN_FORUM'		=> 'Pääsee muuttamaan alueen hallinnan ja oikeuden asetuksia.',
-	'ROLE_DESCRIPTION_ADMIN_FULL'		=> 'Saa täydelliset oikeudet keskustelufoorumin ylläpitämiseen.<br />Ei suositeltava toimenpide.',
-	'ROLE_DESCRIPTION_ADMIN_STANDARD'	=> 'Saa oikeudet useimpiin ylläpidon asetuksiin, mutta ei saa käyttää palvelimen tai järjestelmän työkaluja.',
-	'ROLE_DESCRIPTION_ADMIN_USERGROUP'	=> 'Voi hallita ryhmiä ja käyttäjiä: Voi muuttaa oikeuksia, asetuksia, hallita porttikieltoja ja hallita arvonimiä.',
-	'ROLE_DESCRIPTION_FORUM_BOT'		=> 'Tämä rooli on tarkoitettu boteille ja hakukoneiden spidereille.',
-	'ROLE_DESCRIPTION_FORUM_FULL'		=> 'Voi käyttää kaikkia alueen toimintoja, tiedotteiden luominen mukaan lukien. Voi myös ohittaa aikarajat.<br />Tätä ei suositella normaalille käyttäjälle.',
-	'ROLE_DESCRIPTION_FORUM_LIMITED'	=> 'Voi käyttää joitakin alueen toimintoja, mutta ei voi lähettää liitetiedostoja tai käyttää viestien kuvakkeita.',
+	'ROLE_DESCRIPTION_ADMIN_FORUM'			=> 'Pääsee muuttamaan alueen hallinnan ja oikeuden asetuksia.',
+	'ROLE_DESCRIPTION_ADMIN_FULL'			=> 'Saa täydelliset oikeudet keskustelufoorumin ylläpitämiseen.<br />Ei suositeltava toimenpide.',
+	'ROLE_DESCRIPTION_ADMIN_STANDARD'		=> 'Saa oikeudet useimpiin ylläpidon asetuksiin, mutta ei saa käyttää palvelimen tai järjestelmän työkaluja.',
+	'ROLE_DESCRIPTION_ADMIN_USERGROUP'		=> 'Voi hallita ryhmiä ja käyttäjiä: Voi muuttaa oikeuksia, asetuksia, hallita porttikieltoja ja hallita arvonimiä.',
+	'ROLE_DESCRIPTION_FORUM_BOT'			=> 'Tämä rooli on tarkoitettu boteille ja hakukoneiden spidereille.',
+	'ROLE_DESCRIPTION_FORUM_FULL'			=> 'Voi käyttää kaikkia alueen toimintoja, tiedotteiden luominen mukaan lukien. Voi myös ohittaa aikarajat.<br />Tätä ei suositella normaalille käyttäjälle.',
+	'ROLE_DESCRIPTION_FORUM_LIMITED'		=> 'Voi käyttää joitakin alueen toimintoja, mutta ei voi lähettää liitetiedostoja tai käyttää viestien kuvakkeita.',
 	'ROLE_DESCRIPTION_FORUM_LIMITED_POLLS'	=> 'Kuten rajoitettu pääsy, mutta voi luoda äänestyksiä.',
-	'ROLE_DESCRIPTION_FORUM_NOACCESS'	=> 'Ei näe eikä pääse tälle alueelle.',
-	'ROLE_DESCRIPTION_FORUM_ONQUEUE'	=> 'Voi käyttää suurinta osaa alueen toiminnoista liitetiedostot mukaanlukien, mutta viestit ja avaukset täytyy hyväksyttää valvojilla.',
-	'ROLE_DESCRIPTION_FORUM_POLLS'		=> 'Kuten normaalit oikeudet, mutta saa myös luoda äänestyksiä.',
-	'ROLE_DESCRIPTION_FORUM_READONLY'	=> 'Voi lukea aluetta, mutta ei voi vastata tai kirjoittaa uutta avausta.',
-	'ROLE_DESCRIPTION_FORUM_STANDARD'	=> 'Voi käyttää suurinta osaa alueen toiminnoista liitetiedostot mukaanlukien, mutta ei voi lukita tai poistaa omaa viestiään tai luoda äänestystä.',
-	'ROLE_DESCRIPTION_FORUM_NEW_MEMBER'	=> 'Rooli uusien käyttäjien ryhmälle. Asetuksissa <strong>EI KOSKAAN</strong> estääkseen tiettyjen toimintojen käytön uusilta käyttäjiltä.',
-	'ROLE_DESCRIPTION_MOD_FULL'			=> 'Voi käyttää kaikkia valvojien toimintoja, mukaan lukien porttikieltoja',
-	'ROLE_DESCRIPTION_MOD_QUEUE'		=> 'Voi käyttää valvojien viestijonoa hyväksyäkseen ja muokatakseen viestejä, mutta ei muuta.',
-	'ROLE_DESCRIPTION_MOD_SIMPLE'		=> 'Voi käyttää viestiketjun perustoimintoja. Ei voi lähettää varoituksia tai valvoa viestijonoa.',
-	'ROLE_DESCRIPTION_MOD_STANDARD'		=> 'Voi käyttää useimpia valvojien työkaluja, mutta ei voi antaa porttikieltoa tai vaihtaa viestin kirjoittajaa.',
-	'ROLE_DESCRIPTION_USER_FULL'		=> 'Voi käyttää kaikkia käyttäjille tarjolla olevia toimintoja, Mukaanluettuna käyttäjätunnuksen vaihtaminen ja aikarajojen ohittaminen.<br />Ei suositeltava toimenpide.',
-	'ROLE_DESCRIPTION_USER_LIMITED'		=> 'Voi käyttää joitakin käyttäjien toimintoja. Liitetiedostot, sähköposti ja pikaviestit eivät ole sallittuja.',
-	'ROLE_DESCRIPTION_USER_NOAVATAR'	=> 'Rajoitetut oikeudet eikä saa käyttää avataria.',
-	'ROLE_DESCRIPTION_USER_NOPM'		=> 'Rajoitetut oikeudet ja ei saa käyttää yksityisviestejä.',
-	'ROLE_DESCRIPTION_USER_STANDARD'	=> 'Pääsee käyttämään suurinta osaa toiminnoista, mutta ei kaikkia toimintoja. Esimerkiksi ei voi vaihtaa käyttäjän nimeä tai ohittaa aikarajoja.',
-	'ROLE_DESCRIPTION_USER_NEW_MEMBER'	=> 'Rooli uusien käyttäjien ryhmälle. Oikeuksissa joitain <strong>EI KOSKAAN</strong> asetuksia estääkseen tiettyjen toimintojen käytön.',
+	'ROLE_DESCRIPTION_FORUM_NOACCESS'		=> 'Ei näe eikä pääse tälle alueelle.',
+	'ROLE_DESCRIPTION_FORUM_ONQUEUE'		=> 'Voi käyttää suurinta osaa alueen toiminnoista liitetiedostot mukaanlukien, mutta viestit ja avaukset täytyy hyväksyttää valvojilla.',
+	'ROLE_DESCRIPTION_FORUM_POLLS'			=> 'Kuten normaalit oikeudet, mutta saa myös luoda äänestyksiä.',
+	'ROLE_DESCRIPTION_FORUM_READONLY'		=> 'Voi lukea aluetta, mutta ei voi vastata tai kirjoittaa uutta avausta.',
+	'ROLE_DESCRIPTION_FORUM_STANDARD'		=> 'Voi käyttää suurinta osaa alueen toiminnoista liitetiedostot mukaanlukien, mutta ei voi lukita tai poistaa omaa viestiään tai luoda äänestystä.',
+	'ROLE_DESCRIPTION_FORUM_NEW_MEMBER'		=> 'Rooli uusien käyttäjien ryhmälle. Asetuksissa <strong>EI KOSKAAN</strong> estääkseen tiettyjen toimintojen käytön uusilta käyttäjiltä.',
+	'ROLE_DESCRIPTION_MOD_FULL'				=> 'Voi käyttää kaikkia valvojien toimintoja, mukaan lukien porttikieltoja',
+	'ROLE_DESCRIPTION_MOD_QUEUE'			=> 'Voi käyttää valvojien viestijonoa hyväksyäkseen ja muokatakseen viestejä, mutta ei muuta.',
+	'ROLE_DESCRIPTION_MOD_SIMPLE'			=> 'Voi käyttää viestiketjun perustoimintoja. Ei voi lähettää varoituksia tai valvoa viestijonoa.',
+	'ROLE_DESCRIPTION_MOD_STANDARD'			=> 'Voi käyttää useimpia valvojien työkaluja, mutta ei voi antaa porttikieltoa tai vaihtaa viestin kirjoittajaa.',
+	'ROLE_DESCRIPTION_USER_FULL'			=> 'Voi käyttää kaikkia käyttäjille tarjolla olevia toimintoja, Mukaanluettuna käyttäjätunnuksen vaihtaminen ja aikarajojen ohittaminen.<br />Ei suositeltava toimenpide.',
+	'ROLE_DESCRIPTION_USER_LIMITED'			=> 'Voi käyttää joitakin käyttäjien toimintoja. Liitetiedostot, sähköposti ja pikaviestit eivät ole sallittuja.',
+	'ROLE_DESCRIPTION_USER_NOAVATAR'		=> 'Rajoitetut oikeudet eikä saa käyttää avataria.',
+	'ROLE_DESCRIPTION_USER_NOPM'			=> 'Rajoitetut oikeudet ja ei saa käyttää yksityisviestejä.',
+	'ROLE_DESCRIPTION_USER_STANDARD'		=> 'Pääsee käyttämään suurinta osaa toiminnoista, mutta ei kaikkia toimintoja. Esimerkiksi ei voi vaihtaa käyttäjän nimeä tai ohittaa aikarajoja.',
+	'ROLE_DESCRIPTION_USER_NEW_MEMBER'		=> 'Rooli uusien käyttäjien ryhmälle. Oikeuksissa joitain <strong>EI KOSKAAN</strong> asetuksia estääkseen tiettyjen toimintojen käytön.',
 
 	'ROLE_DESCRIPTION_EXPLAIN'		=> 'Voit lisätä lyhyen kuvauksen mitä tämä rooli tekee tai mihin käyttöön se on tarkoitettu. Syöttämäsi teksti näytetään myös oikeudet sivulla.',
 	'ROLE_DESCRIPTION_LONG'			=> 'Roolin kuvaus on liian pitkä. Ole hyvä ja rajoita kuvaus alle 4000 merkkiin.',
@@ -279,6 +279,6 @@ $lang = array_merge($lang, array(
 	'VIEW_GLOBAL_PERMS'		=> 'Yleiset oikeudet',
 	'VIEW_PERMISSIONS'		=> 'Näytä oikeudet',
 
-	'WRONG_PERMISSION_TYPE'	=> 'Väärä oikeuksien tyyppi valittu',
+	'WRONG_PERMISSION_TYPE'				=> 'Väärä oikeuksien tyyppi valittu',
 	'WRONG_PERMISSION_SETTING_FORMAT'	=> 'Oikeuden asetukset ovat väärässä muodossa. phpBB ei pysty suorittamaan niitä oikein.',
 ));

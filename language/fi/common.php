@@ -33,19 +33,19 @@ if (empty($lang) || !is_array($lang))
 // equally where a string contains only two placeholders which are used to wrap text
 // in a url you again do not need to specify an order e.g., 'Click %sHERE%s' is fine
 //
-// Some characters you may want to copy&paste: 
-// ’ » “ ”
+// Some characters you may want to copy&paste:
+// ’ » “ ” …
 //
 
 $lang = array_merge($lang, array(
 	'TRANSLATION_INFO'	=> 'Käännös: phpBB Suomi (lurttinen, harritapio, Pettis)',
 	'DIRECTION'			=> 'ltr',
-	'DATE_FORMAT'		=> '|d.m.Y|',
+	'DATE_FORMAT'		=> '|d.m.Y|',	// 01 Jan 2007 (with Relative days enabled)
 	'DATETIME_FORMAT'	=> '|d M Y, H:i|',	// 01 Jan 2007, 13:37 (with Relative days enabled)
 	'USER_LANG'			=> 'fi',
 
 	// You can define different rules for the determination of plural forms here.
-	// See https://area51.phpbb.com/docs/dev/32x/language/plurals.html for more information
+	// See https://area51.phpbb.com/docs/dev/3.3.x/language/plurals.html for more information
 	// or ask the translation manager for help.
 	'PLURAL_RULE'		=> 1,
 
@@ -79,7 +79,7 @@ $lang = array_merge($lang, array(
 	'ALL_POSTS'						=> 'Kaikki viestit',
 	'ALL_TIMES'						=> 'Kaikki ajat ovat <span title="%2$s">%1$s</span>',
 	'ALL_TOPICS'					=> 'Kaikki aiheet',
-    'ALT_TEXT'						=> 'Vaihtoehtoinen teksti',
+	'ALT_TEXT'						=> 'Vaihtoehtoinen teksti',
 	'AND'							=> 'Ja',
 	'ARE_WATCHING_FORUM'			=> 'Sinulle tulee ilmoitus forumin uudesta viestistä.',
 	'ARE_WATCHING_TOPIC'			=> 'Sinulle tulee ilmoitus tämän ketjun uudesta viestistä.',
@@ -88,16 +88,16 @@ $lang = array_merge($lang, array(
 	'ATTACHED_IMAGE_NOT_IMAGE'		=> 'Kuvatiedosto jota yrität liittää ei kelpaa.',
 	'AUTHOR'						=> 'Julkaisija',
 	'AUTH_NO_PROFILE_CREATED'		=> 'Käyttäjätiedon avaus onnistui.',
-	'AUTH_PROVIDER_OAUTH_ERROR_ALREADY_LINKED'    => 'Tähän ulkoiseen palveluun on jo liitetty toinen tili.',
+	'AUTH_PROVIDER_OAUTH_ERROR_ALREADY_LINKED'				=> 'Tähän ulkoiseen palveluun on jo liitetty toinen tili.',
 	'AUTH_PROVIDER_OAUTH_ERROR_INVALID_ENTRY'				=> 'Virheellinen tietokanta syöte.',
 	'AUTH_PROVIDER_OAUTH_ERROR_INVALID_SERVICE_TYPE'		=> 'Virheellinen tehtävä annettu OAuth-palvelimelle.',
-    'AUTH_PROVIDER_OAUTH_ERROR_REQUEST'                                             => 'Jotain meni pieleen käsiteltäessä OAuth-pyyntöä.',
+	'AUTH_PROVIDER_OAUTH_ERROR_REQUEST'						=> 'Jotain meni pieleen käsiteltäessä OAuth-pyyntöä.',
 	'AUTH_PROVIDER_OAUTH_RETURN_ERROR'						=> 'Ulkoinen palvelu antoi väärän vastauksen joten pyyntösi hylättiin.',
 	'AUTH_PROVIDER_OAUTH_ERROR_SERVICE_NOT_CREATED'			=> 'OAuth-tehtävää ei luotu',
 	'AUTH_PROVIDER_OAUTH_SERVICE_BITLY'						=> 'Bitly',
 	'AUTH_PROVIDER_OAUTH_SERVICE_FACEBOOK'					=> 'Facebook',
 	'AUTH_PROVIDER_OAUTH_SERVICE_GOOGLE'					=> 'Google',
-    'AUTH_PROVIDER_OAUTH_SERVICE_TWITTER'					=> 'Twitter',
+	'AUTH_PROVIDER_OAUTH_SERVICE_TWITTER'					=> 'Twitter',
 	'AUTH_PROVIDER_OAUTH_TOKEN_ERROR_NOT_STORED'			=> 'OAuth-tapahtuma ei muistissa.',
 	'AUTH_PROVIDER_OAUTH_TOKEN_ERROR_INCORRECTLY_STORED'	=> 'OAuth-tapahtuman muistivirhe.',
 	'AVATAR_DISALLOWED_CONTENT'		=> 'Tiedoston siirto keskeytyi koska tiedostoa epäillään saastuneeksi.',
@@ -106,13 +106,13 @@ $lang = array_merge($lang, array(
 	'AVATAR_EMPTY_FILEUPLOAD'		=> 'Siirretty avatar tiedosto on tyhjä.',
 	'AVATAR_INVALID_FILENAME'		=> '%s tiedostonimi ei kelpaa.',
 	'AVATAR_NOT_UPLOADED'			=> 'Avataria ei voitu siirtää.',
-    'AVATAR_NO_TEMP_DIR'			=> 'Väliaikaista hakemistoa ei löytynyt tai sinne ei voida kirjoittaa.',
+	'AVATAR_NO_TEMP_DIR'			=> 'Väliaikaista hakemistoa ei löytynyt tai sinne ei voida kirjoittaa.',
 	'AVATAR_NO_SIZE'				=> 'Avatar tiedoston korkeus/leveys mitat puuttuvat, anna mitat käsin.',
 	'AVATAR_PARTIAL_UPLOAD'			=> 'Tiedoston siirto onnistui vain osittain.',
 	'AVATAR_PHP_SIZE_NA'			=> 'Avatarin tiedostokoko liian suuri.<br />max. tiedostokokoa ei voitu määritellä (php.ini tiedostossa).',
 	'AVATAR_PHP_SIZE_OVERRUN'		=> 'Avatarin tiedostokoko liian suuri. Tiedoston max koko on %1$d %2$s.<br />Koko on määrätty php.ini tiedostossa.',
 	'AVATAR_REMOTE_UPLOAD_TIMEOUT'		=> 'Haluttua avataria ei voitu siirtää koska tuli aikakeskeytys.',
-    'AVATAR_PHP_UPLOAD_STOPPED'		=> 'PHP-laajennos lopetti tiedoston lataamisen.',
+	'AVATAR_PHP_UPLOAD_STOPPED'		=> 'PHP-laajennos lopetti tiedoston lataamisen.',
 	'AVATAR_URL_INVALID'			=> 'Antamasi URL osoite ei kelpaa.',
 	'AVATAR_URL_NOT_FOUND'			=> 'Haluttua tiedostoa ei löydy.',
 	'AVATAR_WRONG_FILESIZE'			=> 'Avatarin tiedostokoko pitää olla 0 ... %1$d %2$s.',
@@ -137,10 +137,10 @@ $lang = array_merge($lang, array(
 		1	=> 'Käyttäjiä lukemassa tätä aluetta: %2$s ja %1$d vierailija',
 		2	=> 'Käyttäjiä lukemassa tätä aluetta: %2$s ja %1$d vierailijaa',
 	),
-    'BUTTON_DELETE'         => 'Poista',
+	'BUTTON_DELETE'         => 'Poista',
 	'BUTTON_EDIT'			=> 'Muokkaa',
 	'BUTTON_FORUM_LOCKED'	=> 'Lukittu',
-    'BUTTON_INFORMATION'    => 'Tiedot',
+	'BUTTON_INFORMATION'    => 'Tiedot',
 	'BUTTON_NEW_TOPIC'		=> 'Uusi Aihe',
 	'BUTTON_PM'				=> 'Yksityisviesti',
 	'BUTTON_PM_FORWARD'		=> 'Välitä Yksityisviesti',
@@ -149,9 +149,9 @@ $lang = array_merge($lang, array(
 	'BUTTON_PM_REPLY_ALL'	=> 'Vastaa Yksityisviesti kaikille',
 	'BUTTON_POST_REPLY'		=> 'Vastaa Viestiin',
 	'BUTTON_QUOTE'			=> 'Lainaa',
-    'BUTTON_REPORT'         => 'Raportoi',
+	'BUTTON_REPORT'         => 'Raportoi',
 	'BUTTON_TOPIC_LOCKED'	=> 'Lukittu',
-    'BUTTON_WARN'           => 'Varoita',
+	'BUTTON_WARN'           => 'Varoita',
 	'BYTES'					=> 'Tavua',
 	'BYTES_SHORT'			=> 'B',
 
@@ -161,15 +161,16 @@ $lang = array_merge($lang, array(
 	'CHANGING_PREFERENCES'	=> 'Muuttaa omia asetuksia',
 	'CHANGING_PROFILE'		=> 'Muuttaa profiilin asetuksia',
 	'CHARACTERS'			=> array(
-		1					=> '%d merkki',
-		2					=> '%d merkkiä',
+		1	=> '%d merkki',
+		2	=> '%d merkkiä',
 	),
+	// Special version to be used when describing ranges e.g. "min x characters and max y characters"
 	'COLLAPSE_VIEW'			=> 'Pienennä näkymä',
 	'CLOSE_WINDOW'			=> 'Sulje ikkuna',
 	'CODE'					=> 'Koodi',
 	'COLOUR_SWATCH'			=> 'Värikartta',
 	'COLON'					=> ':',
-	'COMMA_SEPARATOR'		=> ', ',	// Used in pagination of ACP & prosilver, use localised comma if appropriate, eg: Ideographic or Arabic
+	'COMMA_SEPARATOR'		=> ', ',	// Comma used to join lists into a single string, use localised comma if appropriate, eg: Ideographic or Arabic
 	'CONFIRM'				=> 'Hyväksy',
 	'CONFIRM_CODE'			=> 'Vahvistuskoodi',
 	'CONFIRM_CODE_EXPLAIN'	=> 'Syötä koodi siten kuin se on näkyvillä. Huomioi kirjaisinkoko',
@@ -182,10 +183,10 @@ $lang = array_merge($lang, array(
 	'CONTACT'				=> 'Viesti',
 	'CONTACT_USER'			=> 'Viesti %s',
 	'CONTACT_US'			=> 'Viesti Ylläpidolle',
-    'COOKIE_CONSENT_INFO'	=> 'Lue lisää',
-    'COOKIE_CONSENT_MSG'	=> 'Tämä sivusto käyttää evästeitä parhaan käyttäjäkokemuksen varmistamiseksi.',
-    'COOKIE_CONSENT_OK'		=> 'Selvä!',
-    'COOKIE_CONSENT_HREF'	=> 'http://cookiesandyou.com',
+	'COOKIE_CONSENT_INFO'	=> 'Lue lisää',
+	'COOKIE_CONSENT_MSG'	=> 'Tämä sivusto käyttää evästeitä parhaan käyttäjäkokemuksen varmistamiseksi.',
+	'COOKIE_CONSENT_OK'		=> 'Selvä!',
+	'COOKIE_CONSENT_HREF'	=> 'http://cookiesandyou.com',
 	'COOKIES_DELETED'		=> 'Kaikki keskustelufoorumin asettamat evästeet on poistettu.',
 	'CURRENT_TIME'			=> 'Tänään on %s',
 
@@ -215,7 +216,7 @@ $lang = array_merge($lang, array(
 
 	'EDIT_POST'							=> 'Muokkaa viestiä',
 	'ELLIPSIS'							=>	'…',
-	'EMAIL'								=> 'Sähköposti',
+	'EMAIL'								=> 'Sähköposti', // Short form for EMAIL_ADDRESS
 	'EMAIL_ADDRESS'						=> 'Sähköposti',
 	'EMAIL_INVALID_EMAIL'				=> 'Antamasi sähköpostiosoite on epäkelpo.',
 	'EMAIL_SMTP_ERROR_RESPONSE'			=> 'Sähköpostin lähettämisessä tapahtui virhe <strong>rivillä %1$s</strong>. Vastaus: %2$s',
@@ -229,10 +230,10 @@ $lang = array_merge($lang, array(
 	'ERR_JAB_AUTH'						=> 'Jabber-palvelimelle tunnistautuminen epäonnistui.',
 	'ERR_JAB_CONNECT'					=> 'Yhteydenotto Jabber-palvelimeen epäonnistui.',
 	'ERR_UNABLE_TO_LOGIN'				=> 'Kirjautumisvirhe. Annettu salasana tai käyttäjätunnus ei ole oikein.',
-	'ERR_UNWATCHING'       		        => 'Seurannan perumisessa tapahtui virhe.',
-	'ERR_WATCHING'              	    => 'Seurannan asetuksessa tapahtui virhe.',
+	'ERR_UNWATCHING'					=> 'Seurannan perumisessa tapahtui virhe.',
+	'ERR_WATCHING'						=> 'Seurannan asetuksessa tapahtui virhe.',
 	'ERR_WRONG_PATH_TO_PHPBB'			=> 'Antamasi phpBB:n polku ei ole kelvollinen.',
-	'ERROR'								=> 'Virhe',
+	'ERROR'									=> 'Virhe',
 	'EXPAND_VIEW'						=> 'Laajenna näkymää',
 	'EXTENSION'							=> 'Tiedoston tunniste',
 	'EXTENSION_DISABLED'				=> 'Laajennus <strong>%s</strong> ei ole käytössä.',
@@ -242,7 +243,7 @@ $lang = array_merge($lang, array(
 	'FACEBOOK'				=> 'Facebook',
 	'FAQ'					=> 'UKK',
 	'FAQ_EXPLAIN'			=> 'Usein kysyttyä',
-    'FEATURE_NOT_AVAILABLE' => 'Pyydetty ominaisuus ei ole käytössä tällä foorumilla.',
+	'FEATURE_NOT_AVAILABLE' => 'Pyydetty ominaisuus ei ole käytössä tällä foorumilla.',
 	'FILENAME'				=> 'Tiedoston nimi',
 	'FILESIZE'				=> 'Tiedoston koko',
 	'FILEDATE'				=> 'Tiedoston päivämäärä',
@@ -267,16 +268,18 @@ $lang = array_merge($lang, array(
 	'FROM'					=> 'Lähettäjä',
 	'FSOCK_DISABLED'		=> 'Operaatiota ei voitu suorittaa loppuun, koska <var>fsockopen</var>-funktio on poissa käytöstä tai pyydettyä palvelinta ei löytynyt.',
 	'FSOCK_TIMEOUT'			=> 'Verkossa tapahtui aikakatkaisu luettaessa.',
-        'FILESYSTEM_CANNOT_CHANGE_FILE_GROUP'           => 'Tiedostoryhmää ei voi muuttaa',
-        'FILESYSTEM_CANNOT_CHANGE_FILE_PERMISSIONS'     => 'Tiedoston käyttöoikeuksia ei voi muuttaa',
-        'FILESYSTEM_CANNOT_COPY_FILES'                          => 'Tiedostoja ei voi kopioida',
-        'FILESYSTEM_CANNOT_CREATE_SYMLINK'                      => 'Linkkiä ei voi luoda',
-        'FILESYSTEM_CANNOT_CREATE_DIRECTORY'            => 'Hakemistoa ei voi luoda',
-        'FILESYSTEM_CANNOT_DELETE_FILES'                        => 'Tiedostoja ei voi poistaa järjestelmästä',
-        'FILESYSTEM_CANNOT_DUMP_FILE'                           => 'Dumppitiedosta voida luoda',
-        'FILESYSTEM_CANNOT_MIRROR_DIRECTORY'            => 'Hakemistoa ei voi peilata',
-        'FILESYSTEM_CANNOT_RENAME_FILE'                         => 'Tiedostoa ei voida nimetä uudelleen järjestelmästä',
-        'FILESYSTEM_CANNOT_TOUCH_FILES'                         => 'Tiedoston luominen tai tiedoston aikaleimojen muuttaminen epäonnistui',
+
+	'FILESYSTEM_CANNOT_CHANGE_FILE_GROUP'		=> 'Tiedostoryhmää ei voi muuttaa',
+	'FILESYSTEM_CANNOT_CHANGE_FILE_PERMISSIONS'	=> 'Tiedoston käyttöoikeuksia ei voi muuttaa',
+	'FILESYSTEM_CANNOT_COPY_FILES'				=> 'Tiedostoja ei voi kopioida',
+	'FILESYSTEM_CANNOT_CREATE_SYMLINK'			=> 'Linkkiä ei voi luoda',
+	'FILESYSTEM_CANNOT_CREATE_DIRECTORY'		=> 'Hakemistoa ei voi luoda',
+	'FILESYSTEM_CANNOT_DELETE_FILES'			=> 'Tiedostoja ei voi poistaa järjestelmästä',
+	'FILESYSTEM_CANNOT_DUMP_FILE'				=> 'Dumppitiedosta voida luoda',
+	'FILESYSTEM_CANNOT_MIRROR_DIRECTORY'		=> 'Hakemistoa ei voi peilata',
+	'FILESYSTEM_CANNOT_RENAME_FILE'				=> 'Tiedostoa ei voida nimetä uudelleen järjestelmästä',
+	'FILESYSTEM_CANNOT_TOUCH_FILES'				=> 'Tiedoston luominen tai tiedoston aikaleimojen muuttaminen epäonnistui',
+
 	'FTP_FSOCK_HOST'				=> 'FTP-palvelin',
 	'FTP_FSOCK_HOST_EXPLAIN'		=> 'FTP-palvelin, jossa saa yhteyden sivustoosi',
 	'FTP_FSOCK_PASSWORD'			=> 'FTP:n salasana',
@@ -358,12 +361,12 @@ $lang = array_merge($lang, array(
 	'INTERESTS'					=> 'Minua kiinnostaa',
 	'INVALID_DIGEST_CHALLENGE'	=> 'Epäkelpo tiivistelmä',
 	'INVALID_EMAIL_LOG'			=> '<strong>%s</strong> on mahdollisesti epäkelpo sähköpostiosoite',
-    'INVALID_FEED_ATTACHMENTS'	=> 'Valittu syöte yritti hakea liitteitä viallisilla rajoituksilla.',
+	'INVALID_FEED_ATTACHMENTS'	=> 'Valittu syöte yritti hakea liitteitä viallisilla rajoituksilla.',
 	'INVALID_PLURAL_RULE'		=> 'Lauseke ei kelpaa, käytä kokonaislukuja 0 ... 15.',
 	'IP'						=> 'IP',
 	'IP_BLACKLISTED'			=> 'IP-osoitteesi %1$s on estetty, koska se on lisätty mustalle listalle. Lue linkistä lisätietoja <a href="%2$s">%2$s</a>.',
 
-	'JABBER'				=> 'Jabber',	
+	'JABBER'				=> 'Jabber',
 	'JOINED'				=> 'Liittynyt',
 	'JUMP_PAGE'				=> 'Laita haluamasi sivun numero',
 	'JUMP_TO'				=> 'Hyppää',
@@ -378,7 +381,7 @@ $lang = array_merge($lang, array(
 	'LAST_VISIT'						=> 'Viimeksi vieraillut',
 	'LDAP_NO_LDAP_EXTENSION'			=> 'LDAP ei ole saatavilla',
 	'LDAP_NO_SERVER_CONNECTION'			=> 'En saanut yhteyttä LDAP-palvelimeen',
-	'LDAP_SEARCH_FAILED'                => 'LDAP-hakemiston etsinnässä tapahtui virhe.',
+	'LDAP_SEARCH_FAILED'				=> 'LDAP-hakemiston etsinnässä tapahtui virhe.',
 	'LEGEND'							=> 'Selite',
 	'LIVE_SEARCHES_NOT_ALLOWED'			=> 'Haku (live) ei mahdollinen.',
 	'LOADING'							=> 'Lataus',
@@ -389,8 +392,8 @@ $lang = array_merge($lang, array(
 	'LOGIN'								=> 'Kirjaudu sisään',
 	'LOGIN_CHECK_PM'					=> 'Kirjaudu sisään tarkistaaksesi yksityisviestit',
 	'LOGIN_CONFIRMATION'				=> 'kirjautumisen vahvistus',
-	'LOGIN_CONFIRM_EXPLAIN'				=> 'Estääkseen käyttäjätunnusten murtamista sivuston ylläpitäjät pyytävät sinua täyttämään varmistuskoodin käytettyäsi maksimimäärän kirjautumisyrityksiä. Koodi näkyy kuvassa, jonka pitäisi näkyä alapuolella. Mikäli olet heikkonäköinen tai et muuten saa koodista selvää, ota yhteyttä keskustelufoorumin %sylläpitäjiin%s.', // Ei käytössä
-	'LOGIN_ERROR_ATTEMPTS'              => 'Olet yrittänyt kirjautua sisään liian monta kertaa. Ole hyvä ja syötä myös varmistuskoodi.',
+	'LOGIN_CONFIRM_EXPLAIN'				=> 'Estääkseen käyttäjätunnusten murtamista sivuston ylläpitäjät pyytävät sinua täyttämään varmistuskoodin käytettyäsi maksimimäärän kirjautumisyrityksiä. Koodi näkyy kuvassa, jonka pitäisi näkyä alapuolella. Mikäli olet heikkonäköinen tai et muuten saa koodista selvää, ota yhteyttä keskustelufoorumin %sylläpitäjiin%s.', // unused
+	'LOGIN_ERROR_ATTEMPTS'				=> 'Olet yrittänyt kirjautua sisään liian monta kertaa. Ole hyvä ja syötä myös varmistuskoodi.',
 	'LOGIN_ERROR_EXTERNAL_AUTH_APACHE'	=> 'Apache ei ole tunnistanut sinua.',
 	'LOGIN_ERROR_OAUTH_SERVICE_DOES_NOT_EXIST'	=> 'Tunnistautuminen epäonnistui.',
 	'LOGIN_ERROR_PASSWORD'				=> 'Olet antanut väärän salasanan. Ole hyvä ja tarkista salasanasi. Yritä sen jälkeen uudestaan. Mikäli ongelmat jatkuvat, ota yhteyttä sivuston %sylläpitäjiin%s.',
@@ -412,7 +415,7 @@ $lang = array_merge($lang, array(
 	'MARK_ALL_READ'			=> 'Merkitse kaikki luetuiksi',
 	'MARK_FORUMS_READ'		=> 'Merkitse kaikki alueet luetuiksi',
 	'MARK_READ'				=> 'Merkitse luetuksi',
-	'MARK_SUBFORUMS_READ'   => 'Merkitse kaikki aiheet luetuksi',
+	'MARK_SUBFORUMS_READ'	=> 'Merkitse kaikki aiheet luetuksi',
 	'MB'					=> 'MB',
 	'MIB'					=> 'MiB',
 	'MCP'					=> 'Valvojien hallintapaneeli',
@@ -443,9 +446,9 @@ $lang = array_merge($lang, array(
 	'NEWEST_USER'				=> 'Uusin käyttäjä <strong>%s</strong>',
 	'NEW_MESSAGE'				=> 'uusi viesti',
 	'NEW_MESSAGES'				=> 'uusia viestejä',
-	'NEW_POST'					=> 'Uusi viesti', // ei käytössä
-	'NEW_POSTS'					=> 'Uusia viestejä', // ei käytössä
-	'NEXT'						=> 'Seuraava',
+	'NEW_POST'					=> 'Uusi viesti',	// Not used anymore
+	'NEW_POSTS'					=> 'Uusia viestejä',	// Not used anymore
+	'NEXT'						=> 'Seuraava',		// Used in pagination
 	'NEXT_STEP'					=> 'Seuraava',
 	'NEVER'						=> 'Ei koskaan',
 	'NO'						=> 'Ei',
@@ -471,7 +474,7 @@ $lang = array_merge($lang, array(
 	'NOTIFICATION_FORUM'				=> '<em>Forum:</em> %1$s',
 	'NOTIFICATION_GROUP_REQUEST'		=> '<strong>Ryhmä kysely</strong> %1$s liittyä ryhmään %2$s.',
 	'NOTIFICATION_GROUP_REQUEST_APPROVED'	=> '<strong>Ryhmä kysely hyväksytty</strong> liittyä ryhmään %1$s.',
-    'NOTIFICATION_METHOD_INVALID'		=> 'Tapa "%s" ei ole pätevä huomautustapa.',
+	'NOTIFICATION_METHOD_INVALID'		=> 'Tapa "%s" ei ole pätevä huomautustapa.',
 	'NOTIFICATION_PM'					=> '<strong>Yksityisviesti</strong> %1$s:',
 	'NOTIFICATION_POST'					=> array(
 		1	=> '<strong>Vastaus</strong> %1$s aiheeseen:',
@@ -493,7 +496,7 @@ $lang = array_merge($lang, array(
 	'NOTIFICATION_TOPIC_IN_QUEUE'		=> '<strong>Aiheen hyväksyntä</strong> pyyntö %1$s:',
 	'NOTIFICATION_TYPE_NOT_EXIST'		=> 'Ilmoituksen tyyppi "%s" puuttuu tiedostojärjestelmästä.',
 	'NOTIFICATION_ADMIN_ACTIVATE_USER'	=> '<strong>Aktivointi vaaditaan</strong> suljettu tai uusi käyttäjä: “%1$s”',
-	// Used in conjuction with NOTIFICATION_BOOKMARK and NOTIFICATION_POST.
+	// Used in conjunction with NOTIFICATION_BOOKMARK and NOTIFICATION_POST.
 	'NOTIFICATION_MANY_OTHERS'			=> 'muut',
 	'NOTIFICATION_X_OTHERS'				=> array(
 		2	=> '%d muut',
@@ -522,37 +525,36 @@ $lang = array_merge($lang, array(
 	'NO_MODE'					=> 'Moodia ei ole määritelty.',
 	'NO_MODERATORS'				=> 'Ei valvojia.',
 	'NO_NEW_MESSAGES'			=> 'Ei uusia viestejä',
-	'NO_NEW_POSTS'				=> 'Ei uusia viestejä', // ei käytössä
+	'NO_NEW_POSTS'				=> 'Ei uusia viestejä',	// Not used anymore
 	'NO_ONLINE_USERS'			=> 'Ei rekisteröityneitä käyttäjiä',
 	'NO_POSTS'					=> 'Ei viestejä',
 	'NO_POSTS_TIME_FRAME'		=> 'Tässä viestiketjussa ei ole uusia viestejä valitsemaltasi aikaväliltä.',
 	'NO_FEED_ENABLED'			=> 'Syötteet eivät ole käytössä tällä keskustelufoorumilla.',
 	'NO_FEED'					=> 'Pyytämäsi syöte ei ole saatavilla.',
-	'NO_STYLE_DATA'                         => 'Tyylin dataa käyttäjän tyylille %s (user_style) ei voitu saada eikä sitä voitu asettaa käyttäjälle %s (user_id)',
-        'NO_STYLE_CFG'                          => 'Tyylin määritystiedostoa ei saatu: %s',
-	'NO_SUBJECT'				=> 'Otsikkoa ei ole määritelty',
-	
+	'NO_STYLE_DATA'				=> 'Tyylin dataa käyttäjän tyylille %s (user_style) ei voitu saada eikä sitä voitu asettaa käyttäjälle %s (user_id)',
+	'NO_STYLE_CFG'				=> 'Tyylin määritystiedostoa ei saatu: %s',
+	'NO_SUBJECT'				=> 'Otsikkoa ei ole määritelty',								// Used for posts having no subject defined but displayed within management pages.
 	'NO_SUCH_SEARCH_MODULE'		=> 'Antamaasi hakumoottoria ei ole olemassa',
 	'NO_SUPPORTED_AUTH_METHODS'	=> 'Ei tuettuja tunnistautumismenetelmiä',
 	'NO_TOPIC'					=> 'Hakemaasi viestiketjua ei löytynyt.',
 	'NO_TOPIC_FORUM'			=> 'Viestiketjua tai aluetta ei ole enää olemassa.',
 	'NO_TOPICS'					=> 'Tällä alueella ei ole viestejä.',
 	'NO_TOPICS_TIME_FRAME'		=> 'Tällä alueella ei ole uusia viestejä valitsemaltasi aikaväliltä.',
-	'NO_UNREAD_POSTS'           => 'Ei lukemattomia viestejä',
+	'NO_UNREAD_POSTS'			=> 'Ei lukemattomia viestejä',
 	'NO_UPLOAD_FORM_FOUND'		=> 'Tiedoston siirto aloitettiin, mutta sopivaa muotoa tiedoston siirtoon ei löytynyt.',
 	'NO_USER'					=> 'Valitsemaasi käyttäjää ei ole olemassa.',
 	'NO_USERS'					=> 'valitsemiasi käyttäjiä ei ole olemassa',
 	'NO_USER_SPECIFIED'			=> 'Käyttäjätunnusta ei ole määritelty',
 
-       // Nullar/Singular/Plural language entry. The key numbers define the number range in which a certain grammatical expression is valid.
+	// Nullar/Singular/Plural language entry. The key numbers define the number range in which a certain grammatical expression is valid.
 	'NUM_ATTACHMENTS'		=> array(
 		1	=> '%d liitetiedosto',
 		2	=> '%d liitetiedostoa',
 	),
 	'NUM_POSTS_IN_QUEUE'		=> array(
-	0		=> 'Ei viestejä jonossa',		// 0
-	1		=> '1 viesti jonossa',		    // 1
-	2		=> '%d viestiä jonossa',		// 2+
+		0			=> 'Ei viestejä jonossa',		// 0
+		1			=> '1 viesti jonossa',		// 1
+		2			=> '%d viestiä jonossa',		// 2+
 	),
 
 	'OCCUPATION'				=> 'Ammatti',
@@ -571,7 +573,7 @@ $lang = array_merge($lang, array(
 	),
 	'OPTIONS'					=> 'Vaihtoehdot',
 
-    'PAGE_NOT_FOUND'		=> 'Pyydettyä sivua ei löytynyt.',
+	'PAGE_NOT_FOUND'		=> 'Pyydettyä sivua ei löytynyt.',
 	'PAGE_OF'				=> 'Sivu <strong>%1$d</strong>/<strong>%2$d</strong>',
 	'PAGE_TITLE_NUMBER'		=> 'Sivu %s',
 	'PASSWORD'				=> 'Salasana',
@@ -582,7 +584,7 @@ $lang = array_merge($lang, array(
 	),
 	'PLEASE_WAIT'			=> 'Odota.',
 	'PM'					=> 'Yksityisviesti',
-	'PM_REPORTED'           => 'Valitse nähdäksesi ilmoituksen',
+	'PM_REPORTED'			=> 'Valitse nähdäksesi ilmoituksen',
 	'POSTING_MESSAGE'		=> 'Kirjoittaa viestiä alueella %s',
 	'POSTING_PRIVATE_MESSAGE'	=> 'Kirjoittaa yksityisviestiä',
 	'POST'					=> 'Viesti',
@@ -595,7 +597,7 @@ $lang = array_merge($lang, array(
 	'POSTS_UNAPPROVED'		=> 'Ainakin yhtä tässä ketjussa olevaa viestiä ei ole hyväksytty',
 	'POSTS_UNAPPROVED_FORUM'=> 'Ainakin yhtä tässä ketjussa olevaa viestiä ei ole hyväksytty',
 	'POST_BY_AUTHOR'		=> 'Kirjoittaja',
-	'POST_BY_FOE'           => 'Tämän viestin lähetti <strong>%1$s</strong>, joka on hylkäyslistallasi.',
+	'POST_BY_FOE'			=> 'Tämän viestin lähetti <strong>%1$s</strong>, joka on hylkäyslistallasi.',
 	'POST_DISPLAY'			=> '%1$s Näytä tämä viesti %2$s.',
 	'POST_DAY'				=> '%.2f viestiä päivässä',
 	'POST_DELETED_ACTION'	=> 'Poistettu viesti:',
@@ -614,22 +616,24 @@ $lang = array_merge($lang, array(
 	'POST_TOPIC'			=> 'Lähetä uusi viesti',
 	'POST_UNAPPROVED_ACTION'	=> 'Hyväksyntää odottava viesti:',
 	'POST_UNAPPROVED'		=> 'Viestiä ei ole hyväksytty',
-        'POST_UNAPPROVED_EXPLAIN'       => 'Tämä viesti ei näy muille käyttäjille, ennen kuin moderaattori on hyväksynyt sen.',
+	'POST_UNAPPROVED_EXPLAIN'	=> 'Tämä viesti ei näy muille käyttäjille, ennen kuin moderaattori on hyväksynyt sen.',
 	'POWERED_BY'			=> 'Keskustelufoorumin ohjelmisto %s',
+
 	'QUOTE'					=> 'Lainaa',
+
 	'PREVIEW'				=> 'Esikatselu',
-	'PREVIOUS'				=> 'Edellinen',
+	'PREVIOUS'				=> 'Edellinen',		// Used in pagination
 	'PREVIOUS_STEP'			=> 'Edellinen',
 	'PRIVACY'				=> 'Yksityisyyden suoja',
-    'PRIVACY_LINK'			=> 'Yksityisyys',
+	'PRIVACY_LINK'			=> 'Yksityisyys',
 	'PRIVATE_MESSAGE'		=> 'Yksityisviesti',
 	'PRIVATE_MESSAGES'		=> 'Yksityisviestejä',
 	'PRIVATE_MESSAGING'		=> 'Yksityisviestin lähetys',
 	'PROFILE'				=> 'Omat asetukset',
 
-	'QUICK_LINKS'		=> 'Pikalinkit',
+	'QUICK_LINKS'			=> 'Pikalinkit',
 
-	'RANK'					=> 'Arvonimi',
+	'RANK'						=> 'Arvonimi',
 	'READING_FORUM'				=> 'Lukee keskustelualuetta %s',
 	'READING_GLOBAL_ANNOUNCE'	=> 'Lukee yleistiedotetta',
 	'READING_LINK'				=> 'Seuraa linkkiä %s',
@@ -668,6 +672,8 @@ $lang = array_merge($lang, array(
 	'RETURN_TOPIC'				=> '%sPalaa viestiin, jota luit viimeksi%s',
 	'RETURN_TO'					=> 'Palaa sivulle “%s”',
 	'RETURN_TO_INDEX'			=> 'Palaa etusivulle',
+
+
 	'FEED'						=> 'Syöte',
 	'FEED_NEWS'					=> 'Uutiset',
 	'FEED_TOPICS_ACTIVE'		=> 'Aktiiviset viestiketjut',
@@ -697,22 +703,22 @@ $lang = array_merge($lang, array(
 	'SEARCHING_FORUMS'			=> 'Etsimässä',
 	'SEARCH_ACTIVE_TOPICS'		=> 'Aktiiviset viestiketjut',
 	'SEARCH_FOR'				=> 'Etsi tätä',
-	'SEARCH_FORUM'				=> 'Etsi tältä alueelta',	
+	'SEARCH_FORUM'				=> 'Etsi tältä alueelta',
 	'SEARCH_NEW'				=> 'Uudet viestit',
 	'SEARCH_POSTS_BY'			=> 'Etsi viestejä käyttäjältä',
 	'SEARCH_SELF'				=> 'Omat viestit',
 	'SEARCH_TOPIC'				=> 'Etsi viestiketjusta',
 	'SEARCH_UNANSWERED'			=> 'Vastaamattomat aiheet',
 	'SEARCH_UNREAD'				=> 'Lukemattomat viestit',
-	'SEARCH_USER_POSTS'		    => 'Etsi käyttäjän viesteistä',
+	'SEARCH_USER_POSTS'			=> 'Etsi käyttäjän viesteistä',
 	'SECONDS'					=> 'Sekuntia',
 	'SEE_ALL'					=> 'Katso kaikki',
 	'SELECT'					=> 'Valitse',
 	'SELECT_ALL_CODE'			=> 'Valitse kaikki',
 	'SELECT_DESTINATION_FORUM'	=> 'Valitse kohdealue',
 	'SELECT_FORUM'				=> 'Valitse alue',
-	'SEND_EMAIL'				=> 'Lähetä sähköpostia',
-	'SEND_EMAIL_USER'			=> 'Lähetä sähköpostia käyttäjälle %s',	
+	'SEND_EMAIL'				=> 'Lähetä sähköpostia',				// Used for submit buttons
+	'SEND_EMAIL_USER'			=> 'Lähetä sähköpostia käyttäjälle %s',
 	'SEND_PRIVATE_MESSAGE'		=> 'Lähetä yksityisviesti',
 	'SETTINGS'					=> 'Asetukset',
 	'SIGNATURE'					=> 'Allekirjoitus',
@@ -720,13 +726,13 @@ $lang = array_merge($lang, array(
 	'SKYPE'						=> 'Skype',
 	'SMTP_NO_AUTH_SUPPORT'		=> 'SMTP-palvelin ei tue tunnistautumista',
 	'SORRY_AUTH_READ'			=> 'Sinulla ei ole tarvittavia oikeuksia tämän alueen lukemiseen.',
-    'SORRY_AUTH_READ_TOPIC'		=> 'Sinulla ei ole tarvittavia oikeuksia tämän aiheen lukemiseen.',
+	'SORRY_AUTH_READ_TOPIC'		=> 'Sinulla ei ole tarvittavia oikeuksia tämän aiheen lukemiseen.',
 	'SORRY_AUTH_VIEW_ATTACH'	=> 'Sinulla ei ole tarvittavia oikeuksia liitetiedoston lataamiseen',
 	'SORT_BY'					=> 'Järjestä',
-    'SORT_DIRECTION'			=> 'Suunta',
+	'SORT_DIRECTION'			=> 'Suunta',
 	'SORT_JOINED'				=> 'Liittynyt',
 	'SORT_LOCATION'				=> 'paikka',
-    'SORT_OPTIONS'				=> 'Näyttämisen ja järjestämisen asetukset',
+	'SORT_OPTIONS'				=> 'Näyttämisen ja järjestämisen asetukset',
 	'SORT_RANK'					=> 'Arvonimi',
 	'SORT_POSTS'				=> 'Viestit',
 	'SORT_TOPIC_TITLE'			=> 'Viestin otsikko',
@@ -746,13 +752,13 @@ $lang = array_merge($lang, array(
 	'SUBMIT'					=> 'Lähetä',
 
 	'TB'				=> 'TB',
-    'TERMS_LINK'		=> 'Ehdot',
+	'TERMS_LINK'		=> 'Ehdot',
 	'TERMS_USE'			=> 'Käyttöehdot',
 	'TEST_CONNECTION'	=> 'Testaa yhteys',
 	'THE_TEAM'			=> 'Ryhmät',
 	'TIB'				=> 'TiB',
 	'TIME'				=> 'Aika',
-	'TIMEOUT_PROCESSING_REQ'		=> 'Tehtävän aikakatkaisu.',
+	'TIMEOUT_PROCESSING_REQ'			=> 'Tehtävän aikakatkaisu.',
 
 	'TOO_LARGE'						=> 'Antamasi arvo on liian suuri.',
 	'TOO_LARGE_MAX_RECIPIENTS'		=> 'Maksimi arvo <strong>yksityisviestien vastaanottajamäärälle</strong> on liian suuri.',
@@ -782,7 +788,7 @@ $lang = array_merge($lang, array(
 	'TOO_SHORT_EMAIL'				=> 'Antamasi sähköpostiosoite on liian lyhyt.',
 	'TOO_SHORT_EMAIL_CONFIRM'		=> 'Antamasi sähköpostiosoitteen varmistus on liian lyhyt.',
 	'TOO_SMALL'						=> 'Antamasi arvo on liian pieni.',
-	'TOO_SMALL_MAX_RECIPIENTS'      => 'Enimmäisarvo <strong>yksityisviestien vastaanottajamäärälle</strong> on liian pieni.',
+	'TOO_SMALL_MAX_RECIPIENTS'		=> 'Enimmäisarvo <strong>yksityisviestien vastaanottajamäärälle</strong> on liian pieni.',
 
 	'TOPIC'				=> 'Aihe',
 	'TOPICS'			=> 'Aiheet',
@@ -828,14 +834,14 @@ $lang = array_merge($lang, array(
 	'UNKNOWN_BROWSER'		=> 'Tunnistamaton selain',
 	'UNMARK_ALL'			=> 'Poista valinnat',
 	'UNREAD_MESSAGES'		=> 'Lukemattomat viestit',
-	'UNREAD_POST'		=> 'Lukematon viesti',
-	'UNREAD_POSTS'		=> 'Lukemattomat viestit',
+	'UNREAD_POST'			=> 'Lukematon viesti',
+	'UNREAD_POSTS'			=> 'Lukemattomat viestit',
 	'UNWATCH_FORUM_CONFIRM'		=> 'Haluatko lopettaa tämän alueen seurannan?',
 	'UNWATCH_FORUM_DETAILED'	=> 'Haluatko varmasti lopettaa “%s” seurannan?',
 	'UNWATCH_TOPIC_CONFIRM'		=> 'Haluatko lopettaa tämän viestiketjun seurannan?',
 	'UNWATCH_TOPIC_DETAILED'	=> 'Haluatko varmasti lopettaa “%s” seurannan?',
-	'UNWATCHED_FORUMS'		=> 'Et enää seuraa valitsemaasi aluetta.',
-	'UNWATCHED_TOPICS'		=> 'Et enää seuraa valitsemaasi viestiketjua.',
+	'UNWATCHED_FORUMS'			=> 'Et enää seuraa valitsemaasi aluetta.',
+	'UNWATCHED_TOPICS'			=> 'Et enää seuraa valitsemaasi viestiketjua.',
 	'UNWATCHED_FORUMS_TOPICS'	=> 'Et enää seuraa valitsemiasi merkintöjä.',
 	'UPDATE'				=> 'Päivitä',
 	'UPLOAD_IN_PROGRESS'	=> 'Siirto käynnissä',
@@ -961,7 +967,7 @@ $lang = array_merge($lang, array(
 		'Feb'		=> 'Helmi',
 		'Mar'		=> 'Maalis',
 		'Apr'		=> 'Huhti',
-		'May_short'	=> 'Touko', //May_short ei koske suomea
+		'May_short'	=> 'Touko',	// Short representation of "May". May_short used because in English the short and long date are the same for May.
 		'Jun'		=> 'Kesä',
 		'Jul'		=> 'Heinä',
 		'Aug'		=> 'Elo',
@@ -971,7 +977,7 @@ $lang = array_merge($lang, array(
 		'Dec'		=> 'Joulu',
 	),
 
-	//Timezones can be translated. We use this for the Etc/GMT timezones here,
+	// Timezones can be translated. We use this for the Etc/GMT timezones here,
 	// because they are named invers to their offset.
 	'timezones'		=> array(
 		'UTC'					=> 'UTC',
@@ -1434,7 +1440,7 @@ $lang = array_merge($lang, array(
 		'Pacific/Wallis'	=> 'Pacific/Wallis',
 	),
 
-// The value is only an example and will get replaced by the current time on view
+	// The value is only an example and will get replaced by the current time on view
 	'dateformats'	=> array(
 		'd M Y, H:i'			=> '01 Tammi 2007, 13:37',
 		'd M Y H:i'				=> '01 Tammi 2007 13:37',
@@ -1447,6 +1453,6 @@ $lang = array_merge($lang, array(
 
 	// The default dateformat which will be used on new installs in this language
 	// Translators should change this if a the usual date format is different
-	'default_dateformat'	=> 'd.m.Y H:i',
+	'default_dateformat'	=> 'd.m.Y H:i', // Mon Jan 01, 2007 1:37 pm
 
 ));

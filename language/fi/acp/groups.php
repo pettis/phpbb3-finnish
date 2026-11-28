@@ -21,7 +21,7 @@ if (empty($lang) || !is_array($lang))
 	$lang = array();
 }
 
-// DEVELOPERS PLEASE NOTE 
+// DEVELOPERS PLEASE NOTE
 //
 // All language files should use UTF-8 as their encoding and the files must not contain a BOM.
 //
@@ -88,8 +88,8 @@ $lang = array_merge($lang, array(
 	'GROUP_NAME_TAKEN'				=> 'Antamasi ryhmän nimi on jo käytössä. Ole hyvä ja valitse toinen nimi.',
 	'GROUP_OPEN'					=> 'Avoin',
 	'GROUP_PENDING'					=> 'Odottavat jäsenet',
-	'GROUP_MAX_RECIPIENTS'          => 'Yksityisviestien vastaanottajien enimmäismäärä',
-	'GROUP_MAX_RECIPIENTS_EXPLAIN'  => 'Kuinka monta vastaanottajaa yksityisviestillä voi olla. Käyttäjän kaikkien ryhmien maksimiarvoa käytetään oikeana arvona. <br /> Asettamalla arvoksi 0 käytetään foorumin laajuista asetusta.',
+	'GROUP_MAX_RECIPIENTS'			=> 'Yksityisviestien vastaanottajien enimmäismäärä',
+	'GROUP_MAX_RECIPIENTS_EXPLAIN'	=> 'Kuinka monta vastaanottajaa yksityisviestillä voi olla. Käyttäjän kaikkien ryhmien maksimiarvoa käytetään oikeana arvona. <br /> Asettamalla arvoksi 0 käytetään foorumin laajuista asetusta.',
 	'GROUP_OPTIONS_SAVE'			=> 'Ryhmänlaajuiset vaihtoehdot',
 	'GROUP_PROMOTE'					=> 'Ylennä',
 	'GROUP_RANK'					=> 'Ryhmän arvonimi',
@@ -128,7 +128,7 @@ $lang = array_merge($lang, array(
 	'NO_USERS_ADDED'			=> 'Yhtään käyttäjää ei lisätty ryhmään.',
 	'NO_VALID_USERS'			=> 'Et ole antanut yhtään soveliasta käyttäjää tälle toiminnolle.',
 
-    'PENDING_MEMBERS'			=> 'Odottaa',
+	'PENDING_MEMBERS'			=> 'Odottaa',
 
 	'SELECT_GROUP'				=> 'Valitse ryhmä',
 	'SPECIAL_GROUPS'			=> 'Alustavasti määritellyt ryhmät',

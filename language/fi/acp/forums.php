@@ -21,7 +21,7 @@ if (empty($lang) || !is_array($lang))
 	$lang = array();
 }
 
-// DEVELOPERS PLEASE NOTE 
+// DEVELOPERS PLEASE NOTE
 //
 // All language files should use UTF-8 as their encoding and the files must not contain a BOM.
 //
@@ -88,13 +88,13 @@ $lang = array_merge($lang, array(
 	'FORUM_EDIT_EXPLAIN'				=> 'Voit muokata tätä aluetta allaolevalla lomakkeella. Huomaa, että valvojan oikeudet asetetaan alueen oikeuksissa jokaiselle käyttäjälle tai käyttäjäryhmälle.',
 	'FORUM_IMAGE'						=> 'Alueen kuva',
 	'FORUM_IMAGE_EXPLAIN'				=> 'Alueen kuvan sijainti suhteessa phpBB juurihakemistoon',
-	'FORUM_IMAGE_NO_EXIST'            	=> 'Antamaasi kuvaa ei ole olemassa',
+	'FORUM_IMAGE_NO_EXIST'				=> 'Antamaasi kuvaa ei ole olemassa',
 	'FORUM_LINK_EXPLAIN'				=> 'Täysi URL (protokolla, esimerkiksi <samp>http://</samp>, mukaan lukien), johon käyttäjä ohjataan tätä aluetta napsautettaessa. Esimerkiksi <samp>http://www.phpbb.com/</samp>',
 	'FORUM_LINK_TRACK'					=> 'Pidä kirjaa uudelleenohjauksista',
 	'FORUM_LINK_TRACK_EXPLAIN'			=> 'Kertoo kuinka monta kertaa linkkissä on käyty.',
 	'FORUM_NAME'						=> 'Alueen nimi',
 	'FORUM_NAME_EMPTY'					=> 'Anna alueelle nimi.',
-	'FORUM_NAME_EMOJI'                                      => 'Alueen nimi on virheellinen.<br>Se sisältää ei-tuettuja merkkejä:<br>%s',
+	'FORUM_NAME_EMOJI'					=> 'Alueen nimi on virheellinen.<br>Se sisältää ei-tuettuja merkkejä:<br>%s',
 	'FORUM_PARENT'						=> 'Isäntänä toimiva alue',
 	'FORUM_PASSWORD'					=> 'Alueen salasana',
 	'FORUM_PASSWORD_CONFIRM'			=> 'Varmista salasana',
@@ -125,14 +125,14 @@ $lang = array_merge($lang, array(
 
 	'GENERAL_FORUM_SETTINGS'	=> 'Alueen yleiset asetukset',
 
-	'LINK'					=> 'Linkki',
-	'LIMIT_SUBFORUMS'                       => 'Rajoita näytettävät ensimmäiseen alafoorumiin',
-        'LIMIT_SUBFORUMS_EXPLAIN'       => 'Rajoittaa näytettävät alafoorumit alafoorumeihin, jotka ovat nykyisen foorumin välittömiä jälkeläisiä (lapsia). Tämän poistaminen käytöstä näyttää kaikki alafoorumit, joissa "Lista alafoorumit selityksessä" -vaihtoehto on käytössä, syvyydestä riippumatta.',
-	'LIST_INDEX'			=> 'Näytä alue etusivulla',
-	'LIST_INDEX_EXPLAIN'	=> 'Näyttää linkin tälle alueelle ensimmäisen alueen juuressa.',
+	'LINK'						=> 'Linkki',
+	'LIMIT_SUBFORUMS'			=> 'Rajoita näytettävät ensimmäiseen alafoorumiin',
+	'LIMIT_SUBFORUMS_EXPLAIN'	=> 'Rajoittaa näytettävät alafoorumit alafoorumeihin, jotka ovat nykyisen foorumin välittömiä jälkeläisiä (lapsia). Tämän poistaminen käytöstä näyttää kaikki alafoorumit, joissa "Lista alafoorumit selityksessä" -vaihtoehto on käytössä, syvyydestä riippumatta.',
+	'LIST_INDEX'				=> 'Näytä alue etusivulla',
+	'LIST_INDEX_EXPLAIN'		=> 'Näyttää linkin tälle alueelle ensimmäisen alueen juuressa.',
 	'LIST_SUBFORUMS'			=> 'Näyttää sisäalueet etusivulla',
 	'LIST_SUBFORUMS_EXPLAIN'	=> 'Näyttää tämän alueen sisäalueet etusivulla ja muualla linkkinä kuvauksen yhteydessä, jos “Näytä alue etusivulla” vaihtoehto on valittu.',
-	'LOCKED'				=> 'Lukittu',
+	'LOCKED'					=> 'Lukittu',
 
 	'MOVE_POSTS_NO_POSTABLE_FORUM'	=> 'Valitsemallesi alueelle ei voi siirtää viestejä. Ole hyvä, ja valitse alue, jolle voi lähettää viestejä.',
 	'MOVE_POSTS_TO'					=> 'Siirrä viestit',

@@ -21,7 +21,7 @@ if (empty($lang) || !is_array($lang))
 	$lang = array();
 }
 
-// DEVELOPERS PLEASE NOTE 
+// DEVELOPERS PLEASE NOTE
 //
 // All language files should use UTF-8 as their encoding and the files must not contain a BOM.
 //
@@ -57,7 +57,7 @@ $lang = array_merge($lang, array(
 	'ATTACH_MAX_FILESIZE'				=> 'Tiedoston enimmäiskoko',
 	'ATTACH_MAX_FILESIZE_EXPLAIN'		=> 'Tiedoston enimmäiskoko. Nolla tarkoittaa rajoittamatonta kokoa tässä ohjelmassa, mutta palvelimen PHP-asetukset asettavat silti omat rajoituksensa tiedoston koolle.',
 	'ATTACH_MAX_PM_FILESIZE'			=> 'Tiedoston enimmäiskoko yksityisviesteissä',
-	'ATTACH_MAX_PM_FILESIZE_EXPLAIN'		=> 'Tiedoston enimmäiskoko yksityisviestissä. Nolla on rajoittamaton',
+	'ATTACH_MAX_PM_FILESIZE_EXPLAIN'	=> 'Tiedoston enimmäiskoko yksityisviestissä. Nolla on rajoittamaton',
 	'ATTACH_ORPHAN_URL'					=> 'Orvot liitetiedostot',
 	'ATTACH_POST_ID'					=> 'Viestin ID',
 	'ATTACH_POST_TYPE'					=> 'Postin tyyppi',
@@ -92,11 +92,11 @@ $lang = array_merge($lang, array(
 	'EXTENSION_GROUP_DELETED'		=> 'Tunnisteryhmä on poistettu',
 	'EXTENSION_GROUP_EXIST'			=> '%s tunnisteryhmä on jo olemassa',
 
-	'EXT_GROUP_ARCHIVES'		=> 'Arkistot',
-	'EXT_GROUP_DOCUMENTS'		=> 'Dokumentit',
-	'EXT_GROUP_DOWNLOADABLE_FILES'		=> 'Ladattavat tiedostot',
-	'EXT_GROUP_IMAGES'		=> 'Kuvat',
-	'EXT_GROUP_PLAIN_TEXT'		=> 'Pelkkä teksti',
+	'EXT_GROUP_ARCHIVES'			=> 'Arkistot',
+	'EXT_GROUP_DOCUMENTS'			=> 'Dokumentit',
+	'EXT_GROUP_DOWNLOADABLE_FILES'	=> 'Ladattavat tiedostot',
+	'EXT_GROUP_IMAGES'				=> 'Kuvat',
+	'EXT_GROUP_PLAIN_TEXT'			=> 'Pelkkä teksti',
 
 	'FILES_GONE'			=> 'Kaikkia poistettavia liitetiedostoja ei löydy, ne on saatettu jo poistaa. Löytyneet liitetiedostot poistettu.',
 	'FILES_STATS_WRONG'		=> 'Tiedostojen kirjanpito liian epätarkka niiden synkronointiin. Tilanne nyt: liitetiedostoja = %1$d, niiden koko yhteensä = %2$s.<br />Valitse %3$shere%4$s ja synkronoi tiedostot.',
@@ -106,10 +106,10 @@ $lang = array_merge($lang, array(
 
 	'IMAGE_LINK_SIZE'			=> 'Kuvalinkin koko',
 	'IMAGE_LINK_SIZE_EXPLAIN'	=> 'Näytä kuvatiedosto linkkinä mikäli sen koko ylittää sallitun,  aseta 0px kertaa 0px poistaaksesi toiminnon käytöstä.',
-    'IMAGE_QUALITY'				=> 'Ladattujen kuvaliitteiden laatu (vain JPEG)',
-    'IMAGE_QUALITY_EXPLAIN'		=> 'Anna arvo väliltä 50% (pienempi kuvatiedoston koko) ja 90% (parempi laatu). Yli 90% laatu kasvattaa kuvatiedoston kokoa ja on estetty. Asetus on käytössä vain jos sallitun kuvakoon asetus on jokin muu kuin 0px leveä ja 0px korkea.',
-    'IMAGE_STRIP_METADATA'		=> 'Poista kuvien metatiedot (vain JPEG)',
-    'IMAGE_STRIP_METADATA_EXPLAIN'	=> 'Poista Exif-metatiedot, kuten kuvaajan nimi, GPS-koordinaatit ja kameran tiedot. Asetus on käytössä vain jos sallitun kuvakoon asetus on jokin muu kuin 0px leveä ja 0px korkea.',
+	'IMAGE_QUALITY'				=> 'Ladattujen kuvaliitteiden laatu (vain JPEG)',
+	'IMAGE_QUALITY_EXPLAIN'		=> 'Anna arvo väliltä 50% (pienempi kuvatiedoston koko) ja 90% (parempi laatu). Yli 90% laatu kasvattaa kuvatiedoston kokoa ja on estetty. Asetus on käytössä vain jos sallitun kuvakoon asetus on jokin muu kuin 0px leveä ja 0px korkea.',
+	'IMAGE_STRIP_METADATA'		=> 'Poista kuvien metatiedot (vain JPEG)',
+	'IMAGE_STRIP_METADATA_EXPLAIN'	=> 'Poista Exif-metatiedot, kuten kuvaajan nimi, GPS-koordinaatit ja kameran tiedot. Asetus on käytössä vain jos sallitun kuvakoon asetus on jokin muu kuin 0px leveä ja 0px korkea.',
 
 	'MAX_ATTACHMENTS'				=> 'Liitetiedostojen enimmäismäärä viestissä',
 	'MAX_ATTACHMENTS_PM'			=> 'Liitetiedostojen enimmäismäärä yksityisviestissä',
@@ -128,8 +128,8 @@ $lang = array_merge($lang, array(
 	'NOT_ASSIGNED'				=> 'Ei määritelty',
 	'NO_ATTACHMENTS'			=> 'Ei löydy liitetiedostoja.',
 	'NO_EXT_GROUP'				=> 'Ei mitään',
-    'NO_EXT_GROUP_ALLOWED_PM'	=> 'Ei sallittuja <a href="%s">laajennosryhmiä</a> yksityisviesteille.',
-    'NO_EXT_GROUP_ALLOWED_POST'	=> 'Ei sallittuja <a href="%s">laajennosryhmiä</a> viesteille.',
+	'NO_EXT_GROUP_ALLOWED_PM'	=> 'Ei sallittuja <a href="%s">laajennosryhmiä</a> yksityisviesteille.',
+	'NO_EXT_GROUP_ALLOWED_POST'	=> 'Ei sallittuja <a href="%s">laajennosryhmiä</a> viesteille.',
 	'NO_EXT_GROUP_NAME'			=> 'Ryhmän nimeä ei ole annettu',
 	'NO_EXT_GROUP_SPECIFIED'	=> 'Tunnisteryhmää ei ole määritelty',
 	'NO_FILE_CAT'				=> 'Ei mitään',
@@ -141,8 +141,8 @@ $lang = array_merge($lang, array(
 	'ORDER_ALLOW_DENY'		=> 'Salli',
 	'ORDER_DENY_ALLOW'		=> 'Kiellä',
 
-	'REMOVE_ALLOWED_IPS'		=> 'Poista tai ota huomioon IP/isäntänimi',
-	'REMOVE_DISALLOWED_IPS'		=> 'Poista tai ota huomioon kielletty IP/isäntänimi',
+	'REMOVE_ALLOWED_IPS'			=> 'Poista tai ota huomioon IP/isäntänimi',
+	'REMOVE_DISALLOWED_IPS'			=> 'Poista tai ota huomioon kielletty IP/isäntänimi',
 	'RESYNC_FILES_STATS_CONFIRM'	=> 'Haluatko varmasti synkronoida tiedostojen tilatiedot?',
 
 	'SECURE_ALLOW_DENY'				=> 'Sallittu/kielletty lista',

@@ -21,7 +21,7 @@ if (empty($lang) || !is_array($lang))
 	$lang = array();
 }
 
-// DEVELOPERS PLEASE NOTE 
+// DEVELOPERS PLEASE NOTE
 //
 // All language files should use UTF-8 as their encoding and the files must not contain a BOM.
 //
@@ -46,21 +46,21 @@ $lang = array_merge($lang, array(
 
 	'MARK_TOPICS_READ'		=> 'Merkitse viestit luetuiksi',
 
-	'NEW_POSTS_HOT'			=> 'Uusia viestejä [ Suosittu ]', // ei käytössä
-	'NEW_POSTS_LOCKED'		=> 'Uusia viestejä [ Lukittu ]', // ei käytössä
-	'NO_NEW_POSTS_HOT'		=> 'Ei uusia viestejä [ Suosittu ]', // ei käytössä
-	'NO_NEW_POSTS_LOCKED'	=> 'Ei uusia viestejä [ Lukittu ]', // ei käytössä
-	'NO_READ_ACCESS'			=> 'Käytössäsi olevat oikeudet eivät salli tämän alueen viestien katselemista tai lukemista.',
-    'NO_FORUMS_IN_CATEGORY'	=> 'Tässä kategoriassa ei ole alueita.',
+	'NEW_POSTS_HOT'			=> 'Uusia viestejä [ Suosittu ]',	// Not used anymore
+	'NEW_POSTS_LOCKED'		=> 'Uusia viestejä [ Lukittu ]',	// Not used anymore
+	'NO_NEW_POSTS_HOT'		=> 'Ei uusia viestejä [ Suosittu ]',	// Not used anymore
+	'NO_NEW_POSTS_LOCKED'	=> 'Ei uusia viestejä [ Lukittu ]',	// Not used anymore
+	'NO_READ_ACCESS'		=> 'Käytössäsi olevat oikeudet eivät salli tämän alueen viestien katselemista tai lukemista.',
+	'NO_FORUMS_IN_CATEGORY'	=> 'Tässä kategoriassa ei ole alueita.',
 	'NO_UNREAD_POSTS_HOT'		=> 'Ei lukemattomia viestejä [ Suosittu ]',
-	'NO_UNREAD_POSTS_LOCKED'		=> 'Ei lukemattomia viestejä [ Lukittu ]',
+	'NO_UNREAD_POSTS_LOCKED'	=> 'Ei lukemattomia viestejä [ Lukittu ]',
 
 	'POST_FORUM_LOCKED'		=> 'Alue on lukittu',
 
 	'TOPICS_MARKED'			=> 'Tämän alueen viestit ovat merkitty luetuiksi.',
 
-	'UNREAD_POSTS_HOT'			=> 'Lukemattomia viestejä [ Suosittu ]',
-	'UNREAD_POSTS_LOCKED'		=> 'Lukemattomia viestejä [ Lukittu ]',
+	'UNREAD_POSTS_HOT'		=> 'Lukemattomia viestejä [ Suosittu ]',
+	'UNREAD_POSTS_LOCKED'	=> 'Lukemattomia viestejä [ Lukittu ]',
 
 	'VIEW_FORUM'			=> 'Näytä alue',
 	'VIEW_FORUM_TOPICS'		=> array(

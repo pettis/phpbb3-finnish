@@ -21,7 +21,7 @@ if (empty($lang) || !is_array($lang))
 	$lang = array();
 }
 
-// DEVELOPERS PLEASE NOTE 
+// DEVELOPERS PLEASE NOTE
 //
 // All language files should use UTF-8 as their encoding and the files must not contain a BOM.
 //
@@ -77,7 +77,7 @@ $lang = array_merge($lang, array(
 	'IM_DOWNLOAD_APP'		=> 'Lataa sovellus',
 	'IM_JABBER'				=> 'Huomaa, että käyttäjät voivat estää kutsumattomat yhteydenotot pikaviestimillä.',
 	'IM_JABBER_SUBJECT'		=> 'Tämä on automaattinen viesti. Älä vastaa! Viesti käyttäjältä %1$s missä %2$s',
-	'IM_MESSAGE'			=> 'Viestisi',		
+	'IM_MESSAGE'			=> 'Viestisi',
 	'IM_NAME'				=> 'Nimesi',
 	'IM_NO_DATA'			=> 'Tälle käyttäjälle ei ole kontakti-informaatiota.',
 	'IM_NO_JABBER'			=> 'Pahoittelut, mutta suora viestintä Jabber käyttäjien kanssa ei ole tuettuna tällä palvelimella. Sinulla täytyy olla Jabber-ohjelma asennettuna ottaaksesi yhteyttä yläpuolella olevaan henkilöön.',
@@ -86,7 +86,7 @@ $lang = array_merge($lang, array(
 	'IM_SEND_MESSAGE'		=> 'Lähetä viesti',
 	'IM_SENT_JABBER'		=> 'Viestisi %1$s on lähetetty.',
 	'IM_USER'				=> 'Lähetä pikaviesti',
-	
+
 	'LAST_ACTIVE'				=> 'Viimeisin käynti',
 	'LESS_THAN'					=> 'Vähemmän kuin',
 	'LIST_USERS'				=> array(
@@ -146,5 +146,5 @@ $lang = array_merge($lang, array(
 	'VIEW_FACEBOOK_PROFILE'	=> 'Katso Facebook tietoja',
 	'VIEW_SKYPE_PROFILE'	=> 'Katso Skype tietoja',
 	'VIEW_TWITTER_PROFILE'	=> 'Katso Twitter tietoja',
-	'VIEW_YOUTUBE_CHANNEL'	=> 'Katso YouTube tietoja',
+	'VIEW_YOUTUBE_PROFILE'	=> 'Katso YouTube tietoja',
 ));

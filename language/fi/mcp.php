@@ -132,7 +132,7 @@ $lang = array_merge($lang, array(
 	'LOCK_TOPICS_CONFIRM'		=> 'Haluatko varmasti lukita valitut viestiketjut?',
 	'LOGS_CURRENT_TOPIC'		=> 'Katsoo lokitietoja:',
 	'LOGIN_EXPLAIN_MCP'			=> 'Sinun täytyy kirjautua sisään valvoaksesi tätä aluetta.',
-    'LOGVIEW_VIEWPOST'			=> 'Katso viestiä',
+	'LOGVIEW_VIEWPOST'			=> 'Katso viestiä',
 	'LOGVIEW_VIEWTOPIC'			=> 'Katso viestiketjua',
 	'LOGVIEW_VIEWLOGS'			=> 'Katso viestiketjun lokitiedot',
 	'LOGVIEW_VIEWFORUM'			=> 'Katso alue',
@@ -206,7 +206,7 @@ $lang = array_merge($lang, array(
 	'MCP_QUEUE_DELETED_TOPICS'				=> 'Poistetut aiheet',
 	'MCP_QUEUE_DELETED_TOPICS_EXPLAIN'		=> 'Nämä aiheet aiotaan poistaa. Sinä voit palauttaa tai pysyvästi poistaa ne tästä näytöstä.',
 
-	'MCP_VIEW_USER'				=> 'Näytä tietyn käyttäjän saamat varoitukset',
+	'MCP_VIEW_USER'			=> 'Näytä tietyn käyttäjän saamat varoitukset',
 
 	'MCP_WARN'				=> 'Varoitukset',
 	'MCP_WARN_FRONT'		=> 'Etusivu',
@@ -230,7 +230,7 @@ $lang = array_merge($lang, array(
 	'MOVE_TOPICS_CONFIRM'	=> 'Haluatko varmasti siirtää valitut viestiketjut uudelle alueelle?',
 
 	'NOTIFY_POSTER_APPROVAL'		=> 'Ilmoita viestin kirjoittajalle hyväksymisestä?',
-	'NOTIFY_POSTER_DISAPPROVAL' 	=> 'Ilmoita viestin kirjoittajalle hylkäyksestä?',
+	'NOTIFY_POSTER_DISAPPROVAL'		=> 'Ilmoita viestin kirjoittajalle hylkäyksestä?',
 	'NOTIFY_USER_WARN'				=> 'Ilmoita käyttäjälle varoituksesta?',
 	'NOT_MODERATOR'					=> 'Et ole tämän alueen valvoja',
 	'NO_DESTINATION_FORUM'			=> 'Valitse kohdealue',
@@ -246,7 +246,7 @@ $lang = array_merge($lang, array(
 	'NO_POSTS_QUEUE'				=> 'Ei viestejä odottamassa hyväksyntää.',
 	'NO_REASON_DISAPPROVAL'			=> 'Ole hyvä ja anna hylkäämiselle syy',
 	'NO_REPORT'						=> 'Ilmoitusta ei löytynyt',
-	'NO_REPORTS'					=> 'Ilmoituksia ei löytynyt',	
+	'NO_REPORTS'					=> 'Ilmoituksia ei löytynyt',
 	'NO_REPORT_SELECTED'			=> 'Valitse ainakin yksi ilmoitus suorittaaksesi tämän toiminnon',
 	'NO_TOPIC_ICON'					=> 'Ei',
 	'NO_TOPIC_SELECTED'				=> 'Valitse ainakin yksi viestiketju suorittaaksesi toiminnon',
@@ -403,14 +403,14 @@ $lang = array_merge($lang, array(
 
 	'VIEW_DETAILS'			=> 'Viestin tiedot',
 	'VIEW_PM'				=> 'Näytä yksityisviesti',
-	'VIEW_POST'             => 'Näytä viesti',
+	'VIEW_POST'				=> 'Näytä viesti',
 
 	'WARNED_USERS'			=> 'Varoitettuja käyttäjiä',
 	'WARNED_USERS_EXPLAIN'	=> 'Lista käyttäjistä, joilla on voimassa olevia varoituksia',
 	'WARNING_PM_BODY'		=> 'Tämä on virallinen varoitus, jonka on antanut tämän sivuston valvoja tai ylläpitäjä.[quote]%s[/quote]',
-	'WARNING_PM_SUBJECT'		=> 'varoitus annettu',
-	'WARNING_POST_DEFAULT'		=> 'Tämä on varoitus kirjoittamastasi viestistä: %s .',
-	'NO_WARNINGS'		=> 'Ei olemassa olevia varoituksia',
+	'WARNING_PM_SUBJECT'	=> 'varoitus annettu',
+	'WARNING_POST_DEFAULT'	=> 'Tämä on varoitus kirjoittamastasi viestistä: %s .',
+	'NO_WARNINGS'	=> 'Ei olemassa olevia varoituksia',
 
 	'YOU_SELECTED_TOPIC'	=> 'Valitsit keskusteluketjun numero %d: %s',
 
@@ -419,13 +419,13 @@ $lang = array_merge($lang, array(
 			'WAREZ'		=> 'Warez',
 			'SPAM'		=> 'Roskapostia',
 			'OFF_TOPIC'	=> 'Off-topic',
-			'OTHER'		=> 'Muu syy'
+			'OTHER'		=> 'Muu syy',
 		),
 		'DESCRIPTION' => array(
 			'WAREZ'		=> 'Viesti sisältää linkin laittomasti levityksessä olevaan ohjelmistoon',
 			'SPAM'		=> 'Ilmoitetun viestin ainoa tarkoitus on mainostaa nettisivua tai tuotetta',
 			'OFF_TOPIC'	=> 'Viesti on harhautunut alkuperäisestä aiheesta',
-			'OTHER'		=> 'Ilmoitettu viesti ei sovi edellä mainittuihin luokkiin. Anna oma selite.'
+			'OTHER'		=> 'Ilmoitettu viesti ei sovi edellä mainittuihin luokkiin. Anna oma selite.',
 		),
 	),
 ));

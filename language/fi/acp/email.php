@@ -21,7 +21,7 @@ if (empty($lang) || !is_array($lang))
 	$lang = array();
 }
 
-// DEVELOPERS PLEASE NOTE 
+// DEVELOPERS PLEASE NOTE
 //
 // All language files should use UTF-8 as their encoding and the files must not contain a BOM.
 //
@@ -52,7 +52,7 @@ $lang = array_merge($lang, array(
 	'SEND_TO_USERS_EXPLAIN'	=> 'Tähän laitetut nimet ohittavat mahdolliset käyttäjäryhmien valinnat. Laita jokainen käyttäjätunnus omalle riville.',
 
 	'MAIL_BANNED'			=> 'Lähetä viesti porttikiellossa oleville käyttäjille',
-	'MAIL_BANNED_EXPLAIN'	=> 'Voit valita ryhmäviestin lähetyksen yhteydessä saavatko myös porttikiellossa olevat käyttäjät postia.',	
+	'MAIL_BANNED_EXPLAIN'	=> 'Voit valita ryhmäviestin lähetyksen yhteydessä saavatko myös porttikiellossa olevat käyttäjät postia.',
 	'MAIL_HIGH_PRIORITY'	=> 'Korkea',
 	'MAIL_LOW_PRIORITY'		=> 'Pieni',
 	'MAIL_NORMAL_PRIORITY'	=> 'Normaali',

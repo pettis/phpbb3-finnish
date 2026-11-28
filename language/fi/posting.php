@@ -21,7 +21,7 @@ if (empty($lang) || !is_array($lang))
 	$lang = array();
 }
 
-// DEVELOPERS PLEASE NOTE 
+// DEVELOPERS PLEASE NOTE
 //
 // All language files should use UTF-8 as their encoding and the files must not contain a BOM.
 //
@@ -40,7 +40,7 @@ $lang = array_merge($lang, array(
 	'ADD_POLL'					=> 'Luo äänestys',
 	'ADD_POLL_EXPLAIN'			=> 'Jos et halua lisätä äänestystä. Jätä kentät tyhjiksi',
 	'ALREADY_DELETED'			=> 'Pahoittelut, mutta viesti on jo poistettu.',
-        'ATTACH_COMMENT_NO_EMOJIS'      => 'Liitetiedoston kommentti sisältää kiellettyjä merkkejä (Emoji).',
+	'ATTACH_COMMENT_NO_EMOJIS'	=> 'Liitetiedoston kommentti sisältää kiellettyjä merkkejä (Emoji).',
 	'ATTACH_DISK_FULL'			=> 'Levyllä ei ole tarpeeksi tilaa tämän liitetiedoston tallentamiseen.',
 	'ATTACH_QUOTA_REACHED'		=> 'Pahoittelut, mutta liitetiedostojen maksimiraja on tullut vastaan.',
 	'ATTACH_SIG'				=> 'Lisää allekirjoitus (allekirjoituksia voi muokata omissa asetuksissa)',
@@ -88,20 +88,20 @@ $lang = array_merge($lang, array(
 	'DELETE_PERMANENTLY'		=> 'Poista pysyvästi',
 	'DELETE_POST_CONFIRM'		=> 'Haluatko varmasti poistaa tämän viestin?',
 	'DELETE_POST_PERMANENTLY_CONFIRM'	=> 'Haluatko varmasti <strong>poistaa</strong> tämän viestin?',
-    'DELETE_POST_PERMANENTLY'	=> array(
-        1	=> 'Poista tämä viesti pysyvästi, jotta sitä ei voida palauttaa',
-        2	=> 'Poista %1$d viestiä pysyvästi, jotta niitä ei voida palauttaa',
-    ),
+	'DELETE_POST_PERMANENTLY'	=> array(
+		1	=> 'Poista tämä viesti pysyvästi, jotta sitä ei voida palauttaa',
+		2	=> 'Poista %1$d viestiä pysyvästi, jotta niitä ei voida palauttaa',
+	),
 	'DELETE_POSTS_CONFIRM'		=> 'Haluatko varmasti poistaa nämä viestit?',
 	'DELETE_POSTS_PERMANENTLY_CONFIRM'	=> 'Haluatko varmasti <strong>poistaa</strong> nämä viestit?',
 	'DELETE_REASON'				=> 'Syy viesti poistamiseen',
 	'DELETE_REASON_EXPLAIN'		=> 'Syy viestin poistoon näkyy palstan ylläpidolle.',
 	'DELETE_POST_WARN'			=> 'Poista tämä viesti',
 	'DELETE_TOPIC_CONFIRM'		=> 'Haluatko varmasti poistaa tämän aiheen?',
-    'DELETE_TOPIC_PERMANENTLY'	=> array(
-        1	=> 'Poista tämä aihe pysyvästi, jotta sitä ei voida palauttaa',
-        2	=> 'Poista %1$d aihetta pysyvästi, jotta niitä ei voida palauttaa',
-    ),
+	'DELETE_TOPIC_PERMANENTLY'	=> array(
+		1	=> 'Poista tämä aihe pysyvästi, jotta sitä ei voida palauttaa',
+		2	=> 'Poista %1$d aihetta pysyvästi, jotta niitä ei voida palauttaa',
+	),
 	'DELETE_TOPIC_PERMANENTLY_CONFIRM'	=> 'Haluatko varmasti <strong>poistaa</strong> tämän aiheen?',
 	'DELETE_TOPICS_CONFIRM'		=> 'Haluatko varmasti poistaa nämä aiheet?',
 	'DELETE_TOPICS_PERMANENTLY_CONFIRM'	=> 'Haluatko varmasti <strong>poistaa</strong> nämä aiheet?',
@@ -167,7 +167,7 @@ $lang = array_merge($lang, array(
 	),
 
 	'MESSAGE_BODY_EXPLAIN'		=> array(
-		0	=> '', // nolla tarkoittaa ei rajoitusta, ei viestiä.
+		0	=> '', // zero means no limit, so we don't view a message here.
 		1	=> 'Kirjoita viesti, siinä voi olla enintään <strong>%d</strong> merkkiä.',
 		2	=> 'Kirjoita viesti, siinä voi olla enintään <strong>%d</strong> merkkiä.',
 	),
@@ -181,10 +181,10 @@ $lang = array_merge($lang, array(
 	'NO_POLL_TITLE'				=> 'Anna äänestykselle otsikko',
 	'NO_POST'					=> 'Pyytämääsi viestiä ei ole.',
 	'NO_POST_MODE'				=> 'Viestin muotoa ei ole määritelty',
-    'NO_TEMP_DIR'				=> 'Väliaikaishakemistoa ei löytynyt tai sinne ei voi kirjoittaa.',
+	'NO_TEMP_DIR'				=> 'Väliaikaishakemistoa ei löytynyt tai sinne ei voi kirjoittaa.',
 
 	'PARTIAL_UPLOAD'			=> 'Tiedosto siirrettiin vain osittain',
-    'PHP_UPLOAD_STOPPED'		=> 'PHP-laajennos on pysäyttänyt tiedoston latauksen palvelimelle.',
+	'PHP_UPLOAD_STOPPED'		=> 'PHP-laajennos on pysäyttänyt tiedoston latauksen palvelimelle.',
 	'PHP_SIZE_NA'				=> 'Liian suuri liitetiedosto.<br />En saanut PHP:n määrittelemää maksimikokoa php.ini-tiedostosta.',
 	'PHP_SIZE_OVERRUN'			=> 'Liian suuri liitetiedosto. Suurin sallittu siirrettävän tiedoston koko on %1$d %2$s.<br />Huomaa, että tämä asetetetaan php.ini-tiedostossa ja sitä ei voi ohittaa.',
 	'PLACE_INLINE'				=> 'Näytä viestin yhteydessä',

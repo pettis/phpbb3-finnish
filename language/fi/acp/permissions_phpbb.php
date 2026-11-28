@@ -76,7 +76,8 @@ $lang = array_merge($lang, array(
 	'ACL_U_SAVEDRAFTS'	=> 'Voi tallentaa luonnoksia',
 	'ACL_U_CHGCENSORS'	=> 'Voi ohittaa sanasensuroinnin',
 	'ACL_U_SIG'			=> 'Voi käyttää allekirjoitusta',
-        'ACL_U_EMOJI'           => 'Voit käyttää emojimerkkejä ja muotoilua viestin otsikossa',
+	'ACL_U_EMOJI'		=> 'Voit käyttää emojimerkkejä ja muotoilua viestin otsikossa',
+
 	'ACL_U_SENDPM'		=> 'Voi lähettää yksityisviestejä',
 	'ACL_U_MASSPM'		=> 'Voi lähettää yksityisviestin monelle vastaanottajalle',
 	'ACL_U_MASSPM_GROUP'=> 'Voi lähettää yksityisviestin ryhmälle',
@@ -104,7 +105,7 @@ $lang = array_merge($lang, array(
 // Forum Permissions
 $lang = array_merge($lang, array(
 	'ACL_F_LIST'		=> 'Näkee alueen',
-    'ACL_F_LIST_TOPICS' => 'Voi katsella aiheita',
+	'ACL_F_LIST_TOPICS' => 'Voi katsella aiheita',
 	'ACL_F_READ'		=> 'Voi lukea alueen',
 	'ACL_F_SEARCH'		=> 'Voi etsiä keskustelualueita',
 	'ACL_F_SUBSCRIBE'	=> 'Voi seurata aluetta',
@@ -118,7 +119,7 @@ $lang = array_merge($lang, array(
 	'ACL_F_POST'		=> 'Voi kirjoittaa alueelle',
 	'ACL_F_STICKY'		=> 'Voi kirjoittaa pysyvän tiedotteen',
 	'ACL_F_ANNOUNCE'	=> 'Voi kirjoittaa tiedotteen',
-    'ACL_F_ANNOUNCE_GLOBAL'	=> 'Voi kirjoittaa foorumin laajuisen tiedotteen',
+	'ACL_F_ANNOUNCE_GLOBAL'	=> 'Voi kirjoittaa foorumin laajuisen tiedotteen',
 	'ACL_F_REPLY'		=> 'Voi vastata viestiin',
 	'ACL_F_EDIT'		=> 'Voi muokata viestejään',
 	'ACL_F_DELETE'		=> 'Voi poistaa omia viestejään',
@@ -155,10 +156,9 @@ $lang = array_merge($lang, array(
 	'ACL_M_MERGE'	=> 'Voi yhdistää viestiketjuja',
 
 	'ACL_M_INFO'		=> 'Voi tarkastella viestin tietoja',
-	'ACL_M_WARN'		=> 'Voi antaa varoituksia<br /><em>Tämä asetus asetetaan koko foorumin tasolla. Se ei ole aluekohtainen.</em>', // This moderator setting is only global (and not local)
-	'ACL_M_PM_REPORT'	=> 'Voi sulkea ja poistaa yksityisviestien raportteja<br /><em>Tämä asetus asetetaan koko foorumin tasolla. Se ei ole aluekohtainen.</em>', // This moderator setting is only global (and not local)
-	'ACL_M_BAN'			=> 'Voi hallinnoida porttikieltoja<br /><em>Tämä asetus asetetaan koko foorumin tasolla. Se ei ole aluekohtainen.</em>', // This moderator setting is only global (and not local)
-
+	'ACL_M_WARN'		=> 'Voi antaa varoituksia<br /><em>Tämä asetus asetetaan koko foorumin tasolla. Se ei ole aluekohtainen.</em>',
+	'ACL_M_PM_REPORT'	=> 'Voi sulkea ja poistaa yksityisviestien raportteja<br /><em>Tämä asetus asetetaan koko foorumin tasolla. Se ei ole aluekohtainen.</em>',
+	'ACL_M_BAN'			=> 'Voi hallinnoida porttikieltoja<br /><em>Tämä asetus asetetaan koko foorumin tasolla. Se ei ole aluekohtainen.</em>',
 ));
 
 // Admin Permissions

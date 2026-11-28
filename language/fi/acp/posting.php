@@ -33,7 +33,7 @@ if (empty($lang) || !is_array($lang))
 // equally where a string contains only two placeholders which are used to wrap text
 // in a url you again do not need to specify an order e.g., 'Click %sHERE%s' is fine
 
-// BBCodes 
+// BBCodes
 // Note to translators: you can translate everything but what's between { and }
 $lang = array_merge($lang, array(
 	'ACP_BBCODES_EXPLAIN'		=> 'BBCode on HTML-kielestä johdettu ja se tarjoaa paremman tavan muokata näytettäviä asioita. Tällä sivulla voit muokata ja poistaa omia BBCode-tageja.',
@@ -53,7 +53,7 @@ $lang = array_merge($lang, array(
 
 	'BBCODE_INVALID_TAG_NAME'	=> 'Antamasi BBCode-tagin nimi on jo olemassa.',
 	'BBCODE_INVALID'			=> 'Käyttämäsi BBCode-muotoilu on rakenteeltaan epäkelpo.',
-	'BBCODE_INVALID_TEMPLATE'       => 'Käyttämäsi BBCode pohja on virheellinen.',
+	'BBCODE_INVALID_TEMPLATE'	=> 'Käyttämäsi BBCode pohja on virheellinen.',
 	'BBCODE_TAG'				=> 'Tag',
 	'BBCODE_TAG_TOO_LONG'		=> 'Tagille antamasi nimi on liian pitkä. Ole hyvä ja lyhennä sitä.',
 	'BBCODE_TAG_DEF_TOO_LONG'	=> 'Tagille antamasi kuvaus on liian pitkä. Ole hyvä ja lyhennä sitä.',
@@ -84,7 +84,7 @@ $lang = array_merge($lang, array(
 		'URL'			=> 'Kelvollinen URL, joka käyttää mitä tahansa protokollaa (http, ftp, jne. ei voi käyttää JavaScript-haavoittuvuuksiin). Mikäli muuta ei ole annettu, "http://" on oletuksena',
 		'LOCAL_URL'		=> 'Paikallinen URL. URL tulee olla suhteessa viestiketjun sijaintiin ja siinä ei saa olla palvelimen nimeä tai protokollaa, koska linkkeihin lisätään automaattisesti “%s”',
 		'RELATIVE_URL'	=> 'Suhteellinen URL. Voit käyttää tätä täsmätäksesi osia URL:sta, mutta ole varovainen: Täysi URL on toimiva suhteellinen URL. Jos haluat käyttää suhteellisia URL:eja keskustelufoorumillasi, voit käyttää LOCAL_URL-muuttujaa.',
-		'COLOR'			=> 'HTML-väri voi olla numeerisessa muodossa <samp>#FF1234</samp> tai <a href="http://www.w3.org/TR/CSS21/syndata.html#value-def-color">CSS-värin arvona</a>, kuten <samp>fuchsia</samp> tai <samp>InactiveBorder</samp>'
+		'COLOR'			=> 'HTML-väri voi olla numeerisessa muodossa <samp>#FF1234</samp> tai <a href="http://www.w3.org/TR/CSS21/syndata.html#value-def-color">CSS-värin arvona</a>, kuten <samp>fuchsia</samp> tai <samp>InactiveBorder</samp>',
 	),
 ));
 
@@ -104,7 +104,7 @@ $lang = array_merge($lang, array(
 	'CURRENT_SMILIES'			=> 'Olemassaolevat hymiöt',
 	'CURRENT_SMILIES_EXPLAIN'	=> 'Valitse mitä haluat tehdä jo olemassaoleville hymiöille',
 
-	'DISPLAY_ON_POSTING'	=> 'Näytä viestin lähetys sivulla',
+	'DISPLAY_ON_POSTING'		=> 'Näytä viestin lähetys sivulla',
 	'DISPLAY_POSTING'			=> 'Näytetään viestin lähetyssivulla',
 	'DISPLAY_POSTING_NO'		=> 'Ei näytetä viestin lähetyssivulla',
 
@@ -263,26 +263,26 @@ $lang = array_merge($lang, array(
 	'ADD_NEW_REASON'		=> 'Lisää uusi syy',
 	'AVAILABLE_TITLES'		=> 'Saatavilla olevat lokalisoidut syiden otsikot',
 
-	'IS_NOT_TRANSLATED'		=> 'Tätä syytä <strong>ei</strong> ole lokalisoitu',
+	'IS_NOT_TRANSLATED'			=> 'Tätä syytä <strong>ei</strong> ole lokalisoitu',
 	'IS_NOT_TRANSLATED_EXPLAIN'	=> 'Tätä syytä <strong>ei</strong> ole lokalisoitu. Mikäli haluat lokalisoida tämän sinun tulee tehdä se oikeaan avaimeen ilmoituksen syiden hallinnassa.',
-	'IS_TRANSLATED'			=> 'Tämä syy on lokalisoitu',
+	'IS_TRANSLATED'				=> 'Tämä syy on lokalisoitu',
 	'IS_TRANSLATED_EXPLAIN'		=> 'Tämä syy on lokalisoitu. Mikäli tässä antamasi otsikko on määritelty kielitiedostoissa ilmoituksen syyt osiossa. Lokalisoitu versio tästä syystä pidetään käytössä.',
 
 	'NO_REASON'					=> 'Syytä ei löytynyt',
 	'NO_REASON_INFO'			=> 'Sinun täytyy antaa otsikko ja kuvaus tälle syylle.',
 	'NO_REMOVE_DEFAULT_REASON'	=> 'Et voi poistaa tätä oletus syytä "Muu".',
 
-	'REASON_ADD'			=> 'Lisää ilmoituksen/hylkäyksen syitä',
-	'REASON_ADDED'			=> 'Ilmoituksen ja hylkäyksen syy on lisätty',
-	'REASON_ALREADY_EXIST'	=> 'Tällä otsikollaoleva syy on jo olemassa. Ole hyvä ja anna uusi otsikko.',
-	'REASON_DESCRIPTION'	=> 'Syyn kuvaus',
+	'REASON_ADD'				=> 'Lisää ilmoituksen/hylkäyksen syitä',
+	'REASON_ADDED'				=> 'Ilmoituksen ja hylkäyksen syy on lisätty',
+	'REASON_ALREADY_EXIST'		=> 'Tällä otsikollaoleva syy on jo olemassa. Ole hyvä ja anna uusi otsikko.',
+	'REASON_DESCRIPTION'		=> 'Syyn kuvaus',
 	'REASON_DESC_TRANSLATED'	=> 'Näytettävän syyn kuvaus',
-	'REASON_EDIT'			=> 'Muokkaa ilmoitusten/hylkäysten syitä',
-	'REASON_EDIT_EXPLAIN'	=> 'Täällä voit lisätä tai muokata syitä. Mikäli tästä syystä on olemassa lokalisoitu versio, sitä käytetään tämän tilalla.',
-	'REASON_REMOVED'		=> 'Ilmoitus/hylkäys on poistettu',
-	'REASON_TITLE'			=> 'Syyn otsikko',
+	'REASON_EDIT'				=> 'Muokkaa ilmoitusten/hylkäysten syitä',
+	'REASON_EDIT_EXPLAIN'		=> 'Täällä voit lisätä tai muokata syitä. Mikäli tästä syystä on olemassa lokalisoitu versio, sitä käytetään tämän tilalla.',
+	'REASON_REMOVED'			=> 'Ilmoitus/hylkäys on poistettu',
+	'REASON_TITLE'				=> 'Syyn otsikko',
 	'REASON_TITLE_TRANSLATED'	=> 'Näkyvissä oleva otsikko syylle',
-	'REASON_UPDATED'		=> 'Ilmoituksen ja hylkäyksen syy on lisätty',
+	'REASON_UPDATED'			=> 'Ilmoituksen ja hylkäyksen syy on lisätty',
 
 	'USED_IN_REPORTS'		=> 'Ilmoituksien lukumäärä',
 ));

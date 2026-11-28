@@ -40,12 +40,12 @@ $lang = array_merge($lang, array(
 	'EXTENSION_NOT_AVAILABLE'	=> 'Haluttua laajennusta ei ole tälle forumille, tarkista phpBB ja PHP ohjelmaversioiden sopivuus (katso yksityiskohtia sivu).',
 	'EXTENSION_DIR_INVALID'		=> 'Halutun laajennuksen kirjastopolku ei voimassa ja laajennusta ei voi aktivoida.',
 	'EXTENSION_NOT_ENABLEABLE'	=> 'Haluttua laajennusta ei voi aktivoida, tarkista laajennuksen vaatimukset.',
-    'EXTENSION_NOT_INSTALLED'	=> 'Laajennus %s ei ole saatavilla. Tarkista, että olet asentanut sen oikein.',
+	'EXTENSION_NOT_INSTALLED'	=> 'Laajennus %s ei ole saatavilla. Tarkista, että olet asentanut sen oikein.',
 
 	'DETAILS'				=> 'Yksityiskohdat',
 
-	'EXTENSIONS_DISABLED'	=> 'Estetyt laajennukset',
-	'EXTENSIONS_ENABLED'	=> 'Sallitut laajennukset',
+	'EXTENSIONS_DISABLED'		=> 'Estetyt laajennukset',
+	'EXTENSIONS_ENABLED'		=> 'Sallitut laajennukset',
 
 	'EXTENSION_DELETE_DATA'	=> 'Nollaa tieto',
 	'EXTENSION_DISABLE'		=> 'Estä',
@@ -123,7 +123,7 @@ $lang = array_merge($lang, array(
 	'FORCE_UNSTABLE'					=> 'Tarkista aina epävakaat versiot',
 	'EXTENSIONS_VERSION_CHECK_SETTINGS'	=> 'Versiotarkistuksen asetukset',
 
-    'BROWSE_EXTENSIONS_DATABASE'		=> 'Selaa laajennostietokantaa',
+	'BROWSE_EXTENSIONS_DATABASE'		=> 'Selaa laajennostietokantaa',
 
 	'META_FIELD_NOT_SET'	=> 'Vaadittavaa meta kenttää %s ei ole asetettu.',
 	'META_FIELD_INVALID'	=> 'Meta kenttä %s ei käytössä.',

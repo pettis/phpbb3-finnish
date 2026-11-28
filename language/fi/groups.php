@@ -21,7 +21,7 @@ if (empty($lang) || !is_array($lang))
 	$lang = array();
 }
 
-// DEVELOPERS PLEASE NOTE 
+// DEVELOPERS PLEASE NOTE
 //
 // All language files should use UTF-8 as their encoding and the files must not contain a BOM.
 //
@@ -40,19 +40,19 @@ $lang = array_merge($lang, array(
 
 	'CANNOT_JOIN_GROUP'			=> 'Et voi liittyä tähän ryhmään. Voit liittyä vain avoimiin ja vapaisiin ryhmiin.',
 	'CANNOT_RESIGN_GROUP'		=> 'Et voi erota tästä ryhmästä. Voit erota vain avoimista ja vapaista ryhmistä.',
-	'CHANGED_DEFAULT_GROUP'	=> 'Oletusryhmä on muutettu',
+	'CHANGED_DEFAULT_GROUP'		=> 'Oletusryhmä on muutettu',
 
-	'GROUP_AVATAR'						=> 'Ryhmän avatar', 
+	'GROUP_AVATAR'						=> 'Ryhmän avatar',
 	'GROUP_CHANGE_DEFAULT'				=> 'Haluatko varmasti vaihtaa oletusryhmäksesi ryhmän “%s”?',
 	'GROUP_CLOSED'						=> 'Suljettu',
 	'GROUP_DESC'						=> 'Ryhmän kuvaus',
 	'GROUP_HIDDEN'						=> 'Piilotettu',
-	'GROUP_INFORMATION'					=> 'Käyttäjäryhmän tiedot', 
+	'GROUP_INFORMATION'					=> 'Käyttäjäryhmän tiedot',
 	'GROUP_IS_CLOSED'					=> 'Tämä on suljettu ryhmä. Uudet käyttäjät voivat liittyä vain ryhmänjohtajan kutsusta.',
-	'GROUP_IS_FREE'						=> 'Tämä on avoin ryhmä, johon kaikki käyttäjät ovat tervetulleita.', 
+	'GROUP_IS_FREE'						=> 'Tämä on avoin ryhmä, johon kaikki käyttäjät ovat tervetulleita.',
 	'GROUP_IS_HIDDEN'					=> 'Tämä on piilotettu ryhmä, joka näkyy vain ryhmän jäsenille.',
 	'GROUP_IS_OPEN'						=> 'Tämä on avoin ryhmä, johon käyttäjät voivat pyytää liittyä.',
-	'GROUP_IS_SPECIAL'					=> 'Tämä on erityinen ryhmä. Tätä ryhmää hallitsevat keskustelufoorumin ylläpitäjät.', 
+	'GROUP_IS_SPECIAL'					=> 'Tämä on erityinen ryhmä. Tätä ryhmää hallitsevat keskustelufoorumin ylläpitäjät.',
 	'GROUP_JOIN'						=> 'Liity ryhmään.',
 	'GROUP_JOIN_CONFIRM'				=> 'Haluatko varmasti liittyä valitsemaasi ryhmään?',
 	'GROUP_JOIN_PENDING'				=> 'Pyyntö liittyä ryhmään',
@@ -63,7 +63,7 @@ $lang = array_merge($lang, array(
 	'GROUP_MEMBERS'						=> 'Ryhmän jäsenet',
 	'GROUP_NAME'						=> 'Ryhmän nimi',
 	'GROUP_OPEN'						=> 'Avoin',
-	'GROUP_RANK'						=> 'Ryhmän luokka', 
+	'GROUP_RANK'						=> 'Ryhmän luokka',
 	'GROUP_RESIGN_MEMBERSHIP'			=> 'Eroa ryhmästä',
 	'GROUP_RESIGN_MEMBERSHIP_CONFIRM'	=> 'Haluatko varmasti erota valitsemastasi ryhmästä?',
 	'GROUP_RESIGN_PENDING'				=> 'Peru ryhmän jäsenhakemus',

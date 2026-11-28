@@ -34,9 +34,9 @@ if (empty($lang) || !is_array($lang))
 // in a url you again do not need to specify an order e.g., 'Click %sHERE%s' is fine
 
 $lang = array_merge($lang, array(
-	'CAPTCHA_QA'		=> 'Q&amp;A',
-	'CONFIRM_QUESTION_EXPLAIN'		=> 'Tämän kysymyksen tarkoitus on estää roskapostitusta foorumille.',
-	'CONFIRM_QUESTION_WRONG'		=> 'Olet antanut epäkelvon vastauksen kysymykseen.',
+	'CAPTCHA_QA'				=> 'Q&amp;A',
+	'CONFIRM_QUESTION_EXPLAIN'	=> 'Tämän kysymyksen tarkoitus on estää roskapostitusta foorumille.',
+	'CONFIRM_QUESTION_WRONG'	=> 'Olet antanut epäkelvon vastauksen kysymykseen.',
 	'CONFIRM_QUESTION_MISSING'	=> 'Roskapostieston kysymyksiä ei voitu hakea. Ota yhteyttä foorumin ylläpitoon.',
 
 	'QUESTION_ANSWERS'			=> 'Vastaukset',
@@ -46,7 +46,7 @@ $lang = array_merge($lang, array(
 	'ANSWER'					=> 'Vastaus',
 	'EDIT_QUESTION'				=> 'Muokkaa kysymystä',
 	'QUESTIONS'					=> 'Kysymyksiä',
-	'QUESTIONS_EXPLAIN'         => 'Käyttäjiltä kysytään tämä kysymys aina ennen lomakkeen lähettämistä, mikäli Q&amp;A-liitännäinen on asetettu käyttöön. Tämän liitännäisen käyttäminen vaatii ainakin yhden kysymyksen keskustelufoorumin oletuskielellä. Näiden kysymysten tulee olla tarpeeksi helppoja, jotta käyttäjäsi osaavat niihin vastata, mutta tarpeeksi vaikeita Google™-hakuja hyödyntäville roskapostiroboteille. Vain yksi kunnollinen kysymys on tarpeen, jos roskarekisteröitymisiä tulee, kysymys tulee vaihtaa. Ota tarkka vastaus käyttöön, jos vastaus riippuu kirjasinkoosta tai muista erikoismerkeistä.',
+	'QUESTIONS_EXPLAIN'			=> 'Käyttäjiltä kysytään tämä kysymys aina ennen lomakkeen lähettämistä, mikäli Q&amp;A-liitännäinen on asetettu käyttöön. Tämän liitännäisen käyttäminen vaatii ainakin yhden kysymyksen keskustelufoorumin oletuskielellä. Näiden kysymysten tulee olla tarpeeksi helppoja, jotta käyttäjäsi osaavat niihin vastata, mutta tarpeeksi vaikeita Google™-hakuja hyödyntäville roskapostiroboteille. Vain yksi kunnollinen kysymys on tarpeen, jos roskarekisteröitymisiä tulee, kysymys tulee vaihtaa. Ota tarkka vastaus käyttöön, jos vastaus riippuu kirjasinkoosta tai muista erikoismerkeistä.',
 	'QUESTION_DELETED'			=> 'Kysymys poistettu',
 	'QUESTION_LANG'				=> 'Kieli',
 	'QUESTION_LANG_EXPLAIN'		=> 'Kieli, jolla tämä kysymys ja vastaus kirjoitetaan.',
@@ -58,5 +58,4 @@ $lang = array_merge($lang, array(
 
 	'QA_ERROR_MSG'				=> 'Ole hyvä ja täytä kaikki kentät ja anna ainakin yksi oikea vastaus.',
 	'QA_LAST_QUESTION'			=> 'Et voi poistaa kaikkia kysymyksiä tämän liitännäisen ollessa edelleen käytössä.',
-
 ));

@@ -21,7 +21,7 @@ if (empty($lang) || !is_array($lang))
 	$lang = array();
 }
 
-// DEVELOPERS PLEASE NOTE 
+// DEVELOPERS PLEASE NOTE
 //
 // All language files should use UTF-8 as their encoding and the files must not contain a BOM.
 //
@@ -45,9 +45,9 @@ $lang = array_merge($lang, array(
 	'CONTINUE_INDEXING'						=> 'jatka sisällysluettelon rakentamista',
 	'CONTINUE_INDEXING_EXPLAIN'				=> 'Sisällysluettelon rakentaminen on aloitettu. Et voi siirtyä hakusivulle, ennen kuin se on rakennettu.',
 	'CREATE_INDEX'							=> 'Luo sisällysluettelo',
-    'DEFAULT_SEARCH_RETURN_CHARS'			=> 'Palautettujen merkkien oletuslukumäärä',
-    'DEFAULT_SEARCH_RETURN_CHARS_EXPLAIN'	=> 'Oletusarvo palautettujen merkkien määrälle. Arvo 0 palauttaa koko viestin.',
 
+	'DEFAULT_SEARCH_RETURN_CHARS'			=> 'Palautettujen merkkien oletuslukumäärä',
+	'DEFAULT_SEARCH_RETURN_CHARS_EXPLAIN'	=> 'Oletusarvo palautettujen merkkien määrälle. Arvo 0 palauttaa koko viestin.',
 	'DELETE_INDEX'							=> 'Poista sisällysluettelo',
 	'DELETING_INDEX_IN_PROGRESS'			=> 'Sisällysluettelon poisto on käynnissä',
 	'DELETING_INDEX_IN_PROGRESS_EXPLAIN'	=> 'Hakukone siivoaa sisällysluetteloaan. Tähän voi mennä muutama minuutti.',
@@ -117,9 +117,9 @@ $lang = array_merge($lang, array(
 	'SEARCH_INDEX_DELETE_REDIRECT'			=> array(
 		2	=> 'Kaikki viestit id-arvoon %2$d on poistettu luettelosta, joista %1$d viestiä oli mukana tässä vaiheessa <br />',
 	),
-    'SEARCH_INDEX_DELETE_REDIRECT_RATE'		=> array(
-        2	=> 'Tämän hetkinen poistotahti on noin %1$.1f viestiä sekunnissa.<br />Poisto kesken…',
-    ),
+	'SEARCH_INDEX_DELETE_REDIRECT_RATE'		=> array(
+		2	=> 'Tämän hetkinen poistotahti on noin %1$.1f viestiä sekunnissa.<br />Poisto kesken…',
+	),
 	'SEARCH_INDEX_CREATED'					=> 'Kaikki keskustelufoorumin viestit ovat sisällysluettelossa',
 	'SEARCH_INDEX_REMOVED'					=> 'Tämän hakukoneen sisällysluettelo on poistettu',
 	'SEARCH_INTERVAL'						=> 'Hakutoiminnon rajoitus rekisteröityneeltä käyttäjältä',

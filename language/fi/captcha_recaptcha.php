@@ -34,15 +34,17 @@ if (empty($lang) || !is_array($lang))
 // in a url you again do not need to specify an order e.g., 'Click %sHERE%s' is fine
 
 $lang = array_merge($lang, [
+	// Find the language/country code on https://developers.google.com/recaptcha/docs/language
+	// If no code exists for your language you can use "en" or leave the string empty
 	'RECAPTCHA_LANG'				=> 'fi',
-	
+
 	'CAPTCHA_RECAPTCHA'				=> 'reCaptcha v2',
 	'CAPTCHA_RECAPTCHA_V3'			=> 'reCaptcha v3',
-	
-	'RECAPTCHA_INCORRECT'			=> 'Antamasi ratkaisu oli väärin',
-	'RECAPTCHA_NOSCRIPT'			=> 'Salli JavaScript selaimessasi, jotta varmistushaaste voidaan näyttää.',
-	'RECAPTCHA_NOT_AVAILABLE'		=> 'reCaptchan käyttöä varten tarvitset käyttäjätilin. Voit rekisteröidä tilin osoitteessa <a href="https://www.google.com/recaptcha">www.google.com/recaptcha</a>.',
-	'RECAPTCHA_INVISIBLE'			=> 'Tämä CAPTCHA on näkymätön. Tämä toimii, mikäli näet pienen ikonin sivun oikeassa alakulmassa.',
+
+	'RECAPTCHA_INCORRECT'				=> 'Antamasi ratkaisu oli väärin',
+	'RECAPTCHA_NOSCRIPT'				=> 'Salli JavaScript selaimessasi, jotta varmistushaaste voidaan näyttää.',
+	'RECAPTCHA_NOT_AVAILABLE'			=> 'reCaptchan käyttöä varten tarvitset käyttäjätilin. Voit rekisteröidä tilin osoitteessa <a href="https://www.google.com/recaptcha">www.google.com/recaptcha</a>.',
+	'RECAPTCHA_INVISIBLE'				=> 'Tämä CAPTCHA on näkymätön. Tämä toimii, mikäli näet pienen ikonin sivun oikeassa alakulmassa.',
 	'RECAPTCHA_V3_LOGIN_ERROR_ATTEMPTS'	=> 'Olet yrittänyt kirjautua sisään liian monta kertaa antamalla virheellisen käyttäjätunnuksen tai salasanan.<br>Seuraaviin yrityksiin käytetään myös näkymätöntä reCAPTCHA v3 varmistushaastetta käyttäjätunnuksen ja salasanan lisäksi.',
 
 	'RECAPTCHA_PUBLIC'				=> 'Avoin reCaptcha-avain',

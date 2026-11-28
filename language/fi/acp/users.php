@@ -21,7 +21,7 @@ if (empty($lang) || !is_array($lang))
 	$lang = array();
 }
 
-// DEVELOPERS PLEASE NOTE 
+// DEVELOPERS PLEASE NOTE
 //
 // All language files should use UTF-8 as their encoding and the files must not contain a BOM.
 //
@@ -40,7 +40,7 @@ $lang = array_merge($lang, array(
 	'BAN_ALREADY_ENTERED'	=> 'Tämä porttikielto on jo annettu. Porttikieltolistaa ei ole päivitetty.',
 	'BAN_SUCCESSFUL'		=> 'Porttikielto on annettu',
 
-	'CANNOT_BAN_ANONYMOUS'		=> 'Et voi antaa porttikieltoa vierailijan tunnuksille. Vierailijoiden oikeuksia voidaan määritellä oikeuksien hallinnasta.',
+	'CANNOT_BAN_ANONYMOUS'			=> 'Et voi antaa porttikieltoa vierailijan tunnuksille. Vierailijoiden oikeuksia voidaan määritellä oikeuksien hallinnasta.',
 	'CANNOT_BAN_FOUNDER'			=> 'Et voi antaa porttikieltoa perustajan tunnuksille.',
 	'CANNOT_BAN_YOURSELF'			=> 'Et voi asettaa itsesäsi porttikieltoon.',
 	'CANNOT_DEACTIVATE_BOT'			=> 'Et voi sulkea botin tunnuksia. Poista mieluummin botti käytöstä.',
@@ -123,7 +123,7 @@ $lang = array_merge($lang, array(
 	'USER_GROUP_SPECIAL'			=> 'Käyttäjä on näiden erityisryhmien jäsen',
 	'USER_LIFTED_NR'				=> 'Uuden käyttäjän statuksen poisto onnistui.',
 	'USER_NO_ATTACHMENTS'			=> 'Ei näytettäviä liitetiedostoja.',
-	'USER_NO_POSTS_TO_DELETE'		=> 'Tällä käyttäjällä ei ole säilytettäviä tai poistettavia viestejä.',
+	'USER_NO_POSTS_TO_DELETE'			=> 'Tällä käyttäjällä ei ole säilytettäviä tai poistettavia viestejä.',
 	'USER_OUTBOX_EMPTIED'			=> 'Lähtevät-kansion tyhjentäminen onnistui.',
 	'USER_OUTBOX_EMPTY'				=> 'Lähtevät-kansio oli jo tyhjä.',
 	'USER_OVERVIEW_UPDATED'			=> 'Käyttäjän tiedot ovat päivitetty',

@@ -34,7 +34,7 @@ if (empty($lang) || !is_array($lang))
 // in a url you again do not need to specify an order e.g., 'Click %sHERE%s' is fine
 
 $lang = array_merge($lang, array(
-	'APPROVE'							=> 'Hyväksy',
+	'APPROVE'								=> 'Hyväksy',
 	'ATTACHMENT'						=> 'Liitteet',
 	'ATTACHMENT_FUNCTIONALITY_DISABLED'	=> 'Liitetiedostot eivät ole käytettävissä.',
 
@@ -45,7 +45,6 @@ $lang = array_merge($lang, array(
 	'BOOKMARK_TOPIC_REMOVE'	=> 'Poista kirjanmerkeistä',
 	'BUMPED_BY'				=> '%1$s on tönäissyt viestiketjua viimeksi klo %2$s',
 	'BUMP_TOPIC'			=> 'Tönäise viestiä',
-
 
 	'DELETE_TOPIC'			=> 'Poista viestiketju',
 	'DELETED_INFORMATION'	=> '%1$s poistanut %2$s',
@@ -84,7 +83,7 @@ $lang = array_merge($lang, array(
 	'NO_UNREAD_POSTS'		=> 'Tässä viestiketjussa ei ole uusia viestejä.',
 	'NO_VOTE_OPTION'		=> 'Anna äänestykselle vaihtoehto.',
 	'NO_VOTES'				=> 'Ei ääniä',
-    'NO_AUTH_PRINT_TOPIC'   => 'Sinulla ei ole oikeutta tulostusnäkymään.',
+	'NO_AUTH_PRINT_TOPIC'	=> 'Sinulla ei ole oikeutta tulostusnäkymään.',
 
 	'POLL_ENDED_AT'			=> 'Äänestys päättyi %s',
 	'POLL_RUN_TILL'			=> 'Äänestys on voimassa %s asti',

@@ -55,7 +55,7 @@ $lang = array_merge($lang, array(
 	'ACP_BOARD_MANAGEMENT'		=> 'Hallinta',
 	'ACP_BOARD_SETTINGS'		=> 'Yleiset asetukset',
 	'ACP_BOTS'					=> 'Spiderit/Robotit',
-	
+
 	'ACP_CAPTCHA'				=> 'CAPTCHA',
 
 	'ACP_CAT_CUSTOMISE'			=> 'Asetuksia',
@@ -105,9 +105,9 @@ $lang = array_merge($lang, array(
 	'ACP_GROUPS_PERMISSIONS'		=> 'Ryhmän oikeudet',
 	'ACP_GROUPS_POSITION'			=> 'Hallitse ryhmän asetuksia',
 
-    'ACP_HELP_PHPBB'			=> 'Auta tukemaan phpBB:tä',
+	'ACP_HELP_PHPBB'			=> 'Auta tukemaan phpBB:tä',
 
-    'ACP_ICONS'					=> 'Viestiketjujen kuvakkeet',
+	'ACP_ICONS'					=> 'Viestiketjujen kuvakkeet',
 	'ACP_ICONS_SMILIES'			=> 'Viestiketjujen kuvakkeet/hymiöt',
 	'ACP_INACTIVE_USERS'		=> 'Käyttäjä poissa',
 	'ACP_INDEX'					=> 'Ylläpidon etusivu',
@@ -223,9 +223,8 @@ $lang = array_merge($lang, array(
 
 	'BACK'					=> 'Takaisin',
 
-
-    'CONTAINER_EXCEPTION' => 'phpBB kohtasi virheen rakentaessaan säiliötä asennetun laajennoksen takia. Tämän vuoksi kaikki laajennokset on väliaikaisesti poistettu käytöstä. Kokeile tyhjentää foorumisi väliaikaistiedostot. Kaikki laajennokset otetaan uudelleen käyttöön, kun säiliön virhe on ratkaistu. Jos tämä virhe jatkuu, vieraile <a href="https://www.phpbb.com/support">phpBB.com</a> saadaksesi tukea.',
-    'EXCEPTION' => 'Poikkeus',
+	'CONTAINER_EXCEPTION' => 'phpBB kohtasi virheen rakentaessaan säiliötä asennetun laajennoksen takia. Tämän vuoksi kaikki laajennokset on väliaikaisesti poistettu käytöstä. Kokeile tyhjentää foorumisi väliaikaistiedostot. Kaikki laajennokset otetaan uudelleen käyttöön, kun säiliön virhe on ratkaistu. Jos tämä virhe jatkuu, vieraile <a href="https://www.phpbb.com/support">phpBB.com</a> saadaksesi tukea.',
+	'EXCEPTION' => 'Poikkeus',
 
 	'COLOUR_SWATCH'			=> 'Web-turvalliset värit',
 	'CONFIG_UPDATED'		=> 'Asetukset on päivitetty',
@@ -233,8 +232,8 @@ $lang = array_merge($lang, array(
 	'CRON_NO_SUCH_TASK'		=> 'Ei löydy cron tehtävää “%s”.',
 	'CRON_NO_TASK'			=> 'Ei cron tehtäviä tällä hetkellä.',
 	'CRON_NO_TASKS'			=> 'Ei löydy cron tehtäviä.',
-    'CSV_INVALID'			=> 'Annettu pilkuilla erotettu asetus “%1$s” on virheellinen. Arvot tulee olla eroteltu ainoastaan pilkoilla ja eivät saa sisältää yhtään ylimääräisiä välimerkkejä alussa tai lopussa.',
-    'CURRENT_VERSION'		=> 'Nykyinen versio',
+	'CSV_INVALID'			=> 'Annettu pilkuilla erotettu asetus “%1$s” on virheellinen. Arvot tulee olla eroteltu ainoastaan pilkoilla ja eivät saa sisältää yhtään ylimääräisiä välimerkkejä alussa tai lopussa.',
+	'CURRENT_VERSION'		=> 'Nykyinen versio',
 
 	'DEACTIVATE'				=> 'Sulje',
 	'DIRECTORY_DOES_NOT_EXIST'	=> 'Polkua “%s” ei ole olemassa.',
@@ -260,7 +259,7 @@ $lang = array_merge($lang, array(
 	'IP'					=> 'Käyttäjän IP-osoite',
 	'IP_HOSTNAME'			=> 'IP-osoite tai isäntänimi',
 
-    'LATEST_VERSION'		=> 'Viimeisin versio',
+	'LATEST_VERSION'		=> 'Viimeisin versio',
 	'LOAD_NOTIFICATIONS'			=> 'Näytä ilmoitukset',
 	'LOAD_NOTIFICATIONS_EXPLAIN'	=> 'Näytä ilmoitukset joka sivulla (sivun headerissa).',
 	'LOGGED_IN_AS'			=> 'Kirjattu sisään käyttäjätunnuksella:',
@@ -281,7 +280,7 @@ $lang = array_merge($lang, array(
 	'NO_ADMIN'				=> 'Oikeutesi eivät riitä muokkaamaan tämän keskustelufoorumin asetuksia.',
 	'NO_EMAILS_DEFINED'		=> 'Sopivaa sähköpostiosoitetta ei löytynyt',
 	'NO_FILES_TO_DELETE'	=> 'Liitteitä ei löydy.',
-	'NO_PASSWORD_SUPPLIED'	=> 'Anna salasanasi, ennen kuin jatkat ylläpidon asetuksiin.',	
+	'NO_PASSWORD_SUPPLIED'	=> 'Anna salasanasi, ennen kuin jatkat ylläpidon asetuksiin.',
 
 	'OFF'					=> 'Pois käytöstä',
 	'ON'					=> 'Käytössä',
@@ -293,9 +292,9 @@ $lang = array_merge($lang, array(
 	'PERMISSIONS_TRANSFERRED_EXPLAIN'	=> 'Selaat keskustelufoorumia samoilla oikeuksilla, kuin käyttäjä %1$s. Näet keskustelufoorumin sellaisena, kuin tämä käyttäjä sen näkee. Et pääse ylläpidon asetuksiin, sillä näitä oikeuksia ei ole siirretty. Voit palauttaa <a href="%2$s"><strong>omat oikeutesi</strong></a> koska tahansa.',
 	'PROCEED_TO_ACP'					=> '%sJatka hallintapaneeliin%s',
 
-    'RELEASE_ANNOUNCEMENT'		=> 'Tiedote',
+	'RELEASE_ANNOUNCEMENT'		=> 'Tiedote',
 	'REMIND'							=> 'Muistuta',
-    'REPARSE_LOCK_ERROR'				=> 'Uudelleenparsinta on jo käynnissä toisen prosessin toimesta.',
+	'REPARSE_LOCK_ERROR'				=> 'Uudelleenparsinta on jo käynnissä toisen prosessin toimesta.',
 	'RESYNC'							=> 'Synkronoi',
 
 	'RUNNING_TASK'			=> 'Tehtävä %s. käynnissä',
@@ -303,7 +302,7 @@ $lang = array_merge($lang, array(
 	'SELECT_OPTION'			=> 'Valitse vaihtoehto',
 
 	'SETTING_TOO_LOW'		=> 'Antamasi arvo asetukselle “%1$s” on liian pieni. Vähimmäisarvo on %2$d.',
-	'SETTING_TOO_BIG'		=> 'Antamasi arvo asetukselle “%1$s” on liian suuri. Enimmäisarvo on %2$d.',	
+	'SETTING_TOO_BIG'		=> 'Antamasi arvo asetukselle “%1$s” on liian suuri. Enimmäisarvo on %2$d.',
 	'SETTING_TOO_LONG'		=> 'Antamasi arvo asetukselle “%1$s” on liian pitkä. Suurin sallittu pituus on %2$d.',
 	'SETTING_TOO_SHORT'		=> 'Antamasi arvo asetukselle “%1$s” ei ole tarpeeksi pitkä. Pienin sallittu pituus on %2$d.',
 
@@ -315,13 +314,13 @@ $lang = array_merge($lang, array(
 
 	'UCP'					=> 'Käyttäjien hallintapaneeli',
 	'URL_INVALID'			=> 'Syötetty osoite asetukselle “%1$s” on virheellinen.',
-    'URL_SCHEME_INVALID'	=> 'Annettu URL-rakenne “%2$s” pilkuilla erotellussa asetuksessa “%1$s” on virheellinen. URL-rakenne tulee alkaa latinalaisella merkillä ja sen jälkeen tulee tulla kirjaimia ja numeroita, välimerkkejä tai pisteitä.',
+	'URL_SCHEME_INVALID'	=> 'Annettu URL-rakenne “%2$s” pilkuilla erotellussa asetuksessa “%1$s” on virheellinen. URL-rakenne tulee alkaa latinalaisella merkillä ja sen jälkeen tulee tulla kirjaimia ja numeroita, välimerkkejä tai pisteitä.',
 	'USERNAMES_EXPLAIN'		=> 'Laita jokainen käyttäjätunnus omalle rivillensä',
 	'USER_CONTROL_PANEL'	=> 'Käyttäjien hallintapaneeli',
 
-    'UPDATE_NEEDED'			=> 'Foorumi ei ole ajantasalla.',
-    'UPDATE_NOT_NEEDED'		=> 'Foorumi on ajantasalla.',
-    'UPDATES_AVAILABLE'		=> 'Päivityksiä saatavilla:',
+	'UPDATE_NEEDED'			=> 'Foorumi ei ole ajantasalla.',
+	'UPDATE_NOT_NEEDED'		=> 'Foorumi on ajantasalla.',
+	'UPDATES_AVAILABLE'		=> 'Päivityksiä saatavilla:',
 
 	'WARNING'				=> 'Varoitus',
 ));
@@ -363,7 +362,7 @@ $lang = array_merge($lang, array(
 	'DATABASE_SERVER_INFO'	=> 'Tietokantapalvelin',
 	'DATABASE_SIZE'			=> 'Tietokannan koko',
 
-	// Enviroment configuration checks, mbstring related
+	// Environment configuration checks, mbstring related
 	'ERROR_MBSTRING_FUNC_OVERLOAD'					=> 'Function overload ei ole asetettu oikein',
 	'ERROR_MBSTRING_FUNC_OVERLOAD_EXPLAIN'			=> '<var>mbstring.func_overload</var> arvon tulee olla asetettu joko 0 tai 4. Voit tarkistaa nykyisen arvon <samp>PHP informaatio</samp> -sivulta.',
 	'ERROR_MBSTRING_ENCODING_TRANSLATION'			=> 'Läpinäkyvä merkistönkoodaus ei ole asetettu oikein',
@@ -372,8 +371,8 @@ $lang = array_merge($lang, array(
 	'ERROR_MBSTRING_HTTP_INPUT_EXPLAIN'				=> '<var>mbstring.http_input</var> arvon tulee jättää tyhjäksi. Voit tarkistaa nykyisen arvon <samp>PHP informaatio</samp> -sivulta.',
 	'ERROR_MBSTRING_HTTP_OUTPUT'					=> 'HTTP-output-merkistön muuntaminen ei ole asetettu oikein',
 	'ERROR_MBSTRING_HTTP_OUTPUT_EXPLAIN'			=> '<var>mbstring.http_output</var> arvon tulee jättää tyhjäksi. Voit tarkistaa nykyisen arvon <samp>PHP informaatio</samp> -sivulta.',
-    'ERROR_DEFAULT_CHARSET'							=> 'Oletusmerkistö on virheellisesti määritetty.',
-    'ERROR_DEFAULT_CHARSET_EXPLAIN'					=> '<var>default_charset</var> täytyy olla <samp>UTF-8</samp>. Voit tarkistaa nykyisen arvon <samp>PHP informaatio</samp> -sivulta.',
+	'ERROR_DEFAULT_CHARSET'							=> 'Oletusmerkistö on virheellisesti määritetty.',
+	'ERROR_DEFAULT_CHARSET_EXPLAIN'					=> '<var>default_charset</var> täytyy olla <samp>UTF-8</samp>. Voit tarkistaa nykyisen arvon <samp>PHP informaatio</samp> -sivulta.',
 
 	'FILES_PER_DAY'		=> 'Liitetiedostoja päivässä',
 	'FORUM_STATS'		=> 'Keskustelufoorumin tilastot',
@@ -388,7 +387,7 @@ $lang = array_merge($lang, array(
 	'NUMBER_USERS'		=> 'Käyttäjät',
 	'NUMBER_ORPHAN'		=> 'Orvot liitetiedostot',
 
-    'PHP_VERSION'		=> 'PHP-versio',
+	'PHP_VERSION'		=> 'PHP-versio',
 	'PHP_VERSION_OLD'	=> 'Palvelimella oleva PHP-versiota (%1$s) ei enää tueta tulevissa phpBB-versioissa. PHP:n vähimmäisvaatimus tulee olemaan PHP %2$s. %3$sLisätietoja%4$s',
 
 	'POSTS_PER_DAY'		=> 'Viestiä päivässä',
@@ -433,19 +432,19 @@ $lang = array_merge($lang, array(
 	'UPLOAD_DIR_SIZE'	=> 'Liitetiedostojen hakemiston koko',
 	'USERS_PER_DAY'		=> 'Käyttäjiä päivässä',
 
-	'VALUE'					        => 'Arvo',
-	'VERSIONCHECK_FAIL'			    => 'Versio-informaation haku epäonnistui.',
-	'VERSIONCHECK_FORCE_UPDATE'	    => 'Tarkista versio uudelleen',
-    'VERSION_CHECK'				    => 'Versiotarkistus',
-    'VERSION_CHECK_EXPLAIN'		    => 'Tarkistaa onko phpBB-asennuksesi ajantasalla.',
-    'VERSIONCHECK_INVALID_ENTRY'	=> 'Viimeisimmän version tiedot sisältää kohteen jota ei tueta.',
-    'VERSIONCHECK_INVALID_URL'		=> 'Viimeisimmän version tiedot sisältävät virheellisen URLin.',
-    'VERSIONCHECK_INVALID_VERSION'	=> 'Viimeisimmän version tiedot sisältävät virhellisen version.',
-    'VERSION_NOT_UP_TO_DATE_ACP'	=> 'phpBB-asennuksesi ei ole ajantasalla.<br />Alla on linkki julkaisutiedotteeseen, joka sisältää lisätietoja päivityksestä ja päivitysohjeet.',
-    'VERSION_NOT_UP_TO_DATE_TITLE'	=> 'phpBB-asennuksesi ei ole ajantasalla.',
-    'VERSION_UP_TO_DATE_ACP'	    => 'phpBB-asennuksesi on ajantasalla. Päivityksiä ei ole tällä hetkellä saatavilla.',
-	'VIEW_ADMIN_LOG'		        => 'Katso ylläpidon lokitietoja',
-	'VIEW_INACTIVE_USERS'	        => 'Näytä vahvistamattomat käyttäjät',
+	'VALUE'							=> 'Arvo',
+	'VERSIONCHECK_FAIL'				=> 'Versio-informaation haku epäonnistui.',
+	'VERSIONCHECK_FORCE_UPDATE'		=> 'Tarkista versio uudelleen',
+	'VERSION_CHECK'					=> 'Versiotarkistus',
+	'VERSION_CHECK_EXPLAIN'			=> 'Tarkistaa onko phpBB-asennuksesi ajantasalla.',
+	'VERSIONCHECK_INVALID_ENTRY'	=> 'Viimeisimmän version tiedot sisältää kohteen jota ei tueta.',
+	'VERSIONCHECK_INVALID_URL'		=> 'Viimeisimmän version tiedot sisältävät virheellisen URLin.',
+	'VERSIONCHECK_INVALID_VERSION'	=> 'Viimeisimmän version tiedot sisältävät virhellisen version.',
+	'VERSION_NOT_UP_TO_DATE_ACP'	=> 'phpBB-asennuksesi ei ole ajantasalla.<br />Alla on linkki julkaisutiedotteeseen, joka sisältää lisätietoja päivityksestä ja päivitysohjeet.',
+	'VERSION_NOT_UP_TO_DATE_TITLE'	=> 'phpBB-asennuksesi ei ole ajantasalla.',
+	'VERSION_UP_TO_DATE_ACP'		=> 'phpBB-asennuksesi on ajantasalla. Päivityksiä ei ole tällä hetkellä saatavilla.',
+	'VIEW_ADMIN_LOG'				=> 'Katso ylläpidon lokitietoja',
+	'VIEW_INACTIVE_USERS'			=> 'Näytä vahvistamattomat käyttäjät',
 
 	'WELCOME_PHPBB'			=> 'Tervetuloa phpBB:hen',
 	'WRITABLE_CONFIG'		=> 'Asetustiedostosi (config.php) on kirjoitettavissa. Suosittelemme, että muutat tiedoston oikeudet muotoon 640 tai ainakin 644 (esimerkiksi: <a href="http://en.wikipedia.org/wiki/Chmod" rel="external">chmod</a> 640 config.php).',
@@ -484,10 +483,10 @@ $lang = array_merge($lang, array(
 	'GO_ACP_MAIN'				=> 'Mene ylläpidon aloitussivulle',
 	'HIDE_STATISTICS'			=> 'Piilota yksityiskohdat',
 	'SEND_STATISTICS'			=> 'Lähetä tilastotiedot',
-    'SEND_STATISTICS_LONG'		=> 'Lähetä tilastollisia tietoja',
+	'SEND_STATISTICS_LONG'		=> 'Lähetä tilastollisia tietoja',
 	'SHOW_STATISTICS'			=> 'Näytä yksityiskohdat',
 	'THANKS_SEND_STATISTICS'	=> 'Kiitämme tietojen lähetyksestä.',
-    'FAIL_SEND_STATISTICS'		=> 'phpBB ei onnistunut tilastotietojen lähettämisessä',
+	'FAIL_SEND_STATISTICS'		=> 'phpBB ei onnistunut tilastotietojen lähettämisessä',
 ));
 
 // Log Entries
@@ -545,7 +544,7 @@ $lang = array_merge($lang, array(
 	'LOG_BBCODE_ADD'		=> '<strong>Lisäsi uuden BBCoden</strong><br />» %s',
 	'LOG_BBCODE_EDIT'		=> '<strong>Muokkasi BBCodea</strong><br />» %s',
 	'LOG_BBCODE_DELETE'		=> '<strong>Poisti BBCoden</strong><br />» %s',
-    'LOG_BBCODE_CONFIGURATION_ERROR'	=> '<strong>Virhe BBCoden asetuksia määritettäessä</strong>: %1$s<br />Â» %2$s',
+	'LOG_BBCODE_CONFIGURATION_ERROR'	=> '<strong>Virhe BBCoden asetuksia määritettäessä</strong>: %1$s<br />Â» %2$s',
 
 	'LOG_BOT_ADDED'		=> '<strong>Uusi botti lisätty</strong><br />» %s',
 	'LOG_BOT_DELETE'	=> '<strong>Poisti botin</strong><br />» %s',
@@ -631,8 +630,8 @@ $lang = array_merge($lang, array(
 	'LOG_FORUM_DEL_MOVE_POSTS'				=> '<strong>Poisti alueen ja siirsi viestit </strong> alueelle %1$s<br />» %2$s',
 	'LOG_FORUM_DEL_MOVE_POSTS_FORUMS'		=> '<strong>Poisti alueen ja sen sisäalueet, viestit siirretty</strong> alueelle %1$s<br />» %2$s',
 	'LOG_FORUM_DEL_MOVE_POSTS_MOVE_FORUMS'	=> '<strong>Poisti alueen ja siirsi viestit</strong> alueelle %1$s <strong>ja sisäalueet</strong> alueelle %2$s<br />» %3$s',
-	'LOG_FORUM_DEL_POSTS'		=> '<strong>Poisti alueen ja kaikki viestit</strong><br />» %s',
-	'LOG_FORUM_DEL_POSTS_FORUMS'		=> '<strong>Poisti alueen, viestit ja sisäalueet</strong><br />» %s',
+	'LOG_FORUM_DEL_POSTS'					=> '<strong>Poisti alueen ja kaikki viestit</strong><br />» %s',
+	'LOG_FORUM_DEL_POSTS_FORUMS'			=> '<strong>Poisti alueen, viestit ja sisäalueet</strong><br />» %s',
 	'LOG_FORUM_DEL_POSTS_MOVE_FORUMS'		=> '<strong>Poisti alueen ja viestit. Sisäalueet siirretty</strong> alueelle %1$s<br />» %2$s',
 	'LOG_FORUM_EDIT'						=> '<strong>Muokkasi alueen yksityiskohtia</strong><br />» %s',
 	'LOG_FORUM_MOVE_DOWN'					=> '<strong>Siirsi alueen</strong> %1$s <strong>alas</strong> %2$s',
@@ -736,6 +735,8 @@ $lang = array_merge($lang, array(
 	'LOG_SEARCH_INDEX_CREATED'	=> '<strong>Loi sisällysluettelon</strong><br />» %s',
 	'LOG_SEARCH_INDEX_REMOVED'	=> '<strong>Poisti sisällysluettelon</strong><br />» %s',
 	'LOG_SPHINX_ERROR'			=> '<strong>Sphinx Error</strong><br />» %s',
+
+
 	'LOG_STYLE_ADD'				=> '<strong>Lisäsi uuden tyylin</strong><br />» %s',
 	'LOG_STYLE_DELETE'			=> '<strong>Poisti tyylin</strong><br />» %s',
 	'LOG_STYLE_EDIT_DETAILS'	=> '<strong>Muokkasi tyyliä</strong><br />» %s',
@@ -821,5 +822,5 @@ $lang = array_merge($lang, array(
 	'LOG_EXT_ENABLE'	=> '<strong>Laajennus sallittu</strong><br />» %s',
 	'LOG_EXT_DISABLE'	=> '<strong>Laajennus estetty</strong><br />» %s',
 	'LOG_EXT_PURGE'		=> '<strong>Laajennuksen tiedot nollattu</strong><br />» %s',
-    'LOG_EXT_UPDATE'	=> '<strong>Laajennus päivitetty</strong><br />Â» %s',
+	'LOG_EXT_UPDATE'	=> '<strong>Laajennus päivitetty</strong><br />Â» %s',
 ));

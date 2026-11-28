@@ -21,7 +21,7 @@ if (empty($lang) || !is_array($lang))
 	$lang = array();
 }
 
-// DEVELOPERS PLEASE NOTE 
+// DEVELOPERS PLEASE NOTE
 //
 // All language files should use UTF-8 as their encoding and the files must not contain a BOM.
 //
@@ -39,7 +39,7 @@ $lang = array_merge($lang, array(
 
 	'DELETE_LANGUAGE_CONFIRM'		=> 'Haluatko varmasti poistaa “%s”?',
 
-	'INSTALLED_LANGUAGE_PACKS'	=> 'Asennetut kielipaketit',
+	'INSTALLED_LANGUAGE_PACKS'		=> 'Asennetut kielipaketit',
 
 	'LANGUAGE_DETAILS_UPDATED'			=> 'Kielen asetukset on päivitetty',
 	'LANGUAGE_PACK_ALREADY_INSTALLED'	=> 'Tämä kielipaketti on jo asennettu.',
