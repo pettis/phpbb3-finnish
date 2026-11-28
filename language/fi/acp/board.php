@@ -347,7 +347,7 @@ $lang = array_merge($lang, array(
 
 // Cookie Settings
 $lang = array_merge($lang, array(
-	'ACP_COOKIE_SETTINGS_EXPLAIN'		=> 'Nämä asetukset määrittävät kuinka evästeet lähetetään käyttäjiesi selaimeen. Useimmissa tapauksissa oletusasetusten pitäisi olla riittävät. Mikäli joudut muuttamaan näitä, ole varovainen, sillä väärät asetukset voivat estää käyttäjiä kirjautumasta sisään. Jos jos sinulla on ongelmia käyttäjien kirjautumisten pysymisessä, vieraile <strong><a href="https://www.phpbb.com/support/go/cookie-settings">phpBB.com Knowledge Base - Virheellisten evästeiden korjaaminen</a></strong>.',
+	'ACP_COOKIE_SETTINGS_EXPLAIN'		=> 'Nämä asetukset määrittävät kuinka evästeet lähetetään käyttäjiesi selaimeen. Useimmissa tapauksissa oletusasetusten pitäisi olla riittävät. Mikäli joudut muuttamaan näitä, ole varovainen, sillä väärät asetukset voivat estää käyttäjiä kirjautumasta sisään. Jos sinulla on ongelmia käyttäjien kirjautumisten pysymisessä, vieraile <strong><a href="https://www.phpbb.com/support/go/cookie-settings">phpBB.com Knowledge Base - Virheellisten evästeiden korjaaminen</a></strong>.',
 
 	'COOKIE_DOMAIN'				=> 'Evästeiden palvelin',
     'COOKIE_DOMAIN_EXPLAIN'		=> 'Useimmissa tapauksissa evästeen verkkotunnus on valinnainen. Jätä se tyhjäksi jos olet epävarma. <br><br> Tapauksessa, jossa sinulla on foorumi integroituna muihin sovelluksiin tai useita verkkotunnuksia, evästeen verkkotunnuksen määrittelemiseksi sinun tulee tehdä seuraavat asiat. Jos sinulla on verkkotunnus muotoa <i>example.com</i> ja <i>forums.example.com</i> tai ehkäpä <i>forums.example.com</i> ja <i>blog.example.com</i>. Poista aliverkkotunnuksia, kunnes löydät yhteisen verkkotunnuksen, <i>example.com</i>. Lisää sen jälkeen piste yhteisen verkkotunnuksen eteen ja syöttäisit .example.com (huomaa piste alussa).',
@@ -436,7 +436,7 @@ $lang = array_merge($lang, array(
 	'AUTH_PROVIDER_OAUTH_TITLE'					=> 'OAuth',
 	'AUTH_PROVIDER_OAUTH_SECRET'				=> 'Koodi',
 
-	'APACHE_SETUP_BEFORE_USE'	=> 'Apachen tunnistautminen täytyy asentaa ensin ennen kuin voit vaihtaa phpBB:n käyttämään tätä menetelmää. Huomaa, että käyttäjätunnuksen apachen tunnistautumiseen täytyy olla sama, kuin phpBB:n käyttäjätunnuksesi.',
+	'APACHE_SETUP_BEFORE_USE'	=> 'Apachen tunnistautuminen täytyy asentaa ensin ennen kuin voit vaihtaa phpBB:n käyttämään tätä menetelmää. Huomaa, että käyttäjätunnuksen apachen tunnistautumiseen täytyy olla sama, kuin phpBB:n käyttäjätunnuksesi.',
 
 	'LDAP'							=> 'LDAP',
 	'LDAP_DN'						=> 'LDAP base <var>dn</var>',
@@ -447,7 +447,7 @@ $lang = array_merge($lang, array(
 	'LDAP_NO_EMAIL'					=> 'Määrittämääsi sähköpostia ei ole olemassa.',
 	'LDAP_NO_IDENTITY'				=> 'En löytänyt kirjautumisidentiteettiä %s',
 	'LDAP_PASSWORD'					=> 'LDAP-salasana',
-	'LDAP_PASSWORD_EXPLAIN'			=> 'Jätä tyhjäksi käyttääksesi anonyyminä. Muussa tapauksessa anna tarvittava salasana.<br><em><strong>VAROITUS:</strong> Tämä salasana tallennetaan tietokantaan tavalisena tekstinä ja on kaikkien luettavissa, joilla on pääsy tietokantaan tai näkevät tämän sivun.</em>',
+	'LDAP_PASSWORD_EXPLAIN'			=> 'Jätä tyhjäksi käyttääksesi anonyyminä. Muussa tapauksessa anna tarvittava salasana.<br><em><strong>VAROITUS:</strong> Tämä salasana tallennetaan tietokantaan tavallisena tekstinä ja on kaikkien luettavissa, joilla on pääsy tietokantaan tai näkevät tämän sivun.</em>',
 	'LDAP_PORT'						=> 'LDAP-palvelimen portti',
 	'LDAP_PORT_EXPLAIN'				=> 'Vaihtoehtoisesti voit määrittää toisen portin, mikäli palvelin ei käytä oletusporttia 389.',
 	'LDAP_SERVER'					=> 'LDAP-palvelimen nimi',
@@ -488,7 +488,7 @@ $lang = array_merge($lang, array(
 	'SERVER_URL_SETTINGS'		=> 'Palvelimen URL-asetukset',
 	'SMILIES_PATH'				=> 'Hymiöiden tallennuspolku',
 	'SMILIES_PATH_EXPLAIN'		=> 'Polku phpBB:n pääjuuren alla, esim. <samp>images/smilies</samp>',
-	'UPLOAD_ICONS_PATH'			=> 'Tunnisteryhmien ikoneiden talennuspolku',
+	'UPLOAD_ICONS_PATH'			=> 'Tunnisteryhmien ikoneiden tallennuspolku',
 	'UPLOAD_ICONS_PATH_EXPLAIN'	=> 'Polku phpBB:n pääjuuren alla, esim. <samp>images/upload_icons</samp>',
 	'USE_SYSTEM_CRON'		=> 'Käytä palvelimen cron jaksoitettuihin tehtäviin',
 	'USE_SYSTEM_CRON_EXPLAIN'		=> 'Kun OFF, phpBB käynnistää jaksoitetut tehtävät automaattisesti. Kun ON, phpBB ei jaksoita tehtäviä itsestään; ylläpitäjän pitää määritellä <code>bin/phpbbcli.php cron:run</code> tehtävät jotka pitää suorittaa säännöllisesti (esim   5 minuutin välein).',
@@ -572,7 +572,7 @@ $lang = array_merge($lang, array(
 	'EMAIL_SIG'						=> 'Sähköpostin allekirjoitus',
 	'EMAIL_SIG_EXPLAIN'				=> 'Tämä teksti liitetään kaikkiin lähetettyihin sähköpostiviesteihin.',
 	'ENABLE_EMAIL'					=> 'Ota sähköpostitoiminnot käyttöön',
-	'ENABLE_EMAIL_EXPLAIN'			=> 'Mikäli tämä on poissa käytöstä, keskustelufoorumi ei lähetä yhtäkään sähköpostiviestiä.<em>Huomaa, että käyttäjän ja ylläpitäjän toimesta tehdyt tunnusten aktivoinnit vaativat tämän asetuksen käyttöönottoa. Jos käytät käyttäjän tai ylläpitäjän aktivointia, tämän toiminnon poistäminen käytöstä estää rekisteröitymisen.</em>',
+	'ENABLE_EMAIL_EXPLAIN'			=> 'Mikäli tämä on poissa käytöstä, keskustelufoorumi ei lähetä yhtäkään sähköpostiviestiä.<em>Huomaa, että käyttäjän ja ylläpitäjän toimesta tehdyt tunnusten aktivoinnit vaativat tämän asetuksen käyttöönottoa. Jos käytät käyttäjän tai ylläpitäjän aktivointia, tämän toiminnon poistaminen käytöstä estää rekisteröitymisen.</em>',
     'SEND_TEST_EMAIL'				=> 'Lähetä testisähköposti',
     'SEND_TEST_EMAIL_EXPLAIN'		=> 'Tämä lähettää testisähköpostin tunnuksellesi määriteltyyn sähköpostiosoitteeseen.',
     'SMTP_ALLOW_SELF_SIGNED'		=> 'Salli itse allekirjoitetut SSL-sertifikaatit',
@@ -616,12 +616,12 @@ $lang = array_merge($lang, array(
     'JAB_PACKAGE_SIZE'				=> 'Jabber-paketin koko',
     'JAB_PACKAGE_SIZE_EXPLAIN'		=> 'Jabber lähettää näin monta viestiä yhdessä paketissa. Mikäli asetuksena on 0. Viestit lähetetään välittömästi eikä niitä aseteta jonoon myöhempää lähetystä varten.',
     'JAB_PASSWORD'					=> 'Jabber-salasana',
-    'JAB_PASSWORD_EXPLAIN'			=> '<em><strong>Varoitus:</strong> Tämä salasana tallennetaan tietokantaan tavalisena tekstinä ja on kaikkien luettavissa, joilla on pääsy tietokantaan tai näkevät tämän sivun.</em>',
+    'JAB_PASSWORD_EXPLAIN'			=> '<em><strong>Varoitus:</strong> Tämä salasana tallennetaan tietokantaan tavallisena tekstinä ja on kaikkien luettavissa, joilla on pääsy tietokantaan tai näkevät tämän sivun.</em>',
     'JAB_PORT'						=> 'Jabber-portti',
     'JAB_PORT_EXPLAIN'				=> 'Jätä tyhjäksi, mikäli tiedät, että se ei ole 5222.',
     'JAB_SERVER'					=> 'Jabber-palvelin',
-    'JAB_SERVER_EXPLAIN'			=> 'Katso %sjabber.org%s sadaksesi listan palvelimista.',
-    'JAB_SETTINGS_CHANGED'			=> 'Jabber-asetukset on vaihdettu onnistuneeti.',
+    'JAB_SERVER_EXPLAIN'			=> 'Katso %sjabber.org%s saadaksesi listan palvelimista.',
+    'JAB_SETTINGS_CHANGED'			=> 'Jabber-asetukset on vaihdettu onnistuneesti.',
     'JAB_USE_SSL'					=> 'Käytä SSL-yhteyttä',
     'JAB_USE_SSL_EXPLAIN'			=> 'Mikäli tämä on käytössä, yritetään käyttää suojattua yhteyttä. Käytettävä portti muutetaan arvoon 5223 jos portti 5222 on määritetty.',
     'JAB_USERNAME'					=> 'Jabber-käyttäjätunnus tai JID',

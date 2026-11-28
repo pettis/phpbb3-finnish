@@ -34,7 +34,7 @@ if (empty($lang) || !is_array($lang))
 // in a url you again do not need to specify an order e.g., 'Click %sHERE%s' is fine
 
 $lang = array_merge($lang, array(
-	'ACP_ATTACHMENT_SETTINGS_EXPLAIN'	=> 'Täällä voit asettaa liitetiedotojen yleisimmät asetukset ja tiettyjen kategorioiden mukaan kulkevat asetukset.',
+	'ACP_ATTACHMENT_SETTINGS_EXPLAIN'	=> 'Täällä voit asettaa liitetiedostojen yleisimmät asetukset ja tiettyjen kategorioiden mukaan kulkevat asetukset.',
 	'ACP_EXTENSION_GROUPS_EXPLAIN'		=> 'Voit, Muokata ja poistaa tiedoston tunnisteiden ryhmiä, Poistaa tunnisteiden ryhmiä käytöstä, Liittää niihin erityisia kategorioita, Muuttaa latauksen asetuksia ja lisätä kuvakkeen erottaaksesi tietyt ryhmät toisistaan.',
 	'ACP_MANAGE_EXTENSIONS_EXPLAIN'		=> 'Täällä voit hallita sallimiasi tiedoston tunnisteita. Ole hyvä ja käytä tunnisteryhmien hallintapaneelia aktivoidaksesi tunnisteen. Me suosittelemme, että et salli skriptien tunnisteita (kuten php, php3, php4, phtml, pl, cgi, asp, aspx...)',
 	'ACP_ORPHAN_ATTACHMENTS_EXPLAIN'	=> 'Täällä näet liitetiedostojen hakemistossa olevat tiedostot, joita ei ole laitettu yheenkään viestiin. Tämä tapahtuu useinmiten silloin, kun käyttäjä esikatselee viestiänsä, mutta ei lähetä sitä. Voit poistaa nämä tiedostot tai liittää ne jo olemassaoleviin viesteihin. Tiedostojen liittäminen viesteihin tarvitsee toimivan id:n viestille, Joudut määrittelemään tämän id:n itse. Tämä toiminto on tarkoitettu heitä varten, jotka haluavat siirtää (yleensä ison) tiedostonsa jollain toisella tavalla palvelimelle ja liittää sen erikseen viestiinsä.',
@@ -49,7 +49,7 @@ $lang = array_merge($lang, array(
 	'ALLOW_IN_PM'						=> 'Sallittu yksityisviesteissä',
 	'ALLOW_PM_ATTACHMENTS'				=> 'Salli liitetiedostot yksityisviesteissä',
 	'ALLOW_SELECTED_FORUMS'				=> 'Vain alapuolella valittuihin alueisiin',
-	'ASSIGNED_EXTENSIONS'				=> 'Märitellyt tunnisteet',
+	'ASSIGNED_EXTENSIONS'				=> 'Määritellyt tunnisteet',
 	'ASSIGNED_GROUP'					=> 'Määritelty ryhmä',
 	'ATTACH_EXTENSIONS_URL'				=> 'Tunnisteet',
 	'ATTACH_EXT_GROUPS_URL'				=> 'Tunnisteryhmät',

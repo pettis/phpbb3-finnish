@@ -35,7 +35,7 @@ $lang = array_merge($lang, array(
 	'EXTENSION'					=> 'Laajennus',
 	'EXTENSIONS'				=> 'Laajennukset',
 	'EXTENSIONS_ADMIN'			=> 'Laajennusten hallinta',
-	'EXTENSIONS_EXPLAIN'		=> 'Laajennusten hallinat on phpBB palstan työkalu minkä avulla palstan laajennuksia hallita ja valvoa niiden tilatietoja.',
+	'EXTENSIONS_EXPLAIN'		=> 'Laajennusten hallinta on phpBB palstan työkalu minkä avulla palstan laajennuksia hallita ja valvoa niiden tilatietoja.',
 	'EXTENSION_INVALID_LIST'	=> 'Haluttu “%s” laajennus ei löydy.<br />%s<br /><br />',
 	'EXTENSION_NOT_AVAILABLE'	=> 'Haluttua laajennusta ei ole tälle forumille, tarkista phpBB ja PHP ohjelmaversioiden sopivuus (katso yksityiskohtia sivu).',
 	'EXTENSION_DIR_INVALID'		=> 'Halutun laajennuksen kirjastopolku ei voimassa ja laajennusta ei voi aktivoida.',
@@ -51,7 +51,7 @@ $lang = array_merge($lang, array(
 	'EXTENSION_DISABLE'		=> 'Estä',
 	'EXTENSION_ENABLE'		=> 'Salli/aktivoi',
 
-	'EXTENSION_DELETE_DATA_EXPLAIN'	=> 'Laajennuksen tietojan nollaus poistaa sen datan ja asetukset. Laajennuksen tiedostot säilyvät ja se voidaan aktivoida uudestaan',
+	'EXTENSION_DELETE_DATA_EXPLAIN'	=> 'Laajennuksen tietojen nollaus poistaa sen datan ja asetukset. Laajennuksen tiedostot säilyvät ja se voidaan aktivoida uudestaan',
 	'EXTENSION_DISABLE_EXPLAIN'		=> 'Laajennuksen estäminen säilyttää kaikki sen tiedostot, asetukset ja datan mutta estää sen toiminnan.',
 	'EXTENSION_ENABLE_EXPLAIN'		=> 'Laajennus sallimalla voit käyttää sitä palstallasi.',
 

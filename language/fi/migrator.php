@@ -68,10 +68,10 @@ $lang = array_merge($lang, array(
 	'MODULE_ERROR'						=> 'Virhe kun luotiin modulia: %s',
     'MODULE_EXISTS'						=> 'Moduli on jo olemassa: %s',
     'MODULE_EXIST_MULTIPLE'				=> 'Useita moduleita annetulla isäntä moduulilla langname on jo olemassa: %s. Yritä käyttää ennen/jälkeen avaimia selvittääksesi moduulin sijainnin.',
-	'MODULE_INFO_FILE_NOT_EXIST'		=> 'Tarvittava modulin info tiedosto puuttuu: %2$s',
+	'MODULE_INFO_FILE_NOT_EXIST'		=> 'Tarvittava moduulin info tiedosto puuttuu: %2$s',
 	'MODULE_NOT_EXIST'					=> 'Tarvittavaa modulia ei löydy: %s',
 
-    'PARENT_MODULE_FIND_ERROR'			=> 'Ei voitu selvittää isäntämodulin tunnistetta: %s',
+    'PARENT_MODULE_FIND_ERROR'			=> 'Ei voitu selvittää isäntämoduulin tunnistetta: %s',
 	'PERMISSION_NOT_EXIST'				=> 'Ei mahdollista muuttaa "%s" oikeuksia.',
 
 	'ROLE_NOT_EXIST'					=> 'Ei mahdollista muuttaa "%s" oikeuksia.',

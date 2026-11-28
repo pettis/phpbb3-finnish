@@ -44,7 +44,7 @@ $lang = array_merge($lang, array(
 
 	'PRIVACY_POLICY'		=> 'Tämä vakuutus selittää yksityiskohtaisesti, miten  "%1$s" ja siihen liittyvät yritykset (jälkeenpäin "me", "meitä", "meidän", "%1$s", "%2$s") ja phpBB:n (jälkeenpäin "he", "heitä", "heidän", "phpBB-ohjelmisto", "www.phpbb.com", "phpBB Group", "phpBB Tiimit") käyttävät sinulta kerättyjä tietoja (jälkeenpäin "sinun tiedot").<br />
 	<br />
-	Tietojasi kerätään kahdella tavalla: Selaamalla "%1$s"-sivustoa. phpBB-ohjelmisto luo joitakin evästeitä, jotka ovat pieniä tekstitiedostoja. Nämä tiedostot ladataan selaimesi väliaikaisiin tiedostoihin. Ensimmäiset kaksi evästettä sisältävät tiedon käyttäjän yksilöimiseksi (jälkeenpäin "käyttäjän id") ja anonyymin session tunnisteen. (jälkeenpäin "istunto id") Saat automaattiseti myös kolmannen evästeen, kun olet selannut joitakin viestejä "%1$s"-sivustolla ja näitä käytetään tallentamaan lukemiasi vestiketjuja ja näin parantaen käyttökokemustasi.<br />
+	Tietojasi kerätään kahdella tavalla: Selaamalla "%1$s"-sivustoa. phpBB-ohjelmisto luo joitakin evästeitä, jotka ovat pieniä tekstitiedostoja. Nämä tiedostot ladataan selaimesi väliaikaisiin tiedostoihin. Ensimmäiset kaksi evästettä sisältävät tiedon käyttäjän yksilöimiseksi (jälkeenpäin "käyttäjän id") ja anonyymin session tunnisteen. (jälkeenpäin "istunto id") Saat automaattiseti myös kolmannen evästeen, kun olet selannut joitakin viestejä "%1$s"-sivustolla ja näitä käytetään tallentamaan lukemiasi viestiketjuja ja näin parantaen käyttökokemustasi.<br />
 	<br />
 	Saatamme myös luoda phpBB-ohjelmiston ulkopuolisen evästeen "%1$s"-sivustolta, Mutta se on tämän dokumentin ulkopuolella. Tämä on tarkoitettu vain niille sivuille, joilla on phpBB-ohjelmiston luomaa sisältöä. Toinen tapa, jolla keräämme tietoa on se, mitä lähetät. Tämä voi olla, mutta ei rajoita: Viestin lähettäminen anonyyminä käyttäjänä (Jälkeenpäin "anonyymit viestit"), rekisteröityminen "%1$s"-sivustolle (jälkeenpäin "omat tunnuksesi") ja lähettämäsi viestit rekisteröitymisen ja sisäänkirjautumisen jälkeen (jälkeenpäin "omat viestisi").<br />
 	<br />
@@ -97,7 +97,7 @@ $lang = array_merge($lang, array(
 	'AVATAR_DRIVER_REMOTE_EXPLAIN'	=> 'Linkki muualla olevaan avatar kuvaan.',
 	'AVATAR_DRIVER_UPLOAD_TITLE'	=> 'Lataa avatar',
 	'AVATAR_DRIVER_UPLOAD_EXPLAIN'	=> 'Lataa oma henkilökohtainen avatar.',
-	'AVATAR_EXPLAIN'				=> 'Maksimi avataren mitat; leveys: %1$s, korkeus: %2$s, tied.koko: %3$.2f KiB.',
+	'AVATAR_EXPLAIN'				=> 'Maksimi avatarin mitat; leveys: %1$s, korkeus: %2$s, tied.koko: %3$.2f KiB.',
     'AVATAR_EXPLAIN_NO_FILESIZE'	=> 'Maksimimitat; leveys: %1$s, korkeus: %2$s.',
 	'AVATAR_FEATURES_DISABLED'		=> 'Avatar-toiminnot ovat tällä hetkellä pois käytöstä.',
 	'AVATAR_GALLERY'				=> 'Paikallinen galleria',
@@ -166,7 +166,7 @@ $lang = array_merge($lang, array(
 	'DELETE_AVATAR'				=> 'Poista kuva',
 	'DELETE_COOKIES_CONFIRM'	=> 'Haluatko varmasti poistaa tämän keskustelufoorumin asettamat evästeet?',
 	'DELETE_MARKED_PM'			=> 'Poista valitut viestit',
-	'DELETE_MARKED_PM_CONFIRM'	=> 'Halautko varmasti poistaa kaikki valitut viestit?',
+	'DELETE_MARKED_PM_CONFIRM'	=> 'Haluatko varmasti poistaa kaikki valitut viestit?',
 	'DELETE_OLDEST_MESSAGES'	=> 'Poista vanhimmat viestit',
 	'DELETE_MESSAGE'			=> 'Poista viesti',
 	'DELETE_MESSAGE_CONFIRM'	=> 'Haluatko varmasti poistaa tämän yksityisviestin?',
@@ -205,7 +205,7 @@ $lang = array_merge($lang, array(
 		2	=> 'Kenttä “%2$s” on liian pitkä, enintään %1$d merkkiä sallitaan.',
 	),
 	'FIELD_TOO_SMALL'					=> '"%2$s" arvo on liian pieni. Vähimmäisarvo on %1$d .',
-	'FIELD_TOO_LARGE'					=> '"%2$s" arvo on liian suuri. Ensimmäisarvo on %1$d .',
+	'FIELD_TOO_LARGE'					=> '"%2$s" arvo on liian suuri. Enimmäisarvo on %1$d .',
 	'FIELD_INVALID_CHARS_INVALID'		=> 'Kentässä “%s” on epäkelpoja merkkejä.',
 	'FIELD_INVALID_CHARS_NUMBERS_ONLY'	=> 'Kentässä “%s” on epäkelpoja merkkejä. Vain numerot ovat sallittuja.',
 	'FIELD_INVALID_CHARS_ALPHA_DOTS'	=> 'Kentässä “%s” on epäkelpoja merkkejä. Vain kirjoitusmerkit tai . merkit ovat sallittuja.',
@@ -332,7 +332,7 @@ $lang = array_merge($lang, array(
 	'NOTIFICATION_METHOD_EMAIL'							=> 'Sähköposti',
 	'NOTIFICATION_METHOD_JABBER'						=> 'Jabber',
 	'NOTIFICATION_TYPE'									=> 'Ilmoituksen tyyppi',
-	'NOTIFICATION_TYPE_BOOKMARK'						=> 'Joku vastaa merkisemääsi aiheeseen',
+	'NOTIFICATION_TYPE_BOOKMARK'						=> 'Joku vastaa merkitsemääsi aiheeseen',
 	'NOTIFICATION_TYPE_GROUP_REQUEST'					=> 'Joku pyytää päästä ryhmäsi jäseneksi',
 	'NOTIFICATION_TYPE_IN_MODERATION_QUEUE'				=> 'Viesti tai aihe pitää hyväksyä',
 	'NOTIFICATION_TYPE_MODERATION_QUEUE'				=> 'Sinun viesti/aihe on hyväksytty/hylätty ylläpidon toimesta',
@@ -377,7 +377,7 @@ $lang = array_merge($lang, array(
     'NO_AUTH_READ_HOLD_MESSAGE'     => 'Et voi lukea pidätettyjä yksityisviestejä.',
 	'NO_AUTH_READ_MESSAGE'			=> 'Et voi lukea yksityisviestejä.',
     'NO_AUTH_PRINT_MESSAGE'			=> 'Et voi tulostaa yksityisviestejä.',
-	'NO_AUTH_READ_REMOVED_MESSAGE'	=> 'Et voi lukea tätä yksitysiviestiä, koska lähettäjä on poistanut sen.',
+	'NO_AUTH_READ_REMOVED_MESSAGE'	=> 'Et voi lukea tätä yksityisviestiä, koska lähettäjä on poistanut sen.',
 	'NO_AUTH_SEND_MESSAGE'			=> 'Et voi lähettää yksityisviestejä.',
 	'NO_AUTH_SIGNATURE'				=> 'Et voi lisätä allekirjoitusta',
 
@@ -443,7 +443,7 @@ $lang = array_merge($lang, array(
 	'PROFILE_INFO_NOTICE'		=> 'Huomaa, että nämä tiedot näkyvät myös muille käyttäjille. Ole varovainen antaessasi henkilökohtaista tietoa. Tähdellä (*) merkityt kentät ovat pakollisia.',
 	'PROFILE_UPDATED'			=> 'Profiilisi on päivitetty.',
 	'PROFILE_AUTOLOGIN_KEYS'	=> '"Muista minut" kirjaa sinut automaattisesti kun vierailet sivuilla. Kun kirjaudut ulos "muista minut" avain nollautuu vain koneella jota käytät.',
-	'PROFILE_NO_AUTOLOGIN_KEYS'	=> '"Muista minut" avaita ei ole muistissa.',
+	'PROFILE_NO_AUTOLOGIN_KEYS'	=> '"Muista minut" avaimia ei ole muistissa.',
 
 	'RECIPIENT'							=> 'Vastaanottaja',
 	'RECIPIENTS'						=> 'Vastaanottajat',
@@ -597,7 +597,7 @@ $lang = array_merge($lang, array(
 	),
 	'VIEW_PREVIOUS_HISTORY'		=> 'Näytä edellinen yksityisviesti',
 	'VIEW_PREVIOUS_PM'			=> 'Edellinen yksityisviesti',
-	'VIEW_PROFILE'				=> 'Katso kayttäjätietoja',
+	'VIEW_PROFILE'				=> 'Katso käyttäjätietoja',
 	'VIEW_SIGS'					=> 'Näytä allekirjoitukset',
 	'VIEW_SMILIES'				=> 'Näytä hymiöt kuvina',
 	'VIEW_TOPICS_DAYS'			=> 'Näytä viestiketjut aikaväliltä',
@@ -649,7 +649,7 @@ $lang = array_merge($lang, array(
 		'TO_ME'			=> 'itselleni',
 	),
 
-	'GROUPS_EXPLAIN'	=> 'Käyttäjäryhmät auttavat ylläpitoa hallinnoimaan käyttäjiä. Sinut laitetaan rekisteröityessäsi johonkin ryhmään ja tämä ryhmä on oletusryhmäsi. Tämä ryhmä määrittelee näkyvyytesi toisille käyttäjille, kuten simerkiksi käyttäjätunnuksen värin, avatarin, arvon, jne. Mikäli ylläpito on sallinut, voit vaihtaa oletusryhmääsi. Sinut voidaan myös liittää toisiin ryhmiin. Jotkut käyttäjäryhmät sallivat sinun nähdä piilotettuja alueita tai antavat lisää oikeuksia tietyille alueille.',
+	'GROUPS_EXPLAIN'	=> 'Käyttäjäryhmät auttavat ylläpitoa hallinnoimaan käyttäjiä. Sinut laitetaan rekisteröityessäsi johonkin ryhmään ja tämä ryhmä on oletusryhmäsi. Tämä ryhmä määrittelee näkyvyytesi toisille käyttäjille, kuten esimerkiksi käyttäjätunnuksen värin, avatarin, arvon, jne. Mikäli ylläpito on sallinut, voit vaihtaa oletusryhmääsi. Sinut voidaan myös liittää toisiin ryhmiin. Jotkut käyttäjäryhmät sallivat sinun nähdä piilotettuja alueita tai antavat lisää oikeuksia tietyille alueille.',
 	'GROUP_LEADER'		=> 'valvojana',
 	'GROUP_MEMBER'		=> 'Jäsenenä',
 	'GROUP_PENDING'		=> 'Odottavat jäsenyydet',

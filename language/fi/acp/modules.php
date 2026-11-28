@@ -39,7 +39,7 @@ $lang = array_merge($lang, array(
 	'ADD_MODULE_CONFIRM'			=> 'Haluatko varmasti lisätä valitun moduulin valittuun moodiin??',
 	'ADD_MODULE_TITLE'				=> 'Lisää moduuli',
 
-	'CANNOT_REMOVE_MODULE'	=> 'Moduulin poisto epäonistui, koska sille on annettu jälkeläisiä. Ole hyvä ja poista tai siirrä kaikki jälkeläiset poistaaksesi tämän moduulin',
+	'CANNOT_REMOVE_MODULE'	=> 'Moduulin poisto epäonnistui, koska sille on annettu jälkeläisiä. Ole hyvä ja poista tai siirrä kaikki jälkeläiset poistaaksesi tämän moduulin',
 	'CATEGORY'				=> 'Kategoria',
 	'CHOOSE_MODE'			=> 'Valitse moduulin moodi',
 	'CHOOSE_MODE_EXPLAIN'	=> 'Valitse moduulissa käytettävä moodi.',

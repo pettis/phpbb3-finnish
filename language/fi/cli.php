@@ -95,7 +95,7 @@ $lang = array_merge($lang, array(
 
     'CLI_DESCRIPTION_USER_ACTIVATE'				=> 'Aktivoi (tai poista käytöstä) käyttäjätili.',
     'CLI_DESCRIPTION_USER_ACTIVATE_USERNAME'	=> 'Aktivoitavan käyttäjän käyttäjätunnus.',
-    'CLI_DESCRIPTION_USER_ACTIVATE_DEACTIVATE'	=> 'Poista käytöstä tämän käytäjän tunnukset',
+    'CLI_DESCRIPTION_USER_ACTIVATE_DEACTIVATE'	=> 'Poista käytöstä tämän käyttäjän tunnukset',
     'CLI_DESCRIPTION_USER_ACTIVATE_ACTIVE'		=> 'Käyttäjä on jo aktivoitu',
     'CLI_DESCRIPTION_USER_ACTIVATE_INACTIVE'	=> 'Käyttäjä on jo poistettu käytöstä.',
     'CLI_DESCRIPTION_USER_ADD'					=> 'Lisää uusi käyttäjä.',

@@ -89,7 +89,7 @@ $lang = array_merge($lang, array(
 	'ACP_USERS_FORUM_PERMISSIONS_EXPLAIN'		=> 'Täällä voit liittää keskustelualueen oikeuksia käyttäjille.',
 	'ACP_USERS_PERMISSIONS_EXPLAIN'				=> 'Täällä voit laittaa yleiset oikeudet käyttäjille - käyttäjän oikeudet, yleiset valvojan- ja ylläpitäjän oikeudet. Käyttäjän oikeuksiin liittyvät asiat kuten avatarin käyttö, yksityisviestit, jne. Yleisiin valvojan oikeuksiin liittyvät viestien hyväksyminen, viestiketjujen hallinta, porttikieltojen hallinta, jne. Ylläpitäjän oikeuksiin liittyvät oikeuksien hallinta, mukautetut BB-koodit, alueiden hallinta, jne. Oikeuksien muokkaaminen usealle käyttäjälle kerralla on helppoa käyttäjäryhmien kautta. Käyttäjien henkilökohtaisia oikeuksia ei yleensä tarvitse muuttaa suoraan.',
 	'ACP_VIEW_ADMIN_PERMISSIONS_EXPLAIN'		=> 'Täällä voit katsoa ylläpitäjän oikeuksia käyttäjälle tai ryhmälle.',
-	'ACP_VIEW_GLOBAL_MOD_PERMISSIONS_EXPLAIN'	=> 'Täällä voit katsoa yleivalvojan oikeuksia valitsemillesi käytäjille tai ryhmille.',
+	'ACP_VIEW_GLOBAL_MOD_PERMISSIONS_EXPLAIN'	=> 'Täällä voit katsoa yleisvalvojan oikeuksia valitsemillesi käyttäjille tai ryhmille.',
 	'ACP_VIEW_FORUM_PERMISSIONS_EXPLAIN'		=> 'Täällä voit katsoa keskustelualueen oikeuksia tietyille käyttäjille tai ryhmille.',
 	'ACP_VIEW_FORUM_MOD_PERMISSIONS_EXPLAIN'	=> 'Täällä voit katsoa keskustelualueen oikeuksia valitsemiltasi käyttäjiltä, ryhmiltä tai keskustelualueilta.',
 	'ACP_VIEW_USER_PERMISSIONS_EXPLAIN'			=> 'Täällä voit katsoa voimassaolevat oikeudet valitsemiltasi käyttäjilta tai ryhmiltä.',
@@ -120,7 +120,7 @@ $lang = array_merge($lang, array(
 
 	'DEFAULT'					=> 'Oletus',
 	'DELETE_ROLE'				=> 'Poista rooli',
-	'DELETE_ROLE_CONFIRM'		=> 'Haluatko varmsti poistaa tämän roolin? Kohteet, jotka käyttävät tätä roolia, <strong>eivät</strong> menetä oikeuksiansa.',
+	'DELETE_ROLE_CONFIRM'		=> 'Haluatko varmasti poistaa tämän roolin? Kohteet, jotka käyttävät tätä roolia, <strong>eivät</strong> menetä oikeuksiansa.',
 	'DISPLAY_ROLE_ITEMS'		=> 'Näytä tätä roolia käyttävät kohteet',
 
 	'EDIT_PERMISSIONS'			=> 'Muokkaa oikeuksia',
@@ -199,7 +199,7 @@ $lang = array_merge($lang, array(
 	'ROLE_DESCRIPTION_MOD_QUEUE'		=> 'Voi käyttää valvojien viestijonoa hyväksyäkseen ja muokatakseen viestejä, mutta ei muuta.',
 	'ROLE_DESCRIPTION_MOD_SIMPLE'		=> 'Voi käyttää viestiketjun perustoimintoja. Ei voi lähettää varoituksia tai valvoa viestijonoa.',
 	'ROLE_DESCRIPTION_MOD_STANDARD'		=> 'Voi käyttää useimpia valvojien työkaluja, mutta ei voi antaa porttikieltoa tai vaihtaa viestin kirjoittajaa.',
-	'ROLE_DESCRIPTION_USER_FULL'		=> 'Voi käyttää kaikkia käyttäjilel tarjolla olevia toimintoja, Mukaanluettuna käyttäjätunuksen vaihtaminen ja aikarajojen ohittaminen.<br />Ei suositeltava toimenpide.',
+	'ROLE_DESCRIPTION_USER_FULL'		=> 'Voi käyttää kaikkia käyttäjille tarjolla olevia toimintoja, Mukaanluettuna käyttäjätunnuksen vaihtaminen ja aikarajojen ohittaminen.<br />Ei suositeltava toimenpide.',
 	'ROLE_DESCRIPTION_USER_LIMITED'		=> 'Voi käyttää joitakin käyttäjien toimintoja. Liitetiedostot, sähköposti ja pikaviestit eivät ole sallittuja.',
 	'ROLE_DESCRIPTION_USER_NOAVATAR'	=> 'Rajoitetut oikeudet eikä saa käyttää avataria.',
 	'ROLE_DESCRIPTION_USER_NOPM'		=> 'Rajoitetut oikeudet ja ei saa käyttää yksityisviestejä.',
@@ -246,7 +246,7 @@ $lang = array_merge($lang, array(
 	'TRACE_RESULT'					=> 'Jäljityksen tulos',
 	'TRACE_SETTING'					=> 'Jäljityksen asetukset',
 
-	'TRACE_USER_GLOBAL_YES_TOTAL_YES'		=> 'Tämän alueen itsenäiset käyttäjän oikeudet arvioituu <strong>KYLLÄ</strong>, mutta yhteisarvo on jo määritelty <strong>KYLLÄ</strong>, joten yhtisarvo pidetään. %sJäljitä yleiset oikeudet%s',
+	'TRACE_USER_GLOBAL_YES_TOTAL_YES'		=> 'Tämän alueen itsenäiset käyttäjän oikeudet arvioituu <strong>KYLLÄ</strong>, mutta yhteisarvo on jo määritelty <strong>KYLLÄ</strong>, joten yhteisarvo pidetään. %sJäljitä yleiset oikeudet%s',
 	'TRACE_USER_GLOBAL_YES_TOTAL_NEVER'		=> 'Tämän alueen itsenäiset käyttäjän oikeudet arvioituu <strong>KYLLÄ</strong>, joka ylikirjoittaa tämänhetkisen tuloksen <strong>EI KOSKAAN</strong>. %sJäljitä yleiset oikeudet%s',
 	'TRACE_USER_GLOBAL_NEVER_TOTAL_KEPT'	=> 'Tämän alueen itsenäiset käyttäjän oikeudet arvioituu <strong>EI KOSKAAN</strong>, mikä ei vaikuta paikallisiin oikeuksiin. %sJäljitä yleiset oikeudet%s',
 

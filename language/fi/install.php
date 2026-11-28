@@ -320,8 +320,8 @@ $lang = array_merge($lang, array(
     'SKIP_MODULE'	=> 'Ohita moduuli “%s”',
     'SKIP_TASK'		=> 'Ohita tehtävä “%s”',
 
-    'TASK_SERVICE_INSTALLER_MISSING'	=> 'Kaikki asnnuksen tehtävien palvelut tulee alkaa “installer”',
-    'TASK_CLASS_NOT_FOUND'				=> 'ASennuksen tehtäväpalvelun määrittely ei ole oikein. Annettu palvelun nimi on “%1$s”, mutta odotettu luokan nimiavaruus sille on “%2$s”. Saadaksesi lisätietoja vieraile dokumentaation osassa task_interface.',
+    'TASK_SERVICE_INSTALLER_MISSING'	=> 'Kaikki asennuksen tehtävien palvelut tulee alkaa “installer”',
+    'TASK_CLASS_NOT_FOUND'				=> 'Asennuksen tehtäväpalvelun määrittely ei ole oikein. Annettu palvelun nimi on “%1$s”, mutta odotettu luokan nimiavaruus sille on “%2$s”. Saadaksesi lisätietoja vieraile dokumentaation osassa task_interface.',
 
     'INSTALLER_CONFIG_NOT_WRITABLE'	=> 'Asennuksen asetustiedostoon ei voida kirjoittaa.',
 ));
@@ -342,7 +342,7 @@ $lang = array_merge($lang, array(
 // Common updater messages
 $lang = array_merge($lang, array(
     'UPDATE_INSTALLATION'			=> 'Päivitä phpBB asennus',
-    'UPDATE_INSTALLATION_EXPLAIN'	=> 'Tämän vaihtoehdon avulla voit päivittää phpBB-asennuksesi vimeisimpään versioon.<br />Prosessin aikana kaikkien tiedostojesi eheys tarkistetaan. Voit tarkistaa kaikki erot ja tiedostot ennen päivitystä.<br /><br />Tiedostojen päivittäminen itsessään voidaan tehdä kahdella tavalla</p><h2>Päivitys käsin</h2><p>Tässä vaihtoehdossa lataat vain henkilökohtaisen kokoelman muuttuneista tiedostoista, jotta voit varmistua siitä, että et menetä mahdollisia tiedostojen muokkauksia. Ladattuasi tämän paketin, sinun täytyy siirtää tiedostot oikeisiin sijainteihin phpBB:n juurihakemiston alla. Siirrettyäsi tiedostot, voit ajaa tarkistuksen uudelleen varmistuaksesi siitä että ne ovat oikeissa paikoissa.</p><h2>Automaattinen päivitys FTP:llä</h2><p>Tämä vaihtoehto on samankaltainen ensimmäisen kanssa, mutta sinun ei tarvitse ladata muutoksia ja siirtää niitä itse paikoilleen. Nämä asiat tehdään sinulle valmiiksi. Käyttääksesi tätä tapaa, sinun tulee tietää FTP-tunnuksesi, koska niitä tullaan kysymään sinulta. Kun tämä on tehty, sinut ohjataan tiedostojen tarkistukseen uudelleen päivityksen onnistumisen varmistamiseksi.<br /><br />',
+    'UPDATE_INSTALLATION_EXPLAIN'	=> 'Tämän vaihtoehdon avulla voit päivittää phpBB-asennuksesi viimeisimpään versioon.<br />Prosessin aikana kaikkien tiedostojesi eheys tarkistetaan. Voit tarkistaa kaikki erot ja tiedostot ennen päivitystä.<br /><br />Tiedostojen päivittäminen itsessään voidaan tehdä kahdella tavalla</p><h2>Päivitys käsin</h2><p>Tässä vaihtoehdossa lataat vain henkilökohtaisen kokoelman muuttuneista tiedostoista, jotta voit varmistua siitä, että et menetä mahdollisia tiedostojen muokkauksia. Ladattuasi tämän paketin, sinun täytyy siirtää tiedostot oikeisiin sijainteihin phpBB:n juurihakemiston alla. Siirrettyäsi tiedostot, voit ajaa tarkistuksen uudelleen varmistuaksesi siitä että ne ovat oikeissa paikoissa.</p><h2>Automaattinen päivitys FTP:llä</h2><p>Tämä vaihtoehto on samankaltainen ensimmäisen kanssa, mutta sinun ei tarvitse ladata muutoksia ja siirtää niitä itse paikoilleen. Nämä asiat tehdään sinulle valmiiksi. Käyttääksesi tätä tapaa, sinun tulee tietää FTP-tunnuksesi, koska niitä tullaan kysymään sinulta. Kun tämä on tehty, sinut ohjataan tiedostojen tarkistukseen uudelleen päivityksen onnistumisen varmistamiseksi.<br /><br />',
     'UPDATE_INSTRUCTIONS'			=> '
 
 		<h1>Julkaisutiedote</h1>
@@ -360,7 +360,7 @@ $lang = array_merge($lang, array(
 			<li>Mene  <a href="https://www.phpbb.com/downloads/" title="https://www.phpbb.com/downloads/">phpBB.com lataussivulle</a> ja lataa viimeisin "täysi paketti" -arkisto.</li>
 			<li>Pura pakattu tiedosto.</li>
 			<li>Poista  <code class="inline">config.php</code>-tiedosto ja <code class="inline">/images</code>, <code class="inline">/store</code> ja <code class="inline">/files</code> hakemistot <em>paketista</em> (ei sivustoltasi).</li>
-			<li>Mene hallintapaneeliin, Keskutelufoorumin asetukset ja varmista että prosilver on asetettu oletustyyliksi. Jos se ei ole, aseta oletustyyliksi prosilver.</li>
+			<li>Mene hallintapaneeliin, Keskustelufoorumin asetukset ja varmista että prosilver on asetettu oletustyyliksi. Jos se ei ole, aseta oletustyyliksi prosilver.</li>
 			<li>Poista <code class="inline">/vendor</code> ja <code class="inline">/cache</code> -hakemistot foorumisi juurihakemistosta palvelimella.</li>
 			<li>FTP tai SSH -tiedostonsiirron avulla, lataa loput tiedostot ja hakemistot (siis phpBB3-hakemiston loput tiedostot) palvelimella olevan foorumisi juurihakemistoon, ylikirjoittaen olemassa olevat tiedostot. (Huomaa: varo ettet poista yhtään laajennosta <code class="inline">/ext</code>-hakemistossasi, siirtäessäsi uutta phpBB3-sisältöä.)</li>
 			<li><strong><a href="%1$s" title="%1$s">Aloita sitten päivitysprosessi menemällä selaimellasi install-hakemistoon</a>.</strong></li>
@@ -421,7 +421,7 @@ $lang = array_merge($lang, array(
 
     'NO_UPDATE_FILES_UP_TO_DATE'	=> 'Versiosi on ajantasalla. Päivitystyökalun ajamiselle ei ole tarvetta. Jos haluat tarkistaa asennuksen eheyden, tarkista että olet siirtänyt palvelimelle oikeat asetustiedostot.',
     'OLD_UPDATE_FILES'				=> 'Päivitystiedostot ovat liian vanhoja. Nämä päivitystiedostot ovat tarkoitettu phpBB %1$s päivittämiseen versioon phpBB %2$s, mutta viimeisin phpBB-versio on %3$s.',
-    'INCOMPATIBLE_UPDATE_FILES'		=> 'Päivitystiedostot eivät ole yhteensopivia asentamasi version kanssa. Asentamasi versio on %1$s ja päivityustiedosto on phpBB-päivitys versiosta %2$s versioon %3$s.',
+    'INCOMPATIBLE_UPDATE_FILES'		=> 'Päivitystiedostot eivät ole yhteensopivia asentamasi version kanssa. Asentamasi versio on %1$s ja päivitystiedosto on phpBB-päivitys versiosta %2$s versioon %3$s.',
 ));
 
 // Update files

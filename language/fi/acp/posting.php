@@ -130,7 +130,7 @@ $lang = array_merge($lang, array(
 	'ICONS_EDITED'			=> array(
 		0	=> 'Kuvakkeita ei päivitetty.',
 		1	=> 'Kuvake on päivitetty.',
-		2	=> 'Kuvakketta on päivitetty.',
+		2	=> 'Kuvakkeet on päivitetty.',
 	),
 	'ICONS_HEIGHT'			=> 'Kuvakkeen korkeus',
 	'ICONS_IMAGE'			=> 'Kuvakkeen kuva',

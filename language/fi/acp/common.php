@@ -337,7 +337,7 @@ $lang = array_merge($lang, array(
 $lang = array_merge($lang, array(
 	'ACP_ADMIN_LOGS_EXPLAIN'	=> 'Tässä on listattuna ylläpidon suorittamat toimenpiteet. Voit muokata järjestystä käyttäjätunnuksen, päivämäärän, IP:n tai toiminnon mukaan. Voit poistaa yksittäisiä tapahtumia tai koko lokin, mikäli sinulla on tarvittavat oikeudet käytössäsi.',
 	'ACP_CRITICAL_LOGS_EXPLAIN'	=> 'Tässä on listattuna keskustelufoorumin suorittamat toimenpiteet. Tässä listassa olevista tiedoista voi olla hyötyä jäljittäessä, esimerkiksi sähköpostiin liittyviä ongelmia. Voit muokata järjestystä käyttäjätunnuksen, päivämäärän, IP:n tai toiminnon mukaan. Voit poistaa yksittäisiä tapahtumia tai koko lokin, mikäli sinulla on tarvittavat oikeudet käytössäsi.',
-	'ACP_MOD_LOGS_EXPLAIN'		=> 'Tässä on listattuna valvojien suoritamat toimenpiteet. Valitse keskustelualue alasvetovalikosta. Voit muokata järjestystä käyttäjätunnuksen, päivämäärän, IP:n tai toiminnon mukaan. Voit poistaa yksittäisiä tapahtumia tai koko lokin, mikäli sinulla on tarvittavat oikeudet käytössäsi.',
+	'ACP_MOD_LOGS_EXPLAIN'		=> 'Tässä on listattuna valvojien suorittamat toimenpiteet. Valitse keskustelualue alasvetovalikosta. Voit muokata järjestystä käyttäjätunnuksen, päivämäärän, IP:n tai toiminnon mukaan. Voit poistaa yksittäisiä tapahtumia tai koko lokin, mikäli sinulla on tarvittavat oikeudet käytössäsi.',
 	'ACP_USERS_LOGS_EXPLAIN'	=> 'Tässä on listattuna käyttäjään tai käyttäjiin kohdistuvat toimenpiteet.',
 	'ALL_ENTRIES'				=> 'Kaikki tapahtumat',
 
@@ -769,7 +769,7 @@ $lang = array_merge($lang, array(
 	'LOG_UPDATE_PHPBB'		=> '<strong>Päivitti phpBB:n versiosta %1$s versioon %2$s</strong>',
 
 	'LOG_USER_ACTIVE'		=> '<strong>Aktivoi käyttäjätunnukset</strong><br />» %s',
-	'LOG_USER_BAN_USER'		=> '<strong>Antoi porttikeillon käyttäjälle käyttäjien hallinnasta</strong> syy "<em>%1$s</em>"<br />» %2$s',
+	'LOG_USER_BAN_USER'		=> '<strong>Antoi porttikiellon käyttäjälle käyttäjien hallinnasta</strong> syy "<em>%1$s</em>"<br />» %2$s',
 	'LOG_USER_BAN_IP'		=> '<strong>Antoi porttikiellon IP-osoitteelle</strong> syy "<em>%1$s</em>"<br />» %2$s',
 	'LOG_USER_BAN_EMAIL'	=> '<strong>Antoi porttikiellon sähköpostiosoitteelle käyttäjien hallinnasta</strong> syy "<em>%1$s</em>"<br />» %2$s',
 	'LOG_USER_DELETED'		=> '<strong>Poisti käyttäjän</strong><br />» %s',

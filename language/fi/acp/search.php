@@ -34,14 +34,14 @@ if (empty($lang) || !is_array($lang))
 // in a url you again do not need to specify an order e.g., 'Click %sHERE%s' is fine
 
 $lang = array_merge($lang, array(
-	'ACP_SEARCH_INDEX_EXPLAIN'				=> 'Täällä voit hallita hakutoiminnon sisällyluetteloa. Normaalisti käytössä on vain yksi sisällysluettelo, joten kannattaa poistaa ne luettelot, joita ei käytetä. Kun muokkaat joitakin asetuksia (esim. merkkien vähimmäis- ja enimmäismäärä), kannattaa ehkä rakentaa sisällysluettelo uusiksi, jotta se ottaisi muutokset huomioon.',
+	'ACP_SEARCH_INDEX_EXPLAIN'				=> 'Täällä voit hallita hakutoiminnon sisällysluetteloa. Normaalisti käytössä on vain yksi sisällysluettelo, joten kannattaa poistaa ne luettelot, joita ei käytetä. Kun muokkaat joitakin asetuksia (esim. merkkien vähimmäis- ja enimmäismäärä), kannattaa ehkä rakentaa sisällysluettelo uusiksi, jotta se ottaisi muutokset huomioon.',
 	'ACP_SEARCH_SETTINGS_EXPLAIN'			=> 'Täällä määräät, mitä tapaa käytetään hakutoiminnossa ja mitä sisällysluetteloa käytetään. Voit asettaa joitain vaihtoehtoja, jotka määrittelevät kuinka paljon järjestelmä käyttää siihen resursseja. Osa asetuksista on yhteisiä jokaiselle hakukoneelle.',
 
 	'COMMON_WORD_THRESHOLD'					=> 'Yleisen sanan raja',
 	'COMMON_WORD_THRESHOLD_EXPLAIN'			=> 'Sanoja, joita esiintyy prosentuaalisesti suurimmissa osista viestejä pidetään yleisenä. Yleiset sanat jätetään huomiotta hauissa. Aseta nolla poistaaksesi toiminnon käytöstä. Tämä on käytössä vain, jos foorumilla on yli 100 viestiä. Sisällysluettelo täytyy rakentaa uudelleen, mikäli haluat yleisten sanojen päätyvän sisällysluetteloon.',
 	'CONFIRM_SEARCH_BACKEND'				=> 'Haluatko varmasti siirtyä käyttämään toista hakukonetta? Mikäli vaihdat, sinun täytyy luoda sisällysluettelo uudelle hakukoneelle. Voit poistaa vanhan hakukoneen sisällysluettelon vapauttaaksesi järjestelmän resursseja, jos et aio sitä enää käyttää.',
 	'CONTINUE_DELETING_INDEX'				=> 'Jatka entisen sisällysluettelon poistamista',
-	'CONTINUE_DELETING_INDEX_EXPLAIN'		=> 'Sisällysluettelon poisto on aloitettu. Et voi siirtya hakusivulle ennen kuin se on rakennettu uusiksi.',
+	'CONTINUE_DELETING_INDEX_EXPLAIN'		=> 'Sisällysluettelon poisto on aloitettu. Et voi siirtyä hakusivulle ennen kuin se on rakennettu uusiksi.',
 	'CONTINUE_INDEXING'						=> 'jatka sisällysluettelon rakentamista',
 	'CONTINUE_INDEXING_EXPLAIN'				=> 'Sisällysluettelon rakentaminen on aloitettu. Et voi siirtyä hakusivulle, ennen kuin se on rakennettu.',
 	'CREATE_INDEX'							=> 'Luo sisällysluettelo',
@@ -112,7 +112,7 @@ $lang = array_merge($lang, array(
 		2	=> 'Kaikki viestit id-arvoon %2$d asti on luetteloitu, joista %1$d viestiä oli mukana tässä vaiheessa.<br />',
 	),
 	'SEARCH_INDEX_CREATE_REDIRECT_RATE'		=> array(
-		2	=> 'Tämänhetkinen sisällysluettelon rakanetamisen nopeus on noin %1$.1f viestiä sekunnissa.<br />Sisällysluettelon rakennus on käynnissä…',
+		2	=> 'Tämänhetkinen sisällysluettelon rakentamisen nopeus on noin %1$.1f viestiä sekunnissa.<br />Sisällysluettelon rakennus on käynnissä…',
 	),
 	'SEARCH_INDEX_DELETE_REDIRECT'			=> array(
 		2	=> 'Kaikki viestit id-arvoon %2$d on poistettu luettelosta, joista %1$d viestiä oli mukana tässä vaiheessa <br />',
@@ -120,7 +120,7 @@ $lang = array_merge($lang, array(
     'SEARCH_INDEX_DELETE_REDIRECT_RATE'		=> array(
         2	=> 'Tämän hetkinen poistotahti on noin %1$.1f viestiä sekunnissa.<br />Poisto kesken…',
     ),
-	'SEARCH_INDEX_CREATED'					=> 'Kaikki keskustelufoorumin viesttit ovat sisällysluettelossa',
+	'SEARCH_INDEX_CREATED'					=> 'Kaikki keskustelufoorumin viestit ovat sisällysluettelossa',
 	'SEARCH_INDEX_REMOVED'					=> 'Tämän hakukoneen sisällysluettelo on poistettu',
 	'SEARCH_INTERVAL'						=> 'Hakutoiminnon rajoitus rekisteröityneeltä käyttäjältä',
 	'SEARCH_INTERVAL_EXPLAIN'				=> 'Kuinka monta sekuntia käyttäjän on odotettava hakujensa välillä. Tämä raja on käyttäjäkohtainen.',

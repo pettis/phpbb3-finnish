@@ -44,7 +44,7 @@ $lang = array_merge($lang, array(
 	'ALL_NOTES_DELETED'		=> 'Tämän käyttäjän muistiinpanot on poistettu',
 	'ALL_REPORTS'			=> 'Kaikki ilmoitukset',
 	'ALREADY_REPORTED'		=> 'Tämä viesti on jo ilmoitettu',
-	'ALREADY_REPORTED_PM'	=> 'Tämö yksityisviesti on jo ilmoitettu.',
+	'ALREADY_REPORTED_PM'	=> 'Tämä yksityisviesti on jo ilmoitettu.',
 	'ALREADY_WARNED'		=> 'Tästä viestistä on jo annettu varoitus',
 	'APPROVE'				=> 'Hyväksy',
 	'APPROVE_POST'			=> 'Hyväksy viesti',
@@ -167,7 +167,7 @@ $lang = array_merge($lang, array(
 	'MCP_MAKE_GLOBALS'				=> 'Tee yleistiedotteita',
 	'MCP_MAKE_GLOBALS_CONFIRM'		=> 'Haluatko varmasti muuttaa valitut viestiketjut yleistiedotteiksi?',
 	'MCP_MAKE_STICKY'				=> 'Tee pysyvä',
-	'MCP_MAKE_STICKY_CONFIRM'		=> 'Haluatko varmasti thdä tästä viestiketjusta pysyvän?',
+	'MCP_MAKE_STICKY_CONFIRM'		=> 'Haluatko varmasti tehdä tästä viestiketjusta pysyvän?',
 	'MCP_MAKE_STICKIES'				=> 'Tee pysyviä',
 	'MCP_MAKE_STICKIES_CONFIRM'		=> 'Haluatko varmasti tehdä valituista viestiketjuista pysyviä?',
 	'MCP_MAKE_NORMAL'				=> 'Tee normaali',
@@ -181,7 +181,7 @@ $lang = array_merge($lang, array(
 
 	'MCP_POST_REPORTS'				=> 'Tästä viestistä annetut ilmoitukset',
 
-	'MCP_PM_REPORTS'				=> 'Ilmoitetut yksityisvivestit',
+	'MCP_PM_REPORTS'				=> 'Ilmoitetut yksityisviestit',
 	'MCP_PM_REPORT_DETAILS'			=> 'YV-ilmoituksen tiedot',
 	'MCP_PM_REPORTS_CLOSED'			=> 'Suljetut YV-ilmoitukset',
 	'MCP_PM_REPORTS_CLOSED_EXPLAIN'	=> 'Tämä on lista yksityisviesteistä, jotka ovat ratkaistu',
@@ -259,7 +259,7 @@ $lang = array_merge($lang, array(
 	'QUICKMOD_ACTION_NOT_ALLOWED' => "%s ei sallittu quickmod",
 
 	'PM_REPORT_CLOSED_SUCCESS'	=> 'Valitsemasi YV-ilmoitus on suljettu.',
-	'PM_REPORT_DELETED_SUCCESS'	=> 'Valitsemasti YV-ilmoitus on poistettu.',
+	'PM_REPORT_DELETED_SUCCESS'	=> 'Valitsemasi YV-ilmoitus on poistettu.',
 	'PM_REPORTED_SUCCESS'		=> 'Yksityisviestin ilmoitus onnistui.',
 	'PM_REPORTS_CLOSED_SUCCESS'	=> 'Valitsemasi ilmoitukset on suljettu.',
 	'PM_REPORTS_DELETED_SUCCESS'=> 'Valitsemasi ilmoitukset on poistettu.',

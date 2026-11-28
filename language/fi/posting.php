@@ -42,7 +42,7 @@ $lang = array_merge($lang, array(
 	'ALREADY_DELETED'			=> 'Pahoittelut, mutta viesti on jo poistettu.',
         'ATTACH_COMMENT_NO_EMOJIS'      => 'Liitetiedoston kommentti sisältää kiellettyjä merkkejä (Emoji).',
 	'ATTACH_DISK_FULL'			=> 'Levyllä ei ole tarpeeksi tilaa tämän liitetiedoston tallentamiseen.',
-	'ATTACH_QUOTA_REACHED'		=> 'Pahoittelut, mutta liitetiedostojen maksimiraja on tullut vstaan.',
+	'ATTACH_QUOTA_REACHED'		=> 'Pahoittelut, mutta liitetiedostojen maksimiraja on tullut vastaan.',
 	'ATTACH_SIG'				=> 'Lisää allekirjoitus (allekirjoituksia voi muokata omissa asetuksissa)',
 
 	'BBCODE_A_HELP'				=> 'Näytä liitetiedosto viestin yhteydessä: [attachment=]tiedostonimi.ext[/attachment]',
@@ -260,7 +260,7 @@ $lang = array_merge($lang, array(
 	'TOO_MANY_SMILIES'			=> 'Viestissäsi on liian monta hymiötä. Hymiöiden maksimilukumäärä on %d kappaletta.',
 	'TOO_MANY_URLS'				=> 'Viestissä on liian monta linkkiä. Linkkien maksimilukumäärä on %d kappaletta.',
 	'TOO_MANY_USER_OPTIONS'		=> 'Et voi antaa käyttäjälle enemmän vaihtoehtoja, mitä äänestyksessä on valittavissa',
-	'TOPIC_BUMPED'				=> 'Viestiketju on tönäisty päälimmäiseksi',
+	'TOPIC_BUMPED'				=> 'Viestiketju on tönäisty päällimmäiseksi',
 
 	'UNAUTHORISED_BBCODE'		=> 'Et voi käyttää kaikkia BBCode-tageja: %s.',
 	'UNSUPPORTED_CHARACTERS_MESSAGE'	=> 'Viestissäsi on kiellettyjä merkkejä:<br />%s',
