@@ -222,7 +222,7 @@ $lang = array_merge($lang, array(
 	'FIELD_INVALID_VALUE'				=> 'Kentässä “%s” on epäkelpo arvo.',
 
 	'FOE_MESSAGE'				=> 'Vihamiehen lähettämä viesti',
-	'FOES_EXPLAIN'				=> 'Vihamiehet ovat käyttäjiä joita ei huomioida. Näiden käyttäjien kirjoittamia viestejä ei näytetä ja yksityisviestit eivät ole sallittu. Huomaa, että et voi lisätä valvojia tai ylläpitäjiä listaan.',
+	'FOES_EXPLAIN'				=> 'Vihamiehet ovat käyttäjiä, jotka jätetään oletuksena huomiotta. Näiden käyttäjien viestit eivät näy kokonaan. Vihamiesten lähettämät yksityisviestit ovat silti sallittuja. Huomaa, että et voi jättää valvojia tai ylläpitäjiä huomiotta.',
 	'FOES_UPDATED'				=> 'Vihamiehet ovat päivitetty',
 	'FOLDER_ADDED'				=> 'Kansio lisätty',
 	'FOLDER_MESSAGE_STATUS'		=> array(
