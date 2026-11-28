@@ -28,6 +28,10 @@ Releases are tagged `v<phpBB version>.<pack revision>`, for example
 `v3.3.19.0`: the first three numbers are the phpBB version the pack
 matches, the fourth is the revision of the translation.
 
+Pushing such a tag validates the pack against that phpBB version and
+publishes it as a [GitHub release](https://github.com/pettis/phpbb3-finnish/releases)
+with the pack attached as `finnish_<version>.zip`.
+
 ## Translators
 * Lurttinen
 * harritapio

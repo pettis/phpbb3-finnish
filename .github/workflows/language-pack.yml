@@ -1,0 +1,234 @@
+name: Language pack
+
+# Validates the language pack with the official phpBB Translation Validator
+# (https://github.com/phpbb/phpbb-translation-validator), builds the pack
+# and, for a release tag, publishes it as a GitHub release.
+#
+#   pull request, push to master   validate, build the pack as an artifact
+#   tag v<phpBB version>.<rev>     the same, then publish a GitHub release
+#   manual run                     the same as a push; the phpBB release and
+#                                  the validator version can be chosen
+#                                  (Actions tab -> Language pack -> Run workflow)
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      phpbb_version:
+        description: phpBB release to validate against, for example 3.3.19
+        required: false
+        type: string
+      validator_ref:
+        description: Tag or branch of phpbb/phpbb-translation-validator
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    shell: bash
+
+env:
+  # Update these two when the pack moves to a new phpBB release or the
+  # validator gets a new release. A release tag overrides the phpBB version:
+  # v3.3.19.0 is validated against phpBB 3.3.19.
+  DEFAULT_PHPBB_VERSION: '3.3.19'
+  DEFAULT_VALIDATOR_REF: release-1.6.1
+  LANGUAGE_ISO: fi
+  PACK_NAME: finnish
+
+jobs:
+  validate:
+    name: phpBB Translation Validator
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Resolve versions
+        env:
+          INPUT_PHPBB_VERSION: ${{ inputs.phpbb_version }}
+          INPUT_VALIDATOR_REF: ${{ inputs.validator_ref }}
+        run: |
+          phpbb_version="$DEFAULT_PHPBB_VERSION"
+          if [[ -n "$INPUT_PHPBB_VERSION" ]]; then
+            phpbb_version="$INPUT_PHPBB_VERSION"
+          elif [[ "$GITHUB_REF" =~ ^refs/tags/v([0-9]+\.[0-9]+\.[0-9]+)\.[0-9]+$ ]]; then
+            phpbb_version="${BASH_REMATCH[1]}"
+          fi
+
+          if [[ ! "$phpbb_version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "::error::Invalid phpBB version '$phpbb_version', expected for example 3.3.19"
+            exit 1
+          fi
+
+          echo "PHPBB_VERSION=$phpbb_version" >> "$GITHUB_ENV"
+          echo "VALIDATOR_REF=${INPUT_VALIDATOR_REF:-$DEFAULT_VALIDATOR_REF}" >> "$GITHUB_ENV"
+
+      - name: Check out the language pack
+        uses: actions/checkout@v7
+        with:
+          path: repo
+          persist-credentials: false
+
+      - name: Check out the Translation Validator
+        uses: actions/checkout@v7
+        with:
+          repository: phpbb/phpbb-translation-validator
+          ref: ${{ env.VALIDATOR_REF }}
+          path: validator
+          persist-credentials: false
+
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.1'
+          coverage: none
+          tools: composer:v2
+
+      - name: Install the validator dependencies
+        working-directory: validator
+        run: composer install --no-dev --no-interaction --no-progress
+
+      - name: Download phpBB ${{ env.PHPBB_VERSION }}
+        run: |
+          branch="${PHPBB_VERSION%.*}"
+          archive="phpBB-${PHPBB_VERSION}.zip"
+          base="https://download.phpbb.com/pub/release/${branch}/${PHPBB_VERSION}"
+
+          mkdir download
+          cd download
+          curl --fail --silent --show-error --location --retry 3 \
+            --remote-name "${base}/${archive}" \
+            --remote-name "${base}/${archive}.sha256"
+          sha256sum --check "${archive}.sha256"
+          unzip -q "$archive"
+
+      - name: Assemble the packages
+        run: |
+          # The validator expects <package-dir>/<iso>/language/<iso>/ and
+          # reports every other file in a package as missing or additional,
+          # so only the files a language pack consists of are copied.
+          for dir in language/en ext/phpbb/viglink/language/en styles/prosilver/theme/en; do
+            mkdir -p "packages/en/$(dirname "$dir")"
+            cp -R "download/phpBB3/$dir" "packages/en/$dir"
+          done
+
+          mkdir -p "packages/$LANGUAGE_ISO"
+          cp -R repo/language repo/ext repo/styles "packages/$LANGUAGE_ISO/"
+
+      - name: Run the validator
+        working-directory: validator
+        run: |
+          set +e
+          php translation.php validate "$LANGUAGE_ISO" \
+            --package-dir="$GITHUB_WORKSPACE/packages" \
+            --phpbb-version="${PHPBB_VERSION%.*}" \
+            --display-notices \
+            --no-ansi | tee "$RUNNER_TEMP/report.txt"
+          status=${PIPESTATUS[0]}
+          set -e
+
+          {
+            echo "### phpBB Translation Validator"
+            echo
+            echo "Language \`$LANGUAGE_ISO\` against phpBB \`$PHPBB_VERSION\`, validator \`$VALIDATOR_REF\`."
+            echo
+            echo '```text'
+            cat "$RUNNER_TEMP/report.txt"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+          # The validator exits with 1 when it finds a fatal problem.
+          exit "$status"
+
+  package:
+    name: Build the language pack
+    needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      name: ${{ steps.name.outputs.name }}
+
+    steps:
+      - name: Check out the language pack
+        uses: actions/checkout@v7
+        with:
+          path: repo
+          persist-credentials: false
+
+      - name: Name the pack
+        id: name
+        run: |
+          # v3.3.19.0 -> finnish_3_3_19_0, anything else -> finnish_dev_<commit>
+          if [[ "$GITHUB_REF" =~ ^refs/tags/v([0-9]+\.[0-9]+\.[0-9]+\.[0-9]+)$ ]]; then
+            suffix="${BASH_REMATCH[1]//./_}"
+          else
+            suffix="dev_${GITHUB_SHA::7}"
+          fi
+          echo "name=${PACK_NAME}_${suffix}" >> "$GITHUB_OUTPUT"
+
+      - name: Assemble the pack
+        env:
+          NAME: ${{ steps.name.outputs.name }}
+        run: |
+          mkdir -p "dist/$NAME"
+          cp -R repo/language repo/ext repo/styles "dist/$NAME/"
+
+      # The artifact downloads as <name>.zip with <name>/ as its only
+      # top-level folder: the layout phpBB.com expects for a language pack.
+      - name: Upload the pack
+        uses: actions/upload-artifact@v7
+        with:
+          name: ${{ steps.name.outputs.name }}
+          path: dist
+          if-no-files-found: error
+
+  release:
+    name: Publish the GitHub release
+    needs: package
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+
+    steps:
+      - name: Check the tag
+        run: |
+          if [[ ! "$GITHUB_REF_NAME" =~ ^v[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "::error::Tag '$GITHUB_REF_NAME' is not of the form v<phpBB version>.<pack revision>, for example v3.3.19.0"
+            exit 1
+          fi
+
+      - name: Download the pack
+        uses: actions/download-artifact@v8
+        with:
+          name: ${{ needs.package.outputs.name }}
+          path: dist
+
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          NAME: ${{ needs.package.outputs.name }}
+        run: |
+          cd dist
+          zip -q -r -X "$NAME.zip" "$NAME"
+
+          if gh release view "$GITHUB_REF_NAME" > /dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" "$NAME.zip" --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" "$NAME.zip" \
+              --verify-tag \
+              --title "Version ${GITHUB_REF_NAME#v}" \
+              --generate-notes
+          fi

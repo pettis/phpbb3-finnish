@@ -54,6 +54,10 @@ in strings. If accepted, add them to `GLOSSARY.md` in the same pull request.
 - Title: what changed and where (`Fix typos in acp/users.php`).
 - Description: the phpBB version you translated against, and the reasoning
   for any wording or glossary change.
+- Every pull request is checked automatically with the official
+  [phpBB Translation Validator](https://github.com/phpbb/phpbb-translation-validator).
+  The report is on the pull request's Checks tab; fatal problems block
+  the merge.
 - Co-authors: add `Co-authored-by: Name <email>` lines to the commit
   message.
 
