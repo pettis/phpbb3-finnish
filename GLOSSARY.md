@@ -12,6 +12,8 @@ in the pull request description.
 | English              | Finnish                  | Do not use               | Notes                                  |
 |----------------------|--------------------------|--------------------------|----------------------------------------|
 | Administrator        | Ylläpitäjä               |                          |                                        |
+| Advanced update package | Edistynyt päivityspaketti | automaattinen päivityspaketti | Was Automatic Update Package before 3.3. |
+| AI crawlers          | Tekoälybotit             | tekoälyrobotit, tekoälyhakurobotit | The `G_AI_CRAWLERS` group.    |
 | Announcement         | Tiedote                  |                          |                                        |
 | Approve              | Hyväksy                  |                          |                                        |
 | Attachment           | Liitetiedosto            |                          |                                        |
@@ -24,11 +26,14 @@ in the pull request description.
 | Bookmark             | Kirjanmerkki             |                          |                                        |
 | Bot                  | Botti                    |                          |                                        |
 | Category             | Kategoria                |                          |                                        |
+| Clean username       | Normalisoitu käyttäjätunnus | siivottu, puhdistettu | Verb: normalisoi. Siivoa is Prune.     |
+| Control panel        | Hallintapaneeli          | asetukset                | ACP: Ylläpidon hallintapaneeli. UCP: Käyttäjän hallintapaneeli. |
 | Custom profile field | Mukautettu profiilikenttä |                         |                                        |
 | Database             | Tietokanta               |                          |                                        |
 | Disapprove           | Hylkää                   |                          |                                        |
 | Draft                | Luonnos                  |                          |                                        |
 | Email                | Sähköposti               |                          |                                        |
+| Enable, disable      | Ota käyttöön, poista käytöstä | salli / estä, aktivoi / deaktivoi | Estä also reads as block or ban. |
 | Extension (file)     | Tiedoston tunniste       |                          | As in `.jpg`.                          |
 | Extension (phpBB)    | Laajennus                | liitännäinen, lisäosa    | The add-on system.                     |
 | FAQ                  | UKK                      |                          |                                        |
@@ -37,6 +42,8 @@ in the pull request description.
 | Founder              | Perustaja                |                          |                                        |
 | Friend               | Kaveri                   | ystävä                   | The friends list feature only.         |
 | Global announcement  | Yleistiedote             |                          |                                        |
+| Group leader         | Ryhmän johtaja           | ryhmänvalvoja, valvoja   | Valvoja is Moderator.                  |
+| Guest                | Vierailija               | vieras                   |                                        |
 | Icon (topic, post)   | Kuvake                   |                          |                                        |
 | Inbox                | Saapuneet                |                          |                                        |
 | Language pack        | Kielipaketti             |                          |                                        |
@@ -53,6 +60,7 @@ in the pull request description.
 | Offline              | Poissa                   |                          |                                        |
 | Online               | Paikalla                 |                          |                                        |
 | Outbox               | Lähtevät                 |                          |                                        |
+| Parent style         | Päätyyli                 |                          | The style another style inherits from. |
 | Password             | Salasana                 |                          |                                        |
 | Permission           | Oikeus                   |                          |                                        |
 | Poll                 | Äänestys                 |                          |                                        |
@@ -66,11 +74,16 @@ in the pull request description.
 | Rank                 | Arvonimi                 |                          |                                        |
 | Register             | Rekisteröidy             |                          |                                        |
 | Reply                | Vastaus                  |                          | Verb: vastaa.                          |
+| Report               | Raportti                 | ilmoitus                 | Verb: raportoi. Ilmoitus is Notification. |
 | Role                 | Rooli                    |                          |                                        |
 | Search               | Haku                     |                          | Verb: etsi.                            |
+| Secret key (reCAPTCHA) | Salainen avain         | yksityinen avain         | English was "Private key" before 3.3.  |
+| Session cleanup      | Istuntojen siivous       |                          | `SESSION_GC`. Interval: siivousväli.   |
 | Signature            | Allekirjoitus            |                          |                                        |
+| Site key (reCAPTCHA) | Sivuston avain           | avoin avain, julkinen avain | English was "Public key" before 3.3. |
 | Smiley               | Hymiö                    |                          |                                        |
 | Split                | Jaa                      |                          |                                        |
+| Sticky               | Kiinnitetty              | pysyvä, tiedote          | Tiedote is Announcement.               |
 | Style                | Tyyli                    |                          |                                        |
 | Subforum             | Sisäalue                 |                          |                                        |
 | Subject              | Otsikko                  |                          |                                        |
@@ -78,6 +91,7 @@ in the pull request description.
 | Template             | Malline                  |                          |                                        |
 | Theme                | Teema                    |                          |                                        |
 | Timezone             | Aikavyöhyke              |                          |                                        |
+| Topic                | Viestiketju              | aihe, keskusteluketju    |                                        |
 | Unread               | Lukematon                |                          |                                        |
 | User                 | Käyttäjä                 |                          |                                        |
 | Usergroup            | Ryhmä                    |                          |                                        |
@@ -91,12 +105,10 @@ The files use more than one translation for these terms. Do not treat
 existing strings as precedent; ask in the pull request which variant to
 use. Counts are approximate occurrences in the current files.
 
-| English           | Variants in the files                                   | Notes                                               |
-|-------------------|---------------------------------------------------------|-----------------------------------------------------|
-| Control panel     | hallintapaneeli (17), asetukset                         | ACP: Ylläpidon hallintapaneeli / Ylläpidon asetukset. UCP: Käyttäjien hallintapaneeli / Omat asetukset. |
-| Enable, disable   | Ota käyttöön / Poista käytöstä, Salli / Estä, Aktivoi / Deaktivoi | Estä also reads as block or ban.          |
-| Group leader      | Ryhmän johtaja (6), Ryhmänvalvoja (2)                   | Valvoja is also Moderator.                          |
-| Guest             | Vierailija (18), Vieras (10)                            |                                                     |
-| Report            | Ilmoitus, ilmoita; Raportti, raportoi (12)              | Ilmoitus is also Notification.                      |
-| Sticky            | Pysyvä, Tiedote                                         | Tiedote is also Announcement.                       |
-| Topic             | Viestiketju (247), Aihe (103), Keskusteluketju (7)      | The `TOPIC` key itself is Aihe; most other strings use viestiketju. |
+Terms marked "proposed" are new in phpBB 3.3.19 and have no settled
+translation yet.
+
+None at the moment. Add new rows in this format:
+
+| English                 | Variants in the files                                   | Notes                                               |
+|-------------------------|---------------------------------------------------------|-----------------------------------------------------|
