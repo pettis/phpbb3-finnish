@@ -51,11 +51,11 @@ $lang = array_merge($lang, array(
 	'MIGRATION_SCHEMA_IN_PROGRESS'		=> 'Asennetaan skeemaa: %1$s; aika: %2$.2f sekuntia',
 	'MIGRATION_SCHEMA_RUNNING'			=> 'Asennetaan skeemaa: %s.',
 
-	'MIGRATION_REVERT_DATA_DONE'		=> 'Palautettiin tiedot: %1$s; Aika: %2$.2f sekuntia',
-	'MIGRATION_REVERT_DATA_IN_PROGRESS'	=> 'Palautetaan tietoja: %1$s; Aika: %2$.2f sekuntia',
+	'MIGRATION_REVERT_DATA_DONE'		=> 'Palautetut tiedot: %1$s; aika: %2$.2f sekuntia',
+	'MIGRATION_REVERT_DATA_IN_PROGRESS'	=> 'Palautetaan tietoja: %1$s; aika: %2$.2f sekuntia',
 	'MIGRATION_REVERT_DATA_RUNNING'		=> 'Palautetaan tietoja: %s.',
-	'MIGRATION_REVERT_SCHEMA_DONE'		=> 'Palautettiin skeema: %1$s; aika: %2$.2f sekuntia',
-	'MIGRATION_REVERT_SCHEMA_IN_PROGRESS'	=> 'Palautetaan skeemaa: %1$s; Aika: %2$.2f sekuntia',
+	'MIGRATION_REVERT_SCHEMA_DONE'		=> 'Palautettu skeema: %1$s; aika: %2$.2f sekuntia',
+	'MIGRATION_REVERT_SCHEMA_IN_PROGRESS'	=> 'Palautetaan skeemaa: %1$s; aika: %2$.2f sekuntia',
 	'MIGRATION_REVERT_SCHEMA_RUNNING'	=> 'Palautetaan skeemaa: %s.',
 
 	'MIGRATION_INVALID_DATA_MISSING_CONDITION'		=> 'Migraatio on virheellinen. Ehtolausekkeen apurista puuttuu ehto.',

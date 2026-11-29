@@ -2,7 +2,7 @@ Subject: Tervetuloa {SITENAME} -keskustelufoorumille
 
 {WELCOME_MSG}
 
-Pidä tämä viesti tallessa mahdollista myöhempää käyttöä varten. Käyttäjätunnuksesi on:
+Pidä tämä viesti tallessa mahdollista myöhempää käyttöä varten. Tilisi tiedot ovat seuraavat:
 
 ----------------------------
 Käyttäjätunnus: {USERNAME}
