@@ -42,7 +42,7 @@ $lang = array_merge($lang, array(
 	'EXTENSION_NOT_ENABLEABLE'	=> 'Valittua laajennusta ei voi ottaa käyttöön, tarkista laajennuksen vaatimukset.',
 	'EXTENSION_NOT_INSTALLED'	=> 'Laajennus %s ei ole saatavilla. Tarkista, että olet asentanut sen oikein.',
 
-	'DETAILS'				=> 'Yksityiskohdat',
+	'DETAILS'				=> 'Tiedot',
 
 	'EXTENSIONS_NOT_INSTALLED'	=> 'Asentamattomat laajennukset',
 	'EXTENSIONS_DISABLED'		=> 'Käytöstä poistetut laajennukset',
@@ -66,7 +66,7 @@ $lang = array_merge($lang, array(
 
 	'EXTENSION_NAME'			=> 'Laajennuksen nimi',
 	'EXTENSION_ACTIONS'			=> 'Toiminnot',
-	'EXTENSION_OPTIONS'			=> 'Vaihtoehdot',
+	'EXTENSION_OPTIONS'			=> 'Valinnat',
 	'EXTENSION_INSTALL_HEADLINE'=> 'Laajennuksen asennus',
 	'EXTENSION_INSTALL_EXPLAIN'	=> '<ol>
 			<li>Lataa laajennus phpBB:n laajennustietokannasta</li>

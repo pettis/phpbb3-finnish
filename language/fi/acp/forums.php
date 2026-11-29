@@ -38,7 +38,7 @@ $lang = array_merge($lang, array(
 	'AUTO_PRUNE_DAYS'			=> 'Automaattinen siivous viestin iän mukaan',
 	'AUTO_PRUNE_DAYS_EXPLAIN'	=> 'Päivien määrä viimeisestä viestistä, jonka jälkeen viestiketju poistetaan.',
 	'AUTO_PRUNE_FREQ'			=> 'Automaattisen siivouksen tiheys',
-	'AUTO_PRUNE_FREQ_EXPLAIN'	=> 'Kuinka monta päivää on siivousten välillä.',
+	'AUTO_PRUNE_FREQ_EXPLAIN'	=> 'Siivousten välinen aika päivinä.',
 	'AUTO_PRUNE_VIEWED'			=> 'Automaattinen siivous viimeisimmän katselukerran mukaan',
 	'AUTO_PRUNE_VIEWED_EXPLAIN'	=> 'Päivien määrä viestiketjun viimeisestä katselukerrasta, jonka jälkeen viestiketju poistetaan.',
 	'AUTO_PRUNE_SHADOW_FREQ'	=> 'Varjoviestiketjujen automaattisen siivouksen tiheys',
@@ -150,7 +150,7 @@ $lang = array_merge($lang, array(
 	'PRUNE_ANNOUNCEMENTS'		=> 'Siivoa tiedotteet',
 	'PRUNE_STICKY'				=> 'Siivoa kiinnitetyt viestiketjut',
 	'PRUNE_OLD_POLLS'			=> 'Siivoa vanhat äänestykset',
-	'PRUNE_OLD_POLLS_EXPLAIN'	=> 'Poistaa viestiketjut, joiden äänestyksessä ei ole annettu ääniä asetetun viestin iän (päivinä) aikana.',
+	'PRUNE_OLD_POLLS_EXPLAIN'	=> 'Poistaa viestiketjut, joiden äänestyksiin ei ole annettu ääniä asettamasi viestin iän (päivinä) aikana.',
 
 	'REDIRECT_ACL'	=> 'Nyt voit asettaa %starvittavat oikeudet%s tälle alueelle.',
 

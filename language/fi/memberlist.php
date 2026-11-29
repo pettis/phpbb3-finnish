@@ -87,7 +87,7 @@ $lang = array_merge($lang, array(
 	'IM_SENT_JABBER'		=> 'Viestisi käyttäjälle %1$s on lähetetty.',
 	'IM_USER'				=> 'Lähetä pikaviesti',
 
-	'LAST_ACTIVE'				=> 'Viimeisin käynti',
+	'LAST_ACTIVE'				=> 'Viimeksi nähty',
 	'LESS_THAN'					=> 'Vähemmän kuin',
 	'LIST_USERS'				=> array(
 		1	=> '%d käyttäjä',
@@ -126,7 +126,7 @@ $lang = array_merge($lang, array(
 	'SEND_MESSAGE'			=> 'Viesti',
 	'SEND_YIM_MESSAGE'		=> 'Lähetä YIM-viesti',
 	'SORT_EMAIL'			=> 'Sähköposti',
-	'SORT_LAST_ACTIVE'		=> 'Viimeisin käynti',
+	'SORT_LAST_ACTIVE'		=> 'Viimeksi nähty',
 	'SORT_POST_COUNT'		=> 'Viestien lukumäärä',
 
 	'USERNAME_BEGINS_WITH'	=> 'Käyttäjätunnuksen ensimmäinen kirjain',

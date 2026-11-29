@@ -136,7 +136,7 @@ $lang = array_merge($lang, array(
 
 	'IMAGES_ARE_OFF'			=> '[img] on <em>poissa käytöstä</em>',
 	'IMAGES_ARE_ON'				=> '[img] on <em>käytössä</em>',
-	'INVALID_FILENAME'			=> '%s on epäkelpo tiedostonimi.',
+	'INVALID_FILENAME'			=> 'Tiedostonimi %s ei kelpaa.',
 
 	'LOAD'						=> 'Lataa',
 	'LOAD_DRAFT'				=> 'Lataa luonnos',
@@ -185,7 +185,7 @@ $lang = array_merge($lang, array(
 	'NO_TEMP_DIR'				=> 'Väliaikaishakemistoa ei löytynyt tai sinne ei voi kirjoittaa.',
 
 	'PARTIAL_UPLOAD'			=> 'Tiedosto siirrettiin vain osittain.',
-	'PHP_UPLOAD_STOPPED'		=> 'PHP-laajennus on pysäyttänyt tiedoston latauksen palvelimelle.',
+	'PHP_UPLOAD_STOPPED'		=> 'PHP-laajennus keskeytti tiedoston siirron.',
 	'PHP_SIZE_NA'				=> 'Liian suuri liitetiedosto.<br />PHP:n php.ini-tiedostossa määrittämää enimmäiskokoa ei voitu selvittää.',
 	'PHP_SIZE_OVERRUN'			=> 'Liian suuri liitetiedosto. Suurin sallittu siirrettävän tiedoston koko on %1$d %2$s.<br />Huomaa, että tämä asetetaan php.ini-tiedostossa ja sitä ei voi ohittaa.',
 	'PLACE_INLINE'				=> 'Näytä viestin yhteydessä',
@@ -268,7 +268,7 @@ $lang = array_merge($lang, array(
 	'UNSUPPORTED_CHARACTERS_SUBJECT'	=> 'Otsikossasi on merkkejä, joita ei tueta:<br />%s',
 	'UPDATE_COMMENT'			=> 'Päivitä kommentti',
 	'URL_INVALID'				=> 'Antamasi URL-osoite ei kelpaa.',
-	'URL_NOT_FOUND'				=> 'Hakemaasi tiedostoa ei löydy.',
+	'URL_NOT_FOUND'				=> 'Annettua tiedostoa ei löytynyt.',
 	'URL_IS_OFF'				=> '[url] on <em>poissa käytöstä</em>',
 	'URL_IS_ON'					=> '[url] on <em>käytössä</em>',
 	'USER_CANNOT_BUMP'			=> 'Et voi tönäistä viestiketjuja tällä alueella.',

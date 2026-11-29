@@ -72,7 +72,7 @@ $lang = array_merge($lang, array(
 
 	'IP_WHOIS_FOR'			=> 'IP-osoitteen %s whois-tiedot',
 
-	'LAST_ACTIVE'			=> 'Viimeksi ollut aktiivinen',
+	'LAST_ACTIVE'			=> 'Viimeksi nähty',
 
 	'MOVE_POSTS_EXPLAIN'	=> 'Valitse keskustelualue, johon haluat siirtää kaikki käyttäjän lähettämät viestit.',
 

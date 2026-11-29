@@ -111,7 +111,7 @@ $lang = array_merge($lang, array(
 	'SORT_DESCENDING'			=> 'Laskeva',
 	'SORT_FORUM'				=> 'Alue',
 	'SORT_POST_SUBJECT'			=> 'Viestin otsikko',
-	'SORT_TIME'					=> 'Viestin aika',
+	'SORT_TIME'					=> 'Lähetysaika',
 	'SPHINX_SEARCH_FAILED'		=> 'Haku epäonnistui: %s',
 	'SPHINX_SEARCH_FAILED_LOG'	=> 'Haku epäonnistui, lisätietoja voit katsoa virhelokista.',
 

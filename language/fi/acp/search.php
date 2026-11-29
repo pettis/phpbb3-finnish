@@ -59,7 +59,7 @@ $lang = array_merge($lang, array(
 	'FULLTEXT_MYSQL_MAX_SEARCH_CHARS_EXPLAIN'	=> 'Sanat, joissa on enintään näin monta merkkiä, lisätään hakuindeksiin. Sinä tai palveluntarjoajasi voitte muuttaa tätä asetusta vain muuttamalla MySQL-asetuksia.',
 
 	'FULLTEXT_POSTGRES_INCOMPATIBLE_DATABASE'	=> 'PostgreSQL fulltext -hakukonetta voidaan käyttää vain PostgreSQL:n kanssa.',
-	'FULLTEXT_POSTGRES_TOTAL_POSTS'			=> 'Indeksoitujen viestien kokonaislukumäärä',
+	'FULLTEXT_POSTGRES_TOTAL_POSTS'			=> 'Hakuindeksissä olevien viestien kokonaismäärä',
 	'FULLTEXT_POSTGRES_VERSION_CHECK'		=> 'PostgreSQL-versio',
 	'FULLTEXT_POSTGRES_TS_NAME'				=> 'Tekstihaun määritysprofiili:',
 	'FULLTEXT_POSTGRES_MIN_WORD_LEN'			=> 'Avainsanan vähimmäispituus',

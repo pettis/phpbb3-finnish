@@ -124,7 +124,7 @@ $lang = array_merge($lang, array(
 
 	'EDIT_ICONS'				=> 'Muokkaa kuvakkeita',
 	'EDIT_SMILIES'				=> 'Muokkaa hymiöitä',
-	'EMOTION'					=> 'Tunne',
+	'EMOTION'					=> 'Tunnetila',
 	'EXPORT_ICONS'				=> 'Vie ja lataa icons.pak',
 	'EXPORT_ICONS_EXPLAIN'		=> '%sNapsauttamalla tätä linkkiä käyttämiesi kuvakkeiden tiedot pakataan <samp>icons.pak</samp>-tiedostoon, jonka avulla voit luoda latauksen jälkeen <samp>.zip</samp>- tai <samp>.tgz</samp>-tiedoston, jossa on kaikki kuvakkeesi ja tämä <samp>icons.pak</samp>-asetustiedosto%s.',
 	'EXPORT_SMILIES'			=> 'Vie ja lataa smilies.pak',

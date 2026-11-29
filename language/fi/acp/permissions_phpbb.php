@@ -45,7 +45,7 @@ if (empty($lang) || !is_array($lang))
 */
 
 $lang = array_merge($lang, array(
-	'ACL_CAT_ACTIONS'		=> 'Toimenpiteet',
+	'ACL_CAT_ACTIONS'		=> 'Toiminnot',
 	'ACL_CAT_CONTENT'		=> 'Sisältö',
 	'ACL_CAT_FORUMS'		=> 'Keskustelualueet',
 	'ACL_CAT_MISC'			=> 'Sekalaiset',
@@ -158,7 +158,7 @@ $lang = array_merge($lang, array(
 	'ACL_M_INFO'		=> 'Voi tarkastella viestin tietoja',
 	'ACL_M_WARN'		=> 'Voi antaa varoituksia',
 	'ACL_M_PM_REPORT'	=> 'Voi sulkea ja poistaa yksityisviestien raportteja',
-	'ACL_M_BAN'			=> 'Voi hallinnoida porttikieltoja',
+	'ACL_M_BAN'			=> 'Voi hallita porttikieltoja',
 ));
 
 // Admin Permissions

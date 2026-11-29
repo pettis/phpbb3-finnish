@@ -58,8 +58,8 @@ $lang = array_merge($lang, array(
 
 	'IP_BAN'					=> 'Anna porttikielto yhdelle tai useammalle IP-osoitteelle',
 	'IP_BAN_EXCLUDE_EXPLAIN'	=> 'Ota tämä käyttöön, jos haluat vapauttaa annetun IP-osoitteen kaikista voimassa olevista porttikielloista.',
-	'IP_BAN_EXPLAIN'			=> 'Jos haluat määrittää useita IP-osoitteita tai isäntänimiä, kirjoita kukin omalle rivilleen. IP-osoitealueen voit määrittää erottamalla alun ja lopun yhdysmerkillä (-). Jokerimerkkinä voit käyttää merkkiä ”*”.',
-	'IP_HOSTNAME'				=> 'IP-osoite tai isäntänimi',
+	'IP_BAN_EXPLAIN'			=> 'Jos haluat määrittää useita IP-osoitteita tai isäntänimiä, kirjoita jokainen omalle rivilleen. IP-osoitealueen voit määrittää erottamalla alun ja lopun yhdysmerkillä (-), ja jokerimerkkinä voit käyttää merkkiä ”*”.',
+	'IP_HOSTNAME'				=> 'IP-osoitteet tai isäntänimet',
 	'IP_NO_BANNED'				=> 'Ei porttikiellossa olevia IP-osoitteita',
 	'IP_UNBAN'					=> 'Poista porttikielto tai ota IP-osoite huomioon',
 	'IP_UNBAN_EXPLAIN'			=> 'Voit poistaa porttikiellon (tai vapautuksen) usealta IP-osoitteelta kerralla käyttämällä tietokoneellesi ja selaimellesi sopivaa hiiren ja näppäimistön yhdistelmää. Porttikiellosta vapautetut IP-osoitteet on korostettu.',

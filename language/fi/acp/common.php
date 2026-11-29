@@ -45,7 +45,7 @@ $lang = array_merge($lang, array(
 	'ACP_AVATAR_SETTINGS'		=> 'Avatar-asetukset',
 
 	'ACP_BACKUP'				=> 'Varmuuskopio',
-	'ACP_BAN'					=> 'Porttikielto',
+	'ACP_BAN'					=> 'Porttikiellot',
 	'ACP_BAN_EMAILS'			=> 'Porttikielto sähköpostin mukaan',
 	'ACP_BAN_IPS'				=> 'Porttikielto IP:n mukaan',
 	'ACP_BAN_USERNAMES'			=> 'Porttikielto käyttäjätunnusten mukaan',
@@ -87,7 +87,7 @@ $lang = array_merge($lang, array(
 	'ACP_EXTENSIONS'			=> 'Hallinnoi laajennuksia',
 
 	'ACP_FORUM_BASED_PERMISSIONS'	=> 'Alueeseen perustuvat oikeudet',
-	'ACP_FORUM_LOGS'				=> 'Alueen lokit',
+	'ACP_FORUM_LOGS'				=> 'Keskustelufoorumin lokit',
 	'ACP_FORUM_MANAGEMENT'			=> 'Alueen hallinta',
 	'ACP_FORUM_MODERATORS'			=> 'Alueen valvojat',
 	'ACP_FORUM_PERMISSIONS'			=> 'Alueen oikeudet',
@@ -189,7 +189,7 @@ $lang = array_merge($lang, array(
 	'ACP_USER_FEEDBACK'				=> 'Muistiinpanot',
 	'ACP_USER_GROUPS'				=> 'Ryhmät',
 	'ACP_USER_MANAGEMENT'			=> 'Käyttäjien hallinta',
-	'ACP_USER_OVERVIEW'				=> 'Yleiset',
+	'ACP_USER_OVERVIEW'				=> 'Yleiskatsaus',
 	'ACP_USER_PERM'					=> 'Oikeudet',
 	'ACP_USER_PREFS'				=> 'Asetukset',
 	'ACP_USER_PROFILE'				=> 'Profiili',
@@ -211,7 +211,7 @@ $lang = array_merge($lang, array(
 	'ACP_WORDS'					=> 'Sanasensuuri',
 
 	'ACTION'				=> 'Toimenpide',
-	'ACTIONS'				=> 'Toimenpiteet',
+	'ACTIONS'				=> 'Toiminnot',
 	'ACTIVATE'				=> 'Aktivoi',
 	'ADD'					=> 'Lisää',
 	'ADMIN'					=> 'Ylläpito',
@@ -338,7 +338,7 @@ $lang = array_merge($lang, array(
 	'ACP_CRITICAL_LOGS_EXPLAIN'	=> 'Tässä on listattuna keskustelufoorumin suorittamat toimenpiteet. Tämän lokin tiedoista voi olla apua tiettyjen ongelmien, kuten sähköpostien perillemenon epäonnistumisen, selvittämisessä. Voit muokata järjestystä käyttäjätunnuksen, päivämäärän, IP:n tai toiminnon mukaan. Voit poistaa yksittäisiä tapahtumia tai koko lokin, mikäli sinulla on tarvittavat oikeudet käytössäsi.',
 	'ACP_MOD_LOGS_EXPLAIN'		=> 'Tässä on listattuna kaikki keskustelualueilla, viestiketjuissa ja viesteissä tehdyt toimenpiteet sekä valvojien käyttäjille tekemät toimenpiteet, porttikielto mukaan lukien. Voit muokata järjestystä käyttäjätunnuksen, päivämäärän, IP:n tai toiminnon mukaan. Voit poistaa yksittäisiä tapahtumia tai koko lokin, mikäli sinulla on tarvittavat oikeudet käytössäsi.',
 	'ACP_USERS_LOGS_EXPLAIN'	=> 'Tässä on listattuna kaikki käyttäjien tekemät tai käyttäjiin kohdistuvat toimenpiteet (raportit, varoitukset ja käyttäjämuistiinpanot).',
-	'ALL_ENTRIES'				=> 'Kaikki tapahtumat',
+	'ALL_ENTRIES'				=> 'Kaikki merkinnät',
 
 	'DISPLAY_LOG'	=> 'Näytä merkinnät ajalta',
 
@@ -425,7 +425,7 @@ $lang = array_merge($lang, array(
 	'STATISTIC'					=> 'Tilastot',
 	'STATISTIC_RESYNC_OPTIONS'	=> 'Synkronoi tai nollaa tilastot',
 
-	'TIMEZONE_INVALID'	=> 'Valitsemasi aikavyöhyke ei ole kelvollinen.',
+	'TIMEZONE_INVALID'	=> 'Valitsemasi aikavyöhyke on epäkelpo.',
 	'TIMEZONE_SELECTED'	=> '(valittu aikavyöhyke)',
 	'TOPICS_PER_DAY'	=> 'Viestiketjuja päivässä',
 

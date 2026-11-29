@@ -41,7 +41,7 @@ $lang = array_merge($lang, array(
 	'STAGE_INSTALL'	=> 'Asennetaan phpBB',
 
 	// Introduction page
-	'INTRODUCTION_TITLE'	=> 'Johdanto',
+	'INTRODUCTION_TITLE'	=> 'Esittely',
 	'INTRODUCTION_BODY'		=> 'Tervetuloa käyttämään phpBB3:a!<br /><br />phpBB® on laajimmin käytetty avoimen lähdekoodin foorumisovellus maailmassa. phpBB3 on tämän sovelluksen viimeisin versio. Ensimmäiset versiot julkaistiin vuonna 2000. Kuten sen edeltävät versiot, phpBB3 on täynnä ominaisuuksia, käyttäjäystävällinen ja täysin phpBB-tiimin tukema. phpBB3 parantaa niitä asioita, jotka tekivät phpBB2:sta niin suositun, ja lisää toivottuja ominaisuuksia, jotka puuttuivat aiemmista versioista. Toivomme, että se ylittää odotuksesi.<br /><br />Tämä asennusohjelma opastaa sinua phpBB3:n asentamisessa, päivittämisessä aiemmista julkaisuista uusimpaan versioon sekä muuntamisessa toisesta keskustelufoorumiohjelmistosta (mukaan lukien phpBB2). Lisätietoja saat lukemalla <a href="%1$s">asennusoppaan</a>.<br /><br />Voit lukea phpBB3:n lisenssin tai tutustua tuen saamiseen ja tukilinjauksiimme valitsemalla vastaavan kohdan sivuvalikosta. Jatka valitsemalla sopiva välilehti yläpuolelta.',
 
 	// Support page
@@ -149,7 +149,7 @@ $lang = array_merge($lang, array(
 
 	// Errors
 	'INST_ERR_EMAIL_INVALID'		=> 'Antamasi sähköpostiosoite on epäkelpo.',
-	'INST_ERR_PASSWORD_MISMATCH'	=> 'Antamasi salasanat eivät olleet samat.',
+	'INST_ERR_PASSWORD_MISMATCH'	=> 'Antamasi salasanat eivät täsmää.',
 	'INST_ERR_PASSWORD_TOO_LONG'	=> 'Antamasi salasana on liian pitkä. Siinä saa olla enintään 30 merkkiä.',
 	'INST_ERR_PASSWORD_TOO_SHORT'	=> 'Antamasi salasana on liian lyhyt. Siinä pitää olla vähintään 6 merkkiä.',
 	'INST_ERR_USER_TOO_LONG'		=> 'Antamasi käyttäjätunnus on liian pitkä. Siinä saa olla enintään 20 merkkiä.',
@@ -226,7 +226,7 @@ $lang = array_merge($lang, array(
 	//
 	// Form labels
 	'UPGRADE_INSTRUCTIONS'			=> 'Uusi ominaisuuspäivitys <strong>%1$s</strong> on saatavilla. Lue <a href="%2$s" title="%2$s"><strong>julkaisutiedote</strong></a> nähdäksesi, mitä on muuttunut ja päivitysohjeita varten.',
-	'SERVER_CONFIG'				=> 'Palvelimen määrittely',
+	'SERVER_CONFIG'				=> 'Palvelimen määritykset',
 	'SCRIPT_PATH'				=> 'Skriptin polku',
 	'SCRIPT_PATH_EXPLAIN'		=> 'Polku, jossa phpBB sijaitsee suhteessa verkkotunnukseen, esimerkiksi <samp>/phpBB3</samp>.',
 ));
@@ -280,7 +280,7 @@ $lang = array_merge($lang, array(
 // Common navigation items' translation
 $lang = array_merge($lang, array(
 	'MENU_OVERVIEW'		=> 'Yleiskatsaus',
-	'MENU_INTRO'		=> 'Johdanto',
+	'MENU_INTRO'		=> 'Esittely',
 	'MENU_LICENSE'		=> 'Lisenssi',
 	'MENU_SUPPORT'		=> 'Tuki',
 ));
@@ -516,7 +516,7 @@ $lang = array_merge($lang, array(
 	'POST_ID'					=> 'Viestin ID',
 
 	// Start conversion
-	'SUB_INTRO'					=> 'Johdanto',
+	'SUB_INTRO'					=> 'Esittely',
 	'CONVERT_INTRO'				=> 'Tervetuloa phpBB Unified Convertor Frameworkiin',
 	'CONVERT_INTRO_BODY'		=> 'Täällä voit tuoda tiedot muista (asennetuista) keskustelufoorumeista. Alla olevassa listassa on kaikki tämänhetkiset muunnosmoduulit. Mikäli haluamaasi muunninta ei löydy listasta, tarkista verkkosivustoltamme, olisiko siellä muita muuntimia ladattavissa.',
 	'AVAILABLE_CONVERTORS'		=> 'Saatavilla olevat muuntimet',

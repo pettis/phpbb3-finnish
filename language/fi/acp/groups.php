@@ -46,7 +46,7 @@ $lang = array_merge($lang, array(
 	'GROUPS_NO_MEMBERS'				=> 'Tässä ryhmässä ei ole jäseniä',
 	'GROUPS_NO_MODS'				=> 'Ryhmän johtajia ei ole määritelty',
 
-	'GROUP_APPROVE'					=> 'Hyväksy',
+	'GROUP_APPROVE'					=> 'Hyväksy jäsen',
 	'GROUP_APPROVED'				=> 'Hyväksytyt jäsenet',
 	'GROUP_AVATAR'					=> 'Ryhmän avatar',
 	'GROUP_AVATAR_EXPLAIN'			=> 'Tämä kuva näytetään ryhmän hallintapaneelissa.',
