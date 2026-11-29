@@ -1,12 +1,12 @@
 <?php
 /**
- *
- * This file is part of the Finnish language pack
- *
- * @copyright (c) phpBB Suomi <https://www.phpbbsuomi.com>
- * @license GNU General Public License, version 2 (GPL-2.0)
- *
- */
+*
+* This file is part of the Finnish language pack
+*
+* @copyright (c) phpBB Suomi <https://www.phpbbsuomi.com>
+* @license GNU General Public License, version 2 (GPL-2.0)
+*
+*/
 
 /**
 * DO NOT CHANGE
@@ -21,7 +21,7 @@ if (empty($lang) || !is_array($lang))
 	$lang = array();
 }
 
-// DEVELOPERS PLEASE NOTE 
+// DEVELOPERS PLEASE NOTE
 //
 // All language files should use UTF-8 as their encoding and the files must not contain a BOM.
 //
@@ -34,59 +34,59 @@ if (empty($lang) || !is_array($lang))
 // in a url you again do not need to specify an order e.g., 'Click %sHERE%s' is fine
 
 $lang = array_merge($lang, array(
-	'ALREADY_DEFAULT_GROUP'		=> 'Valitsemasi ryhmä on jo oletusryhmäsi',
-	'ALREADY_IN_GROUP'			=> 'Olet jo tämän ryhmän jäsen',
-	'ALREADY_IN_GROUP_PENDING'	=> 'Olet jo pyytänyt jäsenyyttä tässä ryhmässä.',
+	'ALREADY_DEFAULT_GROUP'		=> 'Valitsemasi ryhmä on jo oletusryhmäsi.',
+	'ALREADY_IN_GROUP'			=> 'Olet jo tämän ryhmän jäsen.',
+	'ALREADY_IN_GROUP_PENDING'	=> 'Olet jo pyytänyt jäsenyyttä tähän ryhmään.',
 
 	'CANNOT_JOIN_GROUP'			=> 'Et voi liittyä tähän ryhmään. Voit liittyä vain avoimiin ja vapaisiin ryhmiin.',
 	'CANNOT_RESIGN_GROUP'		=> 'Et voi erota tästä ryhmästä. Voit erota vain avoimista ja vapaista ryhmistä.',
-	'CHANGED_DEFAULT_GROUP'	=> 'Oletusryhmä on muutettu',
+	'CHANGED_DEFAULT_GROUP'		=> 'Oletusryhmä on muutettu.',
 
-	'GROUP_AVATAR'						=> 'Ryhmän avatar', 
-	'GROUP_CHANGE_DEFAULT'				=> 'Haluatko varmasti vaihtaa oletusryhmäksesi ryhmän “%s”?',
+	'GROUP_AVATAR'						=> 'Ryhmän avatar',
+	'GROUP_CHANGE_DEFAULT'				=> 'Haluatko varmasti vaihtaa oletusryhmäksesi ryhmän ”%s”?',
 	'GROUP_CLOSED'						=> 'Suljettu',
 	'GROUP_DESC'						=> 'Ryhmän kuvaus',
 	'GROUP_HIDDEN'						=> 'Piilotettu',
-	'GROUP_INFORMATION'					=> 'Käyttäjäryhmän tiedot', 
-	'GROUP_IS_CLOSED'					=> 'Tämä on suljettu ryhmä. Uudet käyttäjät voivat liittyä vain ryhmänjohtajan kutsusta.',
-	'GROUP_IS_FREE'						=> 'Tämä on avoin ryhmä, johon kaikki käyttäjät ovat tervetulleita.', 
-	'GROUP_IS_HIDDEN'					=> 'Tämä on piilotettu ryhmä, joka näkyy vain ryhmän jäsenille.',
-	'GROUP_IS_OPEN'						=> 'Tämä on avoin ryhmä, johon käyttäjät voivat pyytää liittyä.',
-	'GROUP_IS_SPECIAL'					=> 'Tämä on erityinen ryhmä. Tätä ryhmää hallitsevat keskustelufoorumin ylläpitäjät.', 
-	'GROUP_JOIN'						=> 'Liity ryhmään.',
+	'GROUP_INFORMATION'					=> 'Ryhmän tiedot',
+	'GROUP_IS_CLOSED'					=> 'Tämä on suljettu ryhmä. Uudet jäsenet voivat liittyä vain ryhmän johtajan kutsusta.',
+	'GROUP_IS_FREE'						=> 'Tämä on vapaa ryhmä, johon kaikki uudet jäsenet ovat tervetulleita.',
+	'GROUP_IS_HIDDEN'					=> 'Tämä on piilotettu ryhmä. Vain ryhmän jäsenet näkevät sen jäsenet.',
+	'GROUP_IS_OPEN'						=> 'Tämä on avoin ryhmä, johon voi hakea jäseneksi.',
+	'GROUP_IS_SPECIAL'					=> 'Tämä on erityisryhmä. Erityisryhmiä hallitsevat keskustelufoorumin ylläpitäjät.',
+	'GROUP_JOIN'						=> 'Liity ryhmään',
 	'GROUP_JOIN_CONFIRM'				=> 'Haluatko varmasti liittyä valitsemaasi ryhmään?',
 	'GROUP_JOIN_PENDING'				=> 'Pyyntö liittyä ryhmään',
-	'GROUP_JOIN_PENDING_CONFIRM'		=> 'Haluatko varmasti pyytää jäsenyyttä valitsemassasi ryhmässä?',
-	'GROUP_JOINED'						=> 'Ryhmään liittyminen onnistui',
-	'GROUP_JOINED_PENDING'				=> 'Olet pyytänyt pääsyä ryhmään. Ole hyvä ja odota, kunnes ryhmän valvoja on käsitellyt hakemuksesi.',
+	'GROUP_JOIN_PENDING_CONFIRM'		=> 'Haluatko varmasti pyytää jäsenyyttä valitsemaasi ryhmään?',
+	'GROUP_JOINED'						=> 'Ryhmään liittyminen onnistui.',
+	'GROUP_JOINED_PENDING'				=> 'Jäsenyyden pyytäminen onnistui. Odota, kunnes ryhmän johtaja hyväksyy jäsenyytesi.',
 	'GROUP_LIST'						=> 'Hallitse käyttäjiä',
 	'GROUP_MEMBERS'						=> 'Ryhmän jäsenet',
 	'GROUP_NAME'						=> 'Ryhmän nimi',
 	'GROUP_OPEN'						=> 'Avoin',
-	'GROUP_RANK'						=> 'Ryhmän luokka', 
+	'GROUP_RANK'						=> 'Ryhmän arvonimi',
 	'GROUP_RESIGN_MEMBERSHIP'			=> 'Eroa ryhmästä',
 	'GROUP_RESIGN_MEMBERSHIP_CONFIRM'	=> 'Haluatko varmasti erota valitsemastasi ryhmästä?',
 	'GROUP_RESIGN_PENDING'				=> 'Peru ryhmän jäsenhakemus',
-	'GROUP_RESIGN_PENDING_CONFIRM'		=> 'Haluatko varmasti peruuttaa jäsenhakemuksesi valitusta ryhmästä?',
-	'GROUP_RESIGNED_MEMBERSHIP'			=> 'Sinut on poistettu valitsemastasi ryhmästä',
-	'GROUP_RESIGNED_PENDING'			=> 'Jäsenhakemuksesi on poistettu valitsemastasi ryhmästä',
+	'GROUP_RESIGN_PENDING_CONFIRM'		=> 'Haluatko varmasti peruuttaa jäsenhakemuksesi valitsemaasi ryhmään?',
+	'GROUP_RESIGNED_MEMBERSHIP'			=> 'Sinut on poistettu valitsemastasi ryhmästä.',
+	'GROUP_RESIGNED_PENDING'			=> 'Jäsenhakemuksesi valitsemaasi ryhmään on peruttu.',
 	'GROUP_TYPE'						=> 'Ryhmän tyyppi',
 	'GROUP_UNDISCLOSED'					=> 'Piilotettu ryhmä',
 	'FORUM_UNDISCLOSED'					=> 'Valvoo piilotettuja alueita',
 
-	'LOGIN_EXPLAIN_GROUP'	=> 'Kirjaudu sisään nähdäksesi ryhmän tiedot',
+	'LOGIN_EXPLAIN_GROUP'	=> 'Kirjaudu sisään nähdäksesi ryhmän tiedot.',
 
-	'NO_LEADERS'					=> 'Et ole valvojana yhdessäkään ryhmässä',
-	'NOT_LEADER_OF_GROUP'			=> 'Pyytämääsi toimintoa ei voitu suorittaa, koska et ole valvojana tässä ryhmässä.',
-	'NOT_MEMBER_OF_GROUP'			=> 'Pyytämääsi toimintoa ei voitu suorittaa, koska et ole jäsenenä tässä ryhmässä.',
+	'NO_LEADERS'					=> 'Et ole yhdenkään ryhmän johtaja.',
+	'NOT_LEADER_OF_GROUP'			=> 'Pyytämääsi toimintoa ei voitu suorittaa, koska et ole tämän ryhmän johtaja.',
+	'NOT_MEMBER_OF_GROUP'			=> 'Pyytämääsi toimintoa ei voitu suorittaa, koska et ole tämän ryhmän jäsen tai jäsenyyttäsi ei ole vielä hyväksytty.',
 	'NOT_RESIGN_FROM_DEFAULT_GROUP'	=> 'Et voi erota oletusryhmästäsi.',
 
 	'PRIMARY_GROUP'		=> 'Pääryhmä',
 
 	'REMOVE_SELECTED'		=> 'Poista valitut',
 
-	'USER_GROUP_CHANGE'			=> 'Siirretty ryhmästä "%1$s" ryhmään "%2$s"',
-	'USER_GROUP_DEMOTE'			=> 'poista valvojan oikeudet',
-	'USER_GROUP_DEMOTE_CONFIRM'	=> 'Haluatko varmasti poistaa valvojan oikeutesi tästä ryhmästä?',
-	'USER_GROUP_DEMOTED'		=> 'valvojan oikeudet poistettu.',
+	'USER_GROUP_CHANGE'			=> 'Siirretty ryhmästä ”%1$s” ryhmään ”%2$s”',
+	'USER_GROUP_DEMOTE'			=> 'Poista johtajuus',
+	'USER_GROUP_DEMOTE_CONFIRM'	=> 'Haluatko varmasti luopua ryhmän johtajuudesta valitussa ryhmässä?',
+	'USER_GROUP_DEMOTED'		=> 'Johtajuutesi poistaminen onnistui.',
 ));

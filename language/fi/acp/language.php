@@ -1,12 +1,12 @@
 <?php
 /**
- *
- * This file is part of the Finnish language pack
- *
- * @copyright (c) phpBB Suomi <https://www.phpbbsuomi.com>
- * @license GNU General Public License, version 2 (GPL-2.0)
- *
- */
+*
+* This file is part of the Finnish language pack
+*
+* @copyright (c) phpBB Suomi <https://www.phpbbsuomi.com>
+* @license GNU General Public License, version 2 (GPL-2.0)
+*
+*/
 
 /**
 * DO NOT CHANGE
@@ -21,7 +21,7 @@ if (empty($lang) || !is_array($lang))
 	$lang = array();
 }
 
-// DEVELOPERS PLEASE NOTE 
+// DEVELOPERS PLEASE NOTE
 //
 // All language files should use UTF-8 as their encoding and the files must not contain a BOM.
 //
@@ -35,25 +35,25 @@ if (empty($lang) || !is_array($lang))
 
 $lang = array_merge($lang, array(
 	'ACP_FILES'						=> 'Ylläpidon kielitiedostot',
-	'ACP_LANGUAGE_PACKS_EXPLAIN'	=> 'Täällä voit hallita kielipaketteja. Oletuskieli on merkitty tähtimerkillä (*).',
+	'ACP_LANGUAGE_PACKS_EXPLAIN'	=> 'Täällä voit asentaa ja poistaa kielipaketteja. Oletuskieli on merkitty tähtimerkillä (*).',
 
-	'DELETE_LANGUAGE_CONFIRM'		=> 'Haluatko varmasti poistaa “%s”?',
+	'DELETE_LANGUAGE_CONFIRM'		=> 'Haluatko varmasti poistaa ”%s”?',
 
-	'INSTALLED_LANGUAGE_PACKS'	=> 'Asennetut kielipaketit',
+	'INSTALLED_LANGUAGE_PACKS'		=> 'Asennetut kielipaketit',
 
-	'LANGUAGE_DETAILS_UPDATED'			=> 'Kielen asetukset on päivitetty',
+	'LANGUAGE_DETAILS_UPDATED'			=> 'Kielen tiedot on päivitetty.',
 	'LANGUAGE_PACK_ALREADY_INSTALLED'	=> 'Tämä kielipaketti on jo asennettu.',
-	'LANGUAGE_PACK_DELETED'				=> 'Kielipaketti “%s” on poistettu. Tätä pakettia käyttäneet käyttäjät on asetettu käyttämään keskustelufoorumin oletuskieltä.',
+	'LANGUAGE_PACK_DELETED'				=> 'Kielipaketti ”%s” on poistettu. Tätä pakettia käyttäneet käyttäjät on asetettu käyttämään keskustelufoorumin oletuskieltä.',
 	'LANGUAGE_PACK_DETAILS'				=> 'Kielipaketin tiedot',
-	'LANGUAGE_PACK_INSTALLED'			=> 'Kielipaketti “%s” on asennettu onnistuneesti.',
-	'LANGUAGE_PACK_CPF_UPDATE'			=> 'Mukautettujen profiilikenttien tekstit ovat kopioitu oletuskielestä. Voit muuttaa niitä tarvittaessa.',
+	'LANGUAGE_PACK_INSTALLED'			=> 'Kielipaketti ”%s” on asennettu.',
+	'LANGUAGE_PACK_CPF_UPDATE'			=> 'Mukautettujen profiilikenttien tekstit on kopioitu oletuskielestä. Voit muuttaa niitä tarvittaessa.',
 	'LANGUAGE_PACK_ISO'					=> 'ISO',
 	'LANGUAGE_PACK_LOCALNAME'			=> 'Paikallinen nimi',
 	'LANGUAGE_PACK_NAME'				=> 'Nimi',
 	'LANGUAGE_PACK_NOT_EXIST'			=> 'Valitsemaasi kielipakettia ei ole olemassa.',
-	'LANGUAGE_PACK_USED_BY'				=> 'Käyttäjät (sisältäen robotit)',
+	'LANGUAGE_PACK_USED_BY'				=> 'Käyttäjät (botit mukaan lukien)',
 	'LANGUAGE_VARIABLE'					=> 'Kielen muuttuja',
-	'LANG_AUTHOR'						=> 'Kielipaketin kirjoittaja',
+	'LANG_AUTHOR'						=> 'Kielipaketin tekijä',
 	'LANG_ENGLISH_NAME'					=> 'Englanninkielinen nimi',
 	'LANG_ISO_CODE'						=> 'ISO-koodi',
 	'LANG_LOCAL_NAME'					=> 'Paikallinen nimi',
@@ -62,14 +62,14 @@ $lang = array_merge($lang, array(
 	'MISSING_LANG_VARIABLES'	=> 'Puuttuvat muuttujat',
 
 	'NO_FILE_SELECTED'				=> 'Et ole määritellyt kielitiedostoa.',
-	'NO_LANG_ID'					=> 'Et ole määritellyt kielipakettia',
-	'NO_REMOVE_DEFAULT_LANG'		=> 'Et voi poistaa oletuskieltä.<br />Jos haluat poistaa tämän kielipaketin, vaihda oletuskieli ensin.',
-	'NO_UNINSTALLED_LANGUAGE_PACKS'	=> 'Ei poistettuja kielipaketteja',
+	'NO_LANG_ID'					=> 'Et ole määritellyt kielipakettia.',
+	'NO_REMOVE_DEFAULT_LANG'		=> 'Et voi poistaa oletuskielipakettia.<br />Jos haluat poistaa tämän kielipaketin, vaihda ensin keskustelufoorumisi oletuskieli.',
+	'NO_UNINSTALLED_LANGUAGE_PACKS'	=> 'Ei asentamattomia kielipaketteja',
 
-	'THOSE_MISSING_LANG_FILES'			=> 'Nämä kielipaketin tarvitsemat tiedostot puuttuvat kielen “%s” hakemistosta',
-	'THOSE_MISSING_LANG_VARIABLES'		=> 'Nämä kielitiedoston muuttujat puuttuvat “%s” kielipaketista',
+	'THOSE_MISSING_LANG_FILES'			=> 'Nämä kielipaketin tarvitsemat tiedostot puuttuvat kielen ”%s” hakemistosta',
+	'THOSE_MISSING_LANG_VARIABLES'		=> 'Nämä kielitiedoston muuttujat puuttuvat kielipaketista ”%s”',
 
-	'UNINSTALLED_LANGUAGE_PACKS'	=> 'Poistetut kielipaketit',
+	'UNINSTALLED_LANGUAGE_PACKS'	=> 'Asentamattomat kielipaketit',
 
 	'BROWSE_LANGUAGE_PACKS_DATABASE'	=> 'Selaa kielipakettien tietokantaa',
 ));

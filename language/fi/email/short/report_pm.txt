@@ -1,10 +1,10 @@
-Subject: Ilmoitus yksityisviestistä - "{SUBJECT}"
+Subject: Yksityisviestin raportti - ”{SUBJECT}”
 
 Hei {USERNAME},
 
-Yksityisviesti "{SUBJECT}" käyttäjältä "{AUTHOR_NAME}" sivustolla "{SITENAME}" on raportoitu.
+Yksityisviesti ”{SUBJECT}” käyttäjältä ”{AUTHOR_NAME}” sivustolla ”{SITENAME}” on raportoitu.
 
-Jos haluat katsoa raporttia, klikkaa seuraavaa linkkiä:
+Jos haluat katsoa raporttia, napsauta seuraavaa linkkiä:
 {U_VIEW_REPORT}
 
 {EMAIL_SIG}

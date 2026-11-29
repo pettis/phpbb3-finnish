@@ -1,18 +1,15 @@
-Subject: Uusi viestiketju - {FORUM_NAME}
+Subject: Uusi viestiketju keskustelualueella ”{FORUM_NAME}”
 List-Unsubscribe: <{U_STOP_WATCHING_FORUM}>
 
-Terve {USERNAME},
+Hei {USERNAME},
 
-Sait tämän viestin, koska seuraat keskustelualuetta "{FORUM_NAME}", {SITENAME} -sivustolla. 
-<!-- IF AUTHOR_NAME != '' --> Käyttäjä {AUTHOR_NAME}<!-- ENDIF -->on lähettänyt tälle alueelle uuden viestiketjun "{TOPIC_TITLE}", edellisen käyntisi jälkeen. Voit käyttää tätä linkkiä lukeaksesi viestin. Uusia ilmoituksia ei lähetetä ennen kuin olet vieraillut keskustelufoorumilla.
-
+Keskustelualueelle ”{FORUM_NAME}” on tullut uusi viestiketju ”{TOPIC_TITLE}”<!-- IF AUTHOR_NAME != '' --> käyttäjältä {AUTHOR_NAME}<!-- ENDIF --> edellisen käyntisi jälkeen sivustolla ”{SITENAME}”. Uusia ilmoituksia ei lähetetä, ennen kuin vierailet keskustelualueella.
 {U_FORUM}
 
-Nähdäksesi uuden viestiketjun suoraan, voit avata seuraavan linkin:
-
+Jos haluat katsoa uutta viestiketjua, napsauta seuraavaa linkkiä:
 {U_TOPIC}
 
-Mikäli et halua seurata alueen vastauksia, voit lopettaa seurannan napsauttamalla "Lopeta seuraaminen" -linkkiä, joka löytyy yllä olevalta alueelta, tai napsauttamalla alapuolella olevaa linkkiä:
+Jos et enää halua seurata tätä keskustelualuetta, napsauta seuraavaa linkkiä:
 {U_STOP_WATCHING_FORUM}
 
 {EMAIL_SIG}

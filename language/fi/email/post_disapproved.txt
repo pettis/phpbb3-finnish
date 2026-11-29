@@ -1,10 +1,10 @@
-Subject: Viesti on hylätty - {POST_SUBJECT}
+Subject: Viesti hylätty - ”{POST_SUBJECT}”
 
-Terve {USERNAME},
+Hei {USERNAME},
 
-Sait tämän sähköpostin, koska viestisi "{POST_SUBJECT}" {SITENAME} -sivustolla on hylätty valvojan tai ylläpitäjän toimesta.
+Valvoja tai ylläpitäjä on hylännyt viestisi ”{POST_SUBJECT}” sivustolla ”{SITENAME}”.
 
-Hylkäämiselle annettiin seuraava syy:
+Hylkäykselle annettiin seuraava syy:
 
 {REASON}
 

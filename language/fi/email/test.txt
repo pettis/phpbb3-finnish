@@ -1,13 +1,13 @@
-Subject: phpBB on asennettu oikein lähettämään sähköposteja
+Subject: phpBB on määritetty oikein lähettämään sähköpostia
 
 Hei {USERNAME},
 
-Onnittelut. Jos saat tämän viestin, phpBB on asennettu oikein lähettämään sähköposteja.
+Onnittelut. Jos saat tämän viestin, phpBB on määritetty oikein lähettämään sähköpostia.
 
 <!-- IF MESSAGE -->
 {MESSAGE}
 
 <!-- ENDIF -->
-Jos tarvitset apua, vieraile phpBB tukifoorumilla https://www.phpbb.com/community/
+Jos tarvitset apua, vieraile phpBB:n tukifoorumilla - https://www.phpbb.com/community/
 
 {EMAIL_SIG}

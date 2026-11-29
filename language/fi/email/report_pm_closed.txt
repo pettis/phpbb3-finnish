@@ -1,0 +1,13 @@
+Subject: Yksityisviestin raportti suljettu - ”{SUBJECT}”
+
+Hei {USERNAME},
+
+Raportin, jonka teit käyttäjän ”{AUTHOR_NAME}” yksityisviestistä ”{SUBJECT}” sivustolla ”{SITENAME}”, on käsitellyt valvoja tai ylläpitäjä. Raportti suljettiin käsittelyn jälkeen. Jos sinulla on lisäkysymyksiä, ota yhteyttä käyttäjään {CLOSER_NAME} yksityisviestillä.
+
+Voit katsoa raportoimaasi yksityisviestiä napsauttamalla seuraavaa linkkiä:
+
+{U_VIEW_MESSAGE}
+
+Olet pyytänyt ilmoitusta tästä tapahtumasta. Muista, että voit aina lopettaa ilmoitukset suljetuista yksityisviestiraporteista muuttamalla asianmukaista asetusta profiilissasi.
+
+{EMAIL_SIG}

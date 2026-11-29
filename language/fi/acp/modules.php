@@ -1,12 +1,12 @@
 <?php
 /**
- *
- * This file is part of the Finnish language pack
- *
- * @copyright (c) phpBB Suomi <https://www.phpbbsuomi.com>
- * @license GNU General Public License, version 2 (GPL-2.0)
- *
- */
+*
+* This file is part of the Finnish language pack
+*
+* @copyright (c) phpBB Suomi <https://www.phpbbsuomi.com>
+* @license GNU General Public License, version 2 (GPL-2.0)
+*
+*/
 
 /**
 * DO NOT CHANGE
@@ -21,7 +21,7 @@ if (empty($lang) || !is_array($lang))
 	$lang = array();
 }
 
-// DEVELOPERS PLEASE NOTE 
+// DEVELOPERS PLEASE NOTE
 //
 // All language files should use UTF-8 as their encoding and the files must not contain a BOM.
 //
@@ -34,15 +34,15 @@ if (empty($lang) || !is_array($lang))
 // in a url you again do not need to specify an order e.g., 'Click %sHERE%s' is fine
 
 $lang = array_merge($lang, array(
-	'ACP_MODULE_MANAGEMENT_EXPLAIN'	=> 'Täällä voit hallita moduuleita. Huomaa, mikäli laitat saman moduulin useamman kategorian alle, valitsemasi kategoria on ensimmäinen, joka löytyy luettelosta.',
+	'ACP_MODULE_MANAGEMENT_EXPLAIN'	=> 'Täällä voit hallita kaikenlaisia moduuleita. Huomaa, että ylläpidon hallintapaneelissa on kolmitasoinen valikkorakenne (kategoria -> kategoria -> moduuli), kun taas muissa hallintapaneeleissa on kaksitasoinen valikkorakenne (kategoria -> moduuli), joka täytyy säilyttää. Huomaa myös, että voit lukita itsesi ulos, jos poistat käytöstä tai poistat moduulit, jotka vastaavat moduulien hallinnasta.',
 	'ADD_MODULE'					=> 'Lisää moduuli',
-	'ADD_MODULE_CONFIRM'			=> 'Haluatko varmasti lisätä valitun moduulin valittuun moodiin??',
+	'ADD_MODULE_CONFIRM'			=> 'Haluatko varmasti lisätä valitun moduulin valitulla tilalla?',
 	'ADD_MODULE_TITLE'				=> 'Lisää moduuli',
 
-	'CANNOT_REMOVE_MODULE'	=> 'Moduulin poisto epäonnistui, koska sille on annettu jälkeläisiä. Ole hyvä ja poista tai siirrä kaikki jälkeläiset poistaaksesi tämän moduulin',
+	'CANNOT_REMOVE_MODULE'	=> 'Moduulia ei voi poistaa, koska sillä on alakohteita. Poista tai siirrä ensin kaikki alakohteet.',
 	'CATEGORY'				=> 'Kategoria',
-	'CHOOSE_MODE'			=> 'Valitse moduulin moodi',
-	'CHOOSE_MODE_EXPLAIN'	=> 'Valitse moduulissa käytettävä moodi.',
+	'CHOOSE_MODE'			=> 'Valitse moduulin tila',
+	'CHOOSE_MODE_EXPLAIN'	=> 'Valitse moduulissa käytettävä tila.',
 	'CHOOSE_MODULE'			=> 'Valitse moduuli',
 	'CHOOSE_MODULE_EXPLAIN'	=> 'Valitse tämän moduulin kutsuma tiedosto.',
 	'CREATE_MODULE'			=> 'Luo uusi moduuli',
@@ -52,29 +52,29 @@ $lang = array_merge($lang, array(
 	'DELETE_MODULE_CONFIRM'	=> 'Haluatko varmasti poistaa tämän moduulin?',
 
 	'EDIT_MODULE'			=> 'Muokkaa moduulia',
-	'EDIT_MODULE_EXPLAIN'	=> 'Täällä voit lisätä moduuliin sidottuja asetuksia',
+	'EDIT_MODULE_EXPLAIN'	=> 'Täällä voit lisätä moduuliin sidottuja asetuksia.',
 
 	'HIDDEN_MODULE'			=> 'Piilotettu moduuli',
 
 	'MODULE'					=> 'Moduuli',
-	'MODULE_ADDED'				=> 'Moduuli on lisätty',
-	'MODULE_DELETED'			=> 'Moduuli on poistettu',
-	'MODULE_DISPLAYED'			=> 'Moduulin näyttö',
-	'MODULE_DISPLAYED_EXPLAIN'	=> 'Mikäli et halua näyttää tätä moduulia, mutta haluat silti käyttää sitä, valitse tähän "ei".',
-	'MODULE_EDITED'				=> 'Moduulin muokkaus onnistui',
+	'MODULE_ADDED'				=> 'Moduuli on lisätty.',
+	'MODULE_DELETED'			=> 'Moduuli on poistettu.',
+	'MODULE_DISPLAYED'			=> 'Näytä moduuli',
+	'MODULE_DISPLAYED_EXPLAIN'	=> 'Jos et halua näyttää tätä moduulia, mutta haluat silti käyttää sitä, valitse tähän ”Ei”.',
+	'MODULE_EDITED'				=> 'Moduulia on muokattu.',
 	'MODULE_ENABLED'			=> 'Moduuli on käytössä',
-	'MODULE_LANGNAME'			=> 'Moduulin kielen nimi',
-	'MODULE_LANGNAME_EXPLAIN'	=> 'Anna moduulissa näytettävä nimi. Käytä kielitiedoston vakiota, jos haluat käyttää kielitiedostossa olevaa nimeä.',
+	'MODULE_LANGNAME'			=> 'Moduulin kielinimi',
+	'MODULE_LANGNAME_EXPLAIN'	=> 'Anna moduulin näytettävä nimi. Käytä kielitiedoston vakiota, jos haluat käyttää kielitiedostossa olevaa nimeä.',
 	'MODULE_TYPE'				=> 'Moduulin tyyppi',
 
-	'NO_CATEGORY_TO_MODULE'	=> 'En voi luoda kategoriasta moduulia. Ole hyvä ja poista tai siirrä kaikki jälkeläiset ennen kuin yrität uudelleen.',
-	'NO_MODULE'				=> 'Moduulia ei löytynyt',
-	'NO_MODULE_ID'			=> 'Moduulin tunnistetta ei ole määritelty',
-	'NO_MODULE_LANGNAME'	=> 'Moduulin kielipaketista haettavaa nimeä ei löytynyt',
-	'NO_PARENT'				=> 'Ei isäntää',
+	'NO_CATEGORY_TO_MODULE'	=> 'Kategoriaa ei voi muuttaa moduuliksi. Poista tai siirrä kaikki sen alakohteet, ennen kuin yrität uudelleen.',
+	'NO_MODULE'				=> 'Moduulia ei löytynyt.',
+	'NO_MODULE_ID'			=> 'Moduulin ID:tä ei ole määritelty.',
+	'NO_MODULE_LANGNAME'	=> 'Moduulin kielinimeä ei ole määritetty.',
+	'NO_PARENT'				=> 'Ei isäntämoduulia',
 
-	'PARENT'				=> 'Isäntä',
-	'PARENT_NO_EXIST'		=> 'Isäntää ei ole olemassa',
+	'PARENT'				=> 'Isäntämoduuli',
+	'PARENT_NO_EXIST'		=> 'Isäntämoduulia ei ole olemassa.',
 
 	'SELECT_MODULE'			=> 'Valitse moduuli',
 ));

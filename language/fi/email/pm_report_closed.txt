@@ -1,8 +1,9 @@
-Subject: Ilmoitus suljettu - "{PM_SUBJECT}"
+Subject: Raportti suljettu - ”{PM_SUBJECT}”
 
-Terve {USERNAME},
+Hei {USERNAME},
 
-Sait tämän viestin, koska ilmoitit yksityisviestin otsikolla "{PM_SUBJECT}", "{SITENAME}" -sivustolla. Ylläpitäjä tai valvoja on käsitellyt ilmoituksen. Ilmoitus on suljettu ja jos haluat lisätietoja tapauksesta, ole hyvä ja lähetä yksityisviesti käyttäjälle nimeltä {CLOSER_NAME}.
+Yksityisviestistä ”{PM_SUBJECT}” sivustolla ”{SITENAME}” tekemäsi raportin on käsitellyt valvoja tai ylläpitäjä. Raportti on nyt suljettu.
 
+Jos sinulla on lisäkysymyksiä, ota yhteyttä käyttäjään {CLOSER_NAME} yksityisviestillä.
 
 {EMAIL_SIG}

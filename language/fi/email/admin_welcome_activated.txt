@@ -1,9 +1,9 @@
-Subject: Käyttäjätunnukset on aktivoitu
+Subject: Tili on aktivoitu
 
-Terve {USERNAME},
+Hei {USERNAME},
 
-Ylläpitäjä on aktivoinut käyttäjätunnuksesi "{SITENAME}" sivustolla. Voit kirjautua sisään.
+Ylläpitäjä on aktivoinut tilisi sivustolla ”{SITENAME}”. Voit kirjautua sisään.
 
-Salasanasi on talletettu tietokantaamme turvallisesti eikä sitä voi palauttaa sieltä. Mikäli unohdat salasanasi, voit alustaa sen käyttämällä käyttäjätunnukseesi liitettyä sähköpostiosoitettasi.
+Salasanasi on tallennettu turvallisesti tietokantaamme, eikä sitä voi palauttaa. Jos unohdat salasanasi, voit nollata sen tiliisi liitetyn sähköpostiosoitteen avulla.
 
 {EMAIL_SIG}

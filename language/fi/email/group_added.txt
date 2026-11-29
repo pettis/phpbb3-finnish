@@ -2,8 +2,8 @@ Subject: Sinut on lisätty ryhmään
 
 Onneksi olkoon,
 
-Sinut on lisätty "{GROUP_NAME}" -ryhmään, {SITENAME} -sivustolla.
-Tämän on tehnyt ryhmän valvoja tai sivuston ylläpitäjä. Ota yhteyttä heihin saadaksesi lisätietoja
+Sinut on lisätty ryhmään ”{GROUP_NAME}” sivustolla ”{SITENAME}”.
+Tämän on tehnyt ryhmän johtaja tai sivuston ylläpitäjä. Ota yhteyttä heihin saadaksesi lisätietoja.
 
 Voit katsoa ryhmän tietoja täällä:
 {U_GROUP}

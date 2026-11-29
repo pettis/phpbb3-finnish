@@ -1,12 +1,12 @@
 <?php
 /**
- *
- * This file is part of the Finnish language pack
- *
- * @copyright (c) phpBB Suomi <https://www.phpbbsuomi.com>
- * @license GNU General Public License, version 2 (GPL-2.0)
- *
- */
+*
+* This file is part of the Finnish language pack
+*
+* @copyright (c) phpBB Suomi <https://www.phpbbsuomi.com>
+* @license GNU General Public License, version 2 (GPL-2.0)
+*
+*/
 
 /**
 * DO NOT CHANGE
@@ -21,7 +21,7 @@ if (empty($lang) || !is_array($lang))
 	$lang = array();
 }
 
-// DEVELOPERS PLEASE NOTE 
+// DEVELOPERS PLEASE NOTE
 //
 // All language files should use UTF-8 as their encoding and the files must not contain a BOM.
 //
@@ -35,26 +35,26 @@ if (empty($lang) || !is_array($lang))
 
 // Email settings
 $lang = array_merge($lang, array(
-	'ACP_MASS_EMAIL_EXPLAIN'		=> 'Täältä voit lähettää sähköpostia kaikille käyttäjille, tai vain tietylle käyttäjäryhmälle, <strong>jotka ovat valinneet haluavansa vastaanottaa sähköposteja</strong>. Sähköpostiviesti lähetetään käyttäen ylläpitäjän sähköpostiosoitetta lähettäjänä ja lähettämällä jokainen viesti piilokopiona (BCC). Oletuksena viestiin sisällytetään vain 20 vastaanottajaa ja mikäli vastaanottajia on enemmän, lähetetään useampi sähköposti. Mikäli lähetät viestin käyttäjäryhmälle, jossa on paljon jäseniä, odota rauhassa äläkä keskeytä toimintoa ennen kuin se on valmis. On aivan normaalia, että sähköpostin lähetykseen kuluu aikaa. Saat ilmoituksen, kun viestit ovat lähetetyt.',
+	'ACP_MASS_EMAIL_EXPLAIN'		=> 'Täältä voit lähettää sähköpostiviestin joko kaikille käyttäjille tai kaikille tietyn ryhmän käyttäjille, <strong>joilla on joukkosähköpostien vastaanotto otettu käyttöön</strong>. Viesti lähetetään annettuun ylläpidon sähköpostiosoitteeseen, ja kaikki vastaanottajat saavat siitä piilokopion (BCC). Oletuksena yhteen sähköpostiin sisällytetään vain 20 vastaanottajaa, ja jos vastaanottajia on enemmän, lähetetään useampi sähköposti. Jos lähetät viestin suurelle joukolle, odota rauhassa lähetyksen jälkeen äläkä keskeytä sivun latautumista. Joukkosähköpostin lähettäminen kestää normaalisti pitkään, ja saat ilmoituksen, kun toiminto on valmis.',
 	'ALL_USERS'						=> 'Kaikki käyttäjät',
 
-	'COMPOSE'				=> 'Luo uusi',
+	'COMPOSE'				=> 'Kirjoita',
 
-	'EMAIL_SEND_ERROR'		=> 'Viestin lähetyksessä tapahtui yksi tai useampi virhe. Ole hyvä ja tarkista %sVirhelokista%s tarkemmat virheilmoitukset.',
+	'EMAIL_SEND_ERROR'		=> 'Sähköpostin lähetyksessä tapahtui yksi tai useampi virhe. Tarkista tarkemmat virheilmoitukset %svirheiden lokista%s.',
 	'EMAIL_SENT'			=> 'Viestisi on lähetetty.',
 	'EMAIL_SENT_QUEUE'		=> 'Viestisi odottaa lähetystä.',
 
-	'LOG_SESSION'			=> 'Kirjaa sähköpostin tapahtumat kriittiseen lokiin',
+	'LOG_SESSION'			=> 'Kirjaa sähköpostin lähetysistunto virheiden lokiin',
 
 	'SEND_IMMEDIATELY'		=> 'Lähetä heti',
 	'SEND_TO_GROUP'			=> 'Lähetä ryhmälle',
 	'SEND_TO_USERS'			=> 'Lähetä käyttäjille',
-	'SEND_TO_USERS_EXPLAIN'	=> 'Tähän laitetut nimet ohittavat mahdolliset käyttäjäryhmien valinnat. Laita jokainen käyttäjätunnus omalle riville.',
+	'SEND_TO_USERS_EXPLAIN'	=> 'Tähän kirjoitetut nimet ohittavat yllä valitun ryhmän. Kirjoita jokainen käyttäjätunnus omalle rivilleen.',
 
 	'MAIL_BANNED'			=> 'Lähetä viesti porttikiellossa oleville käyttäjille',
-	'MAIL_BANNED_EXPLAIN'	=> 'Voit valita ryhmäviestin lähetyksen yhteydessä saavatko myös porttikiellossa olevat käyttäjät postia.',	
+	'MAIL_BANNED_EXPLAIN'	=> 'Kun lähetät joukkosähköpostin ryhmälle, voit valita tässä, saavatko myös porttikiellossa olevat käyttäjät sähköpostin.',
 	'MAIL_HIGH_PRIORITY'	=> 'Korkea',
-	'MAIL_LOW_PRIORITY'		=> 'Pieni',
+	'MAIL_LOW_PRIORITY'		=> 'Matala',
 	'MAIL_NORMAL_PRIORITY'	=> 'Normaali',
 	'MAIL_PRIORITY'			=> 'Sähköpostin tärkeys',
 	'MASS_MESSAGE'			=> 'Viestisi',

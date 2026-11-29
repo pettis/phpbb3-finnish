@@ -1,12 +1,12 @@
 <?php
 /**
- *
- * This file is part of the Finnish language pack
- *
- * @copyright (c) phpBB Suomi <https://www.phpbbsuomi.com>
- * @license GNU General Public License, version 2 (GPL-2.0)
- *
- */
+*
+* This file is part of the Finnish language pack
+*
+* @copyright (c) phpBB Suomi <https://www.phpbbsuomi.com>
+* @license GNU General Public License, version 2 (GPL-2.0)
+*
+*/
 
 /**
 * DO NOT CHANGE
@@ -18,10 +18,10 @@ if (!defined('IN_PHPBB'))
 
 if (empty($lang) || !is_array($lang))
 {
-	$lang = array();
+	$lang = [];
 }
 
-// DEVELOPERS PLEASE NOTE 
+// DEVELOPERS PLEASE NOTE
 //
 // All language files should use UTF-8 as their encoding and the files must not contain a BOM.
 //
@@ -33,54 +33,56 @@ if (empty($lang) || !is_array($lang))
 // equally where a string contains only two placeholders which are used to wrap text
 // in a url you again do not need to specify an order e.g., 'Click %sHERE%s' is fine
 
-$lang = array_merge($lang, array(
-	'ACP_STYLES_EXPLAIN'	=> 'Täällä voit muokata käytettävissä olevia tyylejä. Voit muokata jo asennettuja tyylejä, poistaa, poistaa käytöstä, ottaa käyttöön asentaa uusia. Voit katsoa miltä uusi tyyli näyttää käyttämällä esikatselua. Tilasto näyttää myös kuinka monta käyttäjää on asettanut tietyntyylin omaksi tyylikseen. Huomaa, että käyttäjän tyylin ohitus ei näy tässä listassa.',
+$lang = array_merge($lang, [
+	'ACP_STYLES_EXPLAIN'						=> 'Täällä voit hallita keskustelufoorumillasi käytettävissä olevia tyylejä.<br>Huomaa, että tyylin ”<strong>prosilver</strong>” asennusta ei voi poistaa, koska se on phpBB:n oletustyyli ja ensisijainen päätyyli.',
 
-	'CANNOT_BE_INSTALLED'			=> 'Ei voi asentaa',
-	'CONFIRM_UNINSTALL_STYLES'		=> 'Haluatko varmasti poistaa valitsemasi tyylit?',
-	'COPYRIGHT'						=> 'Copyright',
+	'CANNOT_BE_INSTALLED'						=> 'Ei voi asentaa',
+	'CONFIRM_UNINSTALL_STYLES'					=> 'Haluatko varmasti poistaa valitsemiesi tyylien asennuksen?',
+	'COPYRIGHT'									=> 'Copyright',
 
-	'DEACTIVATE_DEFAULT'		=> 'Et voi poistaa oletustyyliä käytöstä.',
-	'DELETE_FROM_FS'			=> 'Poista tiedostojärjestelmästä',
-	'DELETE_STYLE_FILES_FAILED'	=> 'Virhe style tiedoston poistossa "%s".',
-	'DELETE_STYLE_FILES_SUCCESS'	=> 'Style tiedosto "%s" poistettu.',
-	'DETAILS'					=> 'Tiedot',
+	'DEACTIVATE_DEFAULT'						=> 'Et voi poistaa oletustyyliä käytöstä.',
+	'DELETE_FROM_FS'							=> 'Poista tiedostojärjestelmästä',
+	'DELETE_STYLE_FILES_FAILED'					=> 'Virhe poistettaessa tyylin ”%s” tiedostoja.',
+	'DELETE_STYLE_FILES_SUCCESS'				=> 'Tyylin ”%s” tiedostot on poistettu.',
+	'DETAILS'									=> 'Tiedot',
 
-	'INHERITING_FROM'			=> 'Lainaa komponentteja tyylistä',
-	'INSTALL_STYLE'				=> 'Asenna tyyli',
-	'INSTALL_STYLES'			=> 'Asenna tyylejä',
-	'INSTALL_STYLES_EXPLAIN'	=> 'Täällä voit asentaa uuden tyylin ja mahdollisesti siihen liittyviä elementtejä. Mikäli jotkin elementit ovat jo asennettu. Nitä ei ylikirjoiteta. Jotkut tyylit vaativat tiettyjen elementtien olevan asennettu. Mikäli näitä tyylin vaatimia elementtejä ei ole asennettu. Siitä ilmoitetaan.',
-	'INVALID_STYLE_ID'			=> 'Tyyli ID ei kelpaa.',
+	'INHERITING_FROM'							=> 'Perii tyylistä',
+	'INSTALL_STYLE'								=> 'Asenna tyyli',
+	'INSTALL_STYLES'							=> 'Asenna tyylejä',
+	'INSTALL_STYLES_EXPLAIN'					=> 'Täällä voit asentaa uusia tyylejä.<br>Jos et löydä tiettyä tyyliä alla olevasta listasta, tarkista, onko se jo asennettu. Jos sitä ei ole asennettu, tarkista, että se on siirretty palvelimelle oikein.',
+	'INVALID_STYLE_ID'							=> 'Tyylin tunniste ei kelpaa.',
 
-	'NO_MATCHING_STYLES_FOUND'	=> 'Ei löydy etsimääsi tyyliä.',
-	'NO_UNINSTALLED_STYLE'		=> 'En löytänyt asentamattomia tyylejä',
+	'NO_MATCHING_STYLES_FOUND'					=> 'Hakuasi vastaavia tyylejä ei löytynyt.',
+	'NO_UNINSTALLED_STYLE'						=> 'Asentamattomia tyylejä ei löytynyt.',
 
-	'PURGED_CACHE'				=> 'Välimuisti tyhjennetty.',
+	'PURGED_CACHE'								=> 'Välimuisti on tyhjennetty.',
 
-	'REQUIRES_STYLE'			=> 'Tämä tyyli tarvitsee "%s" olla asennettu.',
+	'REQUIRES_STYLE'							=> 'Tämä tyyli edellyttää, että tyyli ”%s” on asennettu.',
 
-	'STYLE_ACTIVATE'			=> 'Aktivoi',
-	'STYLE_ACTIVE'				=> 'Aktiivinen',
-	'STYLE_DEACTIVATE'			=> 'Deaktivoi',
-	'STYLE_DEFAULT'				=> 'Aseta oletustyyliksi',
-	'STYLE_DEFAULT_CHANGE_INACTIVE'	=> 'Tyyli pitää ensin aktivoida ja senjälkeen asettaa se oletustyyliksi.',
-	'STYLE_ERR_INVALID_PARENT'	=> 'Annettu nimi ei kelpaa.',
-	'STYLE_ERR_NAME_EXIST'		=> 'Tämän niminen tyyli on jo olemassa',
-	'STYLE_ERR_STYLE_NAME'		=> 'Sinun täytyy antaa nimi tälle tyylille',
-	'STYLE_INSTALLED'			=> 'Tyyli "%s" on asennettu.',
+	'STYLE_ACTIVATE'							=> 'Ota käyttöön',
+	'STYLE_ACTIVE'								=> 'Käytössä',
+	'STYLE_DEACTIVATE'							=> 'Poista käytöstä',
+	'STYLE_DEFAULT'								=> 'Aseta oletustyyliksi',
+	'STYLE_DEFAULT_CHANGE_INACTIVE'				=> 'Tyyli täytyy ensin ottaa käyttöön, ennen kuin sen voi asettaa oletustyyliksi.',
+	'STYLE_ERR_INVALID_PARENT'					=> 'Päätyyli ei kelpaa.',
+	'STYLE_ERR_NAME_EXIST'						=> 'Tämänniminen tyyli on jo olemassa.',
+	'STYLE_ERR_STYLE_NAME'						=> 'Sinun täytyy antaa nimi tälle tyylille.',
+	'STYLE_INSTALLED'							=> 'Tyyli ”%s” on asennettu.',
 	'STYLE_INSTALLED_RETURN_INSTALLED_STYLES'	=> 'Palaa asennettujen tyylien listaan',
 	'STYLE_INSTALLED_RETURN_UNINSTALLED_STYLES'	=> 'Asenna lisää tyylejä',
-	'STYLE_NAME'				=> 'Tyylin nimi',
-	'STYLE_NAME_RESERVED'		=> 'Tyyliä "%s" ei voi asentaa, koska tiedostonimi on jo käytössä.',
-	'STYLE_NOT_INSTALLED'		=> 'Tyyli "%s" ei asennettu.',
-	'STYLE_PATH'				=> 'Tyylin polku',
-	'STYLE_UNINSTALL'			=> 'Poista',
-	'STYLE_UNINSTALL_DEPENDENT'	=> 'Tyyliä "%s" ei voi poistaa koska sillä on alatyylejä.',
-	'STYLE_UNINSTALLED'			=> 'Tyyli "%s" poistettu.',
-    'STYLE_PHPBB_VERSION'		=> 'phpBB-versio',
-	'STYLE_USED_BY'				=> 'Käyttäjien lkm',
-    'STYLE_VERSION'				=> 'Tyylin versio',
-        'UNINSTALL_PROSILVER'           => 'Et voi poistaa tyyliä "prosilver".',
-	'UNINSTALL_DEFAULT'		=> 'Et voi poistaa oletus tyyliä.',
-	'BROWSE_STYLES_DATABASE'	=> 'Selaa tyylien tietokantaa',
-));
+	'STYLE_NAME'								=> 'Tyylin nimi',
+	'STYLE_NAME_RESERVED'						=> 'Tyyliä ”%s” ei voi asentaa, koska nimi on varattu.',
+	'STYLE_NOT_INSTALLED'						=> 'Tyyliä ”%s” ei asennettu.',
+	'STYLE_PATH'								=> 'Tyylin polku',
+	'STYLE_UNINSTALL'							=> 'Poista asennus',
+	'STYLE_UNINSTALL_DEPENDENT'					=> 'Tyylin ”%s” asennusta ei voi poistaa, koska sillä on alatyylejä.',
+	'STYLE_UNINSTALLED'							=> 'Tyylin ”%s” asennus on poistettu.',
+	'STYLE_PHPBB_VERSION'						=> 'phpBB-versio',
+	'STYLE_USED_BY'								=> 'Käyttäjät (botit mukaan lukien)',
+	'STYLE_VERSION'								=> 'Tyylin versio',
+
+	'UNINSTALL_PROSILVER'						=> 'Et voi poistaa tyylin ”prosilver” asennusta.',
+	'UNINSTALL_DEFAULT'							=> 'Et voi poistaa oletustyylin asennusta.',
+
+	'BROWSE_STYLES_DATABASE'					=> 'Selaa tyylien tietokantaa',
+]);

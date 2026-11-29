@@ -1,12 +1,12 @@
 <?php
 /**
- *
- * This file is part of the Finnish language pack
- *
- * @copyright (c) phpBB Suomi <https://www.phpbbsuomi.com>
- * @license GNU General Public License, version 2 (GPL-2.0)
- *
- */
+*
+* This file is part of the Finnish language pack
+*
+* @copyright (c) phpBB Suomi <https://www.phpbbsuomi.com>
+* @license GNU General Public License, version 2 (GPL-2.0)
+*
+*/
 
 /**
 * DO NOT CHANGE
@@ -35,41 +35,41 @@ if (empty($lang) || !is_array($lang))
 
 $lang = array_merge($lang, array(
 	'PLUPLOAD_ADD_FILES'		=> 'Lisää tiedostoja',
-	'PLUPLOAD_ADD_FILES_TO_QUEUE'	=> 'Lisää tiedostoja lataus jonoon ja paina "start".',
-	'PLUPLOAD_ALREADY_QUEUED'	=> '%s tiedosto on jo jonossa.',
+	'PLUPLOAD_ADD_FILES_TO_QUEUE'	=> 'Lisää tiedostoja lähetysjonoon ja napsauta käynnistyspainiketta.',
+	'PLUPLOAD_ALREADY_QUEUED'	=> 'Tiedosto %s on jo jonossa.',
 	'PLUPLOAD_CLOSE'			=> 'Sulje',
-	'PLUPLOAD_DRAG'				=> 'Vedä tiedostot tänne			.',
+	'PLUPLOAD_DRAG'				=> 'Vedä tiedostot tänne.',
 	'PLUPLOAD_DUPLICATE_ERROR'	=> 'Tiedosto on jo olemassa.',
-	'PLUPLOAD_DRAG_TEXTAREA'	=> 'Voit liittää tiedostoja vetämällä ne viesti laatikkoon.',
-	'PLUPLOAD_ERR_INPUT'		=> 'Annettua lauseketta ei voi avata.',
-	'PLUPLOAD_ERR_MOVE_UPLOADED'	=> 'Virhe ladatun tiedoston siirrossa.',
-	'PLUPLOAD_ERR_OUTPUT'		=> 'Virhe lähtevän tiedon avauksessa.',
-	'PLUPLOAD_ERR_FILE_TOO_LARGE'	=> 'Tiedosto liian suuri:',
-	'PLUPLOAD_ERR_FILE_COUNT'	=> 'Tiedoston lukumäärä virhe.',
-	'PLUPLOAD_ERR_FILE_INVALID_EXT'	=> 'Tiedoston loppuliite ei kelpaa:',
-	'PLUPLOAD_ERR_RUNTIME_MEMORY'	=> 'Ohjelmamuisti täynnä.',
-	'PLUPLOAD_ERR_UPLOAD_URL'	=> 'Kohde URL virheellinen tai sitä ei ole.',
-	'PLUPLOAD_EXTENSION_ERROR'	=> 'Tiedoston loppuliite virheellinen.',
+	'PLUPLOAD_DRAG_TEXTAREA'	=> 'Voit myös liittää tiedostoja vetämällä ne viestikenttään.',
+	'PLUPLOAD_ERR_INPUT'		=> 'Syötevirran avaaminen epäonnistui.',
+	'PLUPLOAD_ERR_MOVE_UPLOADED'	=> 'Lähetetyn tiedoston siirtäminen epäonnistui.',
+	'PLUPLOAD_ERR_OUTPUT'		=> 'Tulostevirran avaaminen epäonnistui.',
+	'PLUPLOAD_ERR_FILE_TOO_LARGE'	=> 'Tiedosto on liian suuri:',
+	'PLUPLOAD_ERR_FILE_COUNT'	=> 'Tiedostojen lukumäärävirhe.',
+	'PLUPLOAD_ERR_FILE_INVALID_EXT'	=> 'Tiedoston tunniste ei kelpaa:',
+	'PLUPLOAD_ERR_RUNTIME_MEMORY'	=> 'Suoritusympäristön muisti loppui.',
+	'PLUPLOAD_ERR_UPLOAD_URL'	=> 'Lähetyksen URL-osoite voi olla väärä, tai sitä ei ole olemassa.',
+	'PLUPLOAD_EXTENSION_ERROR'	=> 'Virhe tiedoston tunnisteessa.',
 	'PLUPLOAD_FILE'				=> 'Tiedosto: %s',
-	'PLUPLOAD_FILE_DETAILS'		=> 'Tiedosto: %s, koko: %d, max tiedoston koko: %d',
+	'PLUPLOAD_FILE_DETAILS'		=> 'Tiedosto: %s, koko: %d, tiedoston enimmäiskoko: %d',
 	'PLUPLOAD_FILENAME'			=> 'Tiedostonimi',
-	'PLUPLOAD_FILES_QUEUED'		=> '%d tiedostoa jonossa',
+	'PLUPLOAD_FILES_QUEUED'		=> 'Jonossa tiedostoja: %d',
 	'PLUPLOAD_GENERIC_ERROR'	=> 'Yleinen virhe.',
-	'PLUPLOAD_HTTP_ERROR'		=> 'HTTP virhe.',
-	'PLUPLOAD_IMAGE_FORMAT'		=> 'Kuvan tiedostomuoto joko väärä tai ei mahdollinen.',
+	'PLUPLOAD_HTTP_ERROR'		=> 'HTTP-virhe.',
+	'PLUPLOAD_IMAGE_FORMAT'		=> 'Kuvan tiedostomuoto on joko väärä tai sitä ei tueta.',
 	'PLUPLOAD_INIT_ERROR'		=> 'Alustusvirhe.',
-	'PLUPLOAD_IO_ERROR'			=> 'IO virhe.',
-	'PLUPLOAD_NOT_APPLICABLE'	=> 'N/A',
-	'PLUPLOAD_SECURITY_ERROR'	=> 'Turvallisuus virhe.',
+	'PLUPLOAD_IO_ERROR'			=> 'IO-virhe.',
+	'PLUPLOAD_NOT_APPLICABLE'	=> 'Ei saatavilla',
+	'PLUPLOAD_SECURITY_ERROR'	=> 'Tietoturvavirhe.',
 	'PLUPLOAD_SELECT_FILES'		=> 'Valitse tiedostot',
 	'PLUPLOAD_SIZE'				=> 'Koko',
-	'PLUPLOAD_SIZE_ERROR'		=> 'Tiedoston koko virhe.',
+	'PLUPLOAD_SIZE_ERROR'		=> 'Tiedostokokovirhe.',
 	'PLUPLOAD_STATUS'			=> 'Tila',
-	'PLUPLOAD_START_UPLOAD'		=> 'Käynnistä lataus',
-	'PLUPLOAD_START_CURRENT_UPLOAD'	=> 'Käynnistä jonon lataus',
-	'PLUPLOAD_STOP_UPLOAD'		=> 'Keskeytä lataus',
-	'PLUPLOAD_STOP_CURRENT_UPLOAD'	=> 'Keskeytä käynnissäoleva lataus',
+	'PLUPLOAD_START_UPLOAD'		=> 'Aloita lähetys',
+	'PLUPLOAD_START_CURRENT_UPLOAD'	=> 'Aloita jonon lähetys',
+	'PLUPLOAD_STOP_UPLOAD'		=> 'Keskeytä lähetys',
+	'PLUPLOAD_STOP_CURRENT_UPLOAD'	=> 'Keskeytä käynnissä oleva lähetys',
 	// Note: This string is formatted independently by plupload and so does not
 	// use the same formatting rules as normal phpBB translation strings
-	'PLUPLOAD_UPLOADED'			=> 'Ladattu %d/%d tiedostoa',
+	'PLUPLOAD_UPLOADED'			=> 'Lähetetty %d/%d tiedostoa',
 ));

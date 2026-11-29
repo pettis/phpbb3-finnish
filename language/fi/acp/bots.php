@@ -1,12 +1,12 @@
 <?php
 /**
- *
- * This file is part of the Finnish language pack
- *
- * @copyright (c) phpBB Suomi <https://www.phpbbsuomi.com>
- * @license GNU General Public License, version 2 (GPL-2.0)
- *
- */
+*
+* This file is part of the Finnish language pack
+*
+* @copyright (c) phpBB Suomi <https://www.phpbbsuomi.com>
+* @license GNU General Public License, version 2 (GPL-2.0)
+*
+*/
 
 /**
 * DO NOT CHANGE
@@ -35,35 +35,38 @@ if (empty($lang) || !is_array($lang))
 
 // Bot settings
 $lang = array_merge($lang, array(
-	'BOTS'				=> 'Bottien hallinta',
-	'BOTS_EXPLAIN'		=> '&quot;Botit&quot;, &quot;spiderit&quot; ja &quot;ryömijät&quot; ovat automaattisia ohjelmia, jotka vierailevat sivustollasi. Näitä käytetään yleensä hakukoneiden toimesta omien tietokantojensa päivittämiseen. Botit eivät välttämättä osaa käyttää istuntoja oikein, joten ne voivat vääristää käyttäjien määrää, kuormittaa palvelinta ja joissain tapauksissa jopa epäonnistua sivuston lukemisessa hakukoneita varten. Täällä voit asettaa erityisen käyttäjän näille korjataksesi aiheutuneita ongelmia.',
-	'BOT_ACTIVATE'		=> 'Aktivoi',
-	'BOT_ACTIVE'		=> 'Botti on aktiivinen',
+	'BOTS'				=> 'Hallitse botteja',
+	'BOTS_EXPLAIN'		=> '”Botit”, ”hakurobotit” ja ”indeksointirobotit” ovat automaattisia ohjelmia, joita hakukoneet yleensä käyttävät tietokantojensa päivittämiseen. Botit eivät välttämättä osaa käyttää istuntoja oikein, joten ne voivat vääristää käyttäjien määrää, kuormittaa palvelinta ja joissain tapauksissa jopa epäonnistua sivuston indeksoinnissa. Täällä voit määrittää niille erityisen käyttäjätyypin näiden ongelmien ratkaisemiseksi.',
+	'BOT_ACTIVATE'		=> 'Ota käyttöön',
+	'BOT_ACTIVE'		=> 'Botti on käytössä',
 	'BOT_ADD'			=> 'Lisää botti',
-	'BOT_ADDED'			=> 'Uusi botti on lisätty',
+	'BOT_ADDED'			=> 'Uusi botti on lisätty.',
 	'BOT_AGENT'			=> 'Agentin vastaavuus',
-	'BOT_AGENT_EXPLAIN'	=> 'Merkkijono, joka täsmää botin selaimen agenttiin; osittaiset vastaavuudet ovat sallittu.',
+	'BOT_AGENT_EXPLAIN'	=> 'Merkkijono, joka täsmää botin selaimen agenttiin; osittaiset vastaavuudet ovat sallittuja.',
 	'BOT_DEACTIVATE'	=> 'Poista käytöstä',
-	'BOT_DELETED'		=> 'Botti on poistettu',
+	'BOT_DELETED'		=> 'Botti on poistettu.',
 	'BOT_EDIT'			=> 'Muokkaa botteja',
-	'BOT_EDIT_EXPLAIN'	=> 'Täällä voit lisätä tai muokata olemassaolevan botin tietoja. Voit määrittää agentin merkkijonon ja/tai yhden tai useamman IP-osoitteen (tai osoitealueen) josta haetaan vastaavuutta. Ole varovainen, kun määrittelet agentin merkkijonoja tai osoitteita. Voit myös valita boteille näytettävän kielen ja tyylin. Voit mahdollisesti pienentää kaistasi käyttöä antamalla boteille jonkin yksinkertaisen tyylin. Muista myös asettaa botien oikeudet omassa ryhmässään.',
+	'BOT_EDIT_EXPLAIN'	=> 'Täällä voit lisätä tai muokata olemassa olevan botin tietoja. Voit määrittää agentin merkkijonon ja/tai yhden tai useamman IP-osoitteen (tai osoitealueen), joiden perusteella botti tunnistetaan. Ole varovainen, kun määrittelet agentin merkkijonoja tai osoitteita. Voit myös määrittää tyylin ja kielen, joilla botti näkee keskustelufoorumin. Voit mahdollisesti pienentää kaistasi käyttöä antamalla boteille jonkin yksinkertaisen tyylin. Muista myös asettaa asianmukaiset oikeudet erityisryhmälle ”Botit”.',
+	'BOT_GROUP'			=> 'Botin ryhmä',
+	'BOT_GROUP_EXPLAIN'	=> 'Valitse ryhmä, johon tämä botti kuuluu.',
 	'BOT_LANG'			=> 'Botin kieli',
-	'BOT_LANG_EXPLAIN'	=> 'Botillle näytettävä kieli.',
-	'BOT_LAST_VISIT'	=> 'Vieraillut viimeksi',
+	'BOT_LANG_EXPLAIN'	=> 'Botille näytettävä kieli.',
+	'BOT_LAST_VISIT'	=> 'Viimeksi vieraillut',
 	'BOT_IP'			=> 'Botin IP-osoite',
-	'BOT_IP_EXPLAIN'	=> 'Osittaiset vastaavuudet ovat sallittuja, erota osoitteet toisistaan puolipisteellä.',
+	'BOT_IP_EXPLAIN'	=> 'Osittaiset vastaavuudet ovat sallittuja, erota osoitteet toisistaan pilkulla.',
 	'BOT_NAME'			=> 'Botin nimi',
 	'BOT_NAME_EXPLAIN'	=> 'Käytetään vain omaan tietoosi.',
-	'BOT_NAME_TAKEN'	=> 'Tämä nimi on jo käytössä, joten sitä ei voi antaa botille.',
+	'BOT_NAME_TAKEN'	=> 'Tämä nimi on jo käytössä keskustelufoorumillasi, joten sitä ei voi antaa botille.',
 	'BOT_NEVER'			=> 'Ei koskaan',
 	'BOT_STYLE'			=> 'Botin tyyli',
-	'BOT_STYLE_EXPLAIN'	=> 'Botille näytettävä tyyli.',
-	'BOT_UPDATED'		=> 'Olemassaoleva botti on päivitetty.',
+	'BOT_STYLE_EXPLAIN'	=> 'Tyyli, jolla botti näkee keskustelufoorumin.',
+	'BOT_UPDATED'		=> 'Olemassa oleva botti on päivitetty.',
 
-	'ERR_BOT_AGENT_MATCHES_UA'	=> 'Antamasi botin agentti on samankaltainen, kuin jo käytössäsi oleva. Ole hyvä ja muokkaa tätä agenttia.',
-	'ERR_BOT_NO_IP'				=> 'Antamasi IP-osoite on epäkelpo tai isäntänimeä ei saatu selville.',
+	'ERR_BOT_AGENT_MATCHES_UA'	=> 'Antamasi botin agentti on samankaltainen kuin oman selaimesi agentti. Muokkaa tämän botin agenttia.',
+	'ERR_BOT_NO_IP'				=> 'Antamasi IP-osoite ei kelpaa tai isäntänimeä ei saatu selville.',
 	'ERR_BOT_NO_MATCHES'		=> 'Anna ainakin yksi IP tai merkkijono, josta botti voidaan tunnistaa.',
+	'ERR_BOT_NO_NAME'			=> 'Anna botille nimi.',
 
-	'NO_BOT'		=> 'Antamallasi tunnisteella ei löytynyt botteja',
-	'NO_BOT_GROUP'	=> 'Bottien käyttäjäryhmää ei löytynyt.',
+	'NO_BOT'		=> 'Antamallasi ID:llä ei löytynyt bottia.',
+	'NO_BOT_GROUP'	=> 'Bottien erityisryhmää ei löytynyt.',
 ));

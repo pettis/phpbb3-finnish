@@ -14,7 +14,14 @@ into Finnish.
 ## Translation rules
 - Translate against the English files of the same phpBB version, and say
   in the pull request which version that is.
-- Never add, remove or rename language keys.
+- Never add, remove or rename language keys relative to the English
+  file. When a new phpBB version adds keys or files, add them in the same
+  position as in English.
+- The one exception is the `dateformats` array in `common.php`: its keys
+  are PHP date formats and are Finnish ones (`d.m.Y H:i`, `j. F Y, H:i`).
+  Month and weekday names in `datetime` are lowercase, and months are in
+  the partitive (`tammikuuta`), because they only ever appear inside a
+  date.
 - Mirror the English file exactly: same key order, same comments, same
   blank lines, same tab alignment. Only the string values differ.
 - Keep placeholders and markup intact: `%s`, `%1$s`, `%d`, `{USERNAME}`,
@@ -33,6 +40,10 @@ into Finnish.
 - Plain standard Finnish (yleiskieli). No slang, and no anglicisms when an
   established Finnish term exists.
 - Sentence case for labels and buttons, as in the English source.
+- Quotation marks in running text are the Finnish ”…” (the same mark on
+  both sides), not “…” or "…". Straight quotes stay in HTML attributes,
+  code and BBCode examples.
+- Emails open with `Hei {USERNAME},`.
 - Same string, same translation everywhere. Check
   [GLOSSARY.md](GLOSSARY.md) first, then search the existing files.
 
@@ -62,9 +73,10 @@ in strings. If accepted, add them to `GLOSSARY.md` in the same pull request.
   message.
 
 ## Credit
-- Add yourself to the Translators list in [README.md](README.md) in your
-  first pull request. Append your name at the end; the list is in order
-  of first contribution.
+- Add yourself to the Translators list in
+  [language/fi/AUTHORS.md](language/fi/AUTHORS.md) in your first pull
+  request. Append your name at the end; the list is in order of first
+  contribution. The file ships with the language pack.
 - Use the name or nickname you want to be credited under. No GitHub
   account, real name or email is required to be listed.
 - Sent a fix some other way, for example through phpbbsuomi.com? The

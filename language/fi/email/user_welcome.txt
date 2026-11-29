@@ -1,8 +1,8 @@
-Subject: Tervetuloa "{SITENAME}"
+Subject: Tervetuloa {SITENAME} -keskustelufoorumille
 
 {WELCOME_MSG}
 
-Pidä tämä viesti tallessa. Käyttäjätunnuksesi on:
+Pidä tämä viesti tallessa. Tilisi tiedot ovat seuraavat:
 
 ----------------------------
 Käyttäjätunnus: {USERNAME}
@@ -10,8 +10,8 @@ Käyttäjätunnus: {USERNAME}
 Keskustelufoorumin osoite: {U_BOARD}
 ----------------------------
 
-Älä unohda salasanaasi, sillä se on salakirjoitettu tietokantaamme emmekä voi hakea sitä sieltä sinulle. Mikäli kuitenkin unohdat salasanasi, voit pyytää uuden käyttämällä sähköpostiosoitettasi.
+Salasanasi on tallennettu turvallisesti tietokantaamme, eikä sitä voi palauttaa. Jos unohdat salasanasi, voit nollata sen tiliisi liitetyn sähköpostiosoitteen avulla.
 
-Kiitoksia rekisteröitymisestä.
+Kiitos rekisteröitymisestä.
 
 {EMAIL_SIG}

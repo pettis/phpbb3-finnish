@@ -1,12 +1,12 @@
 <?php
 /**
- *
- * This file is part of the Finnish language pack
- *
- * @copyright (c) phpBB Suomi <https://www.phpbbsuomi.com>
- * @license GNU General Public License, version 2 (GPL-2.0)
- *
- */
+*
+* This file is part of the Finnish language pack
+*
+* @copyright (c) phpBB Suomi <https://www.phpbbsuomi.com>
+* @license GNU General Public License, version 2 (GPL-2.0)
+*
+*/
 
 /**
 * DO NOT CHANGE
@@ -34,29 +34,28 @@ if (empty($lang) || !is_array($lang))
 // in a url you again do not need to specify an order e.g., 'Click %sHERE%s' is fine
 
 $lang = array_merge($lang, array(
-	'CAPTCHA_QA'		=> 'Q&amp;A',
-	'CONFIRM_QUESTION_EXPLAIN'		=> 'Tämän kysymyksen tarkoitus on estää roskapostitusta foorumille.',
-	'CONFIRM_QUESTION_WRONG'		=> 'Olet antanut epäkelvon vastauksen kysymykseen.',
-	'CONFIRM_QUESTION_MISSING'	=> 'Roskapostieston kysymyksiä ei voitu hakea. Ota yhteyttä foorumin ylläpitoon.',
+	'CAPTCHA_QA'				=> 'Q&amp;A',
+	'CONFIRM_QUESTION_EXPLAIN'	=> 'Tämän kysymyksen avulla estetään roskapostibottien suorittama lomakkeiden automaattinen lähettäminen.',
+	'CONFIRM_QUESTION_WRONG'	=> 'Olet antanut virheellisen vastauksen kysymykseen.',
+	'CONFIRM_QUESTION_MISSING'	=> 'CAPTCHA-kysymyksiä ei voitu hakea. Ota yhteyttä keskustelufoorumin ylläpitäjään.',
 
 	'QUESTION_ANSWERS'			=> 'Vastaukset',
-	'ANSWERS_EXPLAIN'			=> 'Laita tähän oikeat vastaukset. Yksi per rivi.',
+	'ANSWERS_EXPLAIN'			=> 'Kirjoita kysymyksen oikeat vastaukset, yksi jokaiselle riville.',
 	'CONFIRM_QUESTION'			=> 'Kysymys',
 
 	'ANSWER'					=> 'Vastaus',
 	'EDIT_QUESTION'				=> 'Muokkaa kysymystä',
-	'QUESTIONS'					=> 'Kysymyksiä',
-	'QUESTIONS_EXPLAIN'         => 'Käyttäjiltä kysytään tämä kysymys aina ennen lomakkeen lähettämistä, mikäli Q&amp;A-liitännäinen on asetettu käyttöön. Tämän liitännäisen käyttäminen vaatii ainakin yhden kysymyksen keskustelufoorumin oletuskielellä. Näiden kysymysten tulee olla tarpeeksi helppoja, jotta käyttäjäsi osaavat niihin vastata, mutta tarpeeksi vaikeita Google™-hakuja hyödyntäville roskapostiroboteille. Vain yksi kunnollinen kysymys on tarpeen, jos roskarekisteröitymisiä tulee, kysymys tulee vaihtaa. Ota tarkka vastaus käyttöön, jos vastaus riippuu kirjasinkoosta tai muista erikoismerkeistä.',
-	'QUESTION_DELETED'			=> 'Kysymys poistettu',
+	'QUESTIONS'					=> 'Kysymykset',
+	'QUESTIONS_EXPLAIN'			=> 'Aina kun lähetetään lomake, jossa olet ottanut Q&amp;A-liitännäisen käyttöön, käyttäjältä kysytään yksi tässä määritetyistä kysymyksistä. Liitännäisen käyttö edellyttää, että vähintään yksi kysymys on määritetty oletuskielellä. Kysymysten tulisi olla kohdeyleisöllesi helppoja, mutta liian vaikeita botille, joka osaa tehdä Google™-haun. Yksi kunnollinen kysymys riittää. Jos alat saada roskapostirekisteröitymisiä, kysymys tulisi vaihtaa. Ota tarkka tarkistus käyttöön, jos kysymyksesi vastaus riippuu isoista ja pienistä kirjaimista, välimerkeistä tai välilyönneistä.',
+	'QUESTION_DELETED'			=> 'Kysymys on poistettu',
 	'QUESTION_LANG'				=> 'Kieli',
-	'QUESTION_LANG_EXPLAIN'		=> 'Kieli, jolla tämä kysymys ja vastaus kirjoitetaan.',
-	'QUESTION_STRICT'			=> 'Tarkka vastaus',
-	'QUESTION_STRICT_EXPLAIN'	=> 'Mikäli tämä on käytössä, vaaditaan merkkien täsmääminen täydellisesti (välilyönnit ja kirjainkoko mukaan lukien).',
+	'QUESTION_LANG_EXPLAIN'		=> 'Kieli, jolla tämä kysymys ja sen vastaukset on kirjoitettu.',
+	'QUESTION_STRICT'			=> 'Tarkka tarkistus',
+	'QUESTION_STRICT_EXPLAIN'	=> 'Jos tämä on käytössä, vastauksen kirjainkoon, välimerkkien ja tyhjätilan täytyy täsmätä.',
 
 	'QUESTION_TEXT'				=> 'Kysymys',
-	'QUESTION_TEXT_EXPLAIN'		=> 'Käyttäjälle näytettävä kysymys',
+	'QUESTION_TEXT_EXPLAIN'		=> 'Käyttäjälle näytettävä kysymys.',
 
-	'QA_ERROR_MSG'				=> 'Ole hyvä ja täytä kaikki kentät ja anna ainakin yksi oikea vastaus.',
+	'QA_ERROR_MSG'				=> 'Täytä kaikki kentät ja anna ainakin yksi oikea vastaus.',
 	'QA_LAST_QUESTION'			=> 'Et voi poistaa kaikkia kysymyksiä tämän liitännäisen ollessa edelleen käytössä.',
-
 ));

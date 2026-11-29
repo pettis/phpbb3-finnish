@@ -1,13 +1,13 @@
-Subject: Viesti on hyväksytty - {POST_SUBJECT}
+Subject: Viesti hyväksytty - ”{POST_SUBJECT}”
 
-Terve {USERNAME},
+Hei {USERNAME},
 
-Sait tämän sähköpostin, koska viestisi "{POST_SUBJECT}" {SITENAME} -sivustolla on hyväksytty valvojan tai ylläpitäjän toimesta.
+Valvoja tai ylläpitäjä on hyväksynyt viestisi ”{POST_SUBJECT}” sivustolla ”{SITENAME}”.
 
-Mikäli haluat nähdä viestin, napsauta tätä linkkiä:
+Jos haluat katsoa viestiä, napsauta seuraavaa linkkiä:
 {U_VIEW_POST}
 
-Jos haluat nähdä viestiketjun, napsauta tätä linkkiä:
+Jos haluat katsoa viestiketjua, napsauta seuraavaa linkkiä:
 {U_VIEW_TOPIC}
 
 {EMAIL_SIG}

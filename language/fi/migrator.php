@@ -1,12 +1,12 @@
 <?php
 /**
- *
- * This file is part of the Finnish language pack
- *
- * @copyright (c) phpBB Suomi <https://www.phpbbsuomi.com>
- * @license GNU General Public License, version 2 (GPL-2.0)
- *
- */
+*
+* This file is part of the Finnish language pack
+*
+* @copyright (c) phpBB Suomi <https://www.phpbbsuomi.com>
+* @license GNU General Public License, version 2 (GPL-2.0)
+*
+*/
 
 /**
 * DO NOT CHANGE
@@ -34,45 +34,46 @@ if (empty($lang) || !is_array($lang))
 // in a url you again do not need to specify an order e.g., 'Click %sHERE%s' is fine
 
 $lang = array_merge($lang, array(
-	'CONFIG_NOT_EXIST'					=> 'Asetusarvoa "%s" ei löydy.',
+	'CONFIG_NOT_EXIST'					=> 'Asetusta ”%s” ei yllättäen ole olemassa.',
 
-	'GROUP_NOT_EXIST'					=> 'Ryhmää "%s" ei löydy.',
+	'GROUP_NOT_EXIST'					=> 'Ryhmää ”%s” ei yllättäen ole olemassa.',
 
-	'MIGRATION_APPLY_DEPENDENCIES'		=> 'Käytä muuttujan %s riippuvuuksia.',
-	'MIGRATION_DATA_DONE'				=> 'Asennettu tiedosto: %1$s; aika: %2$.2f sekuntia',
-	'MIGRATION_DATA_IN_PROGRESS'		=> 'Installoin tiedostoa: %1$s; aika: %2$.2f sekuntia',
-	'MIGRATION_DATA_RUNNING'			=> 'Asennan tiedostoa: %s.',
-	'MIGRATION_EFFECTIVELY_INSTALLED'	=> 'Asennus on jo suoritettu : %s',
-	'MIGRATION_EXCEPTION_ERROR'			=> 'Jotain meni pieleen pyynnön aikana ja poikkeus heitettiin. Ennen virhettä tehdyt muutokset peruttiin parhaan kykymme mukaan, mutta sinun tulisi tarkistaa foorumi virheiden varalta.',
-	'MIGRATION_NOT_FULFILLABLE'			=> 'Asennusta "%1$s" ei voi suorittaa loppuun, puuttuva asennus "%2$s".',
-    'MIGRATION_NOT_INSTALLED'			=> 'Muunnosta "%s" ei ole asennettu.',
-	'MIGRATION_NOT_VALID'				=> '%s ei ole hyväksyttävä asennus.',
-	'MIGRATION_SCHEMA_DONE'				=> 'Asennettu malli: %1$s; aika: %2$.2f sekuntia',
-    'MIGRATION_SCHEMA_IN_PROGRESS'		=> 'Asennetaan mallia: %1$s; aika: %2$.2f sekuntia',
-    'MIGRATION_SCHEMA_RUNNING'			=> 'Asennetaan mallia: %s.',
+	'MIGRATION_APPLY_DEPENDENCIES'		=> 'Suoritetaan kohteen %s riippuvuudet.',
+	'MIGRATION_DATA_DONE'				=> 'Asennetut tiedot: %1$s; aika: %2$.2f sekuntia',
+	'MIGRATION_DATA_IN_PROGRESS'		=> 'Asennetaan tietoja: %1$s; aika: %2$.2f sekuntia',
+	'MIGRATION_DATA_RUNNING'			=> 'Asennetaan tietoja: %s.',
+	'MIGRATION_EFFECTIVELY_INSTALLED'	=> 'Migraatio on jo käytännössä asennettu (ohitettu): %s',
+	'MIGRATION_EXCEPTION_ERROR'			=> 'Jokin meni vikaan pyynnön aikana ja poikkeus heitettiin. Ennen virhettä tehdyt muutokset peruttiin parhaan kykymme mukaan, mutta sinun tulisi tarkistaa keskustelufoorumi virheiden varalta.',
+	'MIGRATION_NOT_FULFILLABLE'			=> 'Migraatiota ”%1$s” ei voi suorittaa, koska migraatio ”%2$s” puuttuu.',
+	'MIGRATION_NOT_INSTALLED'			=> 'Migraatiota ”%s” ei ole asennettu.',
+	'MIGRATION_NOT_VALID'				=> '%s ei ole kelvollinen migraatio.',
+	'MIGRATION_SCHEMA_DONE'				=> 'Asennettu skeema: %1$s; aika: %2$.2f sekuntia',
+	'MIGRATION_SCHEMA_IN_PROGRESS'		=> 'Asennetaan skeemaa: %1$s; aika: %2$.2f sekuntia',
+	'MIGRATION_SCHEMA_RUNNING'			=> 'Asennetaan skeemaa: %s.',
 
-    'MIGRATION_REVERT_DATA_DONE'		=> 'Palautettiin tiedot: %1$s; Aika: %2$.2f sekuntia',
-    'MIGRATION_REVERT_DATA_IN_PROGRESS'	=> 'Palautetaan tietoja: %1$s; Aika: %2$.2f sekuntia',
-    'MIGRATION_REVERT_DATA_RUNNING'		=> 'Palautetaan tietoja: %s.',
-    'MIGRATION_REVERT_SCHEMA_DONE'		=> 'Palautettiin malli: %1$s; aika: %2$.2f sekuntia',
-    'MIGRATION_REVERT_SCHEMA_IN_PROGRESS'	=> 'Palautetaan mallia: %1$s; Aika: %2$.2f sekuntia',
-    'MIGRATION_REVERT_SCHEMA_RUNNING'	=> 'Palautetaan mallia: %s.',
-	
-	'MIGRATION_INVALID_DATA_MISSING_CONDITION'		=> 'Muunnos on virheellinen. Ehtolausekkeen apurista puuttuu ehto.',
-	'MIGRATION_INVALID_DATA_MISSING_STEP'			=> 'Muunnos on virheellinen. Ehtolausekkeen apurista puuttuu toimiva muunnosvaiheen kutsu.',
-	'MIGRATION_INVALID_DATA_CUSTOM_NOT_CALLABLE'	=> 'Muunnos on virheellinen. Mukautettua kutsuttavaa funktiota ei pystytty kutsumaan.',
-	'MIGRATION_INVALID_DATA_UNKNOWN_TYPE'			=> 'Muunnos on virheellinen. Kohdattiin tuntematon muuntotyökalun tyyppi.',
-	'MIGRATION_INVALID_DATA_UNDEFINED_TOOL'			=> 'Muunnos on virheellinen. Kohdattiin tuntematon muuntotyökalu.',
-	'MIGRATION_INVALID_DATA_UNDEFINED_METHOD'		=> 'Muunnos on virheellinen. Kohdattiin tuntematon muuntotyökalun metodi',
+	'MIGRATION_REVERT_DATA_DONE'		=> 'Perutut tiedot: %1$s; aika: %2$.2f sekuntia',
+	'MIGRATION_REVERT_DATA_IN_PROGRESS'	=> 'Perutaan tietoja: %1$s; aika: %2$.2f sekuntia',
+	'MIGRATION_REVERT_DATA_RUNNING'		=> 'Perutaan tietoja: %s.',
+	'MIGRATION_REVERT_SCHEMA_DONE'		=> 'Peruttu skeema: %1$s; aika: %2$.2f sekuntia',
+	'MIGRATION_REVERT_SCHEMA_IN_PROGRESS'	=> 'Perutaan skeemaa: %1$s; aika: %2$.2f sekuntia',
+	'MIGRATION_REVERT_SCHEMA_RUNNING'	=> 'Perutaan skeemaa: %s.',
 
-	'MODULE_ERROR'						=> 'Virhe kun luotiin modulia: %s',
-    'MODULE_EXISTS'						=> 'Moduli on jo olemassa: %s',
-    'MODULE_EXIST_MULTIPLE'				=> 'Useita moduleita annetulla isäntä moduulilla langname on jo olemassa: %s. Yritä käyttää ennen/jälkeen avaimia selvittääksesi moduulin sijainnin.',
-	'MODULE_INFO_FILE_NOT_EXIST'		=> 'Tarvittava moduulin info tiedosto puuttuu: %2$s',
-	'MODULE_NOT_EXIST'					=> 'Tarvittavaa modulia ei löydy: %s',
+	'MIGRATION_INVALID_DATA_MISSING_CONDITION'		=> 'Migraatio on virheellinen. Ehtolausekkeen apurista puuttuu ehto.',
+	'MIGRATION_INVALID_DATA_MISSING_STEP'			=> 'Migraatio on virheellinen. Ehtolausekkeen apurista puuttuu kelvollinen migraatiovaiheen kutsu.',
+	'MIGRATION_INVALID_DATA_CUSTOM_NOT_CALLABLE'	=> 'Migraatio on virheellinen. Mukautettua kutsuttavaa funktiota ei pystytty kutsumaan.',
+	'MIGRATION_INVALID_DATA_UNKNOWN_TYPE'			=> 'Migraatio on virheellinen. Kohdattiin tuntematon migraatiotyökalun tyyppi.',
+	'MIGRATION_INVALID_DATA_UNDEFINED_TOOL'			=> 'Migraatio on virheellinen. Kohdattiin määrittelemätön migraatiotyökalu.',
+	'MIGRATION_INVALID_DATA_UNDEFINED_METHOD'		=> 'Migraatio on virheellinen. Kohdattiin määrittelemätön migraatiotyökalun metodi.',
 
-    'PARENT_MODULE_FIND_ERROR'			=> 'Ei voitu selvittää isäntämoduulin tunnistetta: %s',
-	'PERMISSION_NOT_EXIST'				=> 'Ei mahdollista muuttaa "%s" oikeuksia.',
+	'MODULE_ERROR'						=> 'Moduulin luonnissa tapahtui virhe: %s',
+	'MODULE_EXISTS'						=> 'Moduuli on jo olemassa: %s',
+	'MODULE_EXIST_MULTIPLE'				=> 'Annetun isäntämoduulin langname-nimellä on jo useita moduuleja: %s. Yritä käyttää before- ja after-avaimia tarkentaaksesi moduulin sijaintia.',
+	'MODULE_INFO_FILE_NOT_EXIST'		=> 'Tarvittava moduulin info-tiedosto puuttuu: %2$s',
+	'MODULE_NOT_EXIST'					=> 'Tarvittavaa moduulia ei löydy: %s',
 
-	'ROLE_NOT_EXIST'					=> 'Ei mahdollista muuttaa "%s" oikeuksia.',
+	'PARENT_MODULE_FIND_ERROR'			=> 'Ei voitu selvittää isäntämoduulin tunnistetta: %s',
+	'PERMISSION_NOT_EXIST'				=> 'Oikeusasetusta ”%s” ei yllättäen ole olemassa.',
+
+	'ROLE_ASSIGNED_NOT_EXIST'			=> 'Ryhmälle ”%1$s” määritettyä oikeusroolia ei yllättäen ole olemassa. Roolin ID: ”%2$s”',
+	'ROLE_NOT_EXIST'					=> 'Oikeusroolia ”%s” ei yllättäen ole olemassa.',
 ));

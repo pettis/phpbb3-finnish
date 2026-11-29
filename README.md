@@ -33,12 +33,7 @@ publishes it as a [GitHub release](https://github.com/pettis/phpbb3-finnish/rele
 with the pack attached as `finnish_<version>.zip`.
 
 ## Translators
-* Lurttinen
-* harritapio
-* Pettis
-* Coder
-* Potku
-* n.lintulaakso
+See [language/fi/AUTHORS.md](language/fi/AUTHORS.md).
 
 ## Licence
 GNU General Public License, version 2. See [LICENSE](LICENSE).

@@ -1,16 +1,14 @@
-Subject: Olet saanut uuden yksityisviestin
+Subject: Uusi yksityisviesti
 
-Terve {USERNAME},
+Hei {USERNAME},
 
-Olet saanut uuden yksityisviestin {SITENAME} -sivustolla käyttäjältä {AUTHOR_NAME}. 
-Viestin otsikko:
-
+Olet saanut uuden yksityisviestin sivustolla ”{SITENAME}” käyttäjältä {AUTHOR_NAME}. Viestin otsikko:
 {SUBJECT}
 
-Voit katsoa viestin napsauttamalla alapuolella olevaa linkkiä:
+Voit katsoa viestin napsauttamalla seuraavaa linkkiä:
 
 {U_VIEW_MESSAGE}
 
-Olet pyytänyt ilmoitusta uusista yksityisviesteistä. Muistathan, että voit myös estää viestien ilmoittamisen muuttamalla asetusta omassa profiilissasi.
+Olet pyytänyt ilmoitusta uusista yksityisviesteistä. Muista, että voit aina lopettaa ilmoitukset uusista viesteistä muuttamalla asetusta profiilissasi.
 
 {EMAIL_SIG}

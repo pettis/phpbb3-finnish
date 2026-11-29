@@ -1,12 +1,11 @@
-Subject: Uusi viestiketju - {FORUM_NAME}
+Subject: Uusi viestiketju keskustelualueella ”{FORUM_NAME}”
 
-Terve {USERNAME},
+Hei {USERNAME},
 
-Foorumilla "{FORUM_NAME}" on uusi viestiketju "{TOPIC_TITLE}"<!-- IF AUTHOR_NAME != '' --> käyttäjältä {AUTHOR_NAME}<!-- ENDIF --> viimeisimmän vierailusi jälkeen sivustolla "{SITENAME}". Uusia ilmoituksia ei lähetetä ennen kuin vierailet foorumilla.
-
+Keskustelualueelle ”{FORUM_NAME}” on tullut uusi viestiketju ”{TOPIC_TITLE}”<!-- IF AUTHOR_NAME != '' --> käyttäjältä {AUTHOR_NAME}<!-- ENDIF --> edellisen käyntisi jälkeen sivustolla ”{SITENAME}”. Uusia ilmoituksia ei lähetetä, ennen kuin vierailet keskustelualueella.
 {U_FORUM}
 
-Mikäli et halua seurata alueen vastauksia tai klikkaamalla alapuolella olevaa linkkiä:
+Jos et enää halua seurata tätä keskustelualuetta, napsauta seuraavaa linkkiä:
 {U_STOP_WATCHING_FORUM}
 
 {EMAIL_SIG}

@@ -1,12 +1,12 @@
 <?php
 /**
- *
- * This file is part of the Finnish language pack
- *
- * @copyright (c) phpBB Suomi <https://www.phpbbsuomi.com>
- * @license GNU General Public License, version 2 (GPL-2.0)
- *
- */
+*
+* This file is part of the Finnish language pack
+*
+* @copyright (c) phpBB Suomi <https://www.phpbbsuomi.com>
+* @license GNU General Public License, version 2 (GPL-2.0)
+*
+*/
 
 /**
 * DO NOT CHANGE
@@ -37,81 +37,81 @@ $lang = array_merge($lang, array(
 	'ALL_AVAILABLE'			=> 'Kaikki saatavilla olevat',
 	'ALL_RESULTS'			=> 'Kaikki tulokset',
 
-	'DISPLAY_RESULTS'		=> 'Näytä tulokset',
+	'DISPLAY_RESULTS'		=> 'Näytä tulokset muodossa',
 
 	'FOUND_SEARCH_MATCHES'		=> array(
 		1	=> 'Haku löysi %d tuloksen',
 		2	=> 'Haku löysi %d tulosta',
 	),
 	'FOUND_MORE_SEARCH_MATCHES'		=> array(
-		1	=> 'Haku löysi yli %d tulosta',
+		1	=> 'Haku löysi yli %d tuloksen',
 		2	=> 'Haku löysi yli %d tulosta',
 	),
 
-	'GLOBAL'				=> 'Yleinen viestiketju',
+	'GLOBAL'				=> 'Yleistiedote',
 
 	'IGNORED_TERMS'			=> 'Pois jätetyt',
-	'IGNORED_TERMS_EXPLAIN'	=> 'Hausta jätettiin pois seuraavat sanat: <strong>%s</strong>.',
+	'IGNORED_TERMS_EXPLAIN'	=> 'Hausta jätettiin pois seuraavat sanat, koska ne ovat liian yleisiä: <strong>%s</strong>.',
 
 	'JUMP_TO_POST'			=> 'Hyppää viestiin',
 
-	'LOGIN_EXPLAIN_EGOSEARCH'	=> 'Kirjaudu sisään katsoaksesi omia viestejäsi.',
-	'LOGIN_EXPLAIN_UNREADSEARCH'=> 'Kirjaudu sisään katsoaksesi lukemattomia viestejäsi.',
-	'LOGIN_EXPLAIN_NEWPOSTS'	=> 'Kirjaudu sisään katsoaksesi edellisen käynnin jälkeen tulleita viestejä.',
+	'LOGIN_EXPLAIN_EGOSEARCH'	=> 'Keskustelufoorumi edellyttää, että olet rekisteröitynyt ja kirjautunut sisään nähdäksesi omat viestisi.',
+	'LOGIN_EXPLAIN_UNREADSEARCH'=> 'Keskustelufoorumi edellyttää, että olet rekisteröitynyt ja kirjautunut sisään nähdäksesi lukemattomat viestisi.',
+	'LOGIN_EXPLAIN_NEWPOSTS'	=> 'Keskustelufoorumi edellyttää, että olet rekisteröitynyt ja kirjautunut sisään nähdäksesi edellisen käyntisi jälkeen lähetetyt viestit.',
 
 	'MAX_NUM_SEARCH_KEYWORDS_REFINE'	=> array(
-		1	=> 'Annoit liian monta hakusanaa. Anna enintään %1$d sanaa.',
+		1	=> 'Annoit liian monta hakusanaa. Anna enintään %1$d sana.',
 		2	=> 'Annoit liian monta hakusanaa. Anna enintään %1$d sanaa.',
 	),
 
-	'NO_KEYWORDS'			=> 'Anna ainakin yksi sana haettavaksi. Jokainen sana täytyy olla vähintään %s merkkiä pitkä ja siinä ei saa olla enempää kuin %s merkkiä, poisluettuna jokerimerkit.',
-	'NO_RECENT_SEARCHES'	=> 'Hakuja ei ole suoritettu.',
+	'NO_KEYWORDS'			=> 'Anna vähintään yksi hakusana. Jokaisessa sanassa täytyy olla vähintään %s, eikä siinä saa olla enempää kuin %s jokerimerkkejä lukuun ottamatta.',
+	'NO_RECENT_SEARCHES'	=> 'Hakuja ei ole suoritettu viime aikoina.',
 	'NO_SEARCH'				=> 'Pahoittelut, mutta sinulla ei ole oikeuksia käyttää hakupalvelua.',
-	'NO_SEARCH_RESULTS'		=> 'Ei löytynyt.',
-	'NO_SEARCH_LOAD'		=> 'Et voi suorittaa hakua juuri nyt, serverin ylikuorma. Yritä hetken kuluttua uudestaan.',
+	'NO_SEARCH_RESULTS'		=> 'Sopivia osumia ei löytynyt.',
+	'NO_SEARCH_LOAD'		=> 'Et voi käyttää hakua juuri nyt, koska palvelin on ylikuormitettu. Yritä myöhemmin uudelleen.',
 	'NO_SEARCH_TIME'		=> array(
 		1	=> 'Haku ei ole nyt mahdollinen, yritä uudestaan %d sekunnin kuluttua.',
 		2	=> 'Haku ei ole nyt mahdollinen, yritä uudestaan %d sekunnin kuluttua.',
 	),
-	'NO_SEARCH_UNREADS'		=> 'Pahoittelut, mutta viestit joita ei ole luettu ei voi etsiä tällä keskustelufoorumilla.',
-	'WORD_IN_NO_POST'		=> 'Ei löytynyt tuloksia koska sanaa <strong>%s</strong> ei ole viesteissä.',
-	'WORDS_IN_NO_POST'		=> 'Ei löytynyt tuloksia koska sanoja <strong>%s</strong> ei ole viesteissä.',
+	'NO_SEARCH_UNREADS'		=> 'Pahoittelut, mutta lukemattomien viestien haku on poistettu käytöstä tällä keskustelufoorumilla.',
+	'WORD_IN_NO_POST'		=> 'Viestejä ei löytynyt, koska sanaa <strong>%s</strong> ei ole yhdessäkään viestissä.',
+	'WORDS_IN_NO_POST'		=> 'Viestejä ei löytynyt, koska sanoja <strong>%s</strong> ei ole yhdessäkään viestissä.',
 
-	'POST_CHARACTERS'		=> 'Merkkiä viestistä.',
-	'PHRASE_SEARCH_DISABLED'	=> 'Haluamasi haku ei ole käytössä.',
+	'POST_CHARACTERS'		=> 'merkkiä',
+	'PHRASE_SEARCH_DISABLED'	=> 'Tämä keskustelufoorumi ei tue hakua tarkalla lauseella.',
 
 	'RECENT_SEARCHES'		=> 'Viimeisimmät haut',
-	'RESULT_DAYS'			=> 'Rajaa tulokset',
+	'RESULT_DAYS'			=> 'Rajaa tulokset ajalle',
 	'RESULT_SORT'			=> 'Lajittele tulokset',
-	'RETURN_FIRST'			=> 'Palauta ensimmäiset',
+	'RETURN_FIRST'			=> 'Näytä viesteistä ensimmäiset',
 	'RETURN_FIRST_EXPLAIN'	=> 'Valinta 0 näyttää koko viestin.',
 	'GO_TO_SEARCH_ADV'	=> 'Siirry tarkennettuun hakuun',
 
 	'SEARCHED_FOR'				=> 'Käytetyt hakusanat',
 	'SEARCHED_TOPIC'			=> 'Haetut viestiketjut',
 	'SEARCHED_QUERY'			=> 'Etsitty kysely',
-	'SEARCH_ALL_TERMS'			=> 'Hae kaikilla sanoilla tai käytä kirjoitettua hakua',
-	'SEARCH_ANY_TERMS'			=> 'Hae kaikilla vaihtoehdoilla',
-	'SEARCH_AUTHOR'				=> 'Hae käyttäjätunnuksella',
+	'SEARCH_ALL_TERMS'			=> 'Etsi kaikilla sanoilla tai käytä kirjoitettua hakua',
+	'SEARCH_ANY_TERMS'			=> 'Etsi millä tahansa sanalla',
+	'SEARCH_AUTHOR'				=> 'Etsi käyttäjätunnuksella',
 	'SEARCH_AUTHOR_EXPLAIN'		=> 'Käytä *-merkkiä jokerimerkkinä osittaisiin hakuihin.',
-	'SEARCH_FIRST_POST'			=> 'Viestiketjujen ensimmäinen viesti',
-	'SEARCH_FORUMS'				=> 'Hae alueittain',
-	'SEARCH_FORUMS_EXPLAIN'		=> 'Valitse alue tai alueet, josta haluat etsiä. Sisäalueet voidaan hakea valitsemalla se alapuolelta.',
+	'SEARCH_FIRST_POST'			=> 'Vain viestiketjujen ensimmäiset viestit',
+	'SEARCH_FORUMS'				=> 'Etsi alueilta',
+	'SEARCH_FORUMS_EXPLAIN'		=> 'Valitse alue tai alueet, joista haluat etsiä. Sisäalueilta etsitään automaattisesti, ellet poista käytöstä alla olevaa asetusta ”Etsi sisäalueilta”.',
 	'SEARCH_IN_RESULTS'			=> 'Etsi näistä tuloksista',
-	'SEARCH_KEYWORDS_EXPLAIN'	=> 'Aseta <strong>+</strong> merkki sanan eteen, jonka on löydyttävä ja <strong>-</strong> merkki sellaisen sanan eteen, jota ei saa löytyä. Laita haettavat sanat sulkuihin erotettuna <strong>|</strong>-merkillä, mikäli vain yhden sanan on löydyttävä. Käytä *-merkkiä jokerimerkkinä osittaisiin hakuihin.',
+	'SEARCH_KEYWORDS_EXPLAIN'	=> 'Aseta <strong>+</strong>-merkki sellaisen sanan eteen, jonka on löydyttävä, ja <strong>-</strong>-merkki sellaisen sanan eteen, jota ei saa löytyä. Kirjoita haettavat sanat sulkuihin <strong>|</strong>-merkillä erotettuina, jos vain yhden sanoista on löydyttävä. Käytä *-merkkiä jokerimerkkinä osittaisiin hakuihin.',
 	'SEARCH_MSG_ONLY'			=> 'Vain teksti',
-	'SEARCH_OPTIONS'			=> 'Haun vaihtoehdot',
+	'SEARCH_OPTIONS'			=> 'Haun asetukset',
 	'SEARCH_QUERY'				=> 'Hakulauseke',
-	'SEARCH_SUBFORUMS'			=> 'Etsi sisäalueet',
-	'SEARCH_TITLE_MSG'			=> 'Viestin otsikot ja tekstit',
-	'SEARCH_TITLE_ONLY'			=> 'Viestin otsikko',
-	'SEARCH_WITHIN'				=> 'Hae täältä',
+	'SEARCH_SUBFORUMS'			=> 'Etsi sisäalueilta',
+	'SEARCH_TITLE_MSG'			=> 'Viestien otsikot ja tekstit',
+	'SEARCH_TITLE_ONLY'			=> 'Vain viestiketjujen otsikot',
+	'SEARCH_WITHIN'				=> 'Hakukohde',
 	'SORT_ASCENDING'			=> 'Nouseva',
 	'SORT_AUTHOR'				=> 'Kirjoittaja',
 	'SORT_DESCENDING'			=> 'Laskeva',
 	'SORT_FORUM'				=> 'Alue',
-	'SORT_POST_SUBJECT'			=> 'Viestin aihe',
-	'SORT_TIME'					=> 'Viestin aika',
+	'SORT_POST_SUBJECT'			=> 'Viestin otsikko',
+	'SORT_TIME'					=> 'Lähetysaika',
 	'SPHINX_SEARCH_FAILED'		=> 'Haku epäonnistui: %s',
 	'SPHINX_SEARCH_FAILED_LOG'	=> 'Haku epäonnistui, lisätietoja voit katsoa virhelokista.',
 

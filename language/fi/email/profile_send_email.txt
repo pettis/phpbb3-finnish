@@ -1,11 +1,11 @@
 
-Terve {TO_USERNAME},
+Hei {TO_USERNAME},
 
-Seuraavan viestin on lähettänyt {SITENAME} -sivuston käyttäjä {FROM_USERNAME}. Mikäli tämä viesti on roskapostia, tai sisältää loukkaavaa materiaalia, ota yhteys sivuston ylläpitäjään lähettämällä sähköpostia osoitteeseen:
+Seuraavan viestin on lähettänyt sivuston ”{SITENAME}” käyttäjä {FROM_USERNAME}. Jos tämä viesti on roskapostia tai sisältää loukkaavaa materiaalia, ota yhteyttä keskustelufoorumin ylläpitäjään seuraavassa osoitteessa:
 
 {BOARD_CONTACT}
 
-Liitä mukaan koko tämä viesti (myös header-tiedot). Huomaa, että tämän sähköpostin vastausosoitteeksi on laitettu lähettäjän {FROM_USERNAME} osoite.
+Liitä mukaan koko tämä viesti (myös otsaketiedot). Huomaa, että tämän sähköpostin vastausosoitteeksi on asetettu lähettäjän {FROM_USERNAME} osoite.
 
 Sinulle lähetetty viesti
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~

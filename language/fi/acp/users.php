@@ -1,12 +1,12 @@
 <?php
 /**
- *
- * This file is part of the Finnish language pack
- *
- * @copyright (c) phpBB Suomi <https://www.phpbbsuomi.com>
- * @license GNU General Public License, version 2 (GPL-2.0)
- *
- */
+*
+* This file is part of the Finnish language pack
+*
+* @copyright (c) phpBB Suomi <https://www.phpbbsuomi.com>
+* @license GNU General Public License, version 2 (GPL-2.0)
+*
+*/
 
 /**
 * DO NOT CHANGE
@@ -21,7 +21,7 @@ if (empty($lang) || !is_array($lang))
 	$lang = array();
 }
 
-// DEVELOPERS PLEASE NOTE 
+// DEVELOPERS PLEASE NOTE
 //
 // All language files should use UTF-8 as their encoding and the files must not contain a BOM.
 //
@@ -35,52 +35,52 @@ if (empty($lang) || !is_array($lang))
 
 $lang = array_merge($lang, array(
 	'ADMIN_SIG_PREVIEW'		=> 'Allekirjoituksen esikatselu',
-	'AT_LEAST_ONE_FOUNDER'	=> 'Et voi muuttaa tätä perustajaa normaaliksi käyttäjäksi. Keskustelufoorumilla täytyy olla vähintään yksi perustaja. Mikäli haluat ottaa perustajan oikeudet pois tältä käyttäjältä, luo ensin jostain toisesta käyttäjästä perustaja.',
+	'AT_LEAST_ONE_FOUNDER'	=> 'Et voi muuttaa tätä perustajaa normaaliksi käyttäjäksi. Keskustelufoorumilla täytyy olla vähintään yksi perustaja. Jos haluat ottaa perustajan oikeudet pois tältä käyttäjältä, tee ensin jostakin toisesta käyttäjästä perustaja.',
 
 	'BAN_ALREADY_ENTERED'	=> 'Tämä porttikielto on jo annettu. Porttikieltolistaa ei ole päivitetty.',
-	'BAN_SUCCESSFUL'		=> 'Porttikielto on annettu',
+	'BAN_SUCCESSFUL'		=> 'Porttikielto on annettu.',
 
-	'CANNOT_BAN_ANONYMOUS'		=> 'Et voi antaa porttikieltoa vierailijan tunnuksille. Vierailijoiden oikeuksia voidaan määritellä oikeuksien hallinnasta.',
-	'CANNOT_BAN_FOUNDER'			=> 'Et voi antaa porttikieltoa perustajan tunnuksille.',
-	'CANNOT_BAN_YOURSELF'			=> 'Et voi asettaa itsesäsi porttikieltoon.',
-	'CANNOT_DEACTIVATE_BOT'			=> 'Et voi sulkea botin tunnuksia. Poista mieluummin botti käytöstä.',
-	'CANNOT_DEACTIVATE_FOUNDER'		=> 'Et voi sulkea perustajan tunnuksia.',
-	'CANNOT_DEACTIVATE_YOURSELF'	=> 'Et voi sulkea omia tunnuksiasi.',
-	'CANNOT_FORCE_REACT_BOT'		=> 'Et voi pakottaa botteja varmistamaan käyttäjätunnuksiaan. Poista mieluummin botti käytöstä.',
-	'CANNOT_FORCE_REACT_FOUNDER'	=> 'Et voi pakottaa perustajaa varmistamaan tunnuksiansa.',
-	'CANNOT_FORCE_REACT_YOURSELF'	=> 'Et voi pakottaa itseäsi aktivoimaan käyttäjätunnustasi uudelleen.',
-	'CANNOT_REMOVE_ANONYMOUS'		=> 'Et voi poistaa vierailijan käyttäjätunnusta.',
-	'CANNOT_REMOVE_FOUNDER'			=> 'You are not allowed to remove founder accounts.',
-	'CANNOT_REMOVE_YOURSELF'		=> 'Et voi poistaa omia käyttäjätunnuksiasi.',
-	'CANNOT_SET_FOUNDER_IGNORED'	=> 'Et voi korottaa huomioimattomia käyttäjiä perustajiksi.',
-	'CANNOT_SET_FOUNDER_INACTIVE'	=> 'Käyttäjätunnus täytyy aktivoida ennen kuin se voidaan korottaa perustajaksi. Vain aktiiviset tunnukset voidaan korottaa perustajaksi.',
+	'CANNOT_BAN_ANONYMOUS'			=> 'Et voi antaa porttikieltoa vierailijatilille. Vierailijoiden oikeuksia voi määrittää Oikeudet-välilehdellä.',
+	'CANNOT_BAN_FOUNDER'			=> 'Et voi antaa porttikieltoa perustajien tileille.',
+	'CANNOT_BAN_YOURSELF'			=> 'Et voi asettaa itseäsi porttikieltoon.',
+	'CANNOT_DEACTIVATE_BOT'			=> 'Et voi poistaa bottitilien aktivointia. Poista mieluummin botti käytöstä botit-sivulla.',
+	'CANNOT_DEACTIVATE_FOUNDER'		=> 'Et voi poistaa perustajien tilien aktivointia.',
+	'CANNOT_DEACTIVATE_YOURSELF'	=> 'Et voi poistaa oman tilisi aktivointia.',
+	'CANNOT_FORCE_REACT_BOT'		=> 'Et voi pakottaa bottitilien uudelleenaktivointia. Ota botti mieluummin uudelleen käyttöön botit-sivulla.',
+	'CANNOT_FORCE_REACT_FOUNDER'	=> 'Et voi pakottaa perustajien tilien uudelleenaktivointia.',
+	'CANNOT_FORCE_REACT_YOURSELF'	=> 'Et voi pakottaa oman tilisi uudelleenaktivointia.',
+	'CANNOT_REMOVE_ANONYMOUS'		=> 'Et voi poistaa vierailijatiliä.',
+	'CANNOT_REMOVE_FOUNDER'			=> 'Et voi poistaa perustajien tilejä.',
+	'CANNOT_REMOVE_YOURSELF'		=> 'Et voi poistaa omaa tiliäsi.',
+	'CANNOT_SET_FOUNDER_IGNORED'	=> 'Et voi korottaa ohitettavia käyttäjiä perustajiksi.',
+	'CANNOT_SET_FOUNDER_INACTIVE'	=> 'Käyttäjä täytyy aktivoida, ennen kuin hänet voidaan korottaa perustajaksi. Vain aktivoidut käyttäjät voidaan korottaa perustajaksi.',
 	'CONFIRM_EMAIL_EXPLAIN'			=> 'Tätä tarvitaan vain, jos vaihdat käyttäjän sähköpostiosoitetta.',
 
 	'DELETE_POSTS'			=> 'Poista viestit',
 	'DELETE_USER'			=> 'Poista käyttäjä',
-	'DELETE_USER_EXPLAIN'	=> 'Huomaa, että käyttäjän poistamista ei voi peruuttaa. Käyttäjä poistuu pysyvästi. Käyttäjän lähettämät yksityisviestit, joita vastaanottaja ei ole lukenut, poistetaan.',
+	'DELETE_USER_EXPLAIN'	=> 'Huomaa, että käyttäjän poistaminen on lopullista, eikä käyttäjää voi palauttaa. Tämän käyttäjän lähettämät lukemattomat yksityisviestit poistetaan, eivätkä ne ole vastaanottajien saatavilla.',
 
-	'FORCE_REACTIVATION_SUCCESS'	=> 'Uudelleenaktivointi on pakotettu',
+	'FORCE_REACTIVATION_SUCCESS'	=> 'Uudelleenaktivointi on pakotettu.',
 	'FOUNDER'						=> 'Perustaja',
-	'FOUNDER_EXPLAIN'				=> 'Perustajille ei voi antaa porttikieltoa ja heidän tietojaan ei voi muuttaa alempiarvoisten käyttäjien toimesta',
+	'FOUNDER_EXPLAIN'				=> 'Perustajilla on kaikki ylläpidon oikeudet, eivätkä muut jäsenet kuin perustajat voi koskaan antaa heille porttikieltoa, poistaa heitä tai muokata heidän tietojaan.',
 
-	'GROUP_APPROVE'					=> 'Hyväksy jäsen',
-	'GROUP_DEFAULT'					=> 'Oletus',
+	'GROUP_APPROVE'					=> 'Hyväksy',
+	'GROUP_DEFAULT'					=> 'Oletusryhmä',
 	'GROUP_DELETE'					=> 'Poista',
 	'GROUP_DEMOTE'					=> 'Alenna',
 	'GROUP_PROMOTE'					=> 'Ylennä',
 
-	'IP_WHOIS_FOR'			=> 'IP-osoitteen whois-tiedot käyttäjästä %s',
+	'IP_WHOIS_FOR'			=> 'IP-osoitteen %s whois-tiedot',
 
-	'LAST_ACTIVE'			=> 'Viimeksi ollut aktiivinen',
+	'LAST_ACTIVE'			=> 'Viimeksi nähty',
 
-	'MOVE_POSTS_EXPLAIN'	=> 'Ole hyvä ja valitse keskustelualue, johon haluat siirtää kaikki käyttäjän lähettämät viestit.',
+	'MOVE_POSTS_EXPLAIN'	=> 'Valitse keskustelualue, johon haluat siirtää kaikki käyttäjän lähettämät viestit.',
 
-	'NO_SPECIAL_RANK'		=> 'Ei arvonimeä määriteltynä',
+	'NO_SPECIAL_RANK'		=> 'Erityistä arvonimeä ei ole annettu',
 	'NO_WARNINGS'			=> 'Ei varoituksia.',
-	'NOT_MANAGE_FOUNDER'	=> 'Yritit muuttaa perustajan asetuksia. Vain saman statuksen omaavat käyttäjät voivat muuttaa perustajan asetuksia.',
+	'NOT_MANAGE_FOUNDER'	=> 'Yritit hallita käyttäjää, jolla on perustajan asema. Vain perustajat voivat hallita toisia perustajia.',
 
-	'QUICK_TOOLS'			=> 'Nopeat työkalut',
+	'QUICK_TOOLS'			=> 'Pikatyökalut',
 
 	'REGISTERED'			=> 'Rekisteröitynyt',
 	'REGISTERED_IP'			=> 'Rekisteröityi IP-osoitteesta',
@@ -90,51 +90,51 @@ $lang = array_merge($lang, array(
 	'SELECT_USER'			=> 'Valitse käyttäjä',
 
 	'USER_ADMIN'					=> 'Käyttäjän hallinta',
-	'USER_ADMIN_ACTIVATE'			=> 'Aktivoi käyttäjätunnukset',
-	'USER_ADMIN_ACTIVATED'			=> 'Käyttäjätunnukset on aktivoitu',
-	'USER_ADMIN_AVATAR_REMOVED'		=> 'Käyttäjän avatar on poistettu',
+	'USER_ADMIN_ACTIVATE'			=> 'Aktivoi tili',
+	'USER_ADMIN_ACTIVATED'			=> 'Käyttäjä on aktivoitu.',
+	'USER_ADMIN_AVATAR_REMOVED'		=> 'Käyttäjän avatar on poistettu.',
 	'USER_ADMIN_BAN_EMAIL'			=> 'Porttikielto sähköpostiosoitteen mukaan',
 	'USER_ADMIN_BAN_EMAIL_REASON'	=> 'Sähköpostiosoite on asetettu käyttäjien hallinnasta porttikieltoon',
-	'USER_ADMIN_BAN_IP'				=> 'Porttikielto IP-osoitten mukaan',
+	'USER_ADMIN_BAN_IP'				=> 'Porttikielto IP-osoitteen mukaan',
 	'USER_ADMIN_BAN_IP_REASON'		=> 'IP-osoite on asetettu käyttäjien hallinnasta porttikieltoon',
 	'USER_ADMIN_BAN_NAME_REASON'	=> 'Käyttäjätunnus on asetettu käyttäjien hallinnasta porttikieltoon',
 	'USER_ADMIN_BAN_USER'			=> 'Porttikielto käyttäjätunnuksen mukaan',
-	'USER_ADMIN_DEACTIVATE'			=> 'Sulje käyttäjätunnukset',
-	'USER_ADMIN_DEACTIVED'			=> 'Käyttäjätunnukset on suljettu',
+	'USER_ADMIN_DEACTIVATE'			=> 'Poista tilin aktivointi',
+	'USER_ADMIN_DEACTIVED'			=> 'Käyttäjän aktivointi on poistettu.',
 	'USER_ADMIN_DEL_ATTACH'			=> 'Poista kaikki liitetiedostot',
 	'USER_ADMIN_DEL_AVATAR'			=> 'Poista avatar',
 	'USER_ADMIN_DEL_OUTBOX'			=> 'Tyhjennä lähtevien yksityisviestien kansio',
 	'USER_ADMIN_DEL_POSTS'			=> 'Poista kaikki viestit',
 	'USER_ADMIN_DEL_SIG'			=> 'Poista allekirjoitus',
-	'USER_ADMIN_EXPLAIN'			=> 'Täällä voit muokata käyttäjän asetuksia ja tietoja. Käytä ryhmän ja käyttäjän oikeuksien hallintaa, mikäli haluat muokata käyttäjän oikeuksia.',
-	'USER_ADMIN_FORCE'				=> 'Pakota käyttäjätunnusten uudelleen aktivointi',
+	'USER_ADMIN_EXPLAIN'			=> 'Täällä voit muuttaa käyttäjien tietoja ja joitakin erityisasetuksia.',
+	'USER_ADMIN_FORCE'				=> 'Pakota uudelleenaktivointi',
 	'USER_ADMIN_LEAVE_NR'			=> 'Poista uusista käyttäjistä',
 	'USER_ADMIN_MOVE_POSTS'			=> 'Siirrä kaikki viestit',
-	'USER_ADMIN_SIG_REMOVED'		=> 'Käyttäjän allekirjoitus on poistettu',
-	'USER_ATTACHMENTS_REMOVED'		=> 'Käyttäjän lähettämät liitetiedostot on poistettu',
+	'USER_ADMIN_SIG_REMOVED'		=> 'Käyttäjän allekirjoitus on poistettu.',
+	'USER_ATTACHMENTS_REMOVED'		=> 'Käyttäjän lähettämät liitetiedostot on poistettu.',
 	'USER_AVATAR_NOT_ALLOWED'		=> 'Avataria ei voi näyttää, koska niiden käyttö on estetty.',
-	'USER_AVATAR_UPDATED'			=> 'Käyttäjän avatar-asetukset ovat päivitetty',
+	'USER_AVATAR_UPDATED'			=> 'Käyttäjän avatar-asetukset on päivitetty.',
 	'USER_AVATAR_TYPE_NOT_ALLOWED'	=> 'Avataria ei voi näyttää, koska sen tyyppi ei ole sallittu.',
 	'USER_CUSTOM_PROFILE_FIELDS'	=> 'Mukautetut profiilikentät',
-	'USER_DELETED'					=> 'Käyttäjä on poistettu',
+	'USER_DELETED'					=> 'Käyttäjä on poistettu.',
 	'USER_GROUP_ADD'				=> 'Lisää käyttäjä ryhmään',
-	'USER_GROUP_NORMAL'				=> 'Normaalit ryhmät, joissa käyttäjä on jäsenenä',
-	'USER_GROUP_PENDING'			=> 'Käyttäjä odottaa hyväksymistä näihin käyttäjäryhmiin',
-	'USER_GROUP_SPECIAL'			=> 'Käyttäjä on näiden erityisryhmien jäsen',
-	'USER_LIFTED_NR'				=> 'Uuden käyttäjän statuksen poisto onnistui.',
+	'USER_GROUP_NORMAL'				=> 'Käyttäjien määrittelemät ryhmät, joissa käyttäjä on jäsenenä',
+	'USER_GROUP_PENDING'			=> 'Ryhmät, joihin käyttäjä odottaa hyväksymistä',
+	'USER_GROUP_SPECIAL'			=> 'Esimääritetyt ryhmät, joissa käyttäjä on jäsenenä',
+	'USER_LIFTED_NR'				=> 'Uuden käyttäjän tilan poisto onnistui.',
 	'USER_NO_ATTACHMENTS'			=> 'Ei näytettäviä liitetiedostoja.',
-	'USER_NO_POSTS_TO_DELETE'		=> 'Tällä käyttäjällä ei ole säilytettäviä tai poistettavia viestejä.',
+	'USER_NO_POSTS_TO_DELETE'			=> 'Tällä käyttäjällä ei ole säilytettäviä tai poistettavia viestejä.',
 	'USER_OUTBOX_EMPTIED'			=> 'Lähtevät-kansion tyhjentäminen onnistui.',
 	'USER_OUTBOX_EMPTY'				=> 'Lähtevät-kansio oli jo tyhjä.',
-	'USER_OVERVIEW_UPDATED'			=> 'Käyttäjän tiedot ovat päivitetty',
-	'USER_POSTS_DELETED'			=> 'Kaikki käyttäjän kirjoittamat viestit on poistettu',
-	'USER_POSTS_MOVED'				=> 'Kaikki käyttäjän viestit on siirretty toiselle keskustelualueelle',
-	'USER_PREFS_UPDATED'			=> 'Käyttäjän asetukset ovat päivitetty',
+	'USER_OVERVIEW_UPDATED'			=> 'Käyttäjän tiedot on päivitetty.',
+	'USER_POSTS_DELETED'			=> 'Kaikki käyttäjän kirjoittamat viestit on poistettu.',
+	'USER_POSTS_MOVED'				=> 'Kaikki käyttäjän viestit on siirretty toiselle keskustelualueelle.',
+	'USER_PREFS_UPDATED'			=> 'Käyttäjän asetukset on päivitetty.',
 	'USER_PROFILE'					=> 'Käyttäjän profiili',
-	'USER_PROFILE_UPDATED'			=> 'Käyttäjän profiili on päivitetty',
+	'USER_PROFILE_UPDATED'			=> 'Käyttäjän profiili on päivitetty.',
 	'USER_RANK'						=> 'Käyttäjän arvonimi',
-	'USER_RANK_UPDATED'				=> 'Käyttäjän arvonimi on päivitetty',
-	'USER_SIG_UPDATED'				=> 'Käyttäjän allekirjoitus on päivitetty',
+	'USER_RANK_UPDATED'				=> 'Käyttäjän arvonimi on päivitetty.',
+	'USER_SIG_UPDATED'				=> 'Käyttäjän allekirjoitus on päivitetty.',
 	'USER_WARNING_LOG_DELETED'		=> 'Ei tietoa saatavilla. Lokitieto on mahdollisesti poistettu.',
 	'USER_TOOLS'					=> 'Perustyökalut',
 ));
