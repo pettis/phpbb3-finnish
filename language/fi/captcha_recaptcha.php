@@ -42,10 +42,10 @@ $lang = array_merge($lang, [
 	'CAPTCHA_RECAPTCHA_V3'			=> 'reCaptcha v3',
 
 	'RECAPTCHA_INCORRECT'				=> 'Antamasi ratkaisu oli väärä',
-	'RECAPTCHA_NOSCRIPT'				=> 'Ota JavaScript käyttöön selaimessasi, jotta varmistushaaste voidaan näyttää.',
+	'RECAPTCHA_NOSCRIPT'				=> 'Ota JavaScript käyttöön selaimessasi, jotta tehtävä voidaan ladata.',
 	'RECAPTCHA_NOT_AVAILABLE'			=> 'Jotta voit käyttää reCaptchaa, sinun täytyy luoda tili osoitteessa <a href="https://www.google.com/recaptcha">www.google.com/recaptcha</a>.',
-	'RECAPTCHA_INVISIBLE'				=> 'Tämä CAPTCHA on itse asiassa näkymätön. Voit varmistaa sen toimivuuden siitä, että sivun oikeaan alakulmaan ilmestyy pieni kuvake.',
-	'RECAPTCHA_V3_LOGIN_ERROR_ATTEMPTS'	=> 'Olet yrittänyt kirjautua sisään liian monta kertaa antamalla virheellisen käyttäjätunnuksen tai salasanan.<br>Seuraaviin yrityksiin käytetään myös näkymätöntä reCAPTCHA v3 -varmistushaastetta käyttäjätunnuksen ja salasanan lisäksi.',
+	'RECAPTCHA_INVISIBLE'				=> 'Tämä CAPTCHA on itse asiassa näkymätön. Voit tarkistaa sen toimivuuden siitä, että sivun oikeaan alakulmaan ilmestyy pieni kuvake.',
+	'RECAPTCHA_V3_LOGIN_ERROR_ATTEMPTS'	=> 'Olet ylittänyt sallittujen kirjautumisyritysten enimmäismäärän.<br>Käyttäjätunnuksen ja salasanan lisäksi istuntosi tunnistamiseen käytetään näkymätöntä reCAPTCHA v3:a.',
 
 	'RECAPTCHA_PUBLIC'				=> 'Sivuston avain',
 	'RECAPTCHA_PUBLIC_EXPLAIN'		=> 'Sivustosi reCAPTCHA-avain. Avaimia voi hankkia osoitteesta <a href="https://www.google.com/recaptcha">www.google.com/recaptcha</a>. Käytä reCAPTCHA v2 &gt; Invisible reCAPTCHA badge -tyyppiä.',
@@ -55,7 +55,7 @@ $lang = array_merge($lang, [
 	'RECAPTCHA_V3_PRIVATE_EXPLAIN'	=> 'Salainen reCAPTCHA-avaimesi. Avaimia voi hankkia osoitteesta <a href="https://www.google.com/recaptcha">www.google.com/recaptcha</a>. Käytä reCAPTCHA v3 -tyyppiä.',
 
 	'RECAPTCHA_V3_DOMAIN'				=> 'Pyynnön verkkotunnus',
-	'RECAPTCHA_V3_DOMAIN_EXPLAIN'		=> 'Verkkotunnus, josta komentosarja haetaan ja jota käytetään pyynnön tarkistamisessa.<br>Käytä verkkotunnusta <samp>recaptcha.net</samp>, jos <samp>google.com</samp> ei ole saavutettavissa.',
+	'RECAPTCHA_V3_DOMAIN_EXPLAIN'		=> 'Verkkotunnus, josta skripti haetaan ja jota käytetään pyynnön tarkistamisessa.<br>Käytä verkkotunnusta <samp>recaptcha.net</samp>, jos <samp>google.com</samp> ei ole saavutettavissa.',
 
 	'RECAPTCHA_V3_METHOD'				=> 'Pyyntötapa',
 	'RECAPTCHA_V3_METHOD_EXPLAIN'		=> 'Tapa, jota käytetään pyynnön tarkistamisessa.<br>Poissa käytöstä olevat vaihtoehdot eivät ole käytettävissä asetuksillasi.',
@@ -66,9 +66,9 @@ $lang = array_merge($lang, [
 	'RECAPTCHA_V3_THRESHOLD_DEFAULT'			=> 'Oletusraja-arvo',
 	'RECAPTCHA_V3_THRESHOLD_DEFAULT_EXPLAIN'	=> 'Käytetään, kun mikään muista toiminnoista ei sovellu.',
 	'RECAPTCHA_V3_THRESHOLD_LOGIN'				=> 'Sisäänkirjautumisen raja-arvo',
-	'RECAPTCHA_V3_THRESHOLD_POST'				=> 'Viestin raja-arvo',
+	'RECAPTCHA_V3_THRESHOLD_POST'				=> 'Viestin lähetyksen raja-arvo',
 	'RECAPTCHA_V3_THRESHOLD_REGISTER'			=> 'Rekisteröitymisen raja-arvo',
-	'RECAPTCHA_V3_THRESHOLD_REPORT'				=> 'Raportin raja-arvo',
+	'RECAPTCHA_V3_THRESHOLD_REPORT'				=> 'Raportoinnin raja-arvo',
 	'RECAPTCHA_V3_THRESHOLDS'					=> 'Raja-arvot',
 	'RECAPTCHA_V3_THRESHOLDS_EXPLAIN'			=> 'reCAPTCHA v3 palauttaa pistemäärän (<samp>1.0</samp> on hyvin todennäköisesti aito käyttäjä, <samp>0.0</samp> hyvin todennäköisesti botti). Tässä voit asettaa jokaiselle toiminnolle vähimmäispistemäärän.',
 	'EMPTY_RECAPTCHA_V3_REQUEST_METHOD'			=> 'reCAPTCHA v3 vaatii, että valitset käytettävissä olevan pyyntötavan, jota käytetään pyynnön tarkistamisessa.',

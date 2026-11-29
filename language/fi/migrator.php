@@ -38,7 +38,7 @@ $lang = array_merge($lang, array(
 
 	'GROUP_NOT_EXIST'					=> 'Ryhmää ”%s” ei yllättäen ole olemassa.',
 
-	'MIGRATION_APPLY_DEPENDENCIES'		=> 'Suorita kohteen %s riippuvuudet.',
+	'MIGRATION_APPLY_DEPENDENCIES'		=> 'Suoritetaan kohteen %s riippuvuudet.',
 	'MIGRATION_DATA_DONE'				=> 'Asennetut tiedot: %1$s; aika: %2$.2f sekuntia',
 	'MIGRATION_DATA_IN_PROGRESS'		=> 'Asennetaan tietoja: %1$s; aika: %2$.2f sekuntia',
 	'MIGRATION_DATA_RUNNING'			=> 'Asennetaan tietoja: %s.',
@@ -51,23 +51,23 @@ $lang = array_merge($lang, array(
 	'MIGRATION_SCHEMA_IN_PROGRESS'		=> 'Asennetaan skeemaa: %1$s; aika: %2$.2f sekuntia',
 	'MIGRATION_SCHEMA_RUNNING'			=> 'Asennetaan skeemaa: %s.',
 
-	'MIGRATION_REVERT_DATA_DONE'		=> 'Palautetut tiedot: %1$s; aika: %2$.2f sekuntia',
-	'MIGRATION_REVERT_DATA_IN_PROGRESS'	=> 'Palautetaan tietoja: %1$s; aika: %2$.2f sekuntia',
-	'MIGRATION_REVERT_DATA_RUNNING'		=> 'Palautetaan tietoja: %s.',
-	'MIGRATION_REVERT_SCHEMA_DONE'		=> 'Palautettu skeema: %1$s; aika: %2$.2f sekuntia',
-	'MIGRATION_REVERT_SCHEMA_IN_PROGRESS'	=> 'Palautetaan skeemaa: %1$s; aika: %2$.2f sekuntia',
-	'MIGRATION_REVERT_SCHEMA_RUNNING'	=> 'Palautetaan skeemaa: %s.',
+	'MIGRATION_REVERT_DATA_DONE'		=> 'Perutut tiedot: %1$s; aika: %2$.2f sekuntia',
+	'MIGRATION_REVERT_DATA_IN_PROGRESS'	=> 'Perutaan tietoja: %1$s; aika: %2$.2f sekuntia',
+	'MIGRATION_REVERT_DATA_RUNNING'		=> 'Perutaan tietoja: %s.',
+	'MIGRATION_REVERT_SCHEMA_DONE'		=> 'Peruttu skeema: %1$s; aika: %2$.2f sekuntia',
+	'MIGRATION_REVERT_SCHEMA_IN_PROGRESS'	=> 'Perutaan skeemaa: %1$s; aika: %2$.2f sekuntia',
+	'MIGRATION_REVERT_SCHEMA_RUNNING'	=> 'Perutaan skeemaa: %s.',
 
 	'MIGRATION_INVALID_DATA_MISSING_CONDITION'		=> 'Migraatio on virheellinen. Ehtolausekkeen apurista puuttuu ehto.',
 	'MIGRATION_INVALID_DATA_MISSING_STEP'			=> 'Migraatio on virheellinen. Ehtolausekkeen apurista puuttuu kelvollinen migraatiovaiheen kutsu.',
 	'MIGRATION_INVALID_DATA_CUSTOM_NOT_CALLABLE'	=> 'Migraatio on virheellinen. Mukautettua kutsuttavaa funktiota ei pystytty kutsumaan.',
 	'MIGRATION_INVALID_DATA_UNKNOWN_TYPE'			=> 'Migraatio on virheellinen. Kohdattiin tuntematon migraatiotyökalun tyyppi.',
-	'MIGRATION_INVALID_DATA_UNDEFINED_TOOL'			=> 'Migraatio on virheellinen. Kohdattiin tuntematon migraatiotyökalu.',
-	'MIGRATION_INVALID_DATA_UNDEFINED_METHOD'		=> 'Migraatio on virheellinen. Kohdattiin tuntematon migraatiotyökalun metodi.',
+	'MIGRATION_INVALID_DATA_UNDEFINED_TOOL'			=> 'Migraatio on virheellinen. Kohdattiin määrittelemätön migraatiotyökalu.',
+	'MIGRATION_INVALID_DATA_UNDEFINED_METHOD'		=> 'Migraatio on virheellinen. Kohdattiin määrittelemätön migraatiotyökalun metodi.',
 
 	'MODULE_ERROR'						=> 'Moduulin luonnissa tapahtui virhe: %s',
 	'MODULE_EXISTS'						=> 'Moduuli on jo olemassa: %s',
-	'MODULE_EXIST_MULTIPLE'				=> 'Annetun isäntämoduulin langname-nimellä on jo useita moduuleja: %s. Yritä käyttää before- ja after-avaimia selvittääksesi moduulin sijainnin.',
+	'MODULE_EXIST_MULTIPLE'				=> 'Annetun isäntämoduulin langname-nimellä on jo useita moduuleja: %s. Yritä käyttää before- ja after-avaimia tarkentaaksesi moduulin sijaintia.',
 	'MODULE_INFO_FILE_NOT_EXIST'		=> 'Tarvittava moduulin info-tiedosto puuttuu: %2$s',
 	'MODULE_NOT_EXIST'					=> 'Tarvittavaa moduulia ei löydy: %s',
 

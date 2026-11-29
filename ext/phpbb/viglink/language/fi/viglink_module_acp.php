@@ -39,16 +39,16 @@ if (empty($lang) || !is_array($lang))
 
 $lang = array_merge($lang, array(
 	'ACP_VIGLINK_SETTINGS'			=> 'VigLink-asetukset',
-	'ACP_VIGLINK_SETTINGS_EXPLAIN'	=> 'VigLink on kolmannen osapuolen palvelu, joka huomaamatta monetisoi keskustelufoorumisi käyttäjien lähettämät linkit ilman, että käyttäjäkokemus muuttuu. Kun käyttäjät napsauttavat foorumiltasi pois vieviä linkkejä tuotteisiin tai palveluihin ja ostavat jotain, kauppiaat maksavat VigLinkille palkkion, josta osa lahjoitetaan phpBB-projektille. Ottamalla VigLinkin käyttöön ja lahjoittamalla tuotot phpBB-projektille tuet avoimen lähdekoodin organisaatiotamme ja varmistat jatkuvan taloudellisen turvamme.',
+	'ACP_VIGLINK_SETTINGS_EXPLAIN'	=> 'VigLink on kolmannen osapuolen palvelu, joka tuottaa huomaamattomasti tuloa keskustelufoorumisi käyttäjien lähettämistä linkeistä ilman, että käyttäjäkokemus muuttuu. Kun käyttäjät napsauttavat foorumiltasi pois vieviä linkkejä tuotteisiin tai palveluihin ja ostavat jotain, kauppiaat maksavat VigLinkille palkkion, josta osa lahjoitetaan phpBB-projektille. Ottamalla VigLinkin käyttöön ja lahjoittamalla tuotot phpBB-projektille tuet avoimen lähdekoodin organisaatiotamme ja varmistat jatkuvan taloudellisen turvamme.',
 	'ACP_VIGLINK_SETTINGS_CHANGE'	=> 'Voit muuttaa näitä asetuksia milloin vain ”<a href="%1$s">VigLink-asetukset</a>” -sivulla.',
 	'ACP_VIGLINK_SUPPORT_EXPLAIN'	=> 'Sinua ei enää ohjata tälle sivulle, kun olet tallentanut alla olevat valintasi Lähetä-painikkeella.',
 	'ACP_VIGLINK_ENABLE'			=> 'Ota VigLink käyttöön',
 	'ACP_VIGLINK_ENABLE_EXPLAIN'	=> 'Ottaa VigLink-palvelut käyttöön.',
-	'ACP_VIGLINK_EARNINGS'			=> 'Vaadi oma osuutesi (vapaaehtoinen)',
+	'ACP_VIGLINK_EARNINGS'			=> 'Vaadi omat tuottosi (valinnainen)',
 	'ACP_VIGLINK_EARNINGS_EXPLAIN'	=> 'Voit vaatia omat tuottosi luomalla VigLink Convert -tilin.',
 	'ACP_VIGLINK_DISABLED_PHPBB'	=> 'phpBB on poistanut VigLink-palvelut käytöstä.',
-	'ACP_VIGLINK_CLAIM'				=> 'Vaadi oma osuutesi',
-	'ACP_VIGLINK_CLAIM_EXPLAIN'		=> 'Voit vaatia keskustelufoorumisi tuotot VigLinkin monetisoimista linkeistä sen sijaan, että lahjoittaisit ne phpBB-projektille. Jos haluat hallita tilisi asetuksia, luo ”VigLink Convert” -tili valitsemalla ”Convert-tili”.',
+	'ACP_VIGLINK_CLAIM'				=> 'Vaadi omat tuottosi',
+	'ACP_VIGLINK_CLAIM_EXPLAIN'		=> 'Voit vaatia itsellesi keskustelufoorumisi VigLink-linkeistä kertyvät tuotot sen sijaan, että lahjoittaisit ne phpBB-projektille. Jos haluat hallita tilisi asetuksia, luo ”VigLink Convert” -tili napsauttamalla ”Convert-tili”.',
 	'ACP_VIGLINK_CONVERT_ACCOUNT'	=> 'Convert-tili',
 	'ACP_VIGLINK_NO_CONVERT_LINK'	=> 'VigLink Convert -tilin linkkiä ei voitu hakea.',
 ));
