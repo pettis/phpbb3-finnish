@@ -141,3 +141,82 @@ None at the moment. Add new rows in this format:
 
 | English                 | Variants in the files                                   | Notes                                               |
 |-------------------------|---------------------------------------------------------|-----------------------------------------------------|
+
+## Troublesome translations
+
+These strings have no translation that works everywhere they are used.
+They were checked against the phpBB 3.3.19 templates in November 2026 and
+left as they are. Each entry says why the string is troublesome and which
+alternatives were weighed, so that the question does not have to be
+researched again.
+
+### `POST_BY_AUTHOR` ("by"): Kirjoittaja
+
+Why it is troublesome: English "by" is a preposition that fits after any
+word. Finnish has no such word; it would inflect the name or put a verb
+after it (Matin kirjoittama, Matti kirjoitti). phpBB puts this fragment in
+front of a username in 38 places, the templates fix the word order, the
+name cannot be inflected and nothing can follow it. So one word has to
+work alone and after three different words, and none does.
+
+| Pattern                   | Lines | Renders as                              |
+|---------------------------|-------|-----------------------------------------|
+| Alone                     | 19    | Kirjoittaja Matti » 28.11.2026 12:00    |
+| After `LAST_POST`         | 8     | Uusin viesti Kirjoittaja Matti « …      |
+| After `POSTED`            | 8     | Lähetetty Kirjoittaja Matti » …         |
+| After `REPORTED`          | 3     | Raportoitu Kirjoittaja Liisa » …        |
+
+In six of the "alone" lines a `LAST_POST` label precedes the fragment but
+is hidden on screen. The `POSTED` lines are in the moderator control panel
+and the feeds; the `REPORTED` lines name the reporter, not the writer.
+
+Alternatives:
+
+- **kirjoittanut**, with `REPORTED` as Raportin. The most natural alone
+  and in reports (Raportin kirjoittanut Liisa). Lähetetty kirjoittanut
+  Matti stays clumsy.
+- **käyttäjältä**, with `REPORTED` as Raportti. Acceptable in every
+  pattern, but stiffer alone.
+- **käyttäjä**, with `POSTED` as Lähettänyt and `REPORTED` as Raportoinut.
+  Good after `POSTED`, but `POSTED` also stands before a date or a forum
+  (print view, search results, mobile topic list), where Lähettänyt is
+  wrong.
+
+`POSTED` has to stay Lähetetty for that reason. `REPORTED` is used only in
+the three report lines, so it can change together with `POST_BY_AUTHOR`.
+
+### `GROUP_DEFAULT` ("Make group default for member"): Oletus
+
+Why it is troublesome: one string has three jobs. It is a column header
+over Kyllä / Ei in the group member lists (a state), a link in the user's
+groups tab of the ACP (an action), and bold text on the group that already
+is the default (a state again). The English text is an action phrase and
+fits only the link, so a literal translation is wrong in the other two.
+
+Alternative: Oletusryhmä, which reads correctly in all three.
+`acp/groups.php` and `acp/users.php` must carry the same text, because the
+user's groups tab loads `acp/groups` last.
+
+### `ACC_USER` ("By user (email verification)"): Käyttäjä (sähköpostivarmennus)
+
+Why it is troublesome: English "verify" covers three Finnish words that
+this glossary keeps apart: tarkista (a certificate or a value), varmenna
+(a session) and vahvista (confirm). Email verification is none of the
+first two; the user confirms an address by following a link. The current
+word, sähköpostivarmennus, borrows the session term and is used nowhere
+else in the pack.
+
+Alternative: Käyttäjä (sähköpostivahvistus), which matches vahvistus in
+`ACC_ACTIVATION_EXPLAIN`.
+
+### `SMTP_VERIFY_PEER_NAME`, `JAB_VERIFY_PEER_NAME`: Tarkista … palvelimen osoite
+
+Why it is troublesome: "peer name" is the name of a PHP SSL option and
+has no established Finnish term. The setting checks that the server's
+name matches its certificate, which the English label does not say
+either. The current wording, palvelimen osoite, repeats the label of the
+SMTP-palvelimen osoite field on the same page, so it can be read as
+"check the address you typed".
+
+Alternative: Tarkista SMTP-palvelimen nimi, which is closer to the
+English and cannot be confused with that field.
