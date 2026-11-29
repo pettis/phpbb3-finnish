@@ -1,9 +1,9 @@
 Subject: Aktivoi tilisi uudelleen sivustolla ”{SITENAME}”
 
 Keskustelufoorumin ylläpitäjä on pyytänyt, että tilisi aktivoidaan uudelleen. Tilisi on tällä hetkellä aktivoimaton.
-Ole hyvä ja seuraa näitä ohjeita aktivoidaksesi tilisi uudelleen.
+Seuraa näitä ohjeita aktivoidaksesi tilisi uudelleen.
 
-Ole hyvä ja pidä tämä viesti tallessa. Tilisi tiedot ovat seuraavat:
+Pidä tämä viesti tallessa. Tilisi tiedot ovat seuraavat:
 
 ----------------------------
 Käyttäjätunnus: {USERNAME}
@@ -11,7 +11,7 @@ Käyttäjätunnus: {USERNAME}
 
 Salasanasi on tallennettu turvallisesti tietokantaamme, eikä sitä voi palauttaa. Jos unohdat salasanasi, voit nollata sen tiliisi liitetyn sähköpostiosoitteen avulla.
 
-Ole hyvä ja napsauta seuraavaa linkkiä aktivoidaksesi tilisi.
+Aktivoi tilisi uudelleen napsauttamalla seuraavaa linkkiä:
 
 {U_ACTIVATE}
 

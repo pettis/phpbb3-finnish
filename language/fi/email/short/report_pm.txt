@@ -1,4 +1,4 @@
-Subject: Raportti yksityisviestistä - ”{SUBJECT}”
+Subject: Yksityisviestin raportti - ”{SUBJECT}”
 
 Hei {USERNAME},
 

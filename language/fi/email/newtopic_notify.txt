@@ -1,9 +1,9 @@
-Subject: Uusi viestiketju - {FORUM_NAME}
+Subject: Uusi viestiketju keskustelualueella ”{FORUM_NAME}”
 List-Unsubscribe: <{U_STOP_WATCHING_FORUM}>
 
 Hei {USERNAME},
 
-Keskustelualueelle ”{FORUM_NAME}” on tullut uusi viestiketju ”{TOPIC_TITLE}”<!-- IF AUTHOR_NAME != '' --> käyttäjältä {AUTHOR_NAME}<!-- ENDIF --> viimeisen käyntisi jälkeen sivustolla ”{SITENAME}”. Uusia ilmoituksia ei lähetetä ennen kuin vierailet keskustelualueella.
+Keskustelualueelle ”{FORUM_NAME}” on tullut uusi viestiketju ”{TOPIC_TITLE}”<!-- IF AUTHOR_NAME != '' --> käyttäjältä {AUTHOR_NAME}<!-- ENDIF --> viimeisen käyntisi jälkeen sivustolla ”{SITENAME}”. Uusia ilmoituksia ei lähetetä, ennen kuin vierailet keskustelualueella.
 {U_FORUM}
 
 Jos haluat katsoa uutta viestiketjua, napsauta seuraavaa linkkiä:

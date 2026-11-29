@@ -1,10 +1,10 @@
 Subject: phpBB on asennettu
 
-Onnea,
+Onneksi olkoon,
 
-Olet suorittanut phpBB3:n asennuksen onnistuneesti palvelimellesi.
+Olet asentanut phpBB:n onnistuneesti palvelimellesi.
 
-Tässä viestissä on tärkeää tietoa, joka täytyisi pitää tallessa. Salasanasi on tallennettu turvallisesti tietokantaamme, eikä sitä voi palauttaa. Jos unohdat salasanasi, voit nollata sen tiliisi liitetyn sähköpostiosoitteen avulla.
+Tässä viestissä on tärkeää tietoa asennuksestasi, joten säilytä se. Salasanasi on tallennettu turvallisesti tietokantaamme, eikä sitä voi palauttaa. Jos unohdat salasanasi, voit nollata sen tiliisi liitetyn sähköpostiosoitteen avulla.
 
 ----------------------------
 Käyttäjätunnus: {USERNAME}
@@ -12,8 +12,8 @@ Käyttäjätunnus: {USERNAME}
 Keskustelufoorumin osoite: {U_BOARD}
 ----------------------------
 
-Saat lisätietoja phpBB-ohjelmistosta palvelimella sijaitsevasta docs-kansiosta ja suoraan sivustoltamme - https://www.phpbb.com/support/
+Saat lisätietoja phpBB-ohjelmistosta palvelimella sijaitsevasta docs-kansiosta sekä phpBB.comin tukisivulta - https://www.phpbb.com/support/
 
-Pitääksesi keskustelufoorumisi turvassa, suosittelemme uusimman mahdollisen ohjelmistoversion käyttöä. Käytettävissäsi on postituslistamme, joka löytyy yllä olevasta osoitteesta.
+Jotta keskustelufoorumisi pysyy turvassa, suosittelemme pitämään ohjelmiston aina ajan tasalla. Käytettävissäsi on postituslistamme, joka löytyy yllä olevasta osoitteesta.
 
 {EMAIL_SIG}

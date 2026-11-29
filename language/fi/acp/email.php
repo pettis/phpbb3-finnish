@@ -35,26 +35,26 @@ if (empty($lang) || !is_array($lang))
 
 // Email settings
 $lang = array_merge($lang, array(
-	'ACP_MASS_EMAIL_EXPLAIN'		=> 'Täältä voit lähettää sähköpostiviestin joko kaikille käyttäjille tai kaikille tietyn ryhmän käyttäjille, <strong>joilla on joukkosähköpostien vastaanotto otettu käyttöön</strong>. Viesti lähetetään annettuun ylläpidon sähköpostiosoitteeseen, ja kaikki vastaanottajat saavat siitä piilokopion (BCC). Oletuksena yhteen sähköpostiin sisällytetään vain 20 vastaanottajaa, ja jos vastaanottajia on enemmän, lähetetään useampi sähköposti. Jos lähetät viestin suurelle joukolle, odota rauhassa lähetyksen jälkeen äläkä keskeytä sivun latautumista kesken. Joukkosähköpostin lähettäminen kestää normaalisti pitkään, ja saat ilmoituksen, kun toiminto on valmis.',
+	'ACP_MASS_EMAIL_EXPLAIN'		=> 'Täältä voit lähettää sähköpostiviestin joko kaikille käyttäjille tai kaikille tietyn ryhmän käyttäjille, <strong>joilla on joukkosähköpostien vastaanotto otettu käyttöön</strong>. Viesti lähetetään annettuun ylläpidon sähköpostiosoitteeseen, ja kaikki vastaanottajat saavat siitä piilokopion (BCC). Oletuksena yhteen sähköpostiin sisällytetään vain 20 vastaanottajaa, ja jos vastaanottajia on enemmän, lähetetään useampi sähköposti. Jos lähetät viestin suurelle joukolle, odota rauhassa lähetyksen jälkeen äläkä keskeytä sivun latautumista. Joukkosähköpostin lähettäminen kestää normaalisti pitkään, ja saat ilmoituksen, kun toiminto on valmis.',
 	'ALL_USERS'						=> 'Kaikki käyttäjät',
 
 	'COMPOSE'				=> 'Luo uusi',
 
-	'EMAIL_SEND_ERROR'		=> 'Sähköpostin lähetyksessä tapahtui yksi tai useampi virhe. Ole hyvä ja tarkista %sVirhelokista%s tarkemmat virheilmoitukset.',
+	'EMAIL_SEND_ERROR'		=> 'Sähköpostin lähetyksessä tapahtui yksi tai useampi virhe. Tarkista tarkemmat virheilmoitukset %svirheiden lokista%s.',
 	'EMAIL_SENT'			=> 'Viestisi on lähetetty.',
 	'EMAIL_SENT_QUEUE'		=> 'Viestisi odottaa lähetystä.',
 
-	'LOG_SESSION'			=> 'Kirjaa sähköpostin tapahtumat kriittiseen lokiin',
+	'LOG_SESSION'			=> 'Kirjaa sähköpostin lähetysistunto virheiden lokiin',
 
 	'SEND_IMMEDIATELY'		=> 'Lähetä heti',
 	'SEND_TO_GROUP'			=> 'Lähetä ryhmälle',
 	'SEND_TO_USERS'			=> 'Lähetä käyttäjille',
-	'SEND_TO_USERS_EXPLAIN'	=> 'Tähän laitetut nimet ohittavat mahdolliset ryhmien valinnat. Laita jokainen käyttäjätunnus omalle riville.',
+	'SEND_TO_USERS_EXPLAIN'	=> 'Tähän kirjoitetut nimet ohittavat yllä valitun ryhmän. Kirjoita kukin käyttäjätunnus omalle rivilleen.',
 
 	'MAIL_BANNED'			=> 'Lähetä viesti porttikiellossa oleville käyttäjille',
 	'MAIL_BANNED_EXPLAIN'	=> 'Kun lähetät joukkosähköpostin ryhmälle, voit valita tässä, saavatko myös porttikiellossa olevat käyttäjät sähköpostin.',
 	'MAIL_HIGH_PRIORITY'	=> 'Korkea',
-	'MAIL_LOW_PRIORITY'		=> 'Pieni',
+	'MAIL_LOW_PRIORITY'		=> 'Matala',
 	'MAIL_NORMAL_PRIORITY'	=> 'Normaali',
 	'MAIL_PRIORITY'			=> 'Sähköpostin tärkeys',
 	'MASS_MESSAGE'			=> 'Viestisi',

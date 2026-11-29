@@ -2,10 +2,10 @@ Subject: Muistutus tilin aktivoinnista
 
 Hei {USERNAME},
 
-Tämä on muistutus siitä, että {REGISTER_DATE} rekisteröimäsi tili sivustolla ”{SITENAME}” on edelleen aktivoimaton. Ole hyvä ja napsauta seuraavaa linkkiä, mikäli haluat aktivoida tilisi.
- 
+Tämä on muistutus siitä, että {REGISTER_DATE} rekisteröimäsi tili sivustolla ”{SITENAME}” on edelleen aktivoimaton. Jos haluat aktivoida tilisi, napsauta seuraavaa linkkiä:
+
 {U_ACTIVATE}
 
-Kiitos, että rekisteröidyit ”{SITENAME}” -sivustolle. Odotamme osallistumistasi keskusteluihin.
+Kiitos, että rekisteröidyit sivustolle ”{SITENAME}”. Odotamme osallistumistasi keskusteluihin.
 
 {EMAIL_SIG}

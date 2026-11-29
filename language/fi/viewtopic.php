@@ -49,14 +49,14 @@ $lang = array_merge($lang, array(
 	'DELETE_TOPIC'			=> 'Poista viestiketju',
 	'DELETED_INFORMATION'	=> 'Poistanut %1$s, %2$s',
 	'DISAPPROVE'					=> 'Hylkää',
-	'DOWNLOAD_NOTICE'		=> 'Sinulla ei ole tarvittavia oikeuksia nähdäksesi tämän viestin liitetiedostoja.',
+	'DOWNLOAD_NOTICE'		=> 'Sinulla ei ole tarvittavia oikeuksia nähdä tämän viestin liitetiedostoja.',
 
 	'EDITED_TIMES_TOTAL'	=> array(
 		1	=> 'Viimeksi muokannut %2$s, %3$s. Yhteensä muokattu %1$d kerran.',
 		2	=> 'Viimeksi muokannut %2$s, %3$s. Yhteensä muokattu %1$d kertaa.',
 	),
 	'EMAIL_TOPIC'			=> 'Lähetä viestiketju sähköpostitse',
-	'ERROR_NO_ATTACHMENT'	=> 'Valitsemaasi liitetiedostoa ei ole olemassa.',
+	'ERROR_NO_ATTACHMENT'	=> 'Valitsemaasi liitetiedostoa ei ole enää olemassa.',
 
 	'FILE_NOT_FOUND_404'	=> 'Tiedostoa <strong>%s</strong> ei ole.',
 	'FORK_TOPIC'			=> 'Kopioi viestiketju',
@@ -88,7 +88,7 @@ $lang = array_merge($lang, array(
 	'POLL_ENDED_AT'			=> 'Äänestys päättyi %s',
 	'POLL_RUN_TILL'			=> 'Äänestys on voimassa %s asti',
 	'POLL_VOTED_OPTION'		=> 'Äänestit tätä vaihtoehtoa',
-	'POST_DELETED_RESTORE'	=> 'Tämä viesti on poistettu, se voidaan palauttaa.',
+	'POST_DELETED_RESTORE'	=> 'Tämä viesti on poistettu. Se voidaan palauttaa.',
 	'PRINT_TOPIC'			=> 'Tulostusnäkymä',
 
 	'QUICK_MOD'				=> 'Valvojan työkalut',

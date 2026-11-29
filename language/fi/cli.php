@@ -32,15 +32,15 @@ if (empty($lang) || !is_array($lang))
 // in a url you again do not need to specify an order e.g., 'Click %sHERE%s' is fine
 
 $lang = array_merge($lang, array(
-	'CLI_APCU_CACHE_NOTICE'				=> 'APCu välimuisti täytyy tyhjentää ylläpidon hallintapaneelista.',
+	'CLI_APCU_CACHE_NOTICE'				=> 'APCu-välimuisti täytyy tyhjentää ylläpidon hallintapaneelista.',
 
-	'CLI_CONFIG_CANNOT_CACHED'			=> 'Valitse tämä asetus jos konfigurointi muuttuu niin nopeasti ettei sitä ole cache muistissa.',
+	'CLI_CONFIG_CANNOT_CACHED'			=> 'Käytä tätä valintaa, jos asetus muuttuu niin usein, ettei sen tallentaminen välimuistiin ole tehokasta.',
 	'CLI_CONFIG_CURRENT'				=> 'Nykyinen asetusarvo; käytä totuusarvoille arvoja 0 ja 1',
 	'CLI_CONFIG_DELETE_SUCCESS'			=> 'Asetus poistettu onnistuneesti: %s.',
 	'CLI_CONFIG_NEW'					=> 'Uusi asetusarvo; käytä totuusarvoille arvoja 0 ja 1',
 	'CLI_CONFIG_NOT_EXISTS'				=> 'Asetusarvoa %s ei ole määritelty',
 	'CLI_CONFIG_OPTION_NAME'			=> 'Asetuksen nimi',
-	'CLI_CONFIG_PRINT_WITHOUT_NEWLINE'	=> 'Valitse tämä asetus jos haluat tulostaa luvun ilman rivinsiirtoa.',
+	'CLI_CONFIG_PRINT_WITHOUT_NEWLINE'	=> 'Käytä tätä valintaa, jos arvo tulostetaan ilman rivinvaihtoa lopussa.',
 	'CLI_CONFIG_INCREMENT_BY'			=> 'Määrä, jolla arvoa kasvatetaan',
 	'CLI_CONFIG_INCREMENT_SUCCESS'		=> 'Asetusarvoa %s kasvatettiin',
 	'CLI_CONFIG_SET_FAILURE'			=> 'Asetusarvon %s muutos epäonnistui',
@@ -48,7 +48,7 @@ $lang = array_merge($lang, array(
 
 	'CLI_DESCRIPTION_CRON_LIST'					=> 'Tulostaa luettelon valmiista ja ei-valmiista cron-tehtävistä.',
 	'CLI_DESCRIPTION_CRON_RUN'					=> 'Suorittaa kaikki valmiit cron-tehtävät.',
-	'CLI_DESCRIPTION_CRON_RUN_ARGUMENT_1'		=> 'Anna suoritettavan cron-job tehtävän nimi',
+	'CLI_DESCRIPTION_CRON_RUN_ARGUMENT_1'		=> 'Suoritettavan tehtävän nimi',
 	'CLI_DESCRIPTION_DB_LIST'					=> 'Listaa kaikki asennetut ja saatavilla olevat migraatiot.',
 	'CLI_DESCRIPTION_DB_MIGRATE'				=> 'Päivittää tietokannan suorittamalla migraatiot.',
 	'CLI_DESCRIPTION_DB_REVERT'					=> 'Peruuta migraatio.',
@@ -63,20 +63,20 @@ $lang = array_merge($lang, array(
 
 	'CLI_DESCRIPTION_OPTION_ENV'				=> 'Ympäristön nimi.',
 	'CLI_DESCRIPTION_OPTION_SAFE_MODE'			=> 'Suorita vikasietotilassa (ilman laajennuksia).',
-	'CLI_DESCRIPTION_OPTION_SHELL'				=> 'Aukaise komento ikkuna (shell).',
+	'CLI_DESCRIPTION_OPTION_SHELL'				=> 'Käynnistä komentotulkki (shell).',
 
-	'CLI_DESCRIPTION_PURGE_EXTENSION'			=> 'Poista määrätty laajennus.',
+	'CLI_DESCRIPTION_PURGE_EXTENSION'			=> 'Poistaa määritetyn laajennuksen tiedot.',
 
 	'CLI_DESCRIPTION_REPARSER_LIST'						=> 'Listaa tekstityypit, jotka voidaan käsitellä uudelleen.',
 	'CLI_DESCRIPTION_REPARSER_AVAILABLE'				=> 'Saatavilla olevat uudelleenkäsittelijät:',
-	'CLI_DESCRIPTION_REPARSER_REPARSE'					=> 'Käsittelee tallennetun tekstin uudelleen text_formatter -palveluilla.',
+	'CLI_DESCRIPTION_REPARSER_REPARSE'					=> 'Käsittelee tallennetun tekstin uudelleen nykyisillä text_formatter-palveluilla.',
 	'CLI_DESCRIPTION_REPARSER_REPARSE_ARG_1'			=> 'Uudelleenkäsiteltävän tekstin tyyppi. Jätä tyhjäksi käsitelläksesi kaiken uudelleen.',
-	'CLI_DESCRIPTION_REPARSER_REPARSE_OPT_DRY_RUN'		=> 'Älä tallenna muutoksia; näytä vain mitä tapahtuisi',
+	'CLI_DESCRIPTION_REPARSER_REPARSE_OPT_DRY_RUN'		=> 'Älä tallenna muutoksia; näytä vain, mitä tapahtuisi',
 	'CLI_DESCRIPTION_REPARSER_REPARSE_OPT_FORCE_BBCODE'	=> 'Käsittele kaikki BBCodet uudelleen poikkeuksetta. Huomaa, että myös aiemmin käytöstä poistetut BBCodet käsitellään uudelleen, otetaan käyttöön ja näytetään kokonaan.',
 	'CLI_DESCRIPTION_REPARSER_REPARSE_OPT_RANGE_MIN'	=> 'Alin käsiteltävä tietueen ID',
 	'CLI_DESCRIPTION_REPARSER_REPARSE_OPT_RANGE_MAX'	=> 'Ylin käsiteltävä tietueen ID',
 	'CLI_DESCRIPTION_REPARSER_REPARSE_OPT_RANGE_SIZE'	=> 'Kerralla käsiteltävien tietueiden likimääräinen määrä',
-	'CLI_DESCRIPTION_REPARSER_REPARSE_OPT_RESUME'		=> 'Aloita uudelleenkäsittely siitä mihin edellinen suoritus päättyi',
+	'CLI_DESCRIPTION_REPARSER_REPARSE_OPT_RESUME'		=> 'Aloita uudelleenkäsittely siitä, mihin edellinen suoritus päättyi',
 
 	'CLI_DESCRIPTION_SET_ATOMIC_CONFIG'					=> 'Asettaa asetuksen arvon vain jos vanha vastaa nykyistä arvoa',
 	'CLI_DESCRIPTION_SET_CONFIG'						=> 'Asettaa asetuksen arvon',
@@ -108,7 +108,7 @@ $lang = array_merge($lang, array(
 	'CLI_DESCRIPTION_USER_DELETE_USERNAME'		=> 'Poistettavan käyttäjän käyttäjätunnus',
 	'CLI_DESCRIPTION_USER_DELETE_ID'			=> 'Poista käyttäjätilejä ID:n perusteella.',
 	'CLI_DESCRIPTION_USER_DELETE_ID_OPTION_ID'	=> 'Poistettavien käyttäjien ID:t',
-	'CLI_DESCRIPTION_USER_DELETE_OPTION_POSTS'	=> 'Poista kaikki käyttäjän viestit. Ilman tätä valintaa, käyttäjän viestit säilyvät.',
+	'CLI_DESCRIPTION_USER_DELETE_OPTION_POSTS'	=> 'Poista kaikki käyttäjän viestit. Ilman tätä valintaa käyttäjän viestit säilyvät.',
 	'CLI_DESCRIPTION_USER_RECLEAN'				=> 'Normalisoi käyttäjätunnukset uudelleen.',
 
 	'CLI_EXTENSION_DISABLE_FAILURE'		=> 'Laajennusta %s ei voitu poistaa käytöstä',
@@ -119,8 +119,8 @@ $lang = array_merge($lang, array(
 	'CLI_EXTENSION_ENABLED'				=> 'Laajennus %s on jo käytössä',
 	'CLI_EXTENSION_NOT_EXIST'			=> 'Laajennusta %s ei ole',
 	'CLI_EXTENSION_NAME'				=> 'Laajennuksen nimi',
-	'CLI_EXTENSION_PURGE_FAILURE'		=> 'Ei voi poistaa laajennusta %s',
-	'CLI_EXTENSION_PURGE_SUCCESS'		=> 'Onnistuneesti poistettu laajennus %s',
+	'CLI_EXTENSION_PURGE_FAILURE'		=> 'Laajennuksen %s tietoja ei voitu poistaa',
+	'CLI_EXTENSION_PURGE_SUCCESS'		=> 'Laajennuksen %s tiedot poistettiin onnistuneesti',
 	'CLI_EXTENSION_UPDATE_FAILURE'		=> 'Laajennusta %s ei voitu päivittää',
 	'CLI_EXTENSION_UPDATE_SUCCESS'		=> 'Laajennus %s päivitettiin onnistuneesti',
 	'CLI_EXTENSION_NOT_FOUND'			=> 'Laajennuksia ei löytynyt.',
@@ -130,7 +130,7 @@ $lang = array_merge($lang, array(
 	'CLI_EXTENSIONS_ENABLED'			=> 'Käytössä',
 
 	'CLI_FIXUP_FIX_LEFT_RIGHT_IDS_SUCCESS'		=> 'Keskustelualueiden ja moduulien puurakenne on korjattu onnistuneesti.',
-	'CLI_FIXUP_UPDATE_HASH_BCRYPT_SUCCESS'		=> 'Salasanan tiivisteet päivitettiin onnistuneesti bcryptiin.',
+	'CLI_FIXUP_UPDATE_HASH_BCRYPT_SUCCESS'		=> 'Vanhentuneet salasanatiivisteet päivitettiin onnistuneesti bcryptiin.',
 
 	'CLI_MIGRATION_NAME'					=> 'Migraation nimi, sisältäen nimiavaruuden (käytä kauttaviivoja kenoviivojen sijaan välttääksesi ongelmat).',
 	'CLI_MIGRATIONS_AVAILABLE'				=> 'Saatavilla olevat migraatiot',
@@ -155,7 +155,7 @@ $lang = array_merge($lang, array(
 	'CLI_THUMBNAIL_NOTHING_TO_GENERATE'	=> 'Ei luotavia pienoiskuvia.',
 	'CLI_THUMBNAIL_NOTHING_TO_DELETE'	=> 'Ei poistettavia pienoiskuvia.',
 
-	'CLI_USER_ADD_SUCCESS'			=> 'Onnistuneesti lisättiin käyttäjä %s.',
+	'CLI_USER_ADD_SUCCESS'			=> 'Käyttäjä %s lisättiin onnistuneesti.',
 	'CLI_USER_DELETE_CONFIRM'		=> 'Haluatko varmasti poistaa ’%s’? [y/N]',
 	'CLI_USER_DELETE_ID_CONFIRM'	=> 'Haluatko varmasti poistaa käyttäjät, joiden ID:t ovat ’%s’? [y/N]',
 	'CLI_USER_DELETE_ID_SUCCESS'	=> 'Käyttäjät poistettiin onnistuneesti ID:n perusteella.',

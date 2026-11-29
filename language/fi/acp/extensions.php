@@ -53,31 +53,31 @@ $lang = array_merge($lang, array(
 	'EXTENSION_ENABLE'		=> 'Ota käyttöön',
 
 	'EXTENSION_DELETE_DATA_EXPLAIN'	=> 'Laajennuksen tietojen poistaminen poistaa kaikki sen tiedot ja asetukset. Laajennuksen tiedostot säilyvät, joten se voidaan ottaa uudelleen käyttöön.',
-	'EXTENSION_DISABLE_EXPLAIN'		=> 'Laajennuksen poistaminen käytöstä säilyttää sen tiedostot, datan ja asetukset mutta poistaa kaiken laajennuksen lisäämän toiminnallisuuden.',
+	'EXTENSION_DISABLE_EXPLAIN'		=> 'Laajennuksen poistaminen käytöstä säilyttää sen tiedostot, tiedot ja asetukset, mutta poistaa kaiken laajennuksen lisäämän toiminnallisuuden.',
 	'EXTENSION_ENABLE_EXPLAIN'		=> 'Kun laajennus otetaan käyttöön, voit käyttää sitä keskustelufoorumillasi.',
 
-	'EXTENSION_DELETE_DATA_IN_PROGRESS'	=> 'Laajennuksen tietoja poistetaan parhaillaan. Älä poistu sivulta tai päivitä sitä ennen kuin toiminto on valmis.',
-	'EXTENSION_DISABLE_IN_PROGRESS'	=> 'Laajennusta poistetaan parhaillaan käytöstä. Älä vaihda sivua tai virkistä sitä ennen kuin tehtävä on valmis.',
-	'EXTENSION_ENABLE_IN_PROGRESS'	=> 'Laajennusta otetaan parhaillaan käyttöön. Älä vaihda sivua tai virkistä sitä ennen kuin tehtävä on valmis.',
+	'EXTENSION_DELETE_DATA_IN_PROGRESS'	=> 'Laajennuksen tietoja poistetaan parhaillaan. Älä poistu sivulta tai päivitä sitä, ennen kuin toiminto on valmis.',
+	'EXTENSION_DISABLE_IN_PROGRESS'	=> 'Laajennusta poistetaan parhaillaan käytöstä. Älä poistu sivulta tai päivitä sitä, ennen kuin toiminto on valmis.',
+	'EXTENSION_ENABLE_IN_PROGRESS'	=> 'Laajennusta otetaan parhaillaan käyttöön. Älä poistu sivulta tai päivitä sitä, ennen kuin toiminto on valmis.',
 
 	'EXTENSION_DELETE_DATA_SUCCESS'	=> 'Laajennuksen tiedot poistettiin onnistuneesti',
 	'EXTENSION_DISABLE_SUCCESS'		=> 'Laajennus poistettiin käytöstä onnistuneesti',
 	'EXTENSION_ENABLE_SUCCESS'		=> 'Laajennus otettiin käyttöön onnistuneesti',
 
 	'EXTENSION_NAME'			=> 'Laajennuksen nimi',
-	'EXTENSION_ACTIONS'			=> 'Toiminta',
+	'EXTENSION_ACTIONS'			=> 'Toiminnot',
 	'EXTENSION_OPTIONS'			=> 'Vaihtoehdot',
 	'EXTENSION_INSTALL_HEADLINE'=> 'Laajennuksen asennus',
 	'EXTENSION_INSTALL_EXPLAIN'	=> '<ol>
 			<li>Lataa laajennus phpBB:n laajennustietokannasta</li>
-			<li>Pura laajennus ja lataa se phpBB-keskustelufoorumisi <samp>ext/</samp>-hakemistoon</li>
+			<li>Pura laajennus ja siirrä se palvelimelle phpBB-keskustelufoorumisi <samp>ext/</samp>-hakemistoon</li>
 			<li>Ota laajennus käyttöön täällä laajennusten hallinnassa</li>
 		</ol>',
 	'EXTENSION_UPDATE_HEADLINE'	=> 'Laajennuksen päivitys',
 	'EXTENSION_UPDATE_EXPLAIN'	=> '<ol>
 			<li>Poista laajennus käytöstä</li>
 			<li>Poista laajennuksen tiedostot tiedostojärjestelmästä</li>
-			<li>Lataa uudet tiedostot</li>
+			<li>Siirrä uudet tiedostot palvelimelle</li>
 			<li>Ota laajennus käyttöön</li>
 		</ol>',
 	'EXTENSION_REMOVE_HEADLINE'	=> 'Laajennuksen täydellinen poisto keskustelufoorumilta',
@@ -92,9 +92,9 @@ $lang = array_merge($lang, array(
 	'EXTENSION_ENABLE_CONFIRM'		=> 'Haluatko varmasti ottaa käyttöön laajennuksen ”%s”?',
 	'EXTENSION_FORCE_UNSTABLE_CONFIRM'	=> 'Haluatko varmasti ottaa epävakaan version käyttöön?',
 
-	'RETURN_TO_EXTENSION_LIST'	=> 'Paluu laajennusten luetteloon',
+	'RETURN_TO_EXTENSION_LIST'	=> 'Palaa laajennusten luetteloon',
 
-	'EXT_DETAILS'			=> 'Laajennuksen yksityiskohtia',
+	'EXT_DETAILS'			=> 'Laajennuksen tiedot',
 	'DISPLAY_NAME'			=> 'Näyttönimi',
 	'CLEAN_NAME'			=> 'Normalisoitu nimi',
 	'TYPE'					=> 'Tyyppi',
@@ -106,8 +106,8 @@ $lang = array_merge($lang, array(
 	'LICENSE'				=> 'Lisenssi',
 
 	'REQUIREMENTS'			=> 'Vaatimukset',
-	'PHPBB_VERSION'			=> 'phpBB Versio',
-	'PHP_VERSION'			=> 'PHP Versio',
+	'PHPBB_VERSION'			=> 'phpBB-versio',
+	'PHP_VERSION'			=> 'PHP-versio',
 	'AUTHOR_INFORMATION'	=> 'Tekijän tiedot',
 	'AUTHOR_NAME'			=> 'Nimi',
 	'AUTHOR_EMAIL'			=> 'Sähköposti',
@@ -118,7 +118,7 @@ $lang = array_merge($lang, array(
 	'UP_TO_DATE'			=> '%s on ajan tasalla',
 	'ANNOUNCEMENT_TOPIC'	=> 'Julkaisutiedote',
 	'DOWNLOAD_LATEST'		=> 'Ladattava versio',
-	'NO_VERSIONCHECK'		=> 'Ei version tarkistus tietoa.',
+	'NO_VERSIONCHECK'		=> 'Versiotarkistuksen tietoja ei ole annettu.',
 
 	'VERSIONCHECK_FORCE_UPDATE_ALL'		=> 'Tarkista versiot uudestaan',
 	'FORCE_UNSTABLE'					=> 'Tarkista aina epävakaat versiot',
@@ -126,6 +126,6 @@ $lang = array_merge($lang, array(
 
 	'BROWSE_EXTENSIONS_DATABASE'		=> 'Selaa laajennustietokantaa',
 
-	'META_FIELD_NOT_SET'	=> 'Vaadittavaa meta kenttää %s ei ole asetettu.',
+	'META_FIELD_NOT_SET'	=> 'Vaadittua metakenttää %s ei ole asetettu.',
 	'META_FIELD_INVALID'	=> 'Metakenttä %s on virheellinen.',
 ));

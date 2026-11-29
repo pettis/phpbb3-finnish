@@ -34,9 +34,9 @@ if (empty($lang) || !is_array($lang))
 // in a url you again do not need to specify an order e.g., 'Click %sHERE%s' is fine
 
 $lang = array_merge($lang, array(
-	'CONFIG_NOT_EXIST'					=> 'Asetusarvoa ”%s” ei löydy.',
+	'CONFIG_NOT_EXIST'					=> 'Asetusta ”%s” ei yllättäen ole olemassa.',
 
-	'GROUP_NOT_EXIST'					=> 'Ryhmää ”%s” ei löydy.',
+	'GROUP_NOT_EXIST'					=> 'Ryhmää ”%s” ei yllättäen ole olemassa.',
 
 	'MIGRATION_APPLY_DEPENDENCIES'		=> 'Suorita kohteen %s riippuvuudet.',
 	'MIGRATION_DATA_DONE'				=> 'Asennetut tiedot: %1$s; aika: %2$.2f sekuntia',
@@ -68,7 +68,7 @@ $lang = array_merge($lang, array(
 	'MODULE_ERROR'						=> 'Moduulin luonnissa tapahtui virhe: %s',
 	'MODULE_EXISTS'						=> 'Moduuli on jo olemassa: %s',
 	'MODULE_EXIST_MULTIPLE'				=> 'Annetun isäntämoduulin langname-nimellä on jo useita moduuleja: %s. Yritä käyttää before- ja after-avaimia selvittääksesi moduulin sijainnin.',
-	'MODULE_INFO_FILE_NOT_EXIST'		=> 'Tarvittava moduulin info tiedosto puuttuu: %2$s',
+	'MODULE_INFO_FILE_NOT_EXIST'		=> 'Tarvittava moduulin info-tiedosto puuttuu: %2$s',
 	'MODULE_NOT_EXIST'					=> 'Tarvittavaa moduulia ei löydy: %s',
 
 	'PARENT_MODULE_FIND_ERROR'			=> 'Ei voitu selvittää isäntämoduulin tunnistetta: %s',

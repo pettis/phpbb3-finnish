@@ -14,6 +14,6 @@ Aktivoi tilisi avaamalla seuraava linkki:
 
 {U_ACTIVATE}
 
-Kiitoksia rekisteröitymisestä.
+Kiitos rekisteröitymisestä.
 
 {EMAIL_SIG}

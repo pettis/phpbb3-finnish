@@ -2,6 +2,6 @@ Subject: Raportti poistettu - ”{PM_SUBJECT}”
 
 Hei {USERNAME},
 
-Yksityisviestistä ”{PM_SUBJECT}” sivustolla ”{SITENAME}” tekemäsi raportti on poistettu valvojan tai ylläpitäjän toimesta.
+Yksityisviestistä ”{PM_SUBJECT}” sivustolla ”{SITENAME}” tekemäsi raportin on poistanut valvoja tai ylläpitäjä.
 
 {EMAIL_SIG}

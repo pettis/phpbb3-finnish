@@ -37,7 +37,7 @@ if (empty($lang) || !is_array($lang))
 $lang = array_merge($lang, array(
 	'ACP_PRUNE_USERS_EXPLAIN'	=> 'Täällä voit poistaa keskustelufoorumin käyttäjiä tai poistaa heidän tiliensä aktivoinnin. Tilejä voi suodattaa monin eri tavoin, esimerkiksi viestien määrän tai viimeisimmän aktiivisuuden mukaan. Kriteerejä voi yhdistää, jolloin kohteena olevat tilit rajautuvat tarkemmin. Voit esimerkiksi siivota käyttäjät, joilla on alle kymmenen viestiä ja jotka eivät ole myöskään olleet aktiivisia 2002-01-01 jälkeen. Käytä *-merkkiä jokerimerkkinä tekstikentissä. Voit myös ohittaa kriteerien valinnan kokonaan antamalla käyttäjät tekstikentässä yksitellen omille riveilleen. Ole tarkkana! Kun käyttäjä on poistettu, toimintoa ei voi perua.',
 
-	'CRITERIA'				=> 'Kriteeri',
+	'CRITERIA'				=> 'Kriteerit',
 
 	'DEACTIVATE_DELETE'			=> 'Poista aktivointi tai poista käyttäjät',
 	'DEACTIVATE_DELETE_EXPLAIN'	=> 'Valitse, haluatko poistaa tilien aktivoinnin vai poistaa käyttäjät kokonaan. Huomaa, että poistettua käyttäjää ei voi palauttaa!',
@@ -49,7 +49,7 @@ $lang = array_merge($lang, array(
 
 	'LAST_ACTIVE_EXPLAIN'		=> 'Anna päivämäärä <kbd>VVVV-KK-PP</kbd>-muodossa. Anna <kbd>0000-00-00</kbd> siivotaksesi käyttäjät, jotka eivät ole koskaan kirjautuneet sisään. Silloin valintoja <em>Ennen</em> ja <em>Jälkeen</em> ei oteta huomioon.',
 
-	'POSTS_ON_QUEUE'			=> 'Viestejä odottaa hyväksyntää',
+	'POSTS_ON_QUEUE'			=> 'Hyväksyntää odottavat viestit',
 	'PRUNE_USERS_GROUP_EXPLAIN'	=> 'Rajaa valitun ryhmän käyttäjiin.',
 	'PRUNE_USERS_GROUP_NONE'	=> 'Kaikki ryhmät',
 	'PRUNE_USERS_LIST'				=> 'Siivottavat käyttäjät',
@@ -79,10 +79,10 @@ $lang = array_merge($lang, array(
 	'POSTS_PRUNED'					=> 'Siivotut viestit',
 	'PRUNE_ANNOUNCEMENTS'			=> 'Siivoa tiedotteet',
 	'PRUNE_FINISHED_POLLS'			=> 'Siivoa päättyneet äänestykset',
-	'PRUNE_FINISHED_POLLS_EXPLAIN'	=> 'Poistaa viestiketjut joiden äänestys on päättynyt.',
+	'PRUNE_FINISHED_POLLS_EXPLAIN'	=> 'Poistaa viestiketjut, joiden äänestys on päättynyt.',
 	'PRUNE_FORUM_CONFIRM'			=> 'Haluatko varmasti siivota valitut keskustelualueet määrittämilläsi asetuksilla? Siivottuja viestejä ja viestiketjuja ei voi palauttaa.',
-	'PRUNE_NOT_POSTED'				=> 'Päivää edellisen viestin jälkeen',
-	'PRUNE_NOT_VIEWED'				=> 'Päivää edellisen katsonnan jälkeen',
+	'PRUNE_NOT_POSTED'				=> 'Päiviä viimeisimmästä viestistä',
+	'PRUNE_NOT_VIEWED'				=> 'Päiviä viimeisimmästä katselukerrasta',
 	'PRUNE_OLD_POLLS'				=> 'Siivoa vanhat äänestykset',
 	'PRUNE_OLD_POLLS_EXPLAIN'		=> 'Poistaa viestiketjut, joiden äänestyksiin ei ole annettu ääniä asettamasi viestin iän (päivinä) aikana.',
 	'PRUNE_STICKY'					=> 'Siivoa kiinnitetyt viestiketjut',

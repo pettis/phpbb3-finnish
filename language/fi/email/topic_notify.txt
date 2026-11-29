@@ -1,9 +1,9 @@
-Subject: Ilmoitus vastauksesta - {TOPIC_TITLE}
+Subject: Vastaus viestiketjussa ”{TOPIC_TITLE}”
 List-Unsubscribe: <{U_STOP_WATCHING_TOPIC}>
 
 Hei {USERNAME},
 
-Sait tämän ilmoituksen, koska seuraat viestiketjua ”{TOPIC_TITLE}” {SITENAME} -sivustolla. Viestiketjuun on tullut uusi vastaus<!-- IF AUTHOR_NAME != '' --> käyttäjältä {AUTHOR_NAME}<!-- ENDIF --> edellisen käyntisi jälkeen. Voit katsoa vastaukset napsauttamalla allaolevia linkkejä. Et saa muita ilmoituksia, ennen kuin olet käynyt lukemassa tämän.
+Viestiketju ”{TOPIC_TITLE}” sai uuden vastauksen<!-- IF AUTHOR_NAME != '' --> käyttäjältä {AUTHOR_NAME}<!-- ENDIF --> edellisen käyntisi jälkeen sivustolla ”{SITENAME}”. Et saa uusia ilmoituksia, ennen kuin vierailet viestiketjussa.
 
 Jos haluat nähdä uusimman viestin viime käyntisi jälkeen, napsauta seuraavaa linkkiä:
 {U_NEWEST_POST}

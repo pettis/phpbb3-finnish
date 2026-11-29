@@ -1,9 +1,9 @@
 
-Tämän viestin on lähettänyt sinulle sivuston ”{SITENAME}” ylläpitäjä. Mikäli tämä on roskapostia, tai sisältää loukkaavaa materiaalia, ota yhteyttä ylläpitoon lähettämällä sähköpostia osoitteeseen:
+Tämän viestin on lähettänyt sinulle sivuston ”{SITENAME}” ylläpitäjä. Mikäli tämä on roskapostia tai sisältää loukkaavaa materiaalia, ota yhteyttä ylläpitoon lähettämällä sähköpostia osoitteeseen:
 
 {CONTACT_EMAIL}
 
-Liitä mukaan tämä koko viesti (Varsinkin header-tiedot). 
+Liitä mukaan tämä koko viesti (erityisesti otsaketiedot). 
 
 Sinulle lähetetty viesti:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~

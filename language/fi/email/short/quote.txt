@@ -2,7 +2,7 @@ Subject: Lainaus viestiketjussa ”{TOPIC_TITLE}”
 
 Hei {USERNAME},
 
-”{AUTHOR_NAME}” lainasi sinua viestiketjussa ”{TOPIC_TITLE}” sivulla ”{SITENAME}”.
+”{AUTHOR_NAME}” lainasi sinua viestiketjussa ”{TOPIC_TITLE}” sivustolla ”{SITENAME}”.
 
 Jos haluat katsoa lainattua viestiä, napsauta seuraavaa linkkiä:
 {U_VIEW_POST}

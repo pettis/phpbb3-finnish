@@ -1,4 +1,4 @@
-Subject: Raportti viestistä - ”{TOPIC_TITLE}”
+Subject: Viestin raportti - ”{TOPIC_TITLE}”
 
 Hei {USERNAME},
 

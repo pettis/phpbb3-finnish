@@ -2,7 +2,7 @@ Subject: Viestin raportti - ”{TOPIC_TITLE}”
 
 Hei {USERNAME},
 
-Saat tämän ilmoituksen, koska viesti ”{POST_SUBJECT}” sivustolla ”{SITENAME}” on raportoitu.
+Viesti ”{POST_SUBJECT}” sivustolla ”{SITENAME}” on raportoitu.
 
 Jos haluat katsoa raporttia, napsauta seuraavaa linkkiä:
 {U_VIEW_REPORT}

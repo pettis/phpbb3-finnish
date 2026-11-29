@@ -49,14 +49,14 @@ $lang = array_merge($lang, array(
 	'CONTACT_ADMIN'			=> 'Ota yhteyttä keskustelufoorumin ylläpitäjään',
 
 	'DEST_LANG'				=> 'Kieli',
-	'DEST_LANG_EXPLAIN'		=> 'Valitse vastaanottajan kieli. (Jos saatavilla.)',
+	'DEST_LANG_EXPLAIN'		=> 'Valitse vastaanottajalle sopiva kieli (jos saatavilla).',
 
 	'EDIT_PROFILE'			=> 'Muokkaa profiilia',
 
-	'EMAIL_BODY_EXPLAIN'	=> 'Tämä viesti lähetetään pelkkänä tekstinä. Älä käytä HTML:ää tai BBCode:a. Palautusosoitteeksi laitetaan sinun sähköpostiosoite.',
+	'EMAIL_BODY_EXPLAIN'	=> 'Tämä viesti lähetetään pelkkänä tekstinä. Älä käytä HTML:ää tai BBCodea. Palautusosoitteeksi asetetaan sähköpostiosoitteesi.',
 	'EMAIL_DISABLED'		=> 'Pahoittelut, mutta kaikki sähköpostiin liittyvät toiminnot ovat poissa käytöstä.',
 	'EMAIL_SENT'			=> 'Sähköposti on lähetetty.',
-	'EMAIL_TOPIC_EXPLAIN'	=> 'Tämä viesti lähetetään pelkkänä tekstinä. Älä käytä HTML:ää tai BBCode:a. Huomaa, että viestiketjun tiedot on jo lisätty viestiin. Palautusosoitteeksi laitetaan sinun sähköpostiosoitteesi.',
+	'EMAIL_TOPIC_EXPLAIN'	=> 'Tämä viesti lähetetään pelkkänä tekstinä. Älä käytä HTML:ää tai BBCodea. Huomaa, että viestiketjun tiedot on jo lisätty viestiin. Palautusosoitteeksi asetetaan sähköpostiosoitteesi.',
 	'EMPTY_ADDRESS_EMAIL'	=> 'Anna toimiva vastaanottajan sähköpostiosoite.',
 	'EMPTY_MESSAGE_EMAIL'	=> 'Kirjoita lähetettävä sähköpostiviesti.',
 	'EMPTY_MESSAGE_IM'		=> 'Kirjoita viesti.',
@@ -64,7 +64,7 @@ $lang = array_merge($lang, array(
 	'EMPTY_SENDER_EMAIL'	=> 'Anna voimassa oleva sähköpostiosoite.',
 	'EMPTY_SENDER_NAME'		=> 'Anna lähettäjän nimi.',
 	'EMPTY_SUBJECT_EMAIL'	=> 'Anna sähköpostille otsikko.',
-	'EQUAL_TO'				=> 'Saman arvoinen',
+	'EQUAL_TO'				=> 'Yhtä suuri kuin',
 
 	'FIND_USERNAME_EXPLAIN'	=> 'Tällä lomakkeella voit etsiä tiettyjä jäseniä. Kaikkia kenttiä ei tarvitse täyttää. Osittaisia osumia voit hakea käyttämällä tähteä (*) jokerimerkkinä. Anna päivämäärät muodossa <kbd>VVVV-KK-PP</kbd>, esim. <samp>2004-02-29</samp>. Valitse yksi tai useampi käyttäjätunnus valintaruuduilla (lomakkeesta riippuen voit mahdollisesti valita useita käyttäjätunnuksia) ja palaa edelliseen lomakkeeseen napsauttamalla Valitse merkityt -painiketta.',
 	'FLOOD_EMAIL_LIMIT'		=> 'Et voi lähettää uutta sähköpostia näin pian edellisen jälkeen. Yritä hetken päästä uudelleen.',
@@ -109,7 +109,7 @@ $lang = array_merge($lang, array(
 	'ORDER'					=> 'Järjestys',
 	'OTHER'					=> 'Muu',
 
-	'POST_IP'				=> 'Lähetetty IP-osoitteesta/domain-alueelta',
+	'POST_IP'				=> 'Lähetetty IP-osoitteesta/verkkotunnuksesta',
 
 	'REAL_NAME'				=> 'Vastaanottajan nimi',
 	'RECIPIENT'				=> 'Vastaanottaja',
@@ -119,7 +119,7 @@ $lang = array_merge($lang, array(
 	'SELECT_MARKED'			=> 'Valitse merkityt',
 	'SELECT_SORT_METHOD'	=> 'Valitse lajittelutapa',
 	'SENDER_EMAIL_ADDRESS'	=> 'Sähköpostiosoitteesi',
-	'SENDER_NAME'			=> 'Anna lähettäjän nimi',
+	'SENDER_NAME'			=> 'Nimesi',
 	'SEND_ICQ_MESSAGE'		=> 'Lähetä ICQ-viesti',
 	'SEND_IM'				=> 'Pikaviestintä',
 	'SEND_JABBER_MESSAGE'	=> 'Lähetä Jabber-viesti',

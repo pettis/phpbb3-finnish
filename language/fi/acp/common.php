@@ -37,7 +37,7 @@ if (empty($lang) || !is_array($lang))
 $lang = array_merge($lang, array(
 	'ACP_ADMINISTRATORS'		=> 'Ylläpitäjät',
 	'ACP_ADMIN_LOGS'			=> 'Ylläpitäjien loki',
-	'ACP_ADMIN_ROLES'			=> 'Ylläpitäjän rooli',
+	'ACP_ADMIN_ROLES'			=> 'Ylläpitäjien roolit',
 	'ACP_ATTACHMENTS'			=> 'Liitetiedostot',
 	'ACP_ATTACHMENT_SETTINGS'	=> 'Liitetiedostojen asetukset',
 	'ACP_AUTH_SETTINGS'			=> 'Tunnistautuminen',
@@ -50,7 +50,7 @@ $lang = array_merge($lang, array(
 	'ACP_BAN_IPS'				=> 'Porttikielto IP:n mukaan',
 	'ACP_BAN_USERNAMES'			=> 'Porttikielto käyttäjätunnusten mukaan',
 	'ACP_BBCODES'				=> 'BBCode',
-	'ACP_BOARD_CONFIGURATION'	=> 'Keskustelufoorumin asetukset',
+	'ACP_BOARD_CONFIGURATION'	=> 'Keskustelufoorumin määritykset',
 	'ACP_BOARD_FEATURES'		=> 'Keskustelufoorumin toiminnot',
 	'ACP_BOARD_MANAGEMENT'		=> 'Keskustelufoorumin hallinta',
 	'ACP_BOARD_SETTINGS'		=> 'Keskustelufoorumin asetukset',
@@ -72,8 +72,8 @@ $lang = array_merge($lang, array(
 	'ACP_CAT_USERS'				=> 'Käyttäjät',
 	'ACP_CLIENT_COMMUNICATION'	=> 'Asiakasohjelman kommunikointi',
 	'ACP_COOKIE_SETTINGS'		=> 'Evästeiden asetukset',
-	'ACP_CONTACT'				=> 'Kontakti sivu',
-	'ACP_CONTACT_SETTINGS'		=> 'Kontakti sivun asetuksia',
+	'ACP_CONTACT'				=> 'Yhteydenottosivu',
+	'ACP_CONTACT_SETTINGS'		=> 'Yhteydenottosivun asetukset',
 	'ACP_CRITICAL_LOGS'			=> 'Virheiden loki',
 	'ACP_CUSTOM_PROFILE_FIELDS'	=> 'Mukautetut profiilikentät',
 
@@ -82,7 +82,7 @@ $lang = array_merge($lang, array(
 	'ACP_DISALLOW_USERNAMES'	=> 'Kiellä käyttäjätunnukset',
 
 	'ACP_EMAIL_SETTINGS'		=> 'Sähköpostiasetukset',
-	'ACP_EXTENSION_GROUPS'		=> 'Liitetiedostojen tunnisteryhmien asetukset',
+	'ACP_EXTENSION_GROUPS'		=> 'Liitetiedostojen tunnisteryhmien hallinta',
 	'ACP_EXTENSION_MANAGEMENT'	=> 'Laajennusten hallinta',
 	'ACP_EXTENSIONS'			=> 'Hallinnoi laajennuksia',
 
@@ -101,8 +101,8 @@ $lang = array_merge($lang, array(
 	'ACP_GROUPS'					=> 'Ryhmät',
 	'ACP_GROUPS_FORUM_PERMISSIONS'	=> 'Ryhmien oikeudet alueilla',
 	'ACP_GROUPS_MANAGE'				=> 'Hallitse ryhmiä',
-	'ACP_GROUPS_MANAGEMENT'			=> 'Ryhmän hallinta',
-	'ACP_GROUPS_PERMISSIONS'		=> 'Ryhmän oikeudet',
+	'ACP_GROUPS_MANAGEMENT'			=> 'Ryhmien hallinta',
+	'ACP_GROUPS_PERMISSIONS'		=> 'Ryhmien oikeudet',
 	'ACP_GROUPS_POSITION'			=> 'Hallitse ryhmien sijainteja',
 
 	'ACP_HELP_PHPBB'			=> 'Auta tukemaan phpBB:tä',
@@ -117,7 +117,7 @@ $lang = array_merge($lang, array(
 	'ACP_LANGUAGE'				=> 'Kielten hallinta',
 	'ACP_LANGUAGE_PACKS'		=> 'Kielipaketit',
 	'ACP_LOAD_SETTINGS'			=> 'Kuormituksen asetukset',
-	'ACP_LOGGING'				=> 'Kirjaa lokiin',
+	'ACP_LOGGING'				=> 'Lokit',
 
 	'ACP_MAIN'					=> 'Ylläpidon hallintapaneelin etusivu',
 
@@ -136,7 +136,7 @@ $lang = array_merge($lang, array(
 	'ACP_MOD_LOGS'				=> 'Valvojien loki',
 	'ACP_MOD_ROLES'				=> 'Valvojien roolit',
 
-	'ACP_NO_ITEMS'				=> 'Ei kohteita.',
+	'ACP_NO_ITEMS'				=> 'Ei vielä kohteita.',
 
 	'ACP_ORPHAN_ATTACHMENTS'	=> 'Orvot liitetiedostot',
 
@@ -146,9 +146,9 @@ $lang = array_merge($lang, array(
 	'ACP_PERMISSION_TRACE'		=> 'Oikeuksien jäljitys',
 	'ACP_PHP_INFO'				=> 'PHP:n tiedot',
 	'ACP_POST_SETTINGS'			=> 'Viestien lähetyksen asetukset',
-	'ACP_PRUNE_FORUMS'			=> 'Alueiden siivoaminen',
-	'ACP_PRUNE_USERS'			=> 'Käyttäjien siivoaminen',
-	'ACP_PRUNING'				=> 'Siivoaminen',
+	'ACP_PRUNE_FORUMS'			=> 'Alueiden siivous',
+	'ACP_PRUNE_USERS'			=> 'Käyttäjien siivous',
+	'ACP_PRUNING'				=> 'Siivous',
 
 	'ACP_QUICK_ACCESS'			=> 'Pikalinkit',
 
@@ -166,13 +166,13 @@ $lang = array_merge($lang, array(
 	'ACP_SEARCH_SETTINGS'		=> 'Hakutoiminnon asetukset',
 
 	'ACP_SECURITY_SETTINGS'		=> 'Tietoturva-asetukset',
-	'ACP_SERVER_CONFIGURATION'	=> 'Palvelimen konfiguraatio',
+	'ACP_SERVER_CONFIGURATION'	=> 'Palvelimen määritykset',
 	'ACP_SERVER_SETTINGS'		=> 'Palvelimen asetukset',
 	'ACP_SIGNATURE_SETTINGS'	=> 'Allekirjoituksen asetukset',
 	'ACP_SMILIES'				=> 'Hymiöt',
 	'ACP_STYLE_MANAGEMENT'		=> 'Tyylien hallinta',
 	'ACP_STYLES'				=> 'Tyylit',
-	'ACP_STYLES_CACHE'			=> 'Nollaa välimuisti',
+	'ACP_STYLES_CACHE'			=> 'Tyhjennä välimuisti',
 	'ACP_STYLES_INSTALL'		=> 'Asenna tyyli',
 
 	'ACP_SUBMIT_CHANGES'		=> 'Lähetä muutokset',
@@ -180,7 +180,7 @@ $lang = array_merge($lang, array(
 	'ACP_TEMPLATES'				=> 'Mallineet',
 	'ACP_THEMES'				=> 'Teemat',
 
-	'ACP_UPDATE'					=> 'Päivittää',
+	'ACP_UPDATE'					=> 'Päivitys',
 	'ACP_USERS_FORUM_PERMISSIONS'	=> 'Käyttäjien oikeudet alueittain',
 	'ACP_USERS_LOGS'				=> 'Käyttäjien lokit',
 	'ACP_USERS_PERMISSIONS'			=> 'Käyttäjien oikeudet',
@@ -194,7 +194,7 @@ $lang = array_merge($lang, array(
 	'ACP_USER_PREFS'				=> 'Asetukset',
 	'ACP_USER_PROFILE'				=> 'Profiili',
 	'ACP_USER_RANK'					=> 'Arvonimi',
-	'ACP_USER_ROLES'				=> 'Käyttäjän roolit',
+	'ACP_USER_ROLES'				=> 'Käyttäjien roolit',
 	'ACP_USER_SECURITY'				=> 'Käyttäjän tietoturva',
 	'ACP_USER_SIG'					=> 'Allekirjoitus',
 	'ACP_USER_WARNINGS'				=> 'Varoitukset',
@@ -223,7 +223,7 @@ $lang = array_merge($lang, array(
 
 	'BACK'					=> 'Takaisin',
 
-	'CONTAINER_EXCEPTION' => 'phpBB kohtasi virheen rakentaessaan säiliötä asennetun laajennuksen takia. Tämän vuoksi kaikki laajennukset on väliaikaisesti poistettu käytöstä. Kokeile tyhjentää keskustelufoorumisi välimuisti. Kaikki laajennukset otetaan uudelleen käyttöön, kun säiliön virhe on ratkaistu. Jos tämä virhe jatkuu, vieraile <a href="https://www.phpbb.com/support">phpBB.com</a> saadaksesi tukea.',
+	'CONTAINER_EXCEPTION' => 'phpBB kohtasi virheen rakentaessaan säiliötä asennetun laajennuksen takia. Tämän vuoksi kaikki laajennukset on väliaikaisesti poistettu käytöstä. Kokeile tyhjentää keskustelufoorumisi välimuisti. Kaikki laajennukset otetaan automaattisesti uudelleen käyttöön, kun säiliön virhe on ratkaistu. Jos virhe toistuu, hae tukea osoitteesta <a href="https://www.phpbb.com/support">phpBB.com</a>.',
 	'EXCEPTION' => 'Poikkeus',
 
 	'COLOUR_SWATCH'			=> 'Web-turvalliset värit',
@@ -232,7 +232,7 @@ $lang = array_merge($lang, array(
 	'CRON_NO_SUCH_TASK'		=> 'Cron-tehtävää ”%s” ei löytynyt.',
 	'CRON_NO_TASK'			=> 'Yhtään cron-tehtävää ei tarvitse suorittaa juuri nyt.',
 	'CRON_NO_TASKS'			=> 'Cron-tehtäviä ei löytynyt.',
-	'CSV_INVALID'			=> 'Annettu pilkuilla erotettu asetus ”%1$s” on virheellinen. Arvot tulee olla eroteltu ainoastaan pilkoilla ja eivät saa sisältää yhtään ylimääräisiä välimerkkejä alussa tai lopussa.',
+	'CSV_INVALID'			=> 'Annettu pilkuilla erotettu asetus ”%1$s” on virheellinen. Arvot on erotettava toisistaan pelkillä pilkuilla, eikä alussa tai lopussa saa olla erottimia.',
 	'CURRENT_VERSION'		=> 'Nykyinen versio',
 
 	'DEACTIVATE'				=> 'Poista aktivointi',
@@ -257,12 +257,12 @@ $lang = array_merge($lang, array(
 
 	'INSTALL'				=> 'Asenna',
 	'IP'					=> 'Käyttäjän IP-osoite',
-	'IP_HOSTNAME'			=> 'IP-osoite tai isäntänimi',
+	'IP_HOSTNAME'			=> 'IP-osoitteet tai isäntänimet',
 
 	'LATEST_VERSION'		=> 'Viimeisin versio',
 	'LOAD_NOTIFICATIONS'			=> 'Näytä ilmoitukset',
-	'LOAD_NOTIFICATIONS_EXPLAIN'	=> 'Näytä ilmoitukset joka sivulla (sivun headerissa).',
-	'LOGGED_IN_AS'			=> 'Kirjattu sisään käyttäjätunnuksella:',
+	'LOAD_NOTIFICATIONS_EXPLAIN'	=> 'Näytä ilmoitusluettelo jokaisella sivulla (yleensä sivun yläosassa).',
+	'LOGGED_IN_AS'			=> 'Olet kirjautunut sisään käyttäjänä:',
 	'LOGIN_ADMIN'			=> 'Sinun tulee olla tunnistettu käyttäjä hallinnoidaksesi keskustelufoorumia.',
 	'LOGIN_ADMIN_CONFIRM'	=> 'Kirjaudu sisään uudelleen hallinnoidaksesi keskustelufoorumia.',
 	'LOGIN_ADMIN_SUCCESS'	=> 'Tunnistautuminen onnistui, ja sinut ohjataan hetken kuluttua ylläpidon hallintapaneeliin.',
@@ -294,7 +294,7 @@ $lang = array_merge($lang, array(
 
 	'RELEASE_ANNOUNCEMENT'		=> 'Tiedote',
 	'REMIND'							=> 'Muistuta',
-	'REPARSE_LOCK_ERROR'				=> 'Uudelleenparsinta on jo käynnissä toisen prosessin toimesta.',
+	'REPARSE_LOCK_ERROR'				=> 'Toinen prosessi suorittaa jo uudelleenjäsennystä.',
 	'RESYNC'							=> 'Synkronoi',
 
 	'RUNNING_TASK'			=> 'Tehtävä %s käynnissä.',
@@ -314,8 +314,8 @@ $lang = array_merge($lang, array(
 
 	'UCP'					=> 'Käyttäjän hallintapaneeli',
 	'URL_INVALID'			=> 'Syötetty osoite asetukselle ”%1$s” on virheellinen.',
-	'URL_SCHEME_INVALID'	=> 'Annettu URL-rakenne ”%2$s” pilkuilla erotellussa asetuksessa ”%1$s” on virheellinen. URL-rakenne tulee alkaa latinalaisella merkillä ja sen jälkeen tulee tulla kirjaimia ja numeroita, välimerkkejä tai pisteitä.',
-	'USERNAMES_EXPLAIN'		=> 'Laita jokainen käyttäjätunnus omalle rivillensä.',
+	'URL_SCHEME_INVALID'	=> 'Pilkuilla erotellun asetuksen ”%1$s” URL-skeema ”%2$s” on virheellinen. Skeeman on alettava latinalaisella kirjaimella, jota seuraa kirjaimia, numeroita, yhdysmerkkejä tai pisteitä.',
+	'USERNAMES_EXPLAIN'		=> 'Kirjoita jokainen käyttäjätunnus omalle rivilleen.',
 	'USER_CONTROL_PANEL'	=> 'Käyttäjän hallintapaneeli',
 
 	'UPDATE_NEEDED'			=> 'Keskustelufoorumi ei ole ajan tasalla.',
@@ -327,7 +327,7 @@ $lang = array_merge($lang, array(
 
 // PHP info
 $lang = array_merge($lang, array(
-	'ACP_PHP_INFO_EXPLAIN'	=> 'Tällä sivulla on tietoa palvelimelle asennetusta PHP-versiosta. Tietoa löytyy ladatuista moduuleista, ympäristömuuttujista ja asetuksista. Näistä tiedoista voi olla hyötyä virhetilanteita ratkottaessa. Huomaa, että jotkut palveluntarjoajat saattavat rajoittaa tällä sivulla näkyviä tietoja tietoturvasyistä. Näitä tietoja ei pidä levittää julkisesti, paitsi jos phpBB:n <a href="https://www.phpbb.com/about/team/">virallinen tiimin jäsen</a> sitä kysyy tukifoorumilla.',
+	'ACP_PHP_INFO_EXPLAIN'	=> 'Tällä sivulla on tietoa palvelimelle asennetusta PHP-versiosta. Tietoa löytyy ladatuista moduuleista, ympäristömuuttujista ja asetuksista. Näistä tiedoista voi olla hyötyä virhetilanteita ratkottaessa. Huomaa, että jotkut palveluntarjoajat saattavat rajoittaa tällä sivulla näkyviä tietoja tietoturvasyistä. Näitä tietoja ei pidä levittää julkisesti, paitsi jos phpBB:n <a href="https://www.phpbb.com/about/team/">tiimin virallinen jäsen</a> sitä kysyy tukifoorumilla.',
 
 	'NO_PHPINFO_AVAILABLE'	=> 'PHP-informaatiota ei voitu hakea. Phpinfo() on poistettu käytöstä tietoturvasyistä.',
 ));
@@ -335,7 +335,7 @@ $lang = array_merge($lang, array(
 // Logs
 $lang = array_merge($lang, array(
 	'ACP_ADMIN_LOGS_EXPLAIN'	=> 'Tässä on listattuna kaikki keskustelufoorumin ylläpitäjien suorittamat toimenpiteet. Voit muokata järjestystä käyttäjätunnuksen, päivämäärän, IP:n tai toiminnon mukaan. Voit poistaa yksittäisiä tapahtumia tai koko lokin, mikäli sinulla on tarvittavat oikeudet käytössäsi.',
-	'ACP_CRITICAL_LOGS_EXPLAIN'	=> 'Tässä on listattuna keskustelufoorumin suorittamat toimenpiteet. Tässä listassa olevista tiedoista voi olla hyötyä jäljittäessä, esimerkiksi sähköpostiin liittyviä ongelmia. Voit muokata järjestystä käyttäjätunnuksen, päivämäärän, IP:n tai toiminnon mukaan. Voit poistaa yksittäisiä tapahtumia tai koko lokin, mikäli sinulla on tarvittavat oikeudet käytössäsi.',
+	'ACP_CRITICAL_LOGS_EXPLAIN'	=> 'Tässä on listattuna keskustelufoorumin suorittamat toimenpiteet. Tämän lokin tiedoista voi olla apua tiettyjen ongelmien, kuten sähköpostien perillemenon epäonnistumisen, selvittämisessä. Voit muokata järjestystä käyttäjätunnuksen, päivämäärän, IP:n tai toiminnon mukaan. Voit poistaa yksittäisiä tapahtumia tai koko lokin, mikäli sinulla on tarvittavat oikeudet käytössäsi.',
 	'ACP_MOD_LOGS_EXPLAIN'		=> 'Tässä on listattuna kaikki keskustelualueilla, viestiketjuissa ja viesteissä tehdyt toimenpiteet sekä valvojien käyttäjille tekemät toimenpiteet, porttikielto mukaan lukien. Voit muokata järjestystä käyttäjätunnuksen, päivämäärän, IP:n tai toiminnon mukaan. Voit poistaa yksittäisiä tapahtumia tai koko lokin, mikäli sinulla on tarvittavat oikeudet käytössäsi.',
 	'ACP_USERS_LOGS_EXPLAIN'	=> 'Tässä on listattuna kaikki käyttäjien tekemät tai käyttäjiin kohdistuvat toimenpiteet (raportit, varoitukset ja käyttäjämuistiinpanot).',
 	'ALL_ENTRIES'				=> 'Kaikki tapahtumat',
@@ -351,7 +351,7 @@ $lang = array_merge($lang, array(
 
 // Index page
 $lang = array_merge($lang, array(
-	'ADMIN_INTRO'				=> 'Kiitos, että valitsit phpBB:n keskustelufoorumiksesi. Tällä sivulla näet pikaisen silmäyksen erilaisista tilastoinneista. Vasemmalla puolella olevilla linkeillä voit muokata kaikkia foorumiin liittyviä asetuksia auttaen saamaan kaiken irti foorumikokemuksistasi. Jokaisella sivulla on ohjeet kuinka työkalua käytetään.',
+	'ADMIN_INTRO'				=> 'Kiitos, että valitsit phpBB:n keskustelufoorumiksesi. Tällä sivulla näet yleiskatsauksen keskustelufoorumisi tilastoihin. Vasemmalla olevien linkkien kautta voit hallita kaikkia keskustelufoorumisi osa-alueita. Jokaisella sivulla on ohjeet siitä, kuinka työkaluja käytetään.',
 	'ADMIN_LOG'					=> 'Ylläpitäjien kirjatut toimenpiteet',
 	'ADMIN_LOG_INDEX_EXPLAIN'	=> 'Tässä on yleiskatsaus keskustelufoorumin ylläpitäjien viiteen viimeisimpään toimenpiteeseen. Koko lokin voit katsoa vastaavasta valikkokohdasta tai alla olevan linkin kautta.',
 	'AVATAR_DIR_SIZE'			=> 'Avatar-hakemiston koko',
@@ -363,16 +363,16 @@ $lang = array_merge($lang, array(
 	'DATABASE_SIZE'			=> 'Tietokannan koko',
 
 	// Environment configuration checks, mbstring related
-	'ERROR_MBSTRING_FUNC_OVERLOAD'					=> 'Function overload ei ole asetettu oikein',
-	'ERROR_MBSTRING_FUNC_OVERLOAD_EXPLAIN'			=> '<var>mbstring.func_overload</var> arvon tulee olla asetettu joko 0 tai 4. Voit tarkistaa nykyisen arvon <samp>PHP informaatio</samp> -sivulta.',
+	'ERROR_MBSTRING_FUNC_OVERLOAD'					=> 'Funktioiden ylikuormitusta (function overloading) ei ole määritetty oikein',
+	'ERROR_MBSTRING_FUNC_OVERLOAD_EXPLAIN'			=> '<var>mbstring.func_overload</var>-asetuksen arvon on oltava 0 tai 4. Voit tarkistaa nykyisen arvon <samp>PHP:n tiedot</samp> -sivulta.',
 	'ERROR_MBSTRING_ENCODING_TRANSLATION'			=> 'Läpinäkyvä merkistönkoodaus ei ole asetettu oikein',
-	'ERROR_MBSTRING_ENCODING_TRANSLATION_EXPLAIN'	=> '<var>mbstring.encoding_translation</var> arvon tulee olla 0. Voit tarkistaa nykyisen arvon <samp>PHP informaatio</samp> -sivulta.',
+	'ERROR_MBSTRING_ENCODING_TRANSLATION_EXPLAIN'	=> '<var>mbstring.encoding_translation</var>-asetuksen arvon on oltava 0. Voit tarkistaa nykyisen arvon <samp>PHP:n tiedot</samp> -sivulta.',
 	'ERROR_MBSTRING_HTTP_INPUT'						=> 'HTTP-input-merkistön muuntaminen ei ole asetettu oikein',
-	'ERROR_MBSTRING_HTTP_INPUT_EXPLAIN'				=> '<var>mbstring.http_input</var> arvon tulee jättää tyhjäksi. Voit tarkistaa nykyisen arvon <samp>PHP informaatio</samp> -sivulta.',
+	'ERROR_MBSTRING_HTTP_INPUT_EXPLAIN'				=> '<var>mbstring.http_input</var>-asetuksen arvo on jätettävä tyhjäksi. Voit tarkistaa nykyisen arvon <samp>PHP:n tiedot</samp> -sivulta.',
 	'ERROR_MBSTRING_HTTP_OUTPUT'					=> 'HTTP-output-merkistön muuntaminen ei ole asetettu oikein',
-	'ERROR_MBSTRING_HTTP_OUTPUT_EXPLAIN'			=> '<var>mbstring.http_output</var> arvon tulee jättää tyhjäksi. Voit tarkistaa nykyisen arvon <samp>PHP informaatio</samp> -sivulta.',
-	'ERROR_DEFAULT_CHARSET'							=> 'Oletusmerkistö on virheellisesti määritetty.',
-	'ERROR_DEFAULT_CHARSET_EXPLAIN'					=> '<var>default_charset</var> täytyy olla <samp>UTF-8</samp>. Voit tarkistaa nykyisen arvon <samp>PHP informaatio</samp> -sivulta.',
+	'ERROR_MBSTRING_HTTP_OUTPUT_EXPLAIN'			=> '<var>mbstring.http_output</var>-asetuksen arvo on jätettävä tyhjäksi. Voit tarkistaa nykyisen arvon <samp>PHP:n tiedot</samp> -sivulta.',
+	'ERROR_DEFAULT_CHARSET'							=> 'Oletusmerkistö on virheellisesti määritetty',
+	'ERROR_DEFAULT_CHARSET_EXPLAIN'					=> '<var>default_charset</var>-asetuksen arvon täytyy olla <samp>UTF-8</samp>. Voit tarkistaa nykyisen arvon <samp>PHP:n tiedot</samp> -sivulta.',
 
 	'FILES_PER_DAY'		=> 'Liitetiedostoja päivässä',
 	'FORUM_STATS'		=> 'Keskustelufoorumin tilastot',
@@ -384,32 +384,32 @@ $lang = array_merge($lang, array(
 	'NUMBER_FILES'		=> 'Liitetiedostojen lukumäärä',
 	'NUMBER_POSTS'		=> 'Viestien lukumäärä',
 	'NUMBER_TOPICS'		=> 'Viestiketjujen lukumäärä',
-	'NUMBER_USERS'		=> 'Käyttäjät',
+	'NUMBER_USERS'		=> 'Käyttäjien lukumäärä',
 	'NUMBER_ORPHAN'		=> 'Orvot liitetiedostot',
 
 	'PHP_VERSION'		=> 'PHP-versio',
-	'PHP_VERSION_OLD'	=> 'Palvelimella oleva PHP-versiota (%1$s) ei enää tueta tulevissa phpBB-versioissa. PHP:n vähimmäisvaatimus tulee olemaan PHP %2$s. %3$sLisätietoja%4$s',
+	'PHP_VERSION_OLD'	=> 'Palvelimella olevaa PHP-versiota (%1$s) ei enää tueta tulevissa phpBB-versioissa. Vähimmäisvaatimus on jatkossa PHP %2$s. %3$sLisätietoja%4$s',
 
-	'POSTS_PER_DAY'		=> 'Viestiä päivässä',
+	'POSTS_PER_DAY'		=> 'Viestejä päivässä',
 
 	'PURGE_CACHE'			=> 'Tyhjennä välimuisti',
 	'PURGE_CACHE_CONFIRM'	=> 'Haluatko varmasti tyhjentää välimuistin?',
 	'PURGE_CACHE_EXPLAIN'	=> 'Tyhjennä kaikki välimuistiin liittyvät asiat. Tähän kuuluu mallineet ja suoritetut kyselyt.',
-	'PURGE_CACHE_SUCCESS'	=> 'Välimuistin nollaus onnistui.',
+	'PURGE_CACHE_SUCCESS'	=> 'Välimuistin tyhjennys onnistui.',
 
 	'PURGE_SESSIONS'			=> 'Tyhjennä istunnot',
 	'PURGE_SESSIONS_CONFIRM'	=> 'Haluatko varmasti tyhjentää istunnot? Tämä kirjaa kaikki käyttäjät ulos.',
 	'PURGE_SESSIONS_EXPLAIN'	=> 'Tyhjennä kaikki istunnot. Tämä kirjaa kaikki käyttäjät ulos tyhjentämällä istuntotaulun.',
-	'PURGE_SESSIONS_SUCCESS'	=> 'Istuntojen nollaus onnistui.',
+	'PURGE_SESSIONS_SUCCESS'	=> 'Istuntojen tyhjennys onnistui.',
 
-	'RESET_DATE'					=> 'Muuta keskustelufoorumin aloituspäivämäärä',
+	'RESET_DATE'					=> 'Nollaa keskustelufoorumin aloituspäivämäärä',
 	'RESET_DATE_CONFIRM'			=> 'Haluatko varmasti asettaa keskustelufoorumin aloituspäivämäärän uudelleen?',
 	'RESET_DATE_SUCCESS'				=> 'Keskustelufoorumin aloituspäivämäärä asetettu uudelleen',
 	'RESET_ONLINE'					=> 'Nollaa suurin koskaan paikalla ollut käyttäjämäärä',
 	'RESET_ONLINE_CONFIRM'			=> 'Haluatko varmasti nollata suurimman koskaan paikalla olleen käyttäjämäärän laskurin?',
 	'RESET_ONLINE_SUCCESS'				=> 'Suurin koskaan paikalla ollut käyttäjämäärä nollattu',
 	'RESYNC_POSTCOUNTS'				=> 'Synkronoi viestien lukumäärä',
-	'RESYNC_POSTCOUNTS_EXPLAIN'		=> 'Vain olemassaolevat viestit lasketaan. Siivottuja viestejä ei huomioida.',
+	'RESYNC_POSTCOUNTS_EXPLAIN'		=> 'Vain olemassa olevat viestit lasketaan. Siivottuja viestejä ei huomioida.',
 	'RESYNC_POSTCOUNTS_CONFIRM'		=> 'Haluatko varmasti laskea viestien lukumäärän uudelleen?',
 	'RESYNC_POSTCOUNTS_SUCCESS'			=> 'Viestien synkronointi onnistui',
 	'RESYNC_POST_MARKING'			=> 'Synkronoi pisteistetyt viestiketjut',
@@ -436,9 +436,9 @@ $lang = array_merge($lang, array(
 	'VERSIONCHECK_FAIL'				=> 'Versio-informaation haku epäonnistui.',
 	'VERSIONCHECK_FORCE_UPDATE'		=> 'Tarkista versio uudelleen',
 	'VERSION_CHECK'					=> 'Versiotarkistus',
-	'VERSION_CHECK_EXPLAIN'			=> 'Tarkistaa onko phpBB-asennuksesi ajan tasalla.',
+	'VERSION_CHECK_EXPLAIN'			=> 'Tarkistaa, onko phpBB-asennuksesi ajan tasalla.',
 	'VERSIONCHECK_INVALID_ENTRY'	=> 'Viimeisimmän version tiedot sisältävät kohteen, jota ei tueta.',
-	'VERSIONCHECK_INVALID_URL'		=> 'Viimeisimmän version tiedot sisältävät virheellisen URLin.',
+	'VERSIONCHECK_INVALID_URL'		=> 'Viimeisimmän version tiedot sisältävät virheellisen URL-osoitteen.',
 	'VERSIONCHECK_INVALID_VERSION'	=> 'Viimeisimmän version tiedot sisältävät virheellisen version.',
 	'VERSION_NOT_UP_TO_DATE_ACP'	=> 'phpBB-asennuksesi ei ole ajan tasalla.<br />Alla on linkki julkaisutiedotteeseen, joka sisältää lisätietoja päivityksestä ja päivitysohjeet.',
 	'VERSION_NOT_UP_TO_DATE_TITLE'	=> 'phpBB-asennuksesi ei ole ajan tasalla.',
@@ -447,7 +447,7 @@ $lang = array_merge($lang, array(
 	'VIEW_INACTIVE_USERS'			=> 'Näytä aktivoimattomat käyttäjät',
 
 	'WELCOME_PHPBB'			=> 'Tervetuloa phpBB:hen',
-	'WRITABLE_CONFIG'		=> 'Asetustiedostosi (config.php) on kirjoitettavissa. Suosittelemme, että muutat tiedoston oikeudet muotoon 640 tai ainakin 644 (esimerkiksi: <a href="http://en.wikipedia.org/wiki/Chmod" rel="external">chmod</a> 640 config.php).',
+	'WRITABLE_CONFIG'		=> 'Asetustiedostosi (config.php) on kaikkien kirjoitettavissa. Suosittelemme painokkaasti, että muutat tiedoston oikeudet muotoon 640 tai ainakin 644 (esimerkiksi: <a href="http://en.wikipedia.org/wiki/Chmod" rel="external">chmod</a> 640 config.php).',
 ));
 
 // Inactive Users
@@ -477,7 +477,7 @@ $lang = array_merge($lang, array(
 
 // Help support phpBB page
 $lang = array_merge($lang, array(
-	'EXPLAIN_SEND_STATISTICS'	=> 'Lähetä phpBB:lle tietoja palvelimestasi ja keskustelufoorumisi asetuksista tilastollista analyysia varten. Kaikki tiedot, joista sinut tai verkkosivustosi voisi tunnistaa, on poistettu - lähetettävä tieto on täysin <strong>anonyymiä</strong>. Perustamme tulevia phpBB-versioita koskevat päätökset näihin tietoihin. Tilastot ovat julkisesti saatavilla. Jaamme nämä tiedot myös PHP-projektin kanssa, jonka ohjelmointikielellä phpBB on tehty.',
+	'EXPLAIN_SEND_STATISTICS'	=> 'Lähetä phpBB:lle tietoja palvelimestasi ja keskustelufoorumisi asetuksista tilastollista analyysia varten. Kaikki tiedot, joista sinut tai verkkosivustosi voisi tunnistaa, on poistettu – lähetettävä tieto on täysin <strong>anonyymiä</strong>. Perustamme tulevia phpBB-versioita koskevat päätökset näihin tietoihin. Tilastot ovat julkisesti saatavilla. Jaamme nämä tiedot myös PHP-projektin kanssa, jonka ohjelmointikielellä phpBB on tehty.',
 	'EXPLAIN_SHOW_STATISTICS'	=> 'Alla olevalla painikkeella voit esikatsella kaikkia lähetettäviä muuttujia.',
 	'DONT_SEND_STATISTICS'		=> 'Palaa ylläpidon hallintapaneeliin, jos et halua lähettää tilastotietoja phpBB:lle.',
 	'GO_ACP_MAIN'				=> 'Mene ylläpidon hallintapaneelin aloitussivulle',
@@ -491,12 +491,12 @@ $lang = array_merge($lang, array(
 
 // Log Entries
 $lang = array_merge($lang, array(
-	'LOG_ACL_ADD_USER_GLOBAL_U_'		=> '<strong>Lisäsi tai muokkasi käyttäjän käyttäjäoikeuksia</strong><br />» %s',
-	'LOG_ACL_ADD_GROUP_GLOBAL_U_'		=> '<strong>Lisäsi tai muokkasi ryhmän käyttäjäoikeuksia</strong><br />» %s',
+	'LOG_ACL_ADD_USER_GLOBAL_U_'		=> '<strong>Lisäsi tai muokkasi käyttäjien käyttäjäoikeuksia</strong><br />» %s',
+	'LOG_ACL_ADD_GROUP_GLOBAL_U_'		=> '<strong>Lisäsi tai muokkasi ryhmien käyttäjäoikeuksia</strong><br />» %s',
 	'LOG_ACL_ADD_USER_GLOBAL_M_'		=> '<strong>Lisäsi tai muokkasi käyttäjien yleisvalvojan oikeuksia</strong><br />» %s',
 	'LOG_ACL_ADD_GROUP_GLOBAL_M_'		=> '<strong>Lisäsi tai muokkasi ryhmien yleisvalvojan oikeuksia</strong><br />» %s',
-	'LOG_ACL_ADD_USER_GLOBAL_A_'		=> '<strong>Lisäsi tai muokkasi käyttäjän ylläpitäjän oikeuksia</strong><br />» %s',
-	'LOG_ACL_ADD_GROUP_GLOBAL_A_'		=> '<strong>Lisäsi tai muokkasi ryhmän ylläpitäjän oikeuksia</strong><br />» %s',
+	'LOG_ACL_ADD_USER_GLOBAL_A_'		=> '<strong>Lisäsi tai muokkasi käyttäjien ylläpitäjän oikeuksia</strong><br />» %s',
+	'LOG_ACL_ADD_GROUP_GLOBAL_A_'		=> '<strong>Lisäsi tai muokkasi ryhmien ylläpitäjän oikeuksia</strong><br />» %s',
 
 	'LOG_ACL_ADD_ADMIN_GLOBAL_A_'		=> '<strong>Lisäsi tai muokkasi ylläpitäjiä</strong><br />» %s',
 	'LOG_ACL_ADD_MOD_GLOBAL_M_'			=> '<strong>Lisäsi tai muokkasi yleisvalvojia</strong><br />» %s',
@@ -515,7 +515,7 @@ $lang = array_merge($lang, array(
 	'LOG_ACL_DEL_FORUM_LOCAL_F_'		=> '<strong>Poisti käyttäjien/ryhmien oikeudet</strong> alueilta %1$s<br />» %2$s',
 
 	'LOG_ACL_TRANSFER_PERMISSIONS'		=> '<strong>Siirsi oikeudet käyttäjältä</strong><br />» %s',
-	'LOG_ACL_RESTORE_PERMISSIONS'		=> '<strong>Palautti omat oikeutensa testattuaan käyttäjää</strong><br />» %s',
+	'LOG_ACL_RESTORE_PERMISSIONS'		=> '<strong>Palautti omat oikeutensa käytettyään käyttäjän oikeuksia</strong><br />» %s',
 
 	'LOG_ADMIN_AUTH_FAIL'		=> '<strong>Epäonnistunut kirjautuminen ylläpitoon</strong>',
 	'LOG_ADMIN_AUTH_SUCCESS'	=> '<strong>Onnistunut kirjautuminen ylläpitoon</strong>',
@@ -568,7 +568,7 @@ $lang = array_merge($lang, array(
 	'LOG_CONFIG_REGISTRATION'	=> '<strong>Muutti rekisteröitymisen asetuksia</strong>',
 	'LOG_CONFIG_FEED'			=> '<strong>Muutti syötteiden asetuksia</strong>',
 	'LOG_CONFIG_SEARCH'			=> '<strong>Muutti hakutoiminnon asetuksia</strong>',
-	'LOG_CONFIG_SECURITY'		=> '<strong>Muutti tietoturva asetuksia</strong>',
+	'LOG_CONFIG_SECURITY'		=> '<strong>Muutti tietoturva-asetuksia</strong>',
 	'LOG_CONFIG_SERVER'			=> '<strong>Muutti palvelimen asetuksia</strong>',
 	'LOG_CONFIG_SETTINGS'		=> '<strong>Muutti keskustelufoorumin asetuksia</strong>',
 	'LOG_CONFIG_SIGNATURE'		=> '<strong>Muutti allekirjoituksen asetuksia</strong>',
@@ -578,29 +578,29 @@ $lang = array_merge($lang, array(
 	'LOG_BUMP_TOPIC'			=> '<strong>Käyttäjä tönäisi omaa viestiketjuaan</strong><br />» %s',
 	'LOG_DELETE_POST'			=> '<strong>Poisti viestin ”%1$s”, jonka oli kirjoittanut ”%2$s”, seuraavasta syystä</strong><br />» %3$s',
 	'LOG_DELETE_SHADOW_TOPIC'	=> '<strong>Poisti varjoviestiketjun</strong><br />» %s',
-	'LOG_DELETE_TOPIC'			=> '<strong>Poisti viestiketjun ”%1$s” jonka oli kirjoittanut ”%2$s” seuraavan syyn vuoksi</strong><br />» %3$s',
+	'LOG_DELETE_TOPIC'			=> '<strong>Poisti viestiketjun ”%1$s”, jonka oli kirjoittanut ”%2$s”, seuraavasta syystä</strong><br />» %3$s',
 	'LOG_FORK'					=> '<strong>Kopioi viestiketjun</strong><br />» alueelta %s',
 	'LOG_LOCK'					=> '<strong>Lukitsi viestiketjun</strong><br />» %s',
 	'LOG_LOCK_POST'				=> '<strong>Lukitsi viestin</strong><br />» %s',
 	'LOG_MERGE'					=> '<strong>Yhdisti viestit</strong> viestiketjuun<br />» %s',
 	'LOG_MOVE'					=> '<strong>Siirsi viestiketjun</strong><br />» alueelta %1$s alueelle %2$s',
-	'LOG_MOVED_TOPIC'			=> '<strong>Siirretty viestiketju</strong><br />» %s',
+	'LOG_MOVED_TOPIC'			=> '<strong>Siirsi viestiketjun</strong><br />» %s',
 	'LOG_PM_REPORT_CLOSED'		=> '<strong>Sulki yksityisviestin raportin</strong><br />» %s',
 	'LOG_PM_REPORT_DELETED'		=> '<strong>Poisti yksityisviestin raportin</strong><br />» %s',
 	'LOG_POST_APPROVED'			=> '<strong>Hyväksyi viestin</strong><br />» %s',
 	'LOG_POST_DISAPPROVED'		=> '<strong>Hylkäsi viestin ”%1$s”, jonka oli kirjoittanut ”%3$s”, seuraavasta syystä</strong><br />» %2$s',
-	'LOG_POST_EDITED'			=> '<strong>Muokkasi viestiä ”%1$s”, jonka on kirjoittanut ”%2$s”, seuraavasta syystä</strong><br />» %3$s',
-	'LOG_POST_RESTORED'			=> '<strong>Palautettu viesti</strong><br />» %s',
+	'LOG_POST_EDITED'			=> '<strong>Muokkasi viestiä ”%1$s”, jonka oli kirjoittanut ”%2$s”, seuraavasta syystä</strong><br />» %3$s',
+	'LOG_POST_RESTORED'			=> '<strong>Palautti viestin</strong><br />» %s',
 	'LOG_REPORT_CLOSED'			=> '<strong>Sulki raportin</strong><br />» %s',
 	'LOG_REPORT_DELETED'		=> '<strong>Poisti raportin</strong><br />» %s',
-	'LOG_RESTORE_TOPIC'			=> '<strong>Palautettu viestiketju ”%1$s”, jonka on kirjoittanut</strong><br />» %2$s',
-	'LOG_SOFTDELETE_POST'		=> '<strong>Piilotti viestin ”%1$s”, jonka on kirjoittanut ”%2$s”, seuraavasta syystä</strong><br />» %3$s',
-	'LOG_SOFTDELETE_TOPIC'		=> '<strong>Piilotti viestiketjun ”%1$s”, jonka on kirjoittanut ”%2$s”, seuraavasta syystä</strong><br />» %3$s',
+	'LOG_RESTORE_TOPIC'			=> '<strong>Palautti viestiketjun ”%1$s”, jonka oli kirjoittanut</strong><br />» %2$s',
+	'LOG_SOFTDELETE_POST'		=> '<strong>Piilotti viestin ”%1$s”, jonka oli kirjoittanut ”%2$s”, seuraavasta syystä</strong><br />» %3$s',
+	'LOG_SOFTDELETE_TOPIC'		=> '<strong>Piilotti viestiketjun ”%1$s”, jonka oli kirjoittanut ”%2$s”, seuraavasta syystä</strong><br />» %3$s',
 	'LOG_SPLIT_DESTINATION'		=> '<strong>Siirsi jaetut viestit</strong><br />» viestiketjuun %s',
 	'LOG_SPLIT_SOURCE'			=> '<strong>Jakoi viestit</strong><br />» viestiketjusta %s',
 
 	'LOG_TOPIC_APPROVED'		=> '<strong>Hyväksyi viestiketjun</strong><br />» %s',
-	'LOG_TOPIC_RESTORED'		=> '<strong>Palautettu viestiketju</strong><br />» %s',
+	'LOG_TOPIC_RESTORED'		=> '<strong>Palautti viestiketjun</strong><br />» %s',
 	'LOG_TOPIC_DISAPPROVED'		=> '<strong>Hylkäsi viestiketjun ”%1$s”, jonka oli kirjoittanut ”%3$s”, seuraavasta syystä</strong><br />» %2$s',
 	'LOG_TOPIC_RESYNC'			=> '<strong>Synkronoi viestiketjun laskurit</strong><br />» %s',
 	'LOG_TOPIC_TYPE_CHANGED'	=> '<strong>Vaihtoi viestiketjun tyyppiä</strong><br />» %s',
@@ -620,7 +620,7 @@ $lang = array_merge($lang, array(
 	'LOG_DOWNLOAD_REMOVE_IP'	=> '<strong>Poisti IP:n/isäntänimen latauslistasta</strong><br />» %s',
 
 	'LOG_ERROR_JABBER'		=> '<strong>Jabber-virhe</strong><br />» %s',
-	'LOG_ERROR_EMAIL'		=> '<strong>Sähköposti-virhe</strong><br />» %s',
+	'LOG_ERROR_EMAIL'		=> '<strong>Sähköpostivirhe</strong><br />» %s',
 	'LOG_ERROR_CAPTCHA'		=> '<strong>CAPTCHA-virhe</strong><br />» %s',
 
 	'LOG_FORUM_ADD'							=> '<strong>Loi uuden alueen</strong><br />» %s',
@@ -699,7 +699,7 @@ $lang = array_merge($lang, array(
 	'LOG_U_ROLE_EDIT'		=> '<strong>Muokkasi käyttäjän roolia</strong><br />» %s',
 	'LOG_U_ROLE_REMOVED'	=> '<strong>Poisti käyttäjän roolin</strong><br />» %s',
 
-	'LOG_PLUPLOAD_TIDY_FAILED'		=> '<strong>Ei voi avata %1$s järjestelyyn, tarkista oikeudet.</strong><br />Exception: %2$s<br />Trace: %3$s',
+	'LOG_PLUPLOAD_TIDY_FAILED'		=> '<strong>Hakemistoa %1$s ei voi avata siivousta varten, tarkista oikeudet.</strong><br />Poikkeus: %2$s<br />Jäljitys: %3$s',
 
 	'LOG_PROFILE_FIELD_ACTIVATE'	=> '<strong>Aktivoi profiilikentän</strong><br />» %s',
 	'LOG_PROFILE_FIELD_CREATE'		=> '<strong>Lisäsi profiilikentän</strong><br />» %s',
@@ -784,7 +784,7 @@ $lang = array_merge($lang, array(
 	'LOG_USER_DEL_SIG'		=> '<strong>Poisti käyttäjän allekirjoituksen</strong><br />» %s',
 	'LOG_USER_INACTIVE'		=> '<strong>Poisti käyttäjän aktivoinnin</strong><br />» %s',
 	'LOG_USER_MOVE_POSTS'	=> '<strong>Siirsi käyttäjän viestit</strong><br />» käyttäjän ”%1$s” viestit alueelle ”%2$s”',
-	'LOG_USER_NEW_PASSWORD'	=> '<strong>vaihtoi salasanan käyttäjälle</strong><br />» %s',
+	'LOG_USER_NEW_PASSWORD'	=> '<strong>Vaihtoi käyttäjän salasanan</strong><br />» %s',
 	'LOG_USER_REACTIVATE'	=> '<strong>Pakotti käyttäjän aktivoimaan tilinsä uudelleen</strong><br />» %s',
 	'LOG_USER_REMOVED_NR'	=> '<strong>Poisti käyttäjältä vastikään rekisteröityneen merkinnän</strong><br />» %s',
 

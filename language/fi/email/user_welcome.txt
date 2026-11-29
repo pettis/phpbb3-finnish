@@ -12,6 +12,6 @@ Keskustelufoorumin osoite: {U_BOARD}
 
 Salasanasi on tallennettu turvallisesti tietokantaamme, eikä sitä voi palauttaa. Jos unohdat salasanasi, voit nollata sen tiliisi liitetyn sähköpostiosoitteen avulla.
 
-Kiitoksia rekisteröitymisestä.
+Kiitos rekisteröitymisestä.
 
 {EMAIL_SIG}

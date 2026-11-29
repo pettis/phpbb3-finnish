@@ -35,14 +35,14 @@ if (empty($lang) || !is_array($lang))
 
 $lang = array_merge($lang, array(
 	'ADMIN_SIG_PREVIEW'		=> 'Allekirjoituksen esikatselu',
-	'AT_LEAST_ONE_FOUNDER'	=> 'Et voi muuttaa tätä perustajaa normaaliksi käyttäjäksi. Keskustelufoorumilla täytyy olla vähintään yksi perustaja. Mikäli haluat ottaa perustajan oikeudet pois tältä käyttäjältä, luo ensin jostain toisesta käyttäjästä perustaja.',
+	'AT_LEAST_ONE_FOUNDER'	=> 'Et voi muuttaa tätä perustajaa normaaliksi käyttäjäksi. Keskustelufoorumilla täytyy olla vähintään yksi perustaja. Mikäli haluat ottaa perustajan oikeudet pois tältä käyttäjältä, tee ensin jostakin toisesta käyttäjästä perustaja.',
 
 	'BAN_ALREADY_ENTERED'	=> 'Tämä porttikielto on jo annettu. Porttikieltolistaa ei ole päivitetty.',
 	'BAN_SUCCESSFUL'		=> 'Porttikielto on annettu.',
 
-	'CANNOT_BAN_ANONYMOUS'			=> 'Et voi antaa porttikieltoa vierailijatilille. Vierailijoiden oikeuksia voidaan määritellä oikeuksien hallinnasta.',
+	'CANNOT_BAN_ANONYMOUS'			=> 'Et voi antaa porttikieltoa vierailijatilille. Vierailijoiden oikeuksia voi määrittää Oikeudet-välilehdellä.',
 	'CANNOT_BAN_FOUNDER'			=> 'Et voi antaa porttikieltoa perustajien tileille.',
-	'CANNOT_BAN_YOURSELF'			=> 'Et voi asettaa itsesäsi porttikieltoon.',
+	'CANNOT_BAN_YOURSELF'			=> 'Et voi asettaa itseäsi porttikieltoon.',
 	'CANNOT_DEACTIVATE_BOT'			=> 'Et voi poistaa bottitilien aktivointia. Poista mieluummin botti käytöstä botit-sivulla.',
 	'CANNOT_DEACTIVATE_FOUNDER'		=> 'Et voi poistaa perustajien tilien aktivointia.',
 	'CANNOT_DEACTIVATE_YOURSELF'	=> 'Et voi poistaa oman tilisi aktivointia.',
@@ -78,9 +78,9 @@ $lang = array_merge($lang, array(
 
 	'NO_SPECIAL_RANK'		=> 'Ei arvonimeä määriteltynä',
 	'NO_WARNINGS'			=> 'Ei varoituksia.',
-	'NOT_MANAGE_FOUNDER'	=> 'Yritit muuttaa perustajan asetuksia. Vain saman statuksen omaavat käyttäjät voivat muuttaa perustajan asetuksia.',
+	'NOT_MANAGE_FOUNDER'	=> 'Yritit muuttaa perustajan asetuksia. Vain perustajat voivat muuttaa toisten perustajien asetuksia.',
 
-	'QUICK_TOOLS'			=> 'Nopeat työkalut',
+	'QUICK_TOOLS'			=> 'Pikatyökalut',
 
 	'REGISTERED'			=> 'Rekisteröitynyt',
 	'REGISTERED_IP'			=> 'Rekisteröityi IP-osoitteesta',

@@ -1,7 +1,7 @@
-Subject: Raportti on poistettu - {POST_SUBJECT}
+Subject: Raportti poistettu - ”{POST_SUBJECT}”
 
 Hei {USERNAME},
 
-Sait tämän viestin, koska viestistä ”{POST_SUBJECT}” viestiketjussa ”{TOPIC_TITLE}” sivustolla {SITENAME} tekemäsi raportti on poistettu valvojan tai ylläpitäjän toimesta.
+Viestiketjussa ”{TOPIC_TITLE}” olevasta viestistä ”{POST_SUBJECT}” sivustolla ”{SITENAME}” tekemäsi raportin on poistanut valvoja tai ylläpitäjä.
 
 {EMAIL_SIG}

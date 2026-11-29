@@ -40,16 +40,16 @@ $lang = array_merge($lang, array(
 	'CONFIRM_QUESTION_MISSING'	=> 'Roskapostieston kysymyksiä ei voitu hakea. Ota yhteyttä keskustelufoorumin ylläpitäjään.',
 
 	'QUESTION_ANSWERS'			=> 'Vastaukset',
-	'ANSWERS_EXPLAIN'			=> 'Laita tähän oikeat vastaukset. Yksi per rivi.',
+	'ANSWERS_EXPLAIN'			=> 'Kirjoita kysymyksen oikeat vastaukset, yksi kullekin riville.',
 	'CONFIRM_QUESTION'			=> 'Kysymys',
 
 	'ANSWER'					=> 'Vastaus',
 	'EDIT_QUESTION'				=> 'Muokkaa kysymystä',
-	'QUESTIONS'					=> 'Kysymyksiä',
+	'QUESTIONS'					=> 'Kysymykset',
 	'QUESTIONS_EXPLAIN'			=> 'Jokaisen lomakkeen lähetyksen yhteydessä, jossa olet ottanut Q&amp;A-liitännäisen käyttöön, käyttäjältä kysytään yksi tässä määritetyistä kysymyksistä. Liitännäisen käyttö edellyttää, että vähintään yksi kysymys on määritetty oletuskielellä. Kysymysten tulisi olla kohdeyleisöllesi helppoja, mutta liian vaikeita botille, joka osaa tehdä Google™-haun. Yksi kunnollinen kysymys riittää. Jos alat saada roskapostirekisteröitymisiä, kysymys tulisi vaihtaa. Ota tarkka vastaus käyttöön, jos kysymyksesi vastaus riippuu isoista ja pienistä kirjaimista, välimerkeistä tai välilyönneistä.',
 	'QUESTION_DELETED'			=> 'Kysymys poistettu',
 	'QUESTION_LANG'				=> 'Kieli',
-	'QUESTION_LANG_EXPLAIN'		=> 'Kieli, jolla tämä kysymys ja vastaus kirjoitetaan.',
+	'QUESTION_LANG_EXPLAIN'		=> 'Kieli, jolla tämä kysymys ja sen vastaukset on kirjoitettu.',
 	'QUESTION_STRICT'			=> 'Tarkka vastaus',
 	'QUESTION_STRICT_EXPLAIN'	=> 'Mikäli tämä on käytössä, vaaditaan merkkien täsmääminen täydellisesti (välilyönnit ja kirjainkoko mukaan lukien).',
 

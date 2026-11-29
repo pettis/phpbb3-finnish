@@ -1,8 +1,8 @@
-Subject: Viestiketju on hylätty - {TOPIC_TITLE}
+Subject: Viestiketju hylätty - ”{TOPIC_TITLE}”
 
 Hei {USERNAME},
 
-Viestiketjusi ”{TOPIC_TITLE}” sivustolla {SITENAME} on hylätty valvojan tai ylläpitäjän toimesta.
+Valvoja tai ylläpitäjä on hylännyt viestiketjusi ”{TOPIC_TITLE}” sivustolla ”{SITENAME}”.
 
 Hylkäykselle annettiin seuraava syy:
 

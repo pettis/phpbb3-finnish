@@ -3,7 +3,7 @@ Subject: Jäsenhakemus ryhmään
 Hyvä {USERNAME},
 
 Käyttäjä ”{REQUEST_USERNAME}” on pyytänyt jäsenyyttä ryhmään ”{GROUP_NAME}”, jonka johtaja olet sivustolla ”{SITENAME}”.
-Vieraile alla olevassa linkissä hyväksyäksesi tai hylätäksesi tämän hakemuksen:
+Voit hyväksyä tai hylätä hakemuksen seuraavan linkin kautta:
 
 {U_PENDING}
 

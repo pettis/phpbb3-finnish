@@ -1,7 +1,7 @@
 
 Hei {TO_USERNAME},
 
-Seuraavan viestin on lähettänyt {SITENAME} -sivuston käyttäjä {FROM_USERNAME}. Mikäli tämä viesti on roskapostia, tai sisältää loukkaavaa materiaalia, ota yhteys sivuston ylläpitäjään lähettämällä sähköpostia osoitteeseen:
+Seuraavan viestin on lähettänyt sivuston ”{SITENAME}” käyttäjä {FROM_USERNAME}. Mikäli tämä viesti on roskapostia tai sisältää loukkaavaa materiaalia, ota yhteys sivuston ylläpitäjään lähettämällä sähköpostia osoitteeseen:
 
 {BOARD_CONTACT}
 

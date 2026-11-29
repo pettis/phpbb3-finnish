@@ -1,4 +1,4 @@
-Subject: Raportti on suljettu - {POST_SUBJECT}
+Subject: Raportti suljettu - ”{POST_SUBJECT}”
 
 Hei {USERNAME},
 

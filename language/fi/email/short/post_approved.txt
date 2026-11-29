@@ -1,8 +1,8 @@
-Subject: Viesti on hyväksytty - {POST_SUBJECT}
+Subject: Viesti hyväksytty - ”{POST_SUBJECT}”
 
 Hei {USERNAME},
 
-Viestisi ”{POST_SUBJECT}” sivustolla {SITENAME} on hyväksytty valvojan tai ylläpitäjän toimesta.
+Valvoja tai ylläpitäjä on hyväksynyt viestisi ”{POST_SUBJECT}” sivustolla ”{SITENAME}”.
 
 Mikäli haluat nähdä viestin, napsauta seuraavaa linkkiä:
 {U_VIEW_POST}

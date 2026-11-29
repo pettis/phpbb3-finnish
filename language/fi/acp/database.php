@@ -35,12 +35,12 @@ if (empty($lang) || !is_array($lang))
 
 // Database Backup/Restore
 $lang = array_merge($lang, array(
-	'ACP_BACKUP_EXPLAIN'	=> 'Täällä voit varmuuskopioida kaikki phpBB:hen liittyvät tiedot. Varmuuskopio tallennetaan palvelimelle <samp>store/</samp>-hakemistoon. Palvelimen asetuksista riippuen, voit ehkä pakata tiedoston usealla eri tavalla.',
-	'ACP_RESTORE_EXPLAIN'	=> 'Tämä palauttaa kaiken phpBB-tiedon varmuuskopion sisältävästä tiedostosta. Mikäli palvelin tukee, voit käyttää gzip- tai bzip2-pakattua tekstitiedostoa ja se puretaan automaattisesti. <strong>VAROITUS</strong> Varmuuskopion palautus ylikirjoittaa kaikki olemassa olevat tiedot. Palautus saattaa kestää pitkän aikaa. Älä poistu tältä sivulta ennen kuin varmuuskopio on palautettu kokonaan. Varmuuskopiot, jotka on tallennettu <samp>store/</samp>-kansioon oletetaan olleen luodun phpBB:n omalla varmuuskopiojärjestelmällä. Muulla tavalla luodut varmuuskopiot eivät välttämättä toimi.',
+	'ACP_BACKUP_EXPLAIN'	=> 'Täällä voit varmuuskopioida kaikki phpBB:hen liittyvät tiedot. Varmuuskopio tallennetaan palvelimelle <samp>store/</samp>-hakemistoon. Palvelimen asetuksista riippuen voit ehkä pakata tiedoston usealla eri tavalla.',
+	'ACP_RESTORE_EXPLAIN'	=> 'Tämä palauttaa kaiken phpBB-tiedon varmuuskopion sisältävästä tiedostosta. Mikäli palvelin tukee, voit käyttää gzip- tai bzip2-pakattua tekstitiedostoa ja se puretaan automaattisesti. <strong>VAROITUS</strong> Varmuuskopion palautus ylikirjoittaa kaikki olemassa olevat tiedot. Palautus saattaa kestää pitkän aikaa. Älä poistu tältä sivulta, ennen kuin varmuuskopio on palautettu kokonaan. Varmuuskopiot tallennetaan <samp>store/</samp>-kansioon, ja niiden oletetaan olevan phpBB:n oman varmuuskopiotoiminnon luomia. Muulla tavalla luodut varmuuskopiot eivät välttämättä toimi.',
 
 	'BACKUP_DELETE'			=> 'Varmuuskopion sisältävä tiedosto on poistettu.',
 	'BACKUP_INVALID'		=> 'Valitsemasi tiedosto varmuuskopiota varten on epäkelpo.',
-	'BACKUP_NOT_SUPPORTED'	=> 'Valittu varmuuskopio ei ole tuettu',
+	'BACKUP_NOT_SUPPORTED'	=> 'Valittua varmuuskopiota ei tueta',
 	'BACKUP_OPTIONS'		=> 'Varmuuskopion vaihtoehdot',
 	'BACKUP_SUCCESS'		=> 'Varmuuskopion sisältävä tiedosto on luotu.',
 	'BACKUP_TYPE'			=> 'Varmuuskopion tyyppi',
@@ -56,10 +56,10 @@ $lang = array_merge($lang, array(
 	'FILE_WRITE_FAIL'	=> 'Paikalliseen tallennuskansioon kirjoittaminen epäonnistui.',
 	'FULL_BACKUP'		=> 'Täysi',
 
-	'RESTORE_FAILURE'		=> 'Varmuuskopion sisältävä tiedosto saattaa olla korruptoitunut.',
+	'RESTORE_FAILURE'		=> 'Varmuuskopion sisältävä tiedosto saattaa olla vioittunut.',
 	'RESTORE_OPTIONS'		=> 'Palautuksen vaihtoehdot',
 	'RESTORE_SELECTED_BACKUP'	=> 'Haluatko varmasti palauttaa valitsemasi varmuuskopion?',
-	'RESTORE_SUCCESS'		=> 'Tietokannan palautus onnistui.<br /><br />Keskustelufoorumisi on nyt palautettu siihen tilaan missä se oli ennen varmuuskopion luomista.',
+	'RESTORE_SUCCESS'		=> 'Tietokannan palautus onnistui.<br /><br />Keskustelufoorumisi on nyt palautettu siihen tilaan, jossa se oli ennen varmuuskopion luomista.',
 
 	'SELECT_ALL'			=> 'Valitse kaikki',
 	'SELECT_FILE'			=> 'Valitse tiedosto',

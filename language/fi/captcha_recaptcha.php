@@ -41,11 +41,11 @@ $lang = array_merge($lang, [
 	'CAPTCHA_RECAPTCHA'				=> 'reCaptcha v2',
 	'CAPTCHA_RECAPTCHA_V3'			=> 'reCaptcha v3',
 
-	'RECAPTCHA_INCORRECT'				=> 'Antamasi ratkaisu oli väärin',
+	'RECAPTCHA_INCORRECT'				=> 'Antamasi ratkaisu oli väärä',
 	'RECAPTCHA_NOSCRIPT'				=> 'Ota JavaScript käyttöön selaimessasi, jotta varmistushaaste voidaan näyttää.',
 	'RECAPTCHA_NOT_AVAILABLE'			=> 'Jotta voit käyttää reCaptchaa, sinun täytyy luoda tili osoitteessa <a href="https://www.google.com/recaptcha">www.google.com/recaptcha</a>.',
 	'RECAPTCHA_INVISIBLE'				=> 'Tämä CAPTCHA on itse asiassa näkymätön. Voit varmistaa sen toimivuuden siitä, että sivun oikeaan alakulmaan ilmestyy pieni kuvake.',
-	'RECAPTCHA_V3_LOGIN_ERROR_ATTEMPTS'	=> 'Olet yrittänyt kirjautua sisään liian monta kertaa antamalla virheellisen käyttäjätunnuksen tai salasanan.<br>Seuraaviin yrityksiin käytetään myös näkymätöntä reCAPTCHA v3 varmistushaastetta käyttäjätunnuksen ja salasanan lisäksi.',
+	'RECAPTCHA_V3_LOGIN_ERROR_ATTEMPTS'	=> 'Olet yrittänyt kirjautua sisään liian monta kertaa antamalla virheellisen käyttäjätunnuksen tai salasanan.<br>Seuraaviin yrityksiin käytetään myös näkymätöntä reCAPTCHA v3 -varmistushaastetta käyttäjätunnuksen ja salasanan lisäksi.',
 
 	'RECAPTCHA_PUBLIC'				=> 'Sivuston avain',
 	'RECAPTCHA_PUBLIC_EXPLAIN'		=> 'Sivustosi reCAPTCHA-avain. Avaimia voi hankkia osoitteesta <a href="https://www.google.com/recaptcha">www.google.com/recaptcha</a>. Käytä reCAPTCHA v2 &gt; Invisible reCAPTCHA badge -tyyppiä.',
@@ -63,13 +63,13 @@ $lang = array_merge($lang, [
 	'RECAPTCHA_V3_METHOD_POST'			=> 'POST',
 	'RECAPTCHA_V3_METHOD_SOCKET'		=> 'Socket',
 
-	'RECAPTCHA_V3_THRESHOLD_DEFAULT'			=> 'Oletus raja-arvo',
-	'RECAPTCHA_V3_THRESHOLD_DEFAULT_EXPLAIN'	=> 'Käytetään jos muut ehdot eivät täyty.',
+	'RECAPTCHA_V3_THRESHOLD_DEFAULT'			=> 'Oletusraja-arvo',
+	'RECAPTCHA_V3_THRESHOLD_DEFAULT_EXPLAIN'	=> 'Käytetään, kun mikään muista toiminnoista ei sovellu.',
 	'RECAPTCHA_V3_THRESHOLD_LOGIN'				=> 'Sisäänkirjautumisen raja-arvo',
 	'RECAPTCHA_V3_THRESHOLD_POST'				=> 'Viestin raja-arvo',
-	'RECAPTCHA_V3_THRESHOLD_REGISTER'			=> 'Rekisteröinti raja-arvo',
+	'RECAPTCHA_V3_THRESHOLD_REGISTER'			=> 'Rekisteröitymisen raja-arvo',
 	'RECAPTCHA_V3_THRESHOLD_REPORT'				=> 'Raportin raja-arvo',
 	'RECAPTCHA_V3_THRESHOLDS'					=> 'Raja-arvot',
-	'RECAPTCHA_V3_THRESHOLDS_EXPLAIN'			=> 'reCAPTCHA v3 esittää arvot (<samp>1.0</samp> on erittäin luultavasti normaali käyttäjä, <samp>0.0</samp> on erittäin luultavasti botti). Täällä voit asettaa minimi arvon jokaiselle toiminnolle.',
+	'RECAPTCHA_V3_THRESHOLDS_EXPLAIN'			=> 'reCAPTCHA v3 palauttaa pistemäärän (<samp>1.0</samp> on hyvin todennäköisesti aito käyttäjä, <samp>0.0</samp> hyvin todennäköisesti botti). Tässä voit asettaa kullekin toiminnolle vähimmäispistemäärän.',
 	'EMPTY_RECAPTCHA_V3_REQUEST_METHOD'			=> 'reCAPTCHA v3 vaatii, että valitset käytettävissä olevan pyyntötavan, jota käytetään pyynnön vahvistamisessa.',
 ]);

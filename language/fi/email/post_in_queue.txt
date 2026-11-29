@@ -2,7 +2,7 @@ Subject: Viesti odottaa hyväksyntää - ”{TOPIC_TITLE}”
 
 Hei {USERNAME},
 
-Saat tämän ilmoituksen, koska viesti ”{POST_SUBJECT}” sivustolla ”{SITENAME}” odottaa hyväksyntää.
+Viesti ”{POST_SUBJECT}” sivustolla ”{SITENAME}” odottaa hyväksyntää.
 
 Jos haluat katsoa viestin, napsauta seuraavaa linkkiä:
 {U_VIEW_POST}

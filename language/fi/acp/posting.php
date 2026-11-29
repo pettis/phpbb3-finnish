@@ -44,22 +44,22 @@ $lang = array_merge($lang, array(
 
 	'BBCODE_ADDED'				=> 'Uusi BBCode-tagi on lisätty.',
 	'BBCODE_EDITED'				=> 'BBCode-tagia on muokattu.',
-	'BBCODE_DELETED'			=> 'BBCode-tagia on poistettu.',
+	'BBCODE_DELETED'			=> 'BBCode-tagi on poistettu.',
 	'BBCODE_NOT_EXIST'			=> 'Valitsemaasi BBCodea ei ole olemassa.',
 	'BBCODE_HELPLINE'			=> 'Apurivi',
-	'BBCODE_HELPLINE_EXPLAIN'	=> 'Tässä kentässä on selitys, kun hiiri on BBCode-tagin päällä.',
+	'BBCODE_HELPLINE_EXPLAIN'	=> 'Tämä teksti näytetään, kun hiiri viedään BBCode-painikkeen päälle.',
 	'BBCODE_HELPLINE_TEXT'		=> 'Apurivin teksti',
 	'BBCODE_HELPLINE_TOO_LONG'	=> 'Antamasi apurivi on liian pitkä.',
 
 	'BBCODE_INVALID_TAG_NAME'	=> 'Antamasi BBCode-tagin nimi on jo olemassa.',
 	'BBCODE_INVALID'			=> 'Käyttämäsi BBCode-muotoilu on rakenteeltaan epäkelpo.',
 	'BBCODE_INVALID_TEMPLATE'	=> 'Käyttämäsi BBCoden malline on virheellinen.',
-	'BBCODE_TAG'				=> 'Tag',
-	'BBCODE_TAG_TOO_LONG'		=> 'Tagille antamasi nimi on liian pitkä. Ole hyvä ja lyhennä sitä.',
+	'BBCODE_TAG'				=> 'Tagi',
+	'BBCODE_TAG_TOO_LONG'		=> 'Tagille antamasi nimi on liian pitkä.',
 	'BBCODE_TAG_DEF_TOO_LONG'	=> 'Antamasi tagin määrittely on liian pitkä. Lyhennä määrittelyä.',
 	'BBCODE_USAGE'				=> 'BBCoden käyttö',
 	'BBCODE_USAGE_EXAMPLE'		=> '[highlight={COLOR}]{TEXT}[/highlight]<br /><br />[font={SIMPLETEXT1}]{SIMPLETEXT2}[/font]',
-	'BBCODE_USAGE_EXPLAIN'		=> 'Tässä määrittelet, kuinka BBCode otetaan käyttöön viesteissä. Vaihda jokainen muuttuja asiaankuuluvalla merkillä (%sKatso alhaalta%s).',
+	'BBCODE_USAGE_EXPLAIN'		=> 'Tässä määrittelet, kuinka BBCode otetaan käyttöön viesteissä. Korvaa jokainen muuttuva syöte vastaavalla merkillä (%skatso alta%s).',
 
 	'EXAMPLE'						=> 'Esimerkki:',
 	'EXAMPLES'						=> 'Esimerkit:',
@@ -71,19 +71,19 @@ $lang = array_merge($lang, array(
 	'TOKEN'					=> 'Merkki',
 	'TOKENS'				=> 'Merkit',
 	'TOKENS_EXPLAIN'		=> 'Merkit ovat paikkamerkkejä käyttäjän syötteelle. Syöte hyväksytään vain, jos se vastaa vastaavaa määrittelyä. Voit tarvittaessa numeroida ne lisäämällä numeron viimeiseksi merkiksi aaltosulkeiden sisään, esim. {TEXT1}, {TEXT2}.<br /><br />HTML-korvauksessa voit käyttää myös mitä tahansa language/-hakemiston kielitiedostoissa olevaa merkkijonoa tähän tapaan: {L_<em>&lt;STRINGNAME&gt;</em>}, missä <em>&lt;STRINGNAME&gt;</em> on sen käännetyn merkkijonon nimi, jonka haluat lisätä. Esimerkiksi {L_WROTE} näytetään muodossa ”kirjoitti” tai käyttäjän kielen mukaisena käännöksenä.<br /><br /><strong>Huomaa, että mukautetun BBCoden kanssa voi käyttää vain alapuolella lueteltuja merkkejä.</strong>',
-	'TOKEN_DEFINITION'		=> 'Mikähän se voisi olla?',
+	'TOKEN_DEFINITION'		=> 'Mitä se voi olla?',
 	'TOO_MANY_BBCODES'		=> 'Et voi lisätä uutta BBCodea. Ole hyvä ja poista yksi tai useampi BBCode ja yritä uudelleen.',
 
 	'tokens'	=>	array(
 		'TEXT'			=> 'Mikä tahansa teksti, mukaan lukien vieraat kirjoitusmerkit, numerot jne.',
-		'SIMPLETEXT'	=> 'Latinalaisten aakkosten merkit (A-Z), numerot, välilyönnit, pilkut, pisteet, miinus, plus, tavuviiva ja alaviiva',
-		'INTTEXT'		=> 'Unicode-merkistö, numerot, välilyönnit, pilkut, pisteet, miinus, plus, yhdysmerkki, alaviiva ja välisteet.',
-		'IDENTIFIER'	=> 'Latinalaisten aakkosten merkit (A-Z), numerot, tavuviiva ja alaviiva.',
+		'SIMPLETEXT'	=> 'Latinalaisten aakkosten merkit (A-Z), numerot, välilyönnit, pilkut, pisteet, miinus, plus, yhdysmerkki ja alaviiva',
+		'INTTEXT'		=> 'Unicode-kirjaimet, numerot, välilyönnit, pilkut, pisteet, miinus, plus, yhdysmerkki, alaviiva ja tyhjämerkit.',
+		'IDENTIFIER'	=> 'Latinalaisten aakkosten merkit (A-Z), numerot, yhdysmerkki ja alaviiva.',
 		'NUMBER'		=> 'Mikä tahansa numerosarja',
 		'EMAIL'			=> 'Kelvollinen sähköpostiosoite',
-		'URL'			=> 'Kelvollinen URL, joka käyttää mitä tahansa protokollaa (http, ftp, jne. ei voi käyttää JavaScript-haavoittuvuuksiin). Mikäli muuta ei ole annettu, ”http://” on oletuksena.',
-		'LOCAL_URL'		=> 'Paikallinen URL. URL tulee olla suhteessa viestiketjun sijaintiin ja siinä ei saa olla palvelimen nimeä tai protokollaa, koska linkkeihin lisätään automaattisesti ”%s”',
-		'RELATIVE_URL'	=> 'Suhteellinen URL. Voit käyttää tätä täsmätäksesi osia URL:sta, mutta ole varovainen: Täysi URL on toimiva suhteellinen URL. Jos haluat käyttää suhteellisia URL:eja keskustelufoorumillasi, voit käyttää LOCAL_URL-muuttujaa.',
+		'URL'			=> 'Kelvollinen URL, joka käyttää mitä tahansa sallittua protokollaa (http, ftp, jne. ei voi käyttää JavaScript-haavoittuvuuksiin). Jos protokollaa ei anneta, merkkijonon alkuun lisätään ”http://”.',
+		'LOCAL_URL'		=> 'Paikallinen URL. URL:n tulee olla suhteessa viestiketjun sivuun, eikä siinä saa olla palvelimen nimeä tai protokollaa, koska linkkien alkuun lisätään ”%s”',
+		'RELATIVE_URL'	=> 'Suhteellinen URL. Tällä voit täsmätä URL-osoitteen osiin, mutta ole varovainen: täysi URL on myös kelvollinen suhteellinen URL. Jos haluat käyttää keskustelufoorumisi suhteellisia URL-osoitteita, käytä LOCAL_URL-merkkiä.',
 		'COLOR'			=> 'HTML-väri voi olla numeerisessa muodossa <samp>#FF1234</samp> tai <a href="http://www.w3.org/TR/CSS21/syndata.html#value-def-color">CSS-värin arvona</a>, kuten <samp>fuchsia</samp> tai <samp>InactiveBorder</samp>',
 		'ALNUM'			=> 'Latinalaisten aakkosten merkit (A-Z) ja numerot.',
 		'CHOICE'		=> 'Valinta määritellyistä arvoista, esim. <samp>{CHOICE=spades,hearts,diamonds,clubs}</samp>. Oletuksena arvoissa ei erotella isoja ja pieniä kirjaimia, mutta erottelun voi ottaa käyttöön <samp>caseSensitive</samp>-valinnalla: <samp>{CHOICE=Spades,Hearts,Diamonds,Clubs;caseSensitive}</samp>',
@@ -105,7 +105,7 @@ $lang = array_merge($lang, array(
 // Smilies and topic icons
 $lang = array_merge($lang, array(
 	'ACP_ICONS_EXPLAIN'		=> 'Tällä sivulla voit lisätä, poistaa ja muokata kuvakkeita, joita käyttäjät voivat lisätä viestiketjuihinsa tai viesteihinsä. Nämä kuvakkeet näytetään yleensä viestiketjujen otsikoiden vieressä keskustelualueen listauksessa tai viestien otsikoiden vieressä viestiketjujen listauksissa. Voit myös asentaa ja luoda uusia kuvakepaketteja.',
-	'ACP_SMILIES_EXPLAIN'	=> 'Hymiöt eli emootiot ovat yleensä pieniä, joskus animoituja kuvia, joilla ilmaistaan tunnetilaa. Tällä sivulla voit lisätä, poistaa ja muokata hymiöitä, joita käyttäjät voivat käyttää viesteissään ja yksityisviesteissään. Voit myös asentaa ja luoda uusia hymiöpaketteja.',
+	'ACP_SMILIES_EXPLAIN'	=> 'Hymiöt eli emotikonit ovat yleensä pieniä, joskus animoituja kuvia, joilla ilmaistaan tunnetilaa. Tällä sivulla voit lisätä, poistaa ja muokata hymiöitä, joita käyttäjät voivat käyttää viesteissään ja yksityisviesteissään. Voit myös asentaa ja luoda uusia hymiöpaketteja.',
 	'ADD_SMILIES'			=> 'Lisää useita hymiöitä',
 	'ADD_SMILEY_CODE'		=> 'Lisää hymiökoodia',
 	'ADD_ICONS'				=> 'Lisää useita kuvakkeita',
@@ -113,22 +113,22 @@ $lang = array_merge($lang, array(
 	'AFTER_SMILIES'			=> 'Tämän jälkeen:%s',
 
 	'CODE'						=> 'Koodi',
-	'CURRENT_ICONS'				=> 'Olemassaolevat kuvakkeet',
-	'CURRENT_ICONS_EXPLAIN'		=> 'Valitse mitä haluat tehdä jo asennettuna oleville kuvakkeille.',
-	'CURRENT_SMILIES'			=> 'Olemassaolevat hymiöt',
-	'CURRENT_SMILIES_EXPLAIN'	=> 'Valitse mitä haluat tehdä jo olemassaoleville hymiöille.',
+	'CURRENT_ICONS'				=> 'Nykyiset kuvakkeet',
+	'CURRENT_ICONS_EXPLAIN'		=> 'Valitse, mitä haluat tehdä jo asennetuille kuvakkeille.',
+	'CURRENT_SMILIES'			=> 'Nykyiset hymiöt',
+	'CURRENT_SMILIES_EXPLAIN'	=> 'Valitse, mitä haluat tehdä jo asennetuille hymiöille.',
 
-	'DISPLAY_ON_POSTING'		=> 'Näytä viestin lähetys sivulla',
+	'DISPLAY_ON_POSTING'		=> 'Näytä viestin lähetyssivulla',
 	'DISPLAY_POSTING'			=> 'Näytetään viestin lähetyssivulla',
 	'DISPLAY_POSTING_NO'		=> 'Ei näytetä viestin lähetyssivulla',
 
 	'EDIT_ICONS'				=> 'Muokkaa kuvakkeita',
 	'EDIT_SMILIES'				=> 'Muokkaa hymiöitä',
 	'EMOTION'					=> 'Tunne',
-	'EXPORT_ICONS'				=> 'Luo kuvakepaketti',
-	'EXPORT_ICONS_EXPLAIN'		=> '%sNapsauttamalla tätä linkkiä, käyttämiesi kuvakkeiden tiedot pakataan <samp>icons.pak</samp>-tiedostoon, jonka avulla voit luoda latauksen jälkeen <samp>.zip</samp>- tai <samp>.tgz</samp>-tiedoston, jossa on kaikki kuvakkeesi ja tämä <samp>icons.pak</samp>-konfigurointitiedosto%s.',
-	'EXPORT_SMILIES'			=> 'Luo hymiöpaketti',
-	'EXPORT_SMILIES_EXPLAIN'	=> '%sNapsauttamalla tätä linkkiä, käyttämiesi hymiöiden tiedot pakataan <samp>smilies.pak</samp>-tiedostoon, jonka avulla voit luoda latauksen jälkeen <samp>.zip</samp>- tai <samp>.tgz</samp>-tiedoston, jossa on kaikki hymiösi ja tämä <samp>smilies.pak</samp>-konfigurointitiedosto%s.',
+	'EXPORT_ICONS'				=> 'Vie ja lataa icons.pak',
+	'EXPORT_ICONS_EXPLAIN'		=> '%sNapsauttamalla tätä linkkiä käyttämiesi kuvakkeiden tiedot pakataan <samp>icons.pak</samp>-tiedostoon, jonka avulla voit luoda latauksen jälkeen <samp>.zip</samp>- tai <samp>.tgz</samp>-tiedoston, jossa on kaikki kuvakkeesi ja tämä <samp>icons.pak</samp>-konfigurointitiedosto%s.',
+	'EXPORT_SMILIES'			=> 'Vie ja lataa smilies.pak',
+	'EXPORT_SMILIES_EXPLAIN'	=> '%sNapsauttamalla tätä linkkiä käyttämiesi hymiöiden tiedot pakataan <samp>smilies.pak</samp>-tiedostoon, jonka avulla voit luoda latauksen jälkeen <samp>.zip</samp>- tai <samp>.tgz</samp>-tiedoston, jossa on kaikki hymiösi ja tämä <samp>smilies.pak</samp>-konfigurointitiedosto%s.',
 
 	'FIRST'			=> 'Ensimmäinen',
 
@@ -140,7 +140,7 @@ $lang = array_merge($lang, array(
 	),
 	'ICONS_CONFIG'			=> 'Kuvakkeen asetukset',
 	'ICONS_DELETED'			=> 'Kuvake on poistettu.',
-	'ICONS_EDIT'			=> 'Muokkaa kuvaketta.',
+	'ICONS_EDIT'			=> 'Muokkaa kuvaketta',
 	'ICONS_EDITED'			=> array(
 		0	=> 'Kuvakkeita ei päivitetty.',
 		1	=> 'Kuvake on päivitetty.',
@@ -153,7 +153,7 @@ $lang = array_merge($lang, array(
 	'ICONS_LOCATION'		=> 'Kuvakkeen sijainti',
 	'ICONS_NOT_DISPLAYED'	=> 'Näitä kuvakkeita ei näytetä viestin kirjoitussivulla',
 	'ICONS_ORDER'			=> 'Kuvakkeiden järjestys',
-	'ICONS_URL'				=> 'Kuvakkeen tiedosto',
+	'ICONS_URL'				=> 'Kuvakkeen kuvatiedosto',
 	'ICONS_WIDTH'			=> 'Kuvakkeen leveys',
 	'IMPORT_ICONS'			=> 'Asenna kuvakepaketti',
 	'IMPORT_SMILIES'		=> 'Asenna hymiöpaketti',
@@ -180,7 +180,7 @@ $lang = array_merge($lang, array(
 	'SMILIES_ADDED'				=> array(
 		0	=> 'Hymiöitä ei lisätty.',
 		1	=> 'Hymiö on lisätty.',
-		2	=> 'Hymiötä on lisätty.',
+		2	=> 'Hymiöt on lisätty.',
 	),
 	'SMILIES_CODE'				=> 'Hymiön koodi',
 	'SMILIES_CONFIG'			=> 'Hymiön asetukset',
@@ -192,7 +192,7 @@ $lang = array_merge($lang, array(
 	'SMILIES_EDITED'			=> array(
 		0	=> 'Hymiöitä ei päivitetty.',
 		1	=> 'Hymiö on päivitetty.',
-		2	=> 'Hymiötä on päivitetty.',
+		2	=> 'Hymiöt on päivitetty.',
 	),
 	'SMILIES_EMOTION'			=> 'Tunnetila',
 	'SMILIES_HEIGHT'			=> 'Hymiön korkeus',
@@ -202,7 +202,7 @@ $lang = array_merge($lang, array(
 	'SMILIES_LOCATION'			=> 'Hymiön sijainti',
 	'SMILIES_NOT_DISPLAYED'		=> 'Näitä hymiöitä ei näytetä viestin kirjoitussivulla',
 	'SMILIES_ORDER'				=> 'Hymiöiden järjestys',
-	'SMILIES_URL'				=> 'Hymiöiden tiedosto',
+	'SMILIES_URL'				=> 'Hymiön kuvatiedosto',
 	'SMILIES_WIDTH'				=> 'Hymiön leveys',
 
 	'TOO_MANY_SMILIES'			=> array(
@@ -240,12 +240,12 @@ $lang = array_merge($lang, array(
 
 	'MUST_SELECT_RANK'		=> 'Valitse arvonimi.',
 
-	'NO_ASSIGNED_RANK'		=> 'Arvonimeä ei ole annettu.',
+	'NO_ASSIGNED_RANK'		=> 'Erityistä arvonimeä ei ole annettu.',
 	'NO_RANK_TITLE'			=> 'Et ole antanut arvonimelle otsikkoa.',
 	'NO_UPDATE_RANKS'		=> 'Arvonimen poisto onnistui, mutta käyttäjiä, joilla tämä oli käytössä, ei ole päivitetty. Näiden käyttäjien arvonimi täytyy muuttaa manuaalisesti.',
 
 	'RANK_ADDED'			=> 'Arvonimi on lisätty.',
-	'RANK_IMAGE'			=> 'Arvonimen kuvake',
+	'RANK_IMAGE'			=> 'Arvonimen kuva',
 	'RANK_IMAGE_EXPLAIN'	=> 'Anna pieni kuvake arvonimelle. Kuvan polku on suhteessa phpBB:n juurihakemistoon.',
 	'RANK_IMAGE_IN_USE'		=> '(Käytössä)',
 	'RANK_MINIMUM'			=> 'Vähimmäismäärä viestejä',
@@ -284,7 +284,7 @@ $lang = array_merge($lang, array(
 
 	'NO_REASON'					=> 'Syytä ei löytynyt.',
 	'NO_REASON_INFO'			=> 'Sinun täytyy antaa otsikko ja kuvaus tälle syylle.',
-	'NO_REMOVE_DEFAULT_REASON'	=> 'Et voi poistaa tätä oletus syytä ”Muu”.',
+	'NO_REMOVE_DEFAULT_REASON'	=> 'Et voi poistaa oletussyytä ”Muu syy”.',
 
 	'REASON_ADD'				=> 'Lisää raportin/hylkäyksen syy',
 	'REASON_ADDED'				=> 'Raportin ja hylkäyksen syy on lisätty.',

@@ -1,8 +1,8 @@
-Subject: {SITENAME} - Lähetä sähköpostia kaverille
+Subject: ”{SITENAME}” - Viestiketjuvinkki
 
 Hei {TO_USERNAME},
 
-Tämä sähköposti on lähetetty ”{SITENAME}” -sivustolta käyttäjän {FROM_USERNAME} toimesta. Hän arveli sinun olevan kiinnostunut seuraavasta viestiketjusta:
+Käyttäjä {FROM_USERNAME} on lähettänyt tämän sähköpostin sivustolta ”{SITENAME}”. Hän arveli sinun olevan kiinnostunut seuraavasta viestiketjusta:
 
 {TOPIC_NAME}
 
@@ -10,7 +10,7 @@ Viestiketjun osoite:
 
 {U_TOPIC}
 
-Alempana voi olla myös viesti käyttäjältä {FROM_USERNAME}. Huomaa, että tätä viestiä ei ole tarkistettu tai hyväksytty ylläpidon toimesta. Mikäli haluat valittaa tämän sähköpostin vastaanottamisesta, voit ottaa yhteyttä ylläpitäjiin osoitteessa {BOARD_CONTACT}. Muista liittää mukaan viestin header-tiedot.
+Alempana voi olla myös viesti käyttäjältä {FROM_USERNAME}. Huomaa, että ylläpito ei ole tarkistanut tai hyväksynyt tätä viestiä. Mikäli haluat valittaa tämän sähköpostin vastaanottamisesta, voit ottaa yhteyttä ylläpitäjiin osoitteessa {BOARD_CONTACT}. Muista liittää mukaan viestin otsaketiedot.
 
 ----------
 

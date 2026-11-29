@@ -2,7 +2,7 @@ Subject: Viestiketju odottaa hyväksyntää - ”{TOPIC_TITLE}”
 
 Hei {USERNAME},
 
-Saat tämän ilmoituksen, koska viestiketju ”{TOPIC_TITLE}” sivustolla ”{SITENAME}” odottaa hyväksyntää.
+Viestiketju ”{TOPIC_TITLE}” sivustolla ”{SITENAME}” odottaa hyväksyntää.
 
 Jos haluat katsoa viestiketjua, napsauta seuraavaa linkkiä:
 {U_VIEW_TOPIC}

@@ -1,8 +1,8 @@
-Subject: Viestiketju on hyväksytty - {TOPIC_TITLE}
+Subject: Viestiketju hyväksytty - ”{TOPIC_TITLE}”
 
 Hei {USERNAME},
 
-Viestiketjusi ”{TOPIC_TITLE}” sivustolla {SITENAME} on hyväksytty valvojan tai ylläpitäjän toimesta.
+Valvoja tai ylläpitäjä on hyväksynyt viestiketjusi ”{TOPIC_TITLE}” sivustolla ”{SITENAME}”.
 
 Jos haluat nähdä viestiketjun, napsauta seuraavaa linkkiä:
 {U_VIEW_TOPIC}
