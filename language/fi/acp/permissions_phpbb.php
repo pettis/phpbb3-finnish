@@ -164,7 +164,7 @@ $lang = array_merge($lang, array(
 // Admin Permissions
 $lang = array_merge($lang, array(
 	'ACL_A_BOARD'		=> 'Voi muuttaa keskustelufoorumin asetuksia ja tarkistaa päivitykset',
-	'ACL_A_SERVER'		=> 'Voi muuttaa palvelimen/kommunikoinnin asetuksia',
+	'ACL_A_SERVER'		=> 'Voi muuttaa palvelimen/viestinnän asetuksia',
 	'ACL_A_JABBER'		=> 'Voi muuttaa Jabber-asetuksia',
 	'ACL_A_PHPINFO'		=> 'Voi katsoa PHP-asetuksia',
 

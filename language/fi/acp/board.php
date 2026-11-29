@@ -188,7 +188,7 @@ $lang = array_merge($lang, array(
 	'MAX_POST_IMG_WIDTH_EXPLAIN'	=> 'Viestissä olevan Flash-tiedoston enimmäisleveys. Aseta nolla poistaaksesi rajoituksen käytöstä.',
 	'MAX_POST_URLS'					=> 'Viestissä olevien linkkien enimmäismäärä',
 	'MAX_POST_URLS_EXPLAIN'			=> 'Viestissä sallittujen linkkien enimmäismäärä. Aseta nolla poistaaksesi rajoituksen käytöstä.',
-	'MIN_CHAR_LIMIT'				=> 'Minimimäärä merkkejä viesteissä',
+	'MIN_CHAR_LIMIT'				=> 'Viestin merkkien vähimmäismäärä',
 	'MIN_CHAR_LIMIT_EXPLAIN'		=> 'Viestissä tai yksityisviestissä käyttäjältä vaadittava vähimmäismerkkimäärä. Pienin arvo tälle asetukselle on 1.',
 	'POSTING'						=> 'Viestien lähetys',
 	'POSTS_PER_PAGE'				=> 'Viestejä sivulla',
@@ -376,7 +376,7 @@ $lang = array_merge($lang, array(
 	'ACP_CONTACT_SETTINGS_EXPLAIN'		=> 'Täällä voit ottaa yhteydenottosivun käyttöön tai poistaa sen käytöstä sekä lisätä sivulla näytettävän tekstin.',
 
 	'CONTACT_US_ENABLE'				=> 'Ota yhteydenottosivu käyttöön',
-	'CONTACT_US_ENABLE_EXPLAIN'		=> 'Tämän sivun avulla käyttäjät voivat lähettää sähköpostia keskustelufoorumin ylläpitäjille. Huomaa, että myös koko keskustelufoorumin sähköpostitoimintojen on oltava käytössä. Löydät tämän asetuksen kohdasta Yleinen &gt; Asiakasohjelman kommunikointi &gt; Sähköpostiasetukset.',
+	'CONTACT_US_ENABLE_EXPLAIN'		=> 'Tämän sivun avulla käyttäjät voivat lähettää sähköpostia keskustelufoorumin ylläpitäjille. Huomaa, että myös koko keskustelufoorumin sähköpostitoimintojen on oltava käytössä. Löydät tämän asetuksen kohdasta Yleinen &gt; Asiakasohjelmien viestintä &gt; Sähköpostiasetukset.',
 
 	'CONTACT_US_INFO'				=> 'Yhteystiedot',
 	'CONTACT_US_INFO_EXPLAIN'		=> 'Tämä viesti näkyy yhteydenottosivulla',
@@ -386,7 +386,7 @@ $lang = array_merge($lang, array(
 
 // Load Settings
 $lang = array_merge($lang, array(
-	'ACP_LOAD_SETTINGS_EXPLAIN'	=> 'Täällä voit ottaa käyttöön tai poistaa käytöstä tiettyjä keskustelufoorumin toimintoja vähentääksesi tarvittavaa prosessointia. Useimmilla palvelimilla toimintoja ei tarvitse poistaa käytöstä. Joissakin järjestelmissä tai jaetuissa palvelinympäristöissä voi kuitenkin olla hyödyllistä poistaa käytöstä toiminnot, joita et todella tarvitse. Voit myös määrittää järjestelmän kuormalle ja aktiivisille istunnoille rajat, joiden ylittyessä keskustelufoorumi siirtyy pois käytöstä.',
+	'ACP_LOAD_SETTINGS_EXPLAIN'	=> 'Täällä voit ottaa käyttöön tai poistaa käytöstä tiettyjä keskustelufoorumin toimintoja vähentääksesi palvelimen kuormitusta. Useimmilla palvelimilla toimintoja ei tarvitse poistaa käytöstä. Joissakin järjestelmissä tai jaetuissa palvelinympäristöissä voi kuitenkin olla hyödyllistä poistaa käytöstä toiminnot, joita et todella tarvitse. Voit myös määrittää järjestelmän kuormalle ja aktiivisille istunnoille rajat, joiden ylittyessä keskustelufoorumi siirtyy pois käytöstä.',
 
 	'ALLOW_CDN'						=> 'Salli kolmannen osapuolen sisällönjakeluverkkojen käyttö',
 	'ALLOW_CDN_EXPLAIN'				=> 'Jos tämä asetus on käytössä, jotkin tiedostot toimitetaan ulkopuolisilta kolmannen osapuolen palvelimilta oman palvelimesi sijaan. Tämä vähentää palvelimesi käyttämää verkon kaistanleveyttä, mutta voi aiheuttaa yksityisyysongelman joissakin maissa. Oletusarvoisessa phpBB-asennuksessa tähän kuuluu ”jQuery”-kirjaston ja ”Open Sans” -fontin lataaminen Googlen sisällönjakeluverkosta. Sama koskee ”Font Awesome” -fonttia, jota phpBB ja jotkin laajennukset käyttävät kuvakkeiden piirtämiseen.',
@@ -514,7 +514,7 @@ $lang = array_merge($lang, array(
 	'BROWSER_VALID'					=> 'Varmenna selain',
 	'BROWSER_VALID_EXPLAIN'			=> 'Ottaa selaimen varmennuksen käyttöön jokaiselle istunnolle parantaen näin tietoturvaa.',
 	'CHECK_DNSBL'					=> 'Tarkista IP-osoite käyttämällä DNS blackhole -listaa',
-	'CHECK_DNSBL_EXPLAIN'			=> 'Jos tämä on käytössä, IP-osoite tarkistetaan käyttämällä seuraavia DNSBL-palveluita aina rekisteröitymisen ja viestin kirjoittamisen yhteydessä: <a href="http://spamcop.net">spamcop.net</a> ja <a href="http://www.spamhaus.org">www.spamhaus.org</a>. Tämä tarkistus saattaa kestää palvelimen konfiguraatiosta riippuen hetken aikaa. Mikäli tässä tarkistuksessa kestää jatkuvasti liian kauan tai se antaa virheellisiä tuloksia, kannattaa ottaa tämä asetus pois käytöstä.',
+	'CHECK_DNSBL_EXPLAIN'			=> 'Jos tämä on käytössä, IP-osoite tarkistetaan käyttämällä seuraavia DNSBL-palveluita aina rekisteröitymisen ja viestin kirjoittamisen yhteydessä: <a href="http://spamcop.net">spamcop.net</a> ja <a href="http://www.spamhaus.org">www.spamhaus.org</a>. Tämä tarkistus saattaa kestää palvelimen asetuksista riippuen hetken aikaa. Mikäli tässä tarkistuksessa kestää jatkuvasti liian kauan tai se antaa virheellisiä tuloksia, kannattaa ottaa tämä asetus pois käytöstä.',
 	'CLASS_B'						=> 'A.B',
 	'CLASS_C'						=> 'A.B.C',
 	'EMAIL_CHECK_MX'				=> 'Tarkista, onko sähköpostin verkkotunnuksella kelvollinen MX-tietue',

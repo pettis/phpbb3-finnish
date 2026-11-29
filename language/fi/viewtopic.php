@@ -60,7 +60,7 @@ $lang = array_merge($lang, array(
 
 	'FILE_NOT_FOUND_404'	=> 'Tiedostoa <strong>%s</strong> ei ole.',
 	'FORK_TOPIC'			=> 'Kopioi viestiketju',
-	'FULL_EDITOR'			=> 'Täysi editori ja esikatselu',
+	'FULL_EDITOR'			=> 'Täysi muokkain ja esikatselu',
 
 	'LINKAGE_FORBIDDEN'		=> 'Sinulla ei ole oikeuksia nähdä, ladata tai linkittää tältä sivulta.',
 	'LOGIN_NOTIFY_TOPIC'	=> 'Sinulle on ilmoitettu tästä viestiketjusta. Kirjaudu sisään nähdäksesi sen.',

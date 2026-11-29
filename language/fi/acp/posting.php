@@ -126,9 +126,9 @@ $lang = array_merge($lang, array(
 	'EDIT_SMILIES'				=> 'Muokkaa hymiöitä',
 	'EMOTION'					=> 'Tunne',
 	'EXPORT_ICONS'				=> 'Vie ja lataa icons.pak',
-	'EXPORT_ICONS_EXPLAIN'		=> '%sNapsauttamalla tätä linkkiä käyttämiesi kuvakkeiden tiedot pakataan <samp>icons.pak</samp>-tiedostoon, jonka avulla voit luoda latauksen jälkeen <samp>.zip</samp>- tai <samp>.tgz</samp>-tiedoston, jossa on kaikki kuvakkeesi ja tämä <samp>icons.pak</samp>-konfigurointitiedosto%s.',
+	'EXPORT_ICONS_EXPLAIN'		=> '%sNapsauttamalla tätä linkkiä käyttämiesi kuvakkeiden tiedot pakataan <samp>icons.pak</samp>-tiedostoon, jonka avulla voit luoda latauksen jälkeen <samp>.zip</samp>- tai <samp>.tgz</samp>-tiedoston, jossa on kaikki kuvakkeesi ja tämä <samp>icons.pak</samp>-asetustiedosto%s.',
 	'EXPORT_SMILIES'			=> 'Vie ja lataa smilies.pak',
-	'EXPORT_SMILIES_EXPLAIN'	=> '%sNapsauttamalla tätä linkkiä käyttämiesi hymiöiden tiedot pakataan <samp>smilies.pak</samp>-tiedostoon, jonka avulla voit luoda latauksen jälkeen <samp>.zip</samp>- tai <samp>.tgz</samp>-tiedoston, jossa on kaikki hymiösi ja tämä <samp>smilies.pak</samp>-konfigurointitiedosto%s.',
+	'EXPORT_SMILIES_EXPLAIN'	=> '%sNapsauttamalla tätä linkkiä käyttämiesi hymiöiden tiedot pakataan <samp>smilies.pak</samp>-tiedostoon, jonka avulla voit luoda latauksen jälkeen <samp>.zip</samp>- tai <samp>.tgz</samp>-tiedoston, jossa on kaikki hymiösi ja tämä <samp>smilies.pak</samp>-asetustiedosto%s.',
 
 	'FIRST'			=> 'Ensimmäinen',
 

@@ -70,7 +70,7 @@ $lang = array_merge($lang, array(
 	'ACP_CAT_SYSTEM'			=> 'Järjestelmä',
 	'ACP_CAT_USERGROUP'			=> 'Käyttäjät ja ryhmät',
 	'ACP_CAT_USERS'				=> 'Käyttäjät',
-	'ACP_CLIENT_COMMUNICATION'	=> 'Asiakasohjelman kommunikointi',
+	'ACP_CLIENT_COMMUNICATION'	=> 'Asiakasohjelmien viestintä',
 	'ACP_COOKIE_SETTINGS'		=> 'Evästeiden asetukset',
 	'ACP_CONTACT'				=> 'Yhteydenottosivu',
 	'ACP_CONTACT_SETTINGS'		=> 'Yhteydenottosivun asetukset',
@@ -329,7 +329,7 @@ $lang = array_merge($lang, array(
 $lang = array_merge($lang, array(
 	'ACP_PHP_INFO_EXPLAIN'	=> 'Tällä sivulla on tietoa palvelimelle asennetusta PHP-versiosta. Tietoa löytyy ladatuista moduuleista, ympäristömuuttujista ja asetuksista. Näistä tiedoista voi olla hyötyä virhetilanteita ratkottaessa. Huomaa, että jotkut palveluntarjoajat saattavat rajoittaa tällä sivulla näkyviä tietoja tietoturvasyistä. Näitä tietoja ei pidä levittää julkisesti, paitsi jos phpBB:n <a href="https://www.phpbb.com/about/team/">tiimin virallinen jäsen</a> sitä kysyy tukifoorumilla.',
 
-	'NO_PHPINFO_AVAILABLE'	=> 'PHP-informaatiota ei voitu hakea. Phpinfo() on poistettu käytöstä tietoturvasyistä.',
+	'NO_PHPINFO_AVAILABLE'	=> 'PHP:n tietoja ei voitu hakea. Phpinfo() on poistettu käytöstä tietoturvasyistä.',
 ));
 
 // Logs
@@ -433,7 +433,7 @@ $lang = array_merge($lang, array(
 	'USERS_PER_DAY'		=> 'Käyttäjiä päivässä',
 
 	'VALUE'							=> 'Arvo',
-	'VERSIONCHECK_FAIL'				=> 'Versio-informaation haku epäonnistui.',
+	'VERSIONCHECK_FAIL'				=> 'Uusimman version tietojen haku epäonnistui.',
 	'VERSIONCHECK_FORCE_UPDATE'		=> 'Tarkista versio uudelleen',
 	'VERSION_CHECK'					=> 'Versiotarkistus',
 	'VERSION_CHECK_EXPLAIN'			=> 'Tarkistaa, onko phpBB-asennuksesi ajan tasalla.',

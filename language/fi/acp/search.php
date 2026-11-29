@@ -61,11 +61,11 @@ $lang = array_merge($lang, array(
 	'FULLTEXT_POSTGRES_INCOMPATIBLE_DATABASE'	=> 'PostgreSQL fulltext -hakukonetta voidaan käyttää vain PostgreSQL:n kanssa.',
 	'FULLTEXT_POSTGRES_TOTAL_POSTS'			=> 'Indeksoitujen viestien kokonaislukumäärä',
 	'FULLTEXT_POSTGRES_VERSION_CHECK'		=> 'PostgreSQL-versio',
-	'FULLTEXT_POSTGRES_TS_NAME'				=> 'Tekstihaun konfiguraatioprofiili:',
+	'FULLTEXT_POSTGRES_TS_NAME'				=> 'Tekstihaun määritysprofiili:',
 	'FULLTEXT_POSTGRES_MIN_WORD_LEN'			=> 'Avainsanan vähimmäispituus',
 	'FULLTEXT_POSTGRES_MAX_WORD_LEN'			=> 'Avainsanan enimmäispituus',
 	'FULLTEXT_POSTGRES_VERSION_CHECK_EXPLAIN'		=> 'Tämä hakukone vaatii PostgreSQL:n version 8.3 tai uudemman.',
-	'FULLTEXT_POSTGRES_TS_NAME_EXPLAIN'				=> 'Tekstihaun konfiguraatioprofiili, jonka avulla määritetään jäsennin ja sanasto.',
+	'FULLTEXT_POSTGRES_TS_NAME_EXPLAIN'				=> 'Tekstihaun määritysprofiili, jonka avulla määritetään jäsennin ja sanasto.',
 	'FULLTEXT_POSTGRES_MIN_WORD_LEN_EXPLAIN'			=> 'Sanat, joissa on vähintään näin monta merkkiä, otetaan mukaan tietokantakyselyyn.',
 	'FULLTEXT_POSTGRES_MAX_WORD_LEN_EXPLAIN'			=> 'Sanat, joissa on enintään näin monta merkkiä, otetaan mukaan tietokantakyselyyn.',
 

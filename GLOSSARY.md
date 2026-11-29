@@ -18,6 +18,7 @@ in the pull request description.
 | Announcement         | Tiedote                  |                          |                                        |
 | Approve              | Hyväksy                  |                          |                                        |
 | Attachment           | Liitetiedosto            |                          |                                        |
+| Authentication       | Tunnistautuminen         | autentikointi            | Authentication information: tunnistautumistiedot. |
 | Avatar               | Avatar                   |                          |                                        |
 | Backup               | Varmuuskopio             |                          |                                        |
 | Ban                  | Porttikielto             |                          |                                        |
@@ -30,6 +31,8 @@ in the pull request description.
 | Certificate          | Varmenne                 | sertifikaatti            | SSL-varmenne.                          |
 | Clean username       | Normalisoitu käyttäjätunnus | siivottu, puhdistettu | Verb: normalisoi. Siivoa is Prune.     |
 | Click                | Napsauta                 | klikkaa                  | Links and buttons, also in emails.     |
+| Client communication | Asiakasohjelmien viestintä | kommunikointi          | The ACP menu group. Communication settings: viestinnän asetukset. |
+| Configuration        | Asetukset                | konfiguraatio, konfigurointi | Configuration file: asetustiedosto. ACP headings and the act of configuring: määritys, määritykset. |
 | Confirm              | Vahvista                 | varmista, hyväksy        | Confirmation code: vahvistuskoodi. Hyväksy is Approve. |
 | Control panel        | Hallintapaneeli          | asetukset                | ACP: Ylläpidon hallintapaneeli. UCP: Käyttäjän hallintapaneeli. |
 | Conversion           | Muunnos                  | muunto, konvertointi     | From another board software. Verb: muunna. |
@@ -39,6 +42,7 @@ in the pull request description.
 | Deactivate (account) | Poista aktivointi        | sulje, suljettu          | Deactivated: aktivointi poistettu. Styles, bots, extensions: poista käytöstä. |
 | Disapprove           | Hylkää                   |                          |                                        |
 | Draft                | Luonnos                  |                          |                                        |
+| Editor               | Muokkain                 | editori                  | `FULL_EDITOR`.                         |
 | Email                | Sähköposti               |                          |                                        |
 | Enable, disable      | Ota käyttöön, poista käytöstä | salli / estä, aktivoi / deaktivoi | Estä also reads as block or ban. |
 | Extension (file)     | Tiedoston tunniste       |                          | As in `.jpg`.                          |
@@ -56,6 +60,7 @@ in the pull request description.
 | Icon (topic, post)   | Kuvake                   |                          |                                        |
 | Inactive (account)   | Aktivoimaton             | vahvistamaton, suljettu, ei aktiivinen |                          |
 | Inbox                | Saapuneet                |                          |                                        |
+| Information          | Tiedot                   | informaatio              | Also the title of message boxes (`INFORMATION`). |
 | Language pack        | Kielipaketti             |                          |                                        |
 | Legend               | Selite                   | luettelo                 | Group legend and subforum legend.      |
 | Lock, locked         | Lukitse, lukittu         |                          |                                        |
@@ -63,6 +68,7 @@ in the pull request description.
 | Log in               | Kirjaudu sisään          |                          |                                        |
 | Log out              | Kirjaudu ulos            |                          |                                        |
 | Mass email           | Joukkosähköposti         | massasähköposti, joukkopostitus |                                 |
+| Maximum, minimum     | Enimmäis-, vähimmäis-    | maksimi-, minimi-        | Enimmäismäärä, vähimmäismäärä.         |
 | Member               | Jäsen                    |                          |                                        |
 | Merge                | Yhdistä                  |                          |                                        |
 | Migration            | Migraatio                | muunnos, asennus         | Database migrations. Muunnos is conversion (the converter). Migration data: tiedot. |
@@ -73,6 +79,7 @@ in the pull request description.
 | Notification         | Ilmoitus                 |                          |                                        |
 | Offline              | Poissa                   |                          |                                        |
 | Online               | Paikalla                 |                          |                                        |
+| Operation            | Toiminto                 | operaatio                |                                        |
 | Outbox               | Lähtevät                 |                          |                                        |
 | Parent forum         | Isäntäalue               | isäntä-alue              | The forum a subforum belongs to.       |
 | Parent module        | Isäntämoduuli            |                          |                                        |

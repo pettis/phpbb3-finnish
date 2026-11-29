@@ -258,8 +258,8 @@ $lang = array_merge($lang, array(
 		2	=> 'Viestissä saa olla enintään %1$d merkkiä.',
 	),
 	'TOO_MANY_POLL_OPTIONS'		=> 'Yritit lisätä liian monta äänestysvaihtoehtoa.',
-	'TOO_MANY_SMILIES'			=> 'Viestissäsi on liian monta hymiötä. Hymiöiden maksimilukumäärä on %d kappaletta.',
-	'TOO_MANY_URLS'				=> 'Viestissä on liian monta linkkiä. Linkkien maksimilukumäärä on %d kappaletta.',
+	'TOO_MANY_SMILIES'			=> 'Viestissäsi on liian monta hymiötä. Hymiöiden enimmäismäärä on %d.',
+	'TOO_MANY_URLS'				=> 'Viestissä on liian monta linkkiä. Linkkien enimmäismäärä on %d.',
 	'TOO_MANY_USER_OPTIONS'		=> 'Käyttäjän valittavissa olevien vaihtoehtojen määrä ei voi olla suurempi kuin äänestyksen vaihtoehtojen määrä.',
 	'TOPIC_BUMPED'				=> 'Viestiketju on tönäisty päällimmäiseksi.',
 
