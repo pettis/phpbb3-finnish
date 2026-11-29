@@ -35,7 +35,7 @@ if (empty($lang) || !is_array($lang))
 
 // Bot settings
 $lang = array_merge($lang, array(
-	'BOTS'				=> 'Bottien hallinta',
+	'BOTS'				=> 'Hallitse botteja',
 	'BOTS_EXPLAIN'		=> '”Botit”, ”spiderit” ja ”ryömijät” ovat automaattisia ohjelmia, jotka vierailevat sivustollasi. Hakukoneet käyttävät niitä yleensä omien tietokantojensa päivittämiseen. Botit eivät välttämättä osaa käyttää istuntoja oikein, joten ne voivat vääristää käyttäjien määrää, kuormittaa palvelinta ja joissain tapauksissa jopa epäonnistua sivuston indeksoinnissa. Täällä voit määrittää niille erityisen käyttäjätyypin näiden ongelmien ratkaisemiseksi.',
 	'BOT_ACTIVATE'		=> 'Ota käyttöön',
 	'BOT_ACTIVE'		=> 'Botti on käytössä',

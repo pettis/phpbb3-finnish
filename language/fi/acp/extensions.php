@@ -60,9 +60,9 @@ $lang = array_merge($lang, array(
 	'EXTENSION_DISABLE_IN_PROGRESS'	=> 'Laajennusta poistetaan parhaillaan käytöstä. Älä poistu sivulta tai päivitä sitä, ennen kuin toiminto on valmis.',
 	'EXTENSION_ENABLE_IN_PROGRESS'	=> 'Laajennusta otetaan parhaillaan käyttöön. Älä poistu sivulta tai päivitä sitä, ennen kuin toiminto on valmis.',
 
-	'EXTENSION_DELETE_DATA_SUCCESS'	=> 'Laajennuksen tiedot poistettiin onnistuneesti',
-	'EXTENSION_DISABLE_SUCCESS'		=> 'Laajennus poistettiin käytöstä onnistuneesti',
-	'EXTENSION_ENABLE_SUCCESS'		=> 'Laajennus otettiin käyttöön onnistuneesti',
+	'EXTENSION_DELETE_DATA_SUCCESS'	=> 'Laajennuksen tiedot on poistettu',
+	'EXTENSION_DISABLE_SUCCESS'		=> 'Laajennus on poistettu käytöstä',
+	'EXTENSION_ENABLE_SUCCESS'		=> 'Laajennus on otettu käyttöön',
 
 	'EXTENSION_NAME'			=> 'Laajennuksen nimi',
 	'EXTENSION_ACTIONS'			=> 'Toiminnot',

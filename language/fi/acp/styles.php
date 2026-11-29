@@ -34,10 +34,10 @@ if (empty($lang) || !is_array($lang))
 // in a url you again do not need to specify an order e.g., 'Click %sHERE%s' is fine
 
 $lang = array_merge($lang, [
-	'ACP_STYLES_EXPLAIN'						=> 'Täällä voit hallita keskustelufoorumillasi käytettävissä olevia tyylejä.<br>Huomaa, että tyyliä ”<strong>prosilver</strong>” ei voi poistaa, koska se on phpBB:n oletustyyli ja ensisijainen päätyyli.',
+	'ACP_STYLES_EXPLAIN'						=> 'Täällä voit hallita keskustelufoorumillasi käytettävissä olevia tyylejä.<br>Huomaa, että tyylin ”<strong>prosilver</strong>” asennusta ei voi poistaa, koska se on phpBB:n oletustyyli ja ensisijainen päätyyli.',
 
 	'CANNOT_BE_INSTALLED'						=> 'Ei voi asentaa',
-	'CONFIRM_UNINSTALL_STYLES'					=> 'Haluatko varmasti poistaa valitsemasi tyylit?',
+	'CONFIRM_UNINSTALL_STYLES'					=> 'Haluatko varmasti poistaa valitsemiesi tyylien asennuksen?',
 	'COPYRIGHT'									=> 'Copyright',
 
 	'DEACTIVATE_DEFAULT'						=> 'Et voi poistaa oletustyyliä käytöstä.',
@@ -74,15 +74,15 @@ $lang = array_merge($lang, [
 	'STYLE_NAME_RESERVED'						=> 'Tyyliä ”%s” ei voi asentaa, koska nimi on varattu.',
 	'STYLE_NOT_INSTALLED'						=> 'Tyyliä ”%s” ei asennettu.',
 	'STYLE_PATH'								=> 'Tyylin polku',
-	'STYLE_UNINSTALL'							=> 'Poista',
-	'STYLE_UNINSTALL_DEPENDENT'					=> 'Tyyliä ”%s” ei voi poistaa, koska sillä on alatyylejä.',
-	'STYLE_UNINSTALLED'							=> 'Tyyli ”%s” poistettu.',
+	'STYLE_UNINSTALL'							=> 'Poista asennus',
+	'STYLE_UNINSTALL_DEPENDENT'					=> 'Tyylin ”%s” asennusta ei voi poistaa, koska sillä on alatyylejä.',
+	'STYLE_UNINSTALLED'							=> 'Tyylin ”%s” asennus on poistettu.',
 	'STYLE_PHPBB_VERSION'						=> 'phpBB-versio',
 	'STYLE_USED_BY'								=> 'Käyttäjät (botit mukaan lukien)',
 	'STYLE_VERSION'								=> 'Tyylin versio',
 
-	'UNINSTALL_PROSILVER'						=> 'Et voi poistaa tyyliä ”prosilver”.',
-	'UNINSTALL_DEFAULT'							=> 'Et voi poistaa oletustyyliä.',
+	'UNINSTALL_PROSILVER'						=> 'Et voi poistaa tyylin ”prosilver” asennusta.',
+	'UNINSTALL_DEFAULT'							=> 'Et voi poistaa oletustyylin asennusta.',
 
 	'BROWSE_STYLES_DATABASE'					=> 'Selaa tyylien tietokantaa',
 ]);

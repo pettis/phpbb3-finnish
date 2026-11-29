@@ -24,7 +24,7 @@ if (empty($lang) || !is_array($lang))
 $lang = array_merge($lang, array(
 	'HELP_FAQ_ATTACHMENTS_ALLOWED_ANSWER'	=> 'Jokaisen keskustelufoorumin ylläpitäjä voi sallia tai kieltää tiettyjä liitetiedostotyyppejä. Jos et ole varma, mitä tiedostoja saa lähettää, ota yhteyttä keskustelufoorumin ylläpitäjään saadaksesi apua.',
 	'HELP_FAQ_ATTACHMENTS_ALLOWED_QUESTION'	=> 'Mitkä liitetiedostot ovat sallittuja tällä keskustelufoorumilla?',
-	'HELP_FAQ_ATTACHMENTS_OWN_ANSWER'	=> 'Nähdäksesi listan lähettämistäsi liitetiedostoista mene käyttäjän hallintapaneeliin ja seuraa linkkejä liitetiedostojen osioon.',
+	'HELP_FAQ_ATTACHMENTS_OWN_ANSWER'	=> 'Nähdäksesi listan lähettämistäsi liitetiedostoista siirry käyttäjän hallintapaneeliin ja seuraa linkkejä liitetiedostojen osioon.',
 	'HELP_FAQ_ATTACHMENTS_OWN_QUESTION'	=> 'Mistä löydän lähettämäni liitetiedostot?',
 
 	'HELP_FAQ_BLOCK_ATTACHMENTS'	=> 'Liitetiedostot',
@@ -43,7 +43,7 @@ $lang = array_merge($lang, array(
 	'HELP_FAQ_BOOKMARKS_DIFFERENCE_QUESTION'	=> 'Mikä ero on kirjanmerkillä ja seuraamisella?',
 	'HELP_FAQ_BOOKMARKS_FORUM_ANSWER'	=> 'Seurataksesi haluamaasi keskustelualuetta valitse ”Seuraa aluetta” -linkki sivun alalaidasta, kun olet siirtynyt keskustelualueelle.',
 	'HELP_FAQ_BOOKMARKS_FORUM_QUESTION'	=> 'Kuinka seuraan haluamiani keskustelualueita?',
-	'HELP_FAQ_BOOKMARKS_REMOVE_ANSWER'	=> 'Poistaaksesi seurantasi mene käyttäjän hallintapaneelin kohtaan ”Seuratut”.',
+	'HELP_FAQ_BOOKMARKS_REMOVE_ANSWER'	=> 'Poistaaksesi seurantasi siirry käyttäjän hallintapaneelin kohtaan ”Seuratut”.',
 	'HELP_FAQ_BOOKMARKS_REMOVE_QUESTION'	=> 'Kuinka poistan seurantani?',
 	'HELP_FAQ_BOOKMARKS_TOPIC_ANSWER'	=> 'Voit lisätä kirjanmerkin tai seurata haluamaasi viestiketjua valitsemalla sopivan linkin ”Viestiketjun työkalut” -valikosta, joka on sijoitettu kätevästi viestiketjun ylä- ja alalaidan lähelle.<br />Kun vastaat viestiketjuun ja valitset vaihtoehdon ”Ilmoita minulle, kun viestiketjuun vastataan”, alat samalla seurata viestiketjua.',
 	'HELP_FAQ_BOOKMARKS_TOPIC_QUESTION'	=> 'Kuinka lisään kirjanmerkin tai seuraan haluamaani viestiketjua?',
@@ -159,7 +159,7 @@ $lang = array_merge($lang, array(
 	'HELP_FAQ_SEARCH_MEMBERS_QUESTION'	=> 'Miten etsin jäseniä?',
 	'HELP_FAQ_SEARCH_NO_RESULT_ANSWER'	=> 'Hakusi oli todennäköisesti liian epämääräinen ja sisälsi useita yleisiä termejä, joita phpBB ei ole indeksoinut. Ole tarkempi ja käytä Tarkennetun haun valintoja.',
 	'HELP_FAQ_SEARCH_NO_RESULT_QUESTION'	=> 'Miksi hakuni ei löytänyt mitään?',
-	'HELP_FAQ_SEARCH_OWN_ANSWER'	=> 'Omat viestisi näet napsauttamalla ”Katso omia viestejäsi” -linkkiä käyttäjän hallintapaneelissa tai napsauttamalla ”Etsi käyttäjän viestit” -linkkiä omalla profiilisivullasi tai napsauttamalla ”Pikalinkit”-valikkoa keskustelufoorumin ylälaidassa. Etsiäksesi omia viestiketjujasi käytä tarkennettua hakua ja täytä sen hakuehdot haluamallasi tavalla.',
+	'HELP_FAQ_SEARCH_OWN_ANSWER'	=> 'Omat viestisi näet napsauttamalla ”Näytä omat viestisi” -linkkiä käyttäjän hallintapaneelissa tai napsauttamalla ”Etsi käyttäjän viestit” -linkkiä omalla profiilisivullasi tai napsauttamalla ”Pikalinkit”-valikkoa keskustelufoorumin ylälaidassa. Etsiäksesi omia viestiketjujasi käytä tarkennettua hakua ja täytä sen hakuehdot haluamallasi tavalla.',
 	'HELP_FAQ_SEARCH_OWN_QUESTION'	=> 'Miten löydän omat viestini ja viestiketjuni?',
 
 	'HELP_FAQ_USERSETTINGS_AVATAR_ANSWER'	=> 'Viestejä katsottaessa käyttäjätunnuksen vieressä saattaa näkyä kaksi kuvaa. Yksi niistä voi olla arvonimeesi liitetty kuva esimerkiksi tähtien, laatikoiden tai pisteiden muodossa viestimäärästäsi tai asemastasi keskustelufoorumilla riippuen. Toinen, yleensä isompi kuva on avatar, joka on tavallisesti yksilöllinen tai henkilökohtainen jokaiselle käyttäjälle.',

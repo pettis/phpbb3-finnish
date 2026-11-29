@@ -260,7 +260,7 @@ $lang = array_merge($lang, array(
 
 	'PM_REPORT_CLOSED_SUCCESS'	=> 'Valittu yksityisviestin raportti on suljettu.',
 	'PM_REPORT_DELETED_SUCCESS'	=> 'Valittu yksityisviestin raportti on poistettu.',
-	'PM_REPORTED_SUCCESS'		=> 'Tämä yksityisviesti on raportoitu onnistuneesti.',
+	'PM_REPORTED_SUCCESS'		=> 'Tämä yksityisviesti on raportoitu.',
 	'PM_REPORTS_CLOSED_SUCCESS'	=> 'Valitut yksityisviestien raportit on suljettu.',
 	'PM_REPORTS_DELETED_SUCCESS'=> 'Valitut yksityisviestien raportit on poistettu.',
 	'PM_REPORTS_TOTAL'			=> array(
@@ -284,7 +284,7 @@ $lang = array_merge($lang, array(
 	'POST_DISAPPROVED_SUCCESS'	=> 'Valittu viesti on hylätty.',
 	'POST_LOCKED_SUCCESS'		=> 'Viesti lukittu.',
 	'POST_NOT_EXIST'			=> 'Pyytämääsi viestiä ei ole olemassa.',
-	'POST_REPORTED_SUCCESS'		=> 'Tämä viesti on raportoitu onnistuneesti.',
+	'POST_REPORTED_SUCCESS'		=> 'Tämä viesti on raportoitu.',
 	'POST_RESTORED_SUCCESS'		=> 'Tämä viesti on palautettu.',
 	'POST_UNLOCKED_SUCCESS'		=> 'Viestin lukitus poistettu.',
 

@@ -82,9 +82,9 @@ $lang = array_merge($lang, array(
 	'DISPLAY_ORDER_EXPLAIN'			=> 'Näytä liitetiedostot aikajärjestyksessä.',
 
 	'EDIT_EXTENSION_GROUP'			=> 'Muokkaa tunnisteryhmää',
-	'EXCLUDE_ENTERED_IP'			=> 'Ota tämä käyttöön jättääksesi IP-osoitteen/isäntänimen huomioimatta.',
-	'EXCLUDE_FROM_ALLOWED_IP'		=> 'Jätä IP-osoite huomioimatta sallituissa IP-osoitteissa ja isäntänimissä',
-	'EXCLUDE_FROM_DISALLOWED_IP'	=> 'Jätä IP-osoite huomioimatta kielletyissä IP-osoitteissa ja isäntänimissä',
+	'EXCLUDE_ENTERED_IP'			=> 'Ota tämä käyttöön sulkeaksesi annetun IP-osoitteen/isäntänimen pois.',
+	'EXCLUDE_FROM_ALLOWED_IP'		=> 'Sulje IP-osoite pois sallituista IP-osoitteista ja isäntänimistä',
+	'EXCLUDE_FROM_DISALLOWED_IP'	=> 'Sulje IP-osoite pois kielletyistä IP-osoitteista ja isäntänimistä',
 	'EXTENSIONS_UPDATED'			=> 'Tunnisteet on päivitetty.',
 	'EXTENSION_EXIST'				=> 'Tunniste %s on jo olemassa.',
 	'EXTENSION_GROUP'				=> 'Tunnisteryhmä',
@@ -101,7 +101,7 @@ $lang = array_merge($lang, array(
 	'FILES_GONE'			=> 'Kaikkia poistettavia liitetiedostoja ei löydy, ne on saatettu jo poistaa. Löytyneet liitetiedostot poistettu.',
 	'FILES_STATS_WRONG'		=> 'Tiedostotilastosi ovat todennäköisesti epätarkat, ja ne täytyy synkronoida uudelleen. Todelliset arvot: liitetiedostoja = %1$d, liitetiedostojen koko yhteensä = %2$s.<br />Synkronoi ne napsauttamalla %3$stästä%4$s.',
 
-	'GO_TO_EXTENSIONS'		=> 'Mene tunnisteiden hallintaan',
+	'GO_TO_EXTENSIONS'		=> 'Siirry tunnisteiden hallintaan',
 	'GROUP_NAME'			=> 'Ryhmän nimi',
 
 	'IMAGE_LINK_SIZE'			=> 'Kuvalinkin koko',

@@ -218,19 +218,19 @@ $lang = array_merge($lang, array(
 	'ACP_WORDS_EXPLAIN'		=> 'Tässä hallintapaneelissa voit lisätä, muokata ja poistaa sanoja, jotka sensuroidaan automaattisesti keskustelufoorumillasi. Käyttäjät voivat silti rekisteröityä käyttäjätunnuksilla, jotka sisältävät näitä sanoja. Sanakentässä voi käyttää jokerimerkkejä (*), esimerkiksi *test* täsmää sanaan detestable, test* sanaan testing ja *test sanaan detest.',
 	'ADD_WORD'				=> 'Lisää uusi sana',
 
-	'EDIT_WORD'		=> 'Muokkaa sanasensuuria',
+	'EDIT_WORD'		=> 'Muokkaa sensuroitavaa sanaa',
 	'ENTER_WORD'	=> 'Sinun täytyy antaa sana ja sen korvaava sana.',
 
 	'NO_WORD'	=> 'Et ole valinnut sanaa muokattavaksi.',
 
 	'REPLACEMENT'	=> 'Korvaus',
 
-	'UPDATE_WORD'	=> 'Päivitä sanasensuuri',
+	'UPDATE_WORD'	=> 'Päivitä sensuroitava sana',
 
 	'WORD'				=> 'Sana',
-	'WORD_ADDED'		=> 'Sanasensuuri on lisätty.',
-	'WORD_REMOVED'		=> 'Valitsemasi sanasensuuri on poistettu.',
-	'WORD_UPDATED'		=> 'Valitsemasi sanasensuuri on päivitetty.',
+	'WORD_ADDED'		=> 'Sensuroitava sana on lisätty.',
+	'WORD_REMOVED'		=> 'Valitsemasi sensuroitava sana on poistettu.',
+	'WORD_UPDATED'		=> 'Valitsemasi sensuroitava sana on päivitetty.',
 ));
 
 // Ranks

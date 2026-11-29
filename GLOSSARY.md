@@ -12,7 +12,8 @@ in the pull request description.
 | English              | Finnish                  | Do not use               | Notes                                  |
 |----------------------|--------------------------|--------------------------|----------------------------------------|
 | Account              | Tili                     | käyttäjätunnus, tunnus   | Käyttäjätili where a bare tili is unclear. Käyttäjätunnus is Username. |
-| Administrator        | Ylläpitäjä               |                          |                                        |
+| Administrator        | Ylläpitäjä               |                          | "Contact the board administrator": singular, ylläpitäjään. |
+| Advanced permissions | Edistyneet oikeudet      | erikoisoikeudet          |                                        |
 | Advanced update package | Edistynyt päivityspaketti | automaattinen päivityspaketti | Was Automatic Update Package before 3.3. |
 | AI crawlers          | Tekoälybotit             | tekoälyrobotit, tekoälyhakurobotit | The `G_AI_CRAWLERS` group.    |
 | Announcement         | Tiedote                  |                          |                                        |
@@ -45,6 +46,7 @@ in the pull request description.
 | Editor               | Muokkain                 | editori                  | `FULL_EDITOR`.                         |
 | Email                | Sähköposti               |                          |                                        |
 | Enable, disable      | Ota käyttöön, poista käytöstä | salli / estä, aktivoi / deaktivoi | Estä also reads as block or ban. |
+| Exclude (ban)        | Vapauta porttikiellosta  | jätä huomiotta           | Noun: vapautus. Excluded: vapautettu. Download IP lists: sulje pois. |
 | Extension (file)     | Tiedoston tunniste       |                          | As in `.jpg`.                          |
 | Extension (phpBB)    | Laajennus                | liitännäinen, lisäosa    | The add-on system.                     |
 | Extension group      | Tunnisteryhmä            | laajennosryhmä           | Attachments: a group of file extensions. |
@@ -55,6 +57,7 @@ in the pull request description.
 | Friend               | Kaveri                   | ystävä                   | The friends list feature only.         |
 | Global announcement  | Yleistiedote             |                          |                                        |
 | Global moderator     | Yleisvalvoja             |                          |                                        |
+| Go to                | Siirry                   | mene                     |                                        |
 | Group leader         | Ryhmän johtaja           | ryhmänvalvoja, valvoja   | Valvoja is Moderator.                  |
 | Guest                | Vierailija               | vieras                   |                                        |
 | Icon (topic, post)   | Kuvake                   |                          |                                        |
@@ -68,7 +71,7 @@ in the pull request description.
 | Log                  | Loki                     |                          |                                        |
 | Log in               | Kirjaudu sisään          |                          |                                        |
 | Log out              | Kirjaudu ulos            |                          |                                        |
-| Manage               | Hallitse                 | hallinnoi, muokkaa       | Administer (the board, users): hallinnoi. Muokkaa is Edit. |
+| Manage               | Hallitse                 | hallinnoi, muokkaa       | Administer (the board, users): hallinnoi. Muokkaa is Edit. Titles too: Hallitse X, not X:n hallinta. |
 | Mass email           | Joukkosähköposti         | massasähköposti, joukkopostitus |                                 |
 | Maximum, minimum     | Enimmäis-, vähimmäis-    | maksimi-, minimi-        | Enimmäismäärä, vähimmäismäärä.         |
 | Member               | Jäsen                    |                          |                                        |
@@ -84,6 +87,7 @@ in the pull request description.
 | Operation            | Toiminto                 | operaatio                |                                        |
 | Options (settings)   | Asetukset                | vaihtoehdot              | A choice among alternatives: vaihtoehto. A bare "Options" label: Valinnat. |
 | Outbox               | Lähtevät                 |                          |                                        |
+| Overwrite            | Korvaa                   | ylikirjoita              |                                        |
 | Parent forum         | Isäntäalue               | isäntä-alue              | The forum a subforum belongs to.       |
 | Parent module        | Isäntämoduuli            |                          |                                        |
 | Parent style         | Päätyyli                 |                          | The style another style inherits from. |
@@ -92,6 +96,7 @@ in the pull request description.
 | Plugin               | Liitännäinen             | laajennus, lisäosa       | CAPTCHA and authentication plugins. Not a phpBB extension. |
 | Poll                 | Äänestys                 |                          |                                        |
 | Post                 | Viesti                   |                          |                                        |
+| Pre-defined group    | Esimääritetty ryhmä      | oletusryhmä, ennalta määritetty | Oletusryhmä is Default group.          |
 | Preview              | Esikatselu               |                          |                                        |
 | Private message      | Yksityisviesti           |                          |                                        |
 | Profile              | Profiili                 |                          |                                        |
@@ -105,8 +110,10 @@ in the pull request description.
 | Report               | Raportti                 | ilmoitus                 | Verb: raportoi. Ilmoitus is Notification. |
 | Reset (password)     | Nollaa                   | palauta, alusta          | Noun: nollaus. Reset link: nollauslinkki. Palauta is Restore. |
 | Role                 | Rooli                    |                          |                                        |
+| Root directory       | Juurihakemisto           | pääjuuri                 |                                        |
 | Schema               | Skeema                   | malli                    | Database schema.                       |
 | Search               | Haku                     |                          | Verb: etsi.                            |
+| Secret (OAuth)       | Salaisuus                | koodi                    | Key and secret: avain ja salaisuus.    |
 | Secret key (reCAPTCHA) | Salainen avain         | yksityinen avain         | English was "Private key" before 3.3.  |
 | Search index         | Hakuindeksi              | sisällysluettelo, hakutoiminto | Short form: indeksi. Indexing in progress: indeksoidaan. |
 | Session cleanup      | Istuntojen siivous       |                          | `SESSION_GC`. Interval: siivousväli.   |
@@ -115,6 +122,8 @@ in the pull request description.
 | Site key (reCAPTCHA) | Sivuston avain           | avoin avain, julkinen avain | English was "Public key" before 3.3. |
 | Smiley               | Hymiö                    |                          |                                        |
 | Soft delete          | Piilota                  | siirrä roskakoriin       | Soft deleted: piilotettu.              |
+| Spacer               | Erotinmerkki             | välimerkki               | Username characters. Välimerkki is punctuation. |
+| Special group        | Erityisryhmä             | erikoisryhmä             |                                        |
 | Split                | Jaa                      |                          |                                        |
 | Sticky               | Kiinnitetty              | pysyvä, tiedote          | Tiedote is Announcement.               |
 | Style                | Tyyli                    |                          |                                        |
@@ -128,6 +137,7 @@ in the pull request description.
 | Timezone             | Aikavyöhyke              |                          |                                        |
 | Token (authentication) | Tunniste               | tapahtuma                | OAuth, password reset and form tokens. BBCode token: merkki. |
 | Topic                | Viestiketju              | aihe, keskusteluketju    |                                        |
+| Uninstall (style)    | Poista asennus           | poista                   | Poista is Delete.                      |
 | Unlock               | Poista lukitus           | avaa                     | Status "Unlocked": lukitsematon.       |
 | Unread               | Lukematon                |                          |                                        |
 | Upload               | Lähetä                   | lataa, siirrä            | Noun: lähetys. Name what is sent (tiedosto, avatar). From a URL: hae. Files moved by FTP: siirrä palvelimelle. Lataa is Download, siirrä is Move. |
@@ -138,6 +148,7 @@ in the pull request description.
 | Validate (session)   | Varmenna                 | vahvista                 | Browser, IP, referrer and X_FORWARDED_FOR checks. Noun: varmennus. |
 | Verify (certificate, value) | Tarkista          | vahvista, varmista       | Noun: tarkistus. Vahvista is Confirm.  |
 | Warning              | Varoitus                 |                          |                                        |
+| Word censor          | Sanasensuuri             |                          | The feature. One entry: sensuroitava sana. |
 | Word censoring       | Sanasensuuri             |                          |                                        |
 
 ## Not yet decided

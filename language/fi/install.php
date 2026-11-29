@@ -237,7 +237,7 @@ $lang = array_merge($lang, array(
 	'CONFIG_SITE_DESC'				=> 'Lyhyt kuvaus keskustelufoorumistasi',
 	'CONFIG_SITENAME'				=> 'verkkotunnuksesi.com',
 
-	'DEFAULT_INSTALL_POST'			=> '<t>Tämä on esimerkkiviesti phpBB3-asennuksessasi. Kaikki näyttää toimivan. Voit halutessasi poistaa tämän viestin ja jatkaa keskustelufoorumisi määrittämistä. Asennuksen aikana ensimmäiselle kategoriallesi ja ensimmäiselle keskustelualueellesi annettiin sopivat oikeudet ennalta määritetyille ryhmille: ylläpitäjät, botit, yleisvalvojat, vierailijat, rekisteröityneet käyttäjät ja rekisteröityneet COPPA-käyttäjät. Jos poistat myös ensimmäisen kategoriasi ja ensimmäisen keskustelualueesi, muista antaa oikeudet kaikille näille ryhmille kaikissa uusissa kategorioissa ja keskustelualueilla, jotka luot. Ensimmäinen kategoria ja ensimmäinen keskustelualue kannattaa nimetä uudelleen ja kopioida niiden oikeudet, kun luot uusia kategorioita ja keskustelualueita. Pidä hauskaa!</t>',
+	'DEFAULT_INSTALL_POST'			=> '<t>Tämä on esimerkkiviesti phpBB3-asennuksessasi. Kaikki näyttää toimivan. Voit halutessasi poistaa tämän viestin ja jatkaa keskustelufoorumisi määrittämistä. Asennuksen aikana ensimmäiselle kategoriallesi ja ensimmäiselle keskustelualueellesi annettiin sopivat oikeudet esimääritetyille ryhmille: ylläpitäjät, botit, yleisvalvojat, vierailijat, rekisteröityneet käyttäjät ja rekisteröityneet COPPA-käyttäjät. Jos poistat myös ensimmäisen kategoriasi ja ensimmäisen keskustelualueesi, muista antaa oikeudet kaikille näille ryhmille kaikissa uusissa kategorioissa ja keskustelualueilla, jotka luot. Ensimmäinen kategoria ja ensimmäinen keskustelualue kannattaa nimetä uudelleen ja kopioida niiden oikeudet, kun luot uusia kategorioita ja keskustelualueita. Pidä hauskaa!</t>',
 
 	'FORUMS_FIRST_CATEGORY'			=> 'Ensimmäinen kategoriasi',
 	'FORUMS_TEST_FORUM_DESC'		=> 'Ensimmäisen keskustelualueesi kuvaus.',
@@ -361,13 +361,13 @@ $lang = array_merge($lang, array(
 
 		<ol style="margin-left: 20px; font-size: 1.1em;">
 			<li><strong class="error">Varmuuskopioi kaikki keskustelufoorumin tiedostot ja tietokanta.</strong></li>
-			<li>Mene <a href="https://www.phpbb.com/downloads/" title="https://www.phpbb.com/downloads/">phpBB.com-lataussivulle</a> ja lataa viimeisin ”täysi paketti” -arkisto.</li>
+			<li>Siirry <a href="https://www.phpbb.com/downloads/" title="https://www.phpbb.com/downloads/">phpBB.com-lataussivulle</a> ja lataa viimeisin ”täysi paketti” -arkisto.</li>
 			<li>Pura pakattu tiedosto.</li>
 			<li>Poista <code class="inline">config.php</code>-tiedosto ja <code class="inline">/images</code>-, <code class="inline">/store</code>- ja <code class="inline">/files</code>-hakemistot <em>paketista</em> (ei sivustoltasi).</li>
-			<li>Mene ylläpidon hallintapaneeliin, kohtaan Keskustelufoorumin asetukset, ja varmista, että prosilver on asetettu oletustyyliksi. Jos se ei ole, aseta oletustyyliksi prosilver.</li>
+			<li>Siirry ylläpidon hallintapaneeliin, kohtaan Keskustelufoorumin asetukset, ja varmista, että prosilver on asetettu oletustyyliksi. Jos se ei ole, aseta oletustyyliksi prosilver.</li>
 			<li>Poista <code class="inline">/vendor</code> ja <code class="inline">/cache</code> -hakemistot foorumisi juurihakemistosta palvelimella.</li>
-			<li>Siirrä FTP- tai SSH-yhteyden avulla loput tiedostot ja hakemistot (siis phpBB3-hakemiston loput tiedostot) palvelimella olevan foorumisi juurihakemistoon, ylikirjoittaen olemassa olevat tiedostot. (Huomaa: varo, ettet poista yhtään laajennusta <code class="inline">/ext</code>-hakemistossasi, siirtäessäsi uutta phpBB3-sisältöä.)</li>
-			<li><strong><a href="%1$s" title="%1$s">Aloita sitten päivitysprosessi menemällä selaimellasi install-hakemistoon</a>.</strong></li>
+			<li>Siirrä FTP- tai SSH-yhteyden avulla loput tiedostot ja hakemistot (siis phpBB3-hakemiston loput tiedostot) palvelimella olevan foorumisi juurihakemistoon ja korvaa olemassa olevat tiedostot. (Huomaa: varo, ettet poista yhtään laajennusta <code class="inline">/ext</code>-hakemistossasi, siirtäessäsi uutta phpBB3-sisältöä.)</li>
+			<li><strong><a href="%1$s" title="%1$s">Aloita sitten päivitysprosessi siirtymällä selaimellasi install-hakemistoon</a>.</strong></li>
 			<li>Seuraa tietokannan päivityksen vaiheita ja odota sen päättymistä.</li>
 			<li>Poista <code class="inline">/install</code>-hakemisto FTP- tai SSH-yhteyden avulla asennetun foorumisi juurihakemistosta.<br><br></li>
 		</ol>
@@ -383,7 +383,7 @@ $lang = array_merge($lang, array(
 		<p>Edistynyttä päivityspakettia suositellaan vain kokeneille käyttäjille, jos phpBB:n ydintiedostoja on muokattu. Voit päivittää asennuksesi myös INSTALL.html-dokumentissa mainituilla tavoilla. Vaiheet phpBB3:n päivittämiseen edistyneellä päivityspaketilla ovat:</p>
 
 		<ol style="margin-left: 20px; font-size: 1.1em;">
-			<li>Mene <a href="https://www.phpbb.com/downloads/" title="https://www.phpbb.com/downloads/">phpBB.com-lataussivulle</a> ja lataa ”Edistynyt päivityspaketti” -arkisto.</li>
+			<li>Siirry <a href="https://www.phpbb.com/downloads/" title="https://www.phpbb.com/downloads/">phpBB.com-lataussivulle</a> ja lataa ”Edistynyt päivityspaketti” -arkisto.</li>
 			<li>Pura paketti.</li>
 			<li>Siirrä puretut ”install” ja ”vendor” -hakemistot kokonaisuudessaan phpBB:n juurihakemistoon (sama hakemisto missä config.php-tiedosto sijaitsee).<br><br></li>
 		</ol>
@@ -462,7 +462,7 @@ $lang = array_merge($lang, array(
 	'FILES_NEW'						=> 'Uudet tiedostot',
 	'FILES_NEW_EXPLAIN'				=> 'Seuraavat tiedostot eivät ole olemassa nykyisessä asennuksessasi. Nämä tiedostot lisätään asennukseesi.',
 	'FILES_NEW_CONFLICT'			=> 'Uudet ristiriitaiset tiedostot',
-	'FILES_NEW_CONFLICT_EXPLAIN'	=> 'Nämä tiedostot ovat uusia viimeisimmässä versiossa, mutta tiedosto samalla nimellä samassa sijainnissa löytyi. Tämä tiedosto ylikirjoitetaan uudella tiedostolla.',
+	'FILES_NEW_CONFLICT_EXPLAIN'	=> 'Nämä tiedostot ovat uusia viimeisimmässä versiossa, mutta tiedosto samalla nimellä samassa sijainnissa löytyi. Tämä tiedosto korvataan uudella tiedostolla.',
 	'FILES_NOT_MODIFIED'			=> 'Muokkaamattomat tiedostot',
 	'FILES_NOT_MODIFIED_EXPLAIN'	=> 'Seuraavat tiedostot ovat muokkaamattomia ja ovat alkuperäisiä phpBB-tiedostoja versiosta, josta olet päivittämässä.',
 	'FILES_UP_TO_DATE'				=> 'Jo päivitetyt tiedostot',
@@ -581,7 +581,7 @@ $lang = array_merge($lang, array(
 	'CONV_ERROR_GET_CONFIG'				=> 'Foorumin asetuksien haku ei onnistunut.',
 	'CONV_ERROR_COULD_NOT_READ'			=> 'Ei pääsyä tai ei voitu lukea: ”%s”.',
 	'CONV_ERROR_GROUP_ACCESS'			=> 'Ryhmän tunnistautumistietoja ei ollut saatavilla.',
-	'CONV_ERROR_INCONSISTENT_GROUPS'	=> 'Ristiriitaisuus havaittu groups-taulussa add_bots()-funktiossa - sinun täytyy lisätä kaikki erikoisryhmät, jos teet sen manuaalisesti.',
+	'CONV_ERROR_INCONSISTENT_GROUPS'	=> 'Ristiriitaisuus havaittu groups-taulussa add_bots()-funktiossa - sinun täytyy lisätä kaikki erityisryhmät, jos teet sen manuaalisesti.',
 	'CONV_ERROR_INSERT_BOT'				=> 'Botin lisääminen users-tauluun epäonnistui.',
 	'CONV_ERROR_INSERT_BOTGROUP'		=> 'Botin lisääminen bots-tauluun epäonnistui.',
 	'CONV_ERROR_INSERT_USER_GROUP'		=> 'Käyttäjän lisääminen user_group-tauluun epäonnistui.',

@@ -53,7 +53,7 @@ $lang = array_merge($lang, array(
 	'EMAIL_BAN_EXCLUDE_EXPLAIN'	=> 'Ota tämä käyttöön, jos haluat vapauttaa annetun sähköpostiosoitteen kaikista voimassa olevista porttikielloista.',
 	'EMAIL_BAN_EXPLAIN'			=> 'Voit lisätä useamman kuin yhden sähköpostiosoitteen lisäämällä jokaisen omalle rivilleen. Voit käyttää *-merkkiä määritelläksesi osittaiset vastaavuudet, esimerkiksi <samp>*@hotmail.com</samp> tai <samp>*@*.domain.tld</samp>.',
 	'EMAIL_NO_BANNED'			=> 'Ei porttikiellossa olevia sähköpostiosoitteita',
-	'EMAIL_UNBAN'				=> 'Poista porttikielto tai ota sähköposti huomioon',
+	'EMAIL_UNBAN'				=> 'Poista porttikielto tai vapautus sähköpostiosoitteilta',
 	'EMAIL_UNBAN_EXPLAIN'		=> 'Voit poistaa porttikiellon (tai vapautuksen) usealta sähköpostiosoitteelta kerralla käyttämällä tietokoneellesi ja selaimellesi sopivaa hiiren ja näppäimistön yhdistelmää. Porttikiellosta vapautetut sähköpostiosoitteet on korostettu.',
 
 	'IP_BAN'					=> 'Anna porttikielto yhdelle tai useammalle IP-osoitteelle',
@@ -61,13 +61,13 @@ $lang = array_merge($lang, array(
 	'IP_BAN_EXPLAIN'			=> 'Jos haluat määrittää useita IP-osoitteita tai isäntänimiä, kirjoita jokainen omalle rivilleen. IP-osoitealueen voit määrittää erottamalla alun ja lopun yhdysmerkillä (-), ja jokerimerkkinä voit käyttää merkkiä ”*”.',
 	'IP_HOSTNAME'				=> 'IP-osoitteet tai isäntänimet',
 	'IP_NO_BANNED'				=> 'Ei porttikiellossa olevia IP-osoitteita',
-	'IP_UNBAN'					=> 'Poista porttikielto tai ota IP-osoite huomioon',
+	'IP_UNBAN'					=> 'Poista porttikielto tai vapautus IP-osoitteilta',
 	'IP_UNBAN_EXPLAIN'			=> 'Voit poistaa porttikiellon (tai vapautuksen) usealta IP-osoitteelta kerralla käyttämällä tietokoneellesi ja selaimellesi sopivaa hiiren ja näppäimistön yhdistelmää. Porttikiellosta vapautetut IP-osoitteet on korostettu.',
 
 	'LENGTH_BAN_INVALID'		=> 'Päivämäärän tulee olla <kbd>VVVV-KK-PP</kbd>-muodossa.',
 
 	'OPTIONS_BANNED'			=> 'Porttikiellossa',
-	'OPTIONS_EXCLUDED'			=> 'Jätetty huomiotta',
+	'OPTIONS_EXCLUDED'			=> 'Vapautettu',
 
 	'PERMANENT'		=> 'Pysyvä',
 
@@ -76,6 +76,6 @@ $lang = array_merge($lang, array(
 	'USER_BAN_EXCLUDE_EXPLAIN'	=> 'Ota tämä käyttöön, jos haluat vapauttaa annetut käyttäjät kaikista voimassa olevista porttikielloista.',
 	'USER_BAN_EXPLAIN'			=> 'Voit asettaa usean käyttäjätunnuksen porttikieltoon kerralla kirjoittamalla jokaisen käyttäjätunnuksen omalle rivilleen. Käytä <span style="text-decoration: underline;">Etsi jäsen</span> -toimintoa etsiäksesi käyttäjiä ja lisätäksesi heidät automaattisesti listaan.',
 	'USER_NO_BANNED'			=> 'Ei porttikiellossa olevia käyttäjätunnuksia',
-	'USER_UNBAN'				=> 'Poista porttikielto tai ota käyttäjätunnukset huomioon',
+	'USER_UNBAN'				=> 'Poista porttikielto tai vapautus käyttäjätunnuksilta',
 	'USER_UNBAN_EXPLAIN'		=> 'Voit poistaa porttikiellon (tai vapautuksen) usealta käyttäjältä kerralla käyttämällä tietokoneellesi ja selaimellesi sopivaa hiiren ja näppäimistön yhdistelmää. Porttikiellosta vapautetut käyttäjät on korostettu.',
 ));

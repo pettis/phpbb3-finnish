@@ -82,7 +82,7 @@ $lang = array_merge($lang, array(
 	'ACP_DISALLOW_USERNAMES'	=> 'Kiellä käyttäjätunnukset',
 
 	'ACP_EMAIL_SETTINGS'		=> 'Sähköpostiasetukset',
-	'ACP_EXTENSION_GROUPS'		=> 'Liitetiedostojen tunnisteryhmien hallinta',
+	'ACP_EXTENSION_GROUPS'		=> 'Hallitse liitetiedostojen tunnisteryhmiä',
 	'ACP_EXTENSION_MANAGEMENT'	=> 'Laajennusten hallinta',
 	'ACP_EXTENSIONS'			=> 'Hallitse laajennuksia',
 
@@ -124,9 +124,9 @@ $lang = array_merge($lang, array(
 	'ACP_MANAGE_ATTACHMENTS'			=> 'Hallitse liitetiedostoja',
 	'ACP_MANAGE_ATTACHMENTS_EXPLAIN'	=> 'Tässä voit katsoa ja poistaa viestien ja yksityisviestien liitetiedostot.',
 
-	'ACP_MANAGE_EXTENSIONS'		=> 'Liitetiedostojen tunnisteiden hallinta',
-	'ACP_MANAGE_FORUMS'			=> 'Alueiden hallinta',
-	'ACP_MANAGE_RANKS'			=> 'Arvonimien hallinta',
+	'ACP_MANAGE_EXTENSIONS'		=> 'Hallitse liitetiedostojen tunnisteita',
+	'ACP_MANAGE_FORUMS'			=> 'Hallitse alueita',
+	'ACP_MANAGE_RANKS'			=> 'Hallitse arvonimiä',
 	'ACP_MANAGE_REASONS'		=> 'Hallitse raportin ja hylkäyksen syitä',
 	'ACP_MANAGE_USERS'			=> 'Hallitse käyttäjiä',
 	'ACP_MASS_EMAIL'			=> 'Joukkosähköposti',
@@ -480,7 +480,7 @@ $lang = array_merge($lang, array(
 	'EXPLAIN_SEND_STATISTICS'	=> 'Lähetä phpBB:lle tietoja palvelimestasi ja keskustelufoorumisi asetuksista tilastollista analyysia varten. Kaikki tiedot, joista sinut tai verkkosivustosi voisi tunnistaa, on poistettu – lähetettävä tieto on täysin <strong>anonyymiä</strong>. Perustamme tulevia phpBB-versioita koskevat päätökset näihin tietoihin. Tilastot ovat julkisesti saatavilla. Jaamme nämä tiedot myös PHP-projektin kanssa, jonka ohjelmointikielellä phpBB on tehty.',
 	'EXPLAIN_SHOW_STATISTICS'	=> 'Alla olevalla painikkeella voit esikatsella kaikkia lähetettäviä muuttujia.',
 	'DONT_SEND_STATISTICS'		=> 'Palaa ylläpidon hallintapaneeliin, jos et halua lähettää tilastotietoja phpBB:lle.',
-	'GO_ACP_MAIN'				=> 'Mene ylläpidon hallintapaneelin aloitussivulle',
+	'GO_ACP_MAIN'				=> 'Siirry ylläpidon hallintapaneelin aloitussivulle',
 	'HIDE_STATISTICS'			=> 'Piilota tiedot',
 	'SEND_STATISTICS'			=> 'Lähetä tilastotiedot',
 	'SEND_STATISTICS_LONG'		=> 'Lähetä tilastollisia tietoja',
@@ -615,7 +615,7 @@ $lang = array_merge($lang, array(
 	'LOG_DB_DELETE'			=> '<strong>Poisti tietokannan varmuuskopion</strong>',
 	'LOG_DB_RESTORE'		=> '<strong>Palautti tietokannan varmuuskopion</strong>',
 
-	'LOG_DOWNLOAD_EXCLUDE_IP'	=> '<strong>Jätti huomioimatta IP:n/isäntänimen latauslistasta</strong><br />» %s',
+	'LOG_DOWNLOAD_EXCLUDE_IP'	=> '<strong>Sulki IP:n/isäntänimen pois latauslistasta</strong><br />» %s',
 	'LOG_DOWNLOAD_IP'			=> '<strong>Lisäsi IP:n/isäntänimen latauslistaan</strong><br />» %s',
 	'LOG_DOWNLOAD_REMOVE_IP'	=> '<strong>Poisti IP:n/isäntänimen latauslistasta</strong><br />» %s',
 

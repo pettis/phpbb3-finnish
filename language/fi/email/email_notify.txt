@@ -10,7 +10,7 @@ Viestiketjun osoite:
 
 {U_TOPIC}
 
-Alempana voi olla myös viesti käyttäjältä {FROM_USERNAME}. Huomaa, että keskustelufoorumin ylläpitäjät eivät ole nähneet tai hyväksyneet tätä viestiä. Jos haluat valittaa tämän sähköpostin vastaanottamisesta, voit ottaa yhteyttä ylläpitäjiin osoitteessa {BOARD_CONTACT}. Muista liittää mukaan viestin otsaketiedot.
+Alempana voi olla myös viesti käyttäjältä {FROM_USERNAME}. Huomaa, että keskustelufoorumin ylläpitäjät eivät ole nähneet tai hyväksyneet tätä viestiä. Jos haluat valittaa tämän sähköpostin vastaanottamisesta, voit ottaa yhteyttä ylläpitäjään osoitteessa {BOARD_CONTACT}. Muista liittää mukaan viestin otsaketiedot.
 
 ----------
 

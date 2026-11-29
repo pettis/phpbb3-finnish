@@ -133,7 +133,7 @@ $lang = array_merge($lang, array(
 	'CANNOT_REMOVE_FOLDER'		=> 'Tätä kansiota ei voi poistaa.',
 	'CHANGE_DEFAULT_GROUP'		=> 'Vaihda oletusryhmää',
 	'CHANGE_PASSWORD'			=> 'Vaihda salasanaa',
-	'CLICK_GOTO_FOLDER'			=> '%1$sMene ”%3$s” -kansioon%2$s',
+	'CLICK_GOTO_FOLDER'			=> '%1$sSiirry kansioon ”%3$s”%2$s',
 	'CLICK_RETURN_FOLDER'		=> '%1$sPalaa ”%3$s” -kansioon%2$s',
 	'CONFIRMATION'				=> 'Rekisteröitymisen vahvistus',
 	'CONFIRM_CHANGES'			=> 'Vahvista muutokset',
@@ -292,7 +292,7 @@ $lang = array_merge($lang, array(
 	'LOGIN_KEY'					=> 'Kirjautumisavain',
 	'LOGIN_TIME'				=> 'Kirjautumisaika',
 	'LOGIN_REDIRECT'			=> 'Olet kirjautunut sisään.',
-	'LOGOUT_FAILED'				=> 'Uloskirjautuminen ei onnistunut, koska pyyntösi ei vastannut istuntoa. Ota yhteyttä keskustelufoorumin ylläpitäjiin, jos ongelma jatkuu.',
+	'LOGOUT_FAILED'				=> 'Uloskirjautuminen ei onnistunut, koska pyyntösi ei vastannut istuntoa. Ota yhteyttä keskustelufoorumin ylläpitäjään, jos ongelma jatkuu.',
 	'LOGOUT_REDIRECT'			=> 'Olet kirjautunut ulos.',
 
 	'MARK_IMPORTANT'				=> 'Merkitse tärkeäksi / poista merkintä',
@@ -421,7 +421,7 @@ $lang = array_merge($lang, array(
 	'PASS_TYPE_SYMBOL_EXPLAIN'	=> 'Salasanassa täytyy olla vähintään %1$s. Siinä täytyy olla isoja ja pieniä kirjaimia, numeroita ja symboleja.',
 	'PASSWORD'					=> 'Salasana',
 	'PASSWORD_ACTIVATED'		=> 'Uusi salasanasi on aktivoitu.',
-	'PASSWORD_RESET'			=> 'Salasanasi on nollattu onnistuneesti.',
+	'PASSWORD_RESET'			=> 'Salasanasi on nollattu.',
 	'PASSWORD_RESET_LINK_SENT'	=> 'Jos tilisi on olemassa, salasanan nollauslinkki lähetettiin rekisteröityyn sähköpostiosoitteeseesi. Jos et saa sähköpostia, se voi johtua siitä, että olet porttikiellossa, tiliäsi ei ole aktivoitu, olet pyytänyt salasanan nollausta useita kertoja lyhyessä ajassa tai et voi vaihtaa salasanaasi. Ota yhteys ylläpitäjään, jos jokin näistä syistä pätee. Tarkista myös roskapostisuodattimesi.',
 	'PERMISSIONS_RESTORED'		=> 'Alkuperäiset oikeudet palautettu.',
 	'PERMISSIONS_TRANSFERRED'	=> 'Oikeudet on siirretty käyttäjältä <strong>%s</strong> ja voit nyt selata keskustelufoorumia tämän käyttäjän oikeuksilla.<br />Huomaa, että ylläpitäjän oikeuksia ei ole siirretty. Voit palata omiin oikeuksiisi milloin tahansa.',
@@ -486,7 +486,7 @@ $lang = array_merge($lang, array(
 	),
 
 	'SAME_PASSWORD_ERROR'		=> 'Antamasi uusi salasana on sama kuin nykyinen salasanasi.',
-	'SEARCH_YOUR_POSTS'			=> 'Katso omia viestejäsi',
+	'SEARCH_YOUR_POSTS'			=> 'Näytä omat viestisi',
 	'SENT_AT'					=> 'Lähetetty',			// Used before dates in private messages
 	'SHOW_EMAIL'				=> 'Käyttäjät voivat ottaa minuun yhteyttä sähköpostilla',
 	'SIGNATURE_EXPLAIN'			=> 'Voit lisätä allekirjoituksen kirjoittamasi viestin perään. Allekirjoituksen pituus on rajoitettu %d merkkiin.',

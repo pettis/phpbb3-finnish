@@ -132,7 +132,7 @@ $lang = array_merge($lang, array(
 
 	'SELECT_GROUP'				=> 'Valitse ryhmä',
 	'SPECIAL_GROUPS'			=> 'Esimääritetyt ryhmät',
-	'SPECIAL_GROUPS_EXPLAIN'	=> 'Esimääritetyt ryhmät ovat erityisiä ryhmiä, joita ei voi poistaa eikä muokata suoraan. Voit kuitenkin lisätä käyttäjiä ja muuttaa perusasetuksia.',
+	'SPECIAL_GROUPS_EXPLAIN'	=> 'Esimääritetyt ryhmät ovat erityisryhmiä, joita ei voi poistaa eikä muokata suoraan. Voit kuitenkin lisätä käyttäjiä ja muuttaa perusasetuksia.',
 
 	'TEAMPAGE'					=> 'Tiimisivu',
 	'TEAMPAGE_DISP_ALL'			=> 'Kaikki jäsenyydet',
