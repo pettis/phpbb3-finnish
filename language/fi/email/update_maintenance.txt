@@ -9,6 +9,6 @@ Nykyinen versiosi on {CURRENT_VERSION}, ja uusin saatavilla oleva versio on {NEW
 Voit katsoa julkaisun tiedot phpBB-asennuksesi ylläpidon hallintapaneelista.
 {U_BOARD}
 
-Jos tarvitset apua päivittämisessä, katso ohjeet dokumentaatiosta tai vieraile phpBB:n tukifoorumeilla.
+Jos tarvitset apua päivittämisessä, katso ohjeet dokumentaatiosta tai vieraile phpBB:n tukifoorumilla.
 
 {EMAIL_SIG}

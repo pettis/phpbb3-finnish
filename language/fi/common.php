@@ -154,7 +154,7 @@ $lang = array_merge($lang, array(
 	'BUTTON_REPORT'         => 'Raportoi',
 	'BUTTON_TOPIC_LOCKED'	=> 'Lukittu',
 	'BUTTON_WARN'           => 'Varoita',
-	'BYTES'					=> 'Tavua',
+	'BYTES'					=> 'tavua',
 	'BYTES_SHORT'			=> 'B',
 
 	'CANCEL'				=> 'Peruuta',
@@ -180,7 +180,7 @@ $lang = array_merge($lang, array(
 	'CONFIRM'				=> 'Vahvista',
 	'CONFIRM_CODE'			=> 'Vahvistuskoodi',
 	'CONFIRM_CODE_EXPLAIN'	=> 'Kirjoita koodi täsmälleen niin kuin se näkyy. Kirjainkoolla ei ole merkitystä.',
-	'CONFIRM_CODE_WRONG'	=> 'Syöttämäsi vahvistuskoodi oli väärä.',
+	'CONFIRM_CODE_WRONG'	=> 'Antamasi vahvistuskoodi oli väärä.',
 	'CONFIRM_OPERATION'		=> 'Haluatko varmasti suorittaa tämän toiminnon?',
 	'CONFIRM_AVATAR_DELETE' => 'Haluatko varmasti poistaa tämän avatarin?',
 	'CONGRATULATIONS'		=> 'Onnittelut',

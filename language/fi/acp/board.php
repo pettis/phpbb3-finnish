@@ -603,7 +603,7 @@ $lang = array_merge($lang, array(
 	'SMTP_VERIFY_PEER_EXPLAIN'		=> 'Vaadi SMTP-palvelimen käyttämän SSL-varmenteen tarkistus. <br><em><strong>Varoitus:</strong> Yhdistäminen palvelimeen, jonka SSL-varmennetta ei ole tarkistettu, voi vaarantaa tietoturvan.</em>',
 	'SMTP_VERIFY_PEER_NAME'			=> 'Tarkista SMTP-palvelimen nimi',
 	'SMTP_VERIFY_PEER_NAME_EXPLAIN'	=> 'Vaadi SSL / TLS -yhteyttä käyttävien SMTP-palvelimien nimen tarkistus. <br><em><strong>Varoitus:</strong> Yhdistäminen palvelimiin, joiden nimeä ei ole tarkistettu, voi vaarantaa tietoturvan.</em>',
-	'TEST_EMAIL_SENT'				=> 'Testisähköposti on lähetetty.<br>Jos et saanut sitä, tarkista sähköpostisi asetukset.<br><br>Jos tarvitset apua, vieraile <a href="https://www.phpbb.com/community/">phpBB:n tukialueilla</a>.',
+	'TEST_EMAIL_SENT'				=> 'Testisähköposti on lähetetty.<br>Jos et saanut sitä, tarkista sähköpostisi asetukset.<br><br>Jos tarvitset apua, vieraile <a href="https://www.phpbb.com/community/">phpBB:n tukifoorumilla</a>.',
 
 	'USE_SMTP'						=> 'Käytä SMTP-palvelinta sähköpostin lähettämiseen',
 	'USE_SMTP_EXPLAIN'				=> 'Valitse ”Kyllä”, jos haluat lähettää sähköpostit erillisen SMTP-palvelimen kautta etkä käytä paikallista sähköpostin lähetystä.',

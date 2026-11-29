@@ -568,7 +568,7 @@ $lang = array_merge($lang, array(
 
 	// Finish conversion
 	'CONVERT_COMPLETE'			=> 'Muunnos suoritettu',
-	'CONVERT_COMPLETE_EXPLAIN'	=> 'Olet onnistuneesti muuntanut keskustelufoorumisi phpBB 3.3 -versioon. Voit nyt kirjautua sisään ja <a href="../">siirtyä keskustelufoorumillesi</a>. Varmista, että asetukset siirtyivät oikein, ennen kuin otat foorumin käyttöön poistamalla install-hakemiston. Muista, että apua phpBB:n käyttöön on saatavilla verkossa <a href="https://www.phpbb.com/support/docs/en/3.3/ug/">dokumentaatiosta</a> ja <a href="https://www.phpbb.com/community/viewforum.php?f=661">tuen keskustelualueilta</a>.',
+	'CONVERT_COMPLETE_EXPLAIN'	=> 'Olet onnistuneesti muuntanut keskustelufoorumisi phpBB 3.3 -versioon. Voit nyt kirjautua sisään ja <a href="../">siirtyä keskustelufoorumillesi</a>. Varmista, että asetukset siirtyivät oikein, ennen kuin otat foorumin käyttöön poistamalla install-hakemiston. Muista, että apua phpBB:n käyttöön on saatavilla verkossa <a href="https://www.phpbb.com/support/docs/en/3.3/ug/">dokumentaatiosta</a> ja <a href="https://www.phpbb.com/community/viewforum.php?f=661">tukifoorumilta</a>.',
 
 	'COLLIDING_CLEAN_USERNAME'			=> '<strong>%s</strong> on normalisoitu käyttäjätunnus seuraaville:',
 	'COLLIDING_USER'					=> '» käyttäjän ID: <strong>%d</strong> käyttäjätunnus: <strong>%s</strong> (viestejä: %d)',

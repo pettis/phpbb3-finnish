@@ -54,7 +54,7 @@ $lang = array_merge($lang, array(
 	'BBCODE_IS_ON'				=> '%sBBCode%s on <em>käytössä</em>',
 	'BBCODE_I_HELP'				=> 'Kursivointi: [i]Teksti[/i]',
 	'BBCODE_L_HELP'				=> 'Lista: [list][*]Teksti[/list]',
-	'BBCODE_LISTITEM_HELP'		=> 'Listan kohta: [*]teksti',
+	'BBCODE_LISTITEM_HELP'		=> 'Listan kohta: [*]Teksti',
 	'BBCODE_O_HELP'				=> 'Järjestetty lista: [list=1][*]Ensimmäinen kohta[/list] tai [list=a][*]Kohta a[/list]',
 	'BBCODE_P_HELP'				=> 'Lisää kuva: [img]http://kuvan_osoite[/img]',
 	'BBCODE_Q_HELP'				=> 'Lainaa tekstiä: [quote]Teksti[/quote]',

@@ -53,10 +53,10 @@ $lang = array_merge($lang, array(
 
 	'EDIT_PROFILE'			=> 'Muokkaa profiilia',
 
-	'EMAIL_BODY_EXPLAIN'	=> 'Tämä viesti lähetetään pelkkänä tekstinä. Älä käytä HTML:ää tai BBCodea. Palautusosoitteeksi asetetaan sähköpostiosoitteesi.',
+	'EMAIL_BODY_EXPLAIN'	=> 'Tämä viesti lähetetään pelkkänä tekstinä. Älä käytä HTML:ää tai BBCodea. Vastausosoitteeksi asetetaan sähköpostiosoitteesi.',
 	'EMAIL_DISABLED'		=> 'Pahoittelut, mutta kaikki sähköpostiin liittyvät toiminnot ovat poissa käytöstä.',
 	'EMAIL_SENT'			=> 'Sähköposti on lähetetty.',
-	'EMAIL_TOPIC_EXPLAIN'	=> 'Tämä viesti lähetetään pelkkänä tekstinä. Älä käytä HTML:ää tai BBCodea. Huomaa, että viestiketjun tiedot on jo lisätty viestiin. Palautusosoitteeksi asetetaan sähköpostiosoitteesi.',
+	'EMAIL_TOPIC_EXPLAIN'	=> 'Tämä viesti lähetetään pelkkänä tekstinä. Älä käytä HTML:ää tai BBCodea. Huomaa, että viestiketjun tiedot on jo lisätty viestiin. Vastausosoitteeksi asetetaan sähköpostiosoitteesi.',
 	'EMPTY_ADDRESS_EMAIL'	=> 'Anna vastaanottajan kelvollinen sähköpostiosoite.',
 	'EMPTY_MESSAGE_EMAIL'	=> 'Kirjoita lähetettävä sähköpostiviesti.',
 	'EMPTY_MESSAGE_IM'		=> 'Kirjoita viesti.',
