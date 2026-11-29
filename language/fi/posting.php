@@ -71,12 +71,12 @@ $lang = array_merge($lang, array(
 	'CANNOT_POST_STICKY'		=> 'Pahoittelut, mutta et voi lähettää kiinnitettyjä viestiketjuja.',
 	'CHANGE_TOPIC_TO'			=> 'Vaihda viestiketjun tyyppi',
 	'CHARS_POST_CONTAINS'		=> array(
-		1	=> 'Viestissäsi on %1$d merkkiä.',
+		1	=> 'Viestissäsi on %1$d merkki.',
 		2	=> 'Viestissäsi on %1$d merkkiä.',
 	),
 	'CHARS_SIG_CONTAINS'		=> array(
-		1	=> 'Allekirjoituksesi on %1$d merkkiä.',
-		2	=> 'Allekirjoituksesi on %1$d merkkiä.',
+		1	=> 'Allekirjoituksessasi on %1$d merkki.',
+		2	=> 'Allekirjoituksessasi on %1$d merkkiä.',
 	),
 	'CLOSE_TAGS'				=> 'Sulje tagit',
 	'CURRENT_TOPIC'				=> 'Nykyinen viestiketju',
@@ -169,8 +169,8 @@ $lang = array_merge($lang, array(
 
 	'MESSAGE_BODY_EXPLAIN'		=> array(
 		0	=> '', // zero means no limit, so we don't view a message here.
-		1	=> 'Kirjoita viesti, siinä voi olla enintään <strong>%d</strong> merkkiä.',
-		2	=> 'Kirjoita viesti, siinä voi olla enintään <strong>%d</strong> merkkiä.',
+		1	=> 'Kirjoita viesti. Siinä voi olla enintään <strong>%d</strong> merkki.',
+		2	=> 'Kirjoita viesti. Siinä voi olla enintään <strong>%d</strong> merkkiä.',
 	),
 	'MESSAGE_DELETED'			=> 'Viestisi on poistettu.',
 	'MORE_SMILIES'				=> 'Katso lisää hymiöitä',
@@ -242,7 +242,7 @@ $lang = array_merge($lang, array(
 	'SMILIES_ARE_OFF'			=> 'Hymiöt ovat <em>poissa käytöstä</em>',
 	'SMILIES_ARE_ON'			=> 'Hymiöt ovat <em>käytössä</em>',
 	'STICKY_ANNOUNCE_TIME_LIMIT'=> 'Kiinnitetyn viestiketjun/tiedotteen/yleistiedotteen voimassaoloaika',
-	'STICK_TOPIC_FOR'			=> 'Kiinnitä viestiketju ajaksi',
+	'STICK_TOPIC_FOR'			=> 'Kiinnityksen kesto',
 	'STICK_TOPIC_FOR_EXPLAIN'	=> 'Anna 0, jos haluat kiinnityksen, tiedotteen tai yleistiedotteen olevan voimassa toistaiseksi. Huomaa, että tämä luku on suhteessa viestin päiväykseen.',
 	'STYLES_TIP'				=> 'Vinkki: Muotoilun voi asettaa nopeasti valitsemalla halutun pätkän tekstistä.',
 

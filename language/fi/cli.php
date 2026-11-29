@@ -92,7 +92,7 @@ $lang = array_merge($lang, array(
 
 	'CLI_DESCRIPTION_UPDATE_HASH_BCRYPT'		=> 'Päivittää vanhentuneet salasanatiivisteet käyttämään bcryptiä.',
 
-	'CLI_ERROR_INVALID_STABILITY' => '”%s” pitää olla ”stable” tai ”unstable”.',
+	'CLI_ERROR_INVALID_STABILITY' => 'Arvo ”%s” ei kelpaa: sen on oltava ”stable” tai ”unstable”.',
 
 	'CLI_DESCRIPTION_USER_ACTIVATE'				=> 'Aktivoi käyttäjätili (tai poista sen aktivointi).',
 	'CLI_DESCRIPTION_USER_ACTIVATE_USERNAME'	=> 'Aktivoitavan tilin käyttäjätunnus.',

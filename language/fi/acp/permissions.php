@@ -227,7 +227,7 @@ $lang = array_merge($lang, array(
 
 	'TRACE_DEFAULT'					=> 'Oletuksena kaikki oikeudet ovat <strong>EI</strong> (määrittämätön), jotta sen voi ohittaa jollain toisella asetuksella.',
 	'TRACE_FOR'						=> 'Jäljitä',
-	'TRACE_GLOBAL_SETTING'			=> '%s (Yleinen)',
+	'TRACE_GLOBAL_SETTING'			=> '%s (yleinen)',
 	'TRACE_GROUP_NEVER_TOTAL_NEVER'	=> 'Tämän ryhmien oikeuksien asetus on asetettu <strong>EI KOSKAAN</strong> kuten asetukset yhteensä, joten vanhat asetukset pidetään.',
 	'TRACE_GROUP_NEVER_TOTAL_NEVER_LOCAL'	=> 'Tämän ryhmän oikeudet tälle alueelle on asetettu <strong>EI KOSKAAN</strong> kuten yhteisarvokin, joten vanha arvo pidetään.',
 	'TRACE_GROUP_NEVER_TOTAL_NO'	=> 'Tämän ryhmän oikeus on asetettu <strong>EI KOSKAAN</strong>, mistä tulee uusi yhteisarvo, koska sitä ei ollut vielä asetettu (arvona <strong>EI</strong>).',

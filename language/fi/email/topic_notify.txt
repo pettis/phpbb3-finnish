@@ -3,7 +3,7 @@ List-Unsubscribe: <{U_STOP_WATCHING_TOPIC}>
 
 Hei {USERNAME},
 
-Sait tämän ilmoituksen, koska seuraat viestiketjua ”{TOPIC_TITLE}” {SITENAME} -sivustolla. Viestiketjuun on tullut uusi vastaus <!-- IF AUTHOR_NAME != '' --> käyttäjältä {AUTHOR_NAME}<!-- ENDIF --> edellisen käyntisi jälkeen. Voit katsoa vastaukset napsauttamalla allaolevia linkkejä. Et saa muita ilmoituksia, ennen kuin olet käynyt lukemassa tämän.
+Sait tämän ilmoituksen, koska seuraat viestiketjua ”{TOPIC_TITLE}” {SITENAME} -sivustolla. Viestiketjuun on tullut uusi vastaus<!-- IF AUTHOR_NAME != '' --> käyttäjältä {AUTHOR_NAME}<!-- ENDIF --> edellisen käyntisi jälkeen. Voit katsoa vastaukset napsauttamalla allaolevia linkkejä. Et saa muita ilmoituksia, ennen kuin olet käynyt lukemassa tämän.
 
 Jos haluat nähdä uusimman viestin viime käyntisi jälkeen, napsauta seuraavaa linkkiä:
 {U_NEWEST_POST}

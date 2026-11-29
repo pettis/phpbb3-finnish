@@ -49,7 +49,7 @@ $lang = array_merge($lang, array(
 	'BANNED_UNTIL_DATE'		=> '%s asti', // Example: "until Mon 13.Jul.2009, 14:44"
 	'BANNED_UNTIL_DURATION'	=> '%1$s (%2$s asti)', // Example: "7 days (until Tue 14.Jul.2009, 14:44)"
 
-	'EMAIL_BAN'					=> 'Anna porttikielto yhdelle tai useammalle sähköpostiosoitteelle.',
+	'EMAIL_BAN'					=> 'Anna porttikielto yhdelle tai useammalle sähköpostiosoitteelle',
 	'EMAIL_BAN_EXCLUDE_EXPLAIN'	=> 'Ota tämä käyttöön, jos haluat vapauttaa annetun sähköpostiosoitteen kaikista voimassa olevista porttikielloista.',
 	'EMAIL_BAN_EXPLAIN'			=> 'Voit lisätä useamman kuin yhden sähköpostiosoitteen lisäämällä jokaisen omalle rivilleen. Voit käyttää *-merkkiä määritelläksesi osittaiset vastaavuudet, esimerkiksi <samp>*@hotmail.com</samp>, <samp>*@*.domain.tld</samp>, jne.',
 	'EMAIL_NO_BANNED'			=> 'Ei porttikiellossa olevia sähköpostiosoitteita',

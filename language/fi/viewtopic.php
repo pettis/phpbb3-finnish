@@ -43,11 +43,11 @@ $lang = array_merge($lang, array(
 	'BOOKMARK_REMOVED'		=> 'Viestiketju on poistettu kirjanmerkeistä.',
 	'BOOKMARK_TOPIC'		=> 'Lisää viestiketju kirjanmerkkeihin',
 	'BOOKMARK_TOPIC_REMOVE'	=> 'Poista kirjanmerkeistä',
-	'BUMPED_BY'				=> '%1$s on tönäissyt viestiketjua viimeksi klo %2$s.',
+	'BUMPED_BY'				=> 'Viimeksi tönäissyt %1$s, %2$s.',
 	'BUMP_TOPIC'			=> 'Tönäise viestiketjua',
 
 	'DELETE_TOPIC'			=> 'Poista viestiketju',
-	'DELETED_INFORMATION'	=> '%1$s poistanut %2$s',
+	'DELETED_INFORMATION'	=> 'Poistanut %1$s, %2$s',
 	'DISAPPROVE'					=> 'Hylkää',
 	'DOWNLOAD_NOTICE'		=> 'Sinulla ei ole tarvittavia oikeuksia nähdäksesi tämän viestin liitetiedostoja.',
 

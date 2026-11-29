@@ -86,11 +86,11 @@ $lang = array_merge($lang, array(
 	'EXCLUDE_FROM_ALLOWED_IP'		=> 'Jätä IP-osoite huomioimatta sallituissa IP-osoitteissa ja isäntänimissä',
 	'EXCLUDE_FROM_DISALLOWED_IP'	=> 'Jätä IP-osoite huomioimatta kielletyissä IP-osoitteissa ja isäntänimissä',
 	'EXTENSIONS_UPDATED'			=> 'Tunniste on päivitetty.',
-	'EXTENSION_EXIST'				=> '%s tunniste on jo olemassa.',
+	'EXTENSION_EXIST'				=> 'Tunniste %s on jo olemassa.',
 	'EXTENSION_GROUP'				=> 'Tunnisteryhmä',
 	'EXTENSION_GROUPS'				=> 'Tunnisteryhmät',
 	'EXTENSION_GROUP_DELETED'		=> 'Tunnisteryhmä on poistettu.',
-	'EXTENSION_GROUP_EXIST'			=> '%s tunnisteryhmä on jo olemassa.',
+	'EXTENSION_GROUP_EXIST'			=> 'Tunnisteryhmä %s on jo olemassa.',
 
 	'EXT_GROUP_ARCHIVES'			=> 'Arkistot',
 	'EXT_GROUP_DOCUMENTS'			=> 'Dokumentit',

@@ -36,7 +36,7 @@ if (empty($lang) || !is_array($lang))
 $lang = array_merge($lang, array(
 	'PLUPLOAD_ADD_FILES'		=> 'Lisää tiedostoja',
 	'PLUPLOAD_ADD_FILES_TO_QUEUE'	=> 'Lisää tiedostoja latausjonoon ja napsauta käynnistyspainiketta.',
-	'PLUPLOAD_ALREADY_QUEUED'	=> '%s tiedosto on jo jonossa.',
+	'PLUPLOAD_ALREADY_QUEUED'	=> 'Tiedosto %s on jo jonossa.',
 	'PLUPLOAD_CLOSE'			=> 'Sulje',
 	'PLUPLOAD_DRAG'				=> 'Vedä tiedostot tänne.',
 	'PLUPLOAD_DUPLICATE_ERROR'	=> 'Tiedosto on jo olemassa.',
@@ -53,7 +53,7 @@ $lang = array_merge($lang, array(
 	'PLUPLOAD_FILE'				=> 'Tiedosto: %s',
 	'PLUPLOAD_FILE_DETAILS'		=> 'Tiedosto: %s, koko: %d, max tiedoston koko: %d',
 	'PLUPLOAD_FILENAME'			=> 'Tiedostonimi',
-	'PLUPLOAD_FILES_QUEUED'		=> '%d tiedostoa jonossa',
+	'PLUPLOAD_FILES_QUEUED'		=> 'Jonossa tiedostoja: %d',
 	'PLUPLOAD_GENERIC_ERROR'	=> 'Yleinen virhe.',
 	'PLUPLOAD_HTTP_ERROR'		=> 'HTTP virhe.',
 	'PLUPLOAD_IMAGE_FORMAT'		=> 'Kuvan tiedostomuoto on joko väärä tai sitä ei tueta.',

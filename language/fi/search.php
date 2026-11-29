@@ -44,7 +44,7 @@ $lang = array_merge($lang, array(
 		2	=> 'Haku löysi %d tulosta',
 	),
 	'FOUND_MORE_SEARCH_MATCHES'		=> array(
-		1	=> 'Haku löysi yli %d tulosta',
+		1	=> 'Haku löysi yli %d tuloksen',
 		2	=> 'Haku löysi yli %d tulosta',
 	),
 
@@ -77,13 +77,13 @@ $lang = array_merge($lang, array(
 	'WORD_IN_NO_POST'		=> 'Ei löytynyt tuloksia koska sanaa <strong>%s</strong> ei ole viesteissä.',
 	'WORDS_IN_NO_POST'		=> 'Ei löytynyt tuloksia koska sanoja <strong>%s</strong> ei ole viesteissä.',
 
-	'POST_CHARACTERS'		=> 'Merkkiä viestistä.',
+	'POST_CHARACTERS'		=> 'merkkiä',
 	'PHRASE_SEARCH_DISABLED'	=> 'Tämä keskustelufoorumi ei tue hakua tarkalla lauseella.',
 
 	'RECENT_SEARCHES'		=> 'Viimeisimmät haut',
 	'RESULT_DAYS'			=> 'Rajaa tulokset ajalle',
 	'RESULT_SORT'			=> 'Lajittele tulokset',
-	'RETURN_FIRST'			=> 'Palauta ensimmäiset',
+	'RETURN_FIRST'			=> 'Näytä viesteistä ensimmäiset',
 	'RETURN_FIRST_EXPLAIN'	=> 'Valinta 0 näyttää koko viestin.',
 	'GO_TO_SEARCH_ADV'	=> 'Siirry tarkennettuun hakuun',
 

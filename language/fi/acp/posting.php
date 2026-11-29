@@ -109,8 +109,8 @@ $lang = array_merge($lang, array(
 	'ADD_SMILIES'			=> 'Lisää useita hymiöitä',
 	'ADD_SMILEY_CODE'		=> 'Lisää hymiökoodia',
 	'ADD_ICONS'				=> 'Lisää useita kuvakkeita',
-	'AFTER_ICONS'			=> '%s jälkeen',
-	'AFTER_SMILIES'			=> '%s jälkeen',
+	'AFTER_ICONS'			=> 'Tämän jälkeen:%s',
+	'AFTER_SMILIES'			=> 'Tämän jälkeen:%s',
 
 	'CODE'						=> 'Koodi',
 	'CURRENT_ICONS'				=> 'Olemassaolevat kuvakkeet',

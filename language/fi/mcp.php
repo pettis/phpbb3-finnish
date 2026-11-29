@@ -109,7 +109,7 @@ $lang = array_merge($lang, array(
 	'GLOBAL_ANNOUNCEMENT'	=> 'Yleistiedote',
 
 	'IP_INFO'				=> 'IP-osoitteen tiedot',
-	'IPS_POSTED_FROM'		=> 'IP-osoitteet, joista tämä käyttäjä on kirjoittanut viestejä.',
+	'IPS_POSTED_FROM'		=> 'IP-osoitteet, joista tämä käyttäjä on kirjoittanut viestejä',
 
 	'LATEST_LOGS'				=> 'Viisi viimeisintä lokitapahtumaa',
 	'LATEST_REPORTED'			=> 'Viisi viimeisintä raporttia',

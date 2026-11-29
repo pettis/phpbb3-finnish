@@ -67,7 +67,7 @@ $lang = array_merge($lang, array(
 	'NO_UNINSTALLED_LANGUAGE_PACKS'	=> 'Ei asentamattomia kielipaketteja',
 
 	'THOSE_MISSING_LANG_FILES'			=> 'Nämä kielipaketin tarvitsemat tiedostot puuttuvat kielen ”%s” hakemistosta',
-	'THOSE_MISSING_LANG_VARIABLES'		=> 'Nämä kielitiedoston muuttujat puuttuvat ”%s” kielipaketista',
+	'THOSE_MISSING_LANG_VARIABLES'		=> 'Nämä kielitiedoston muuttujat puuttuvat kielipaketista ”%s”',
 
 	'UNINSTALLED_LANGUAGE_PACKS'	=> 'Asentamattomat kielipaketit',
 

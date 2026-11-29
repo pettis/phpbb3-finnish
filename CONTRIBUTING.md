@@ -17,6 +17,11 @@ into Finnish.
 - Never add, remove or rename language keys relative to the English
   file. When a new phpBB version adds keys or files, add them in the same
   position as in English.
+- The one exception is the `dateformats` array in `common.php`: its keys
+  are PHP date formats and are Finnish ones (`d.m.Y H:i`, `j. F Y, H:i`).
+  Month and weekday names in `datetime` are lowercase, and months are in
+  the partitive (`tammikuuta`), because they only ever appear inside a
+  date.
 - Mirror the English file exactly: same key order, same comments, same
   blank lines, same tab alignment. Only the string values differ.
 - Keep placeholders and markup intact: `%s`, `%1$s`, `%d`, `{USERNAME}`,

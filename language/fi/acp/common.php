@@ -340,7 +340,7 @@ $lang = array_merge($lang, array(
 	'ACP_USERS_LOGS_EXPLAIN'	=> 'Tässä on listattuna kaikki käyttäjien tekemät tai käyttäjiin kohdistuvat toimenpiteet (raportit, varoitukset ja käyttäjämuistiinpanot).',
 	'ALL_ENTRIES'				=> 'Kaikki tapahtumat',
 
-	'DISPLAY_LOG'	=> 'Näytä tapahtumat edelliseltä',
+	'DISPLAY_LOG'	=> 'Näytä merkinnät ajalta',
 
 	'NO_ENTRIES'	=> 'Tältä ajanjaksolta ei ole lokimerkintöjä.',
 
@@ -501,18 +501,18 @@ $lang = array_merge($lang, array(
 	'LOG_ACL_ADD_ADMIN_GLOBAL_A_'		=> '<strong>Lisäsi tai muokkasi ylläpitäjiä</strong><br />» %s',
 	'LOG_ACL_ADD_MOD_GLOBAL_M_'			=> '<strong>Lisäsi tai muokkasi yleisvalvojia</strong><br />» %s',
 
-	'LOG_ACL_ADD_USER_LOCAL_F_'			=> '<strong>Lisäsi tai muokkasi käyttäjän pääsyä alueelle</strong> kohde %1$s<br />» %2$s',
-	'LOG_ACL_ADD_USER_LOCAL_M_'			=> '<strong>Lisäsi tai muokkasi käyttäjien alueen valvojan oikeuksia</strong> kohteelle %1$s<br />» %2$s',
-	'LOG_ACL_ADD_GROUP_LOCAL_F_'		=> '<strong>Lisäsi tai muokkasi ryhmän pääsyä alueelle</strong> kohde %1$s<br />» %2$s',
-	'LOG_ACL_ADD_GROUP_LOCAL_M_'		=> '<strong>Lisäsi tai muokkasi ryhmien alueen valvojan oikeuksia</strong> kohteelle %1$s<br />» %2$s',
+	'LOG_ACL_ADD_USER_LOCAL_F_'			=> '<strong>Lisäsi tai muokkasi käyttäjien pääsyä alueille</strong> %1$s<br />» %2$s',
+	'LOG_ACL_ADD_USER_LOCAL_M_'			=> '<strong>Lisäsi tai muokkasi käyttäjien alueen valvojan oikeuksia</strong> alueilla %1$s<br />» %2$s',
+	'LOG_ACL_ADD_GROUP_LOCAL_F_'		=> '<strong>Lisäsi tai muokkasi ryhmien pääsyä alueille</strong> %1$s<br />» %2$s',
+	'LOG_ACL_ADD_GROUP_LOCAL_M_'		=> '<strong>Lisäsi tai muokkasi ryhmien alueen valvojan oikeuksia</strong> alueilla %1$s<br />» %2$s',
 
-	'LOG_ACL_ADD_MOD_LOCAL_M_'			=> '<strong>Lisäsi tai muokkasi valvojia</strong> kohteelle %1$s<br />» %2$s',
-	'LOG_ACL_ADD_FORUM_LOCAL_F_'		=> '<strong>Lisäsi tai muokkasi keskustelualueen oikeuksia</strong> kohteelle %1$s<br />» %2$s',
+	'LOG_ACL_ADD_MOD_LOCAL_M_'			=> '<strong>Lisäsi tai muokkasi valvojia</strong> alueilla %1$s<br />» %2$s',
+	'LOG_ACL_ADD_FORUM_LOCAL_F_'		=> '<strong>Lisäsi tai muokkasi keskustelualueen oikeuksia</strong> alueilla %1$s<br />» %2$s',
 
 	'LOG_ACL_DEL_ADMIN_GLOBAL_A_'		=> '<strong>Poisti ylläpitäjiä</strong><br />» %s',
 	'LOG_ACL_DEL_MOD_GLOBAL_M_'			=> '<strong>Poisti yleisvalvojia</strong><br />» %s',
-	'LOG_ACL_DEL_MOD_LOCAL_M_'			=> '<strong>Poisti valvojia</strong> mistä %1$s<br />» %2$s',
-	'LOG_ACL_DEL_FORUM_LOCAL_F_'		=> '<strong>Poisti käyttäjän/ryhmän oikeudet keskustelualueella</strong> mistä %1$s<br />» %2$s',
+	'LOG_ACL_DEL_MOD_LOCAL_M_'			=> '<strong>Poisti valvojia</strong> alueilta %1$s<br />» %2$s',
+	'LOG_ACL_DEL_FORUM_LOCAL_F_'		=> '<strong>Poisti käyttäjien/ryhmien oikeudet</strong> alueilta %1$s<br />» %2$s',
 
 	'LOG_ACL_TRANSFER_PERMISSIONS'		=> '<strong>Siirsi oikeudet käyttäjältä</strong><br />» %s',
 	'LOG_ACL_RESTORE_PERMISSIONS'		=> '<strong>Palautti omat oikeutensa testattuaan käyttäjää</strong><br />» %s',
@@ -531,12 +531,12 @@ $lang = array_merge($lang, array(
 	'LOG_ATTACH_FILEUPLOAD'		=> '<strong>Orpo tiedosto liitetty viestiin</strong><br />» ID %1$d - %2$s',
 	'LOG_ATTACH_ORPHAN_DEL'		=> '<strong>Orvot tiedostot poistettu</strong><br />» %s',
 
-	'LOG_BAN_EXCLUDE_USER'	=> '<strong>Vapautti käyttäjän porttikiellosta</strong> syy ”<em>%1$s</em>”<br />» %2$s',
-	'LOG_BAN_EXCLUDE_IP'	=> '<strong>Vapautti IP-osoitteen porttikiellosta</strong> syy ”<em>%1$s</em>”<br />» %2$s',
-	'LOG_BAN_EXCLUDE_EMAIL' => '<strong>Vapautti sähköpostiosoitteen porttikiellosta</strong> syy ”<em>%1$s</em>”<br />» %2$s',
-	'LOG_BAN_USER'			=> '<strong>Antoi porttikiellon käyttäjälle</strong> syy ”<em>%1$s</em>”<br />» %2$s',
-	'LOG_BAN_IP'			=> '<strong>Antoi porttikiellon IP-osoitteelle</strong> syy ”<em>%1$s</em>”<br />» %2$s',
-	'LOG_BAN_EMAIL'			=> '<strong>Antoi porttikiellon sähköpostiosoitteelle</strong> syy ”<em>%1$s</em>”<br />» %2$s',
+	'LOG_BAN_EXCLUDE_USER'	=> '<strong>Vapautti käyttäjän porttikiellosta</strong> syynä ”<em>%1$s</em>”<br />» %2$s',
+	'LOG_BAN_EXCLUDE_IP'	=> '<strong>Vapautti IP-osoitteen porttikiellosta</strong> syynä ”<em>%1$s</em>”<br />» %2$s',
+	'LOG_BAN_EXCLUDE_EMAIL' => '<strong>Vapautti sähköpostiosoitteen porttikiellosta</strong> syynä ”<em>%1$s</em>”<br />» %2$s',
+	'LOG_BAN_USER'			=> '<strong>Antoi porttikiellon käyttäjälle</strong> syynä ”<em>%1$s</em>”<br />» %2$s',
+	'LOG_BAN_IP'			=> '<strong>Antoi porttikiellon IP-osoitteelle</strong> syynä ”<em>%1$s</em>”<br />» %2$s',
+	'LOG_BAN_EMAIL'			=> '<strong>Antoi porttikiellon sähköpostiosoitteelle</strong> syynä ”<em>%1$s</em>”<br />» %2$s',
 	'LOG_UNBAN_USER'		=> '<strong>Poisti porttikiellon käyttäjältä</strong><br />» %s',
 	'LOG_UNBAN_IP'			=> '<strong>Poisti porttikiellon IP-osoitteelta</strong><br />» %s',
 	'LOG_UNBAN_EMAIL'		=> '<strong>Poisti porttikiellon sähköpostiosoitteelta</strong><br />» %s',
@@ -635,8 +635,8 @@ $lang = array_merge($lang, array(
 	'LOG_FORUM_DEL_POSTS_FORUMS'			=> '<strong>Poisti alueen, viestit ja sisäalueet</strong><br />» %s',
 	'LOG_FORUM_DEL_POSTS_MOVE_FORUMS'		=> '<strong>Poisti alueen ja viestit. Sisäalueet siirretty</strong> alueelle %1$s<br />» %2$s',
 	'LOG_FORUM_EDIT'						=> '<strong>Muokkasi alueen yksityiskohtia</strong><br />» %s',
-	'LOG_FORUM_MOVE_DOWN'					=> '<strong>Siirsi alueen</strong> %1$s <strong>alas</strong> %2$s',
-	'LOG_FORUM_MOVE_UP'						=> '<strong>Siirsi alueen</strong> %1$s <strong>ylös</strong> %2$s',
+	'LOG_FORUM_MOVE_DOWN'					=> '<strong>Siirsi alueen</strong> %1$s <strong>alueen</strong> %2$s alapuolelle',
+	'LOG_FORUM_MOVE_UP'						=> '<strong>Siirsi alueen</strong> %1$s <strong>alueen</strong> %2$s yläpuolelle',
 	'LOG_FORUM_SYNC'						=> '<strong>Synkronoi alueen</strong><br />» %s',
 
 	'LOG_GENERAL_ERROR'	=> '<strong>Yleinen virhe</strong>: %1$s <br />» %2$s',
@@ -659,9 +659,9 @@ $lang = array_merge($lang, array(
 	'LOG_INACTIVE_DELETE'	=> '<strong>Poisti aktivoimattomat käyttäjät</strong><br />» %s',
 	'LOG_INACTIVE_REMIND'	=> '<strong>Lähetti muistutussähköpostit aktivoimattomille käyttäjille</strong><br />» %s',
 	'LOG_INSTALL_CONVERTED'	=> '<strong>Muunsi keskustelufoorumin ohjelmistosta %1$s ohjelmistoon phpBB %2$s</strong>',
-	'LOG_INSTALL_INSTALLED'	=> '<strong>Asensi phpBB %s ohjelman</strong>',
+	'LOG_INSTALL_INSTALLED'	=> '<strong>Asensi phpBB-version %s</strong>',
 
-	'LOG_IP_BROWSER_FORWARDED_CHECK'	=> '<strong>Istunnon IP/selain/X_FORWARDED_FOR-tarkistus epäonnistui</strong><br />»Käyttäjän IP ”<em>%1$s</em>” Tarkistettiin istunnon IP:tä vasten ”<em>%2$s</em>”, käyttäjän selaimen merkkijono ”<em>%3$s</em>” tarkistettiin käyttäjän istunnon selaimen merkkijonoa vasten ”<em>%4$s</em>” ja käyttäjän X_FORWARDED_FOR merkkijono ”<em>%5$s</em>” tarkistettiin käyttäjän istunnon X_FORWARDED_FOR merkkijonoa vasten ”<em>%6$s</em>”.',
+	'LOG_IP_BROWSER_FORWARDED_CHECK'	=> '<strong>Istunnon IP/selain/X_FORWARDED_FOR-tarkistus epäonnistui</strong><br />»Käyttäjän IP-osoitetta ”<em>%1$s</em>” verrattiin istunnon IP-osoitteeseen ”<em>%2$s</em>”, käyttäjän selaintunnistetta ”<em>%3$s</em>” istunnon selaintunnisteeseen ”<em>%4$s</em>” ja käyttäjän X_FORWARDED_FOR-merkkijonoa ”<em>%5$s</em>” istunnon X_FORWARDED_FOR-merkkijonoon ”<em>%6$s</em>”.',
 
 	'LOG_JAB_CHANGED'			=> '<strong>Jabber-tiliä muutettu</strong>',
 	'LOG_JAB_PASSCHG'			=> '<strong>Jabber-salasana muutettu</strong>',
@@ -680,8 +680,8 @@ $lang = array_merge($lang, array(
 
 	'LOG_MODULE_DISABLE'	=> '<strong>Moduuli on poistettu käytöstä</strong><br />» %s',
 	'LOG_MODULE_ENABLE'		=> '<strong>Moduuli otettu käyttöön</strong><br />» %s',
-	'LOG_MODULE_MOVE_DOWN'	=> '<strong>Moduuli on siirretty alaspäin</strong><br />» %1$s alle %2$s',
-	'LOG_MODULE_MOVE_UP'	=> '<strong>Moduuli on siirretty ylöspäin</strong><br />» %1$s yläpuolelle %2$s',
+	'LOG_MODULE_MOVE_DOWN'	=> '<strong>Moduuli on siirretty alaspäin</strong><br />» %1$s moduulin %2$s alapuolelle',
+	'LOG_MODULE_MOVE_UP'	=> '<strong>Moduuli on siirretty ylöspäin</strong><br />» %1$s moduulin %2$s yläpuolelle',
 	'LOG_MODULE_REMOVED'	=> '<strong>Poisti moduulin</strong><br />» %s',
 	'LOG_MODULE_ADD'		=> '<strong>Lisäsi moduulin</strong><br />» %s',
 	'LOG_MODULE_EDIT'		=> '<strong>Muokkasi moduulia</strong><br />» %s',
@@ -773,9 +773,9 @@ $lang = array_merge($lang, array(
 	'LOG_UPDATE_PHPBB'		=> '<strong>Päivitti phpBB:n versiosta %1$s versioon %2$s</strong>',
 
 	'LOG_USER_ACTIVE'		=> '<strong>Aktivoi käyttäjän</strong><br />» %s',
-	'LOG_USER_BAN_USER'		=> '<strong>Antoi porttikiellon käyttäjälle käyttäjien hallinnasta</strong> syy ”<em>%1$s</em>”<br />» %2$s',
-	'LOG_USER_BAN_IP'		=> '<strong>Antoi porttikiellon IP-osoitteelle käyttäjien hallinnasta</strong> syy ”<em>%1$s</em>”<br />» %2$s',
-	'LOG_USER_BAN_EMAIL'	=> '<strong>Antoi porttikiellon sähköpostiosoitteelle käyttäjien hallinnasta</strong> syy ”<em>%1$s</em>”<br />» %2$s',
+	'LOG_USER_BAN_USER'		=> '<strong>Antoi porttikiellon käyttäjälle käyttäjien hallinnasta</strong> syynä ”<em>%1$s</em>”<br />» %2$s',
+	'LOG_USER_BAN_IP'		=> '<strong>Antoi porttikiellon IP-osoitteelle käyttäjien hallinnasta</strong> syynä ”<em>%1$s</em>”<br />» %2$s',
+	'LOG_USER_BAN_EMAIL'	=> '<strong>Antoi porttikiellon sähköpostiosoitteelle käyttäjien hallinnasta</strong> syynä ”<em>%1$s</em>”<br />» %2$s',
 	'LOG_USER_DELETED'		=> '<strong>Poisti käyttäjän</strong><br />» %s',
 	'LOG_USER_DEL_ATTACH'	=> '<strong>Poisti kaikki käyttäjän lähettämät liitetiedostot</strong><br />» %s',
 	'LOG_USER_DEL_AVATAR'	=> '<strong>Poisti käyttäjän avatarin</strong><br />» %s',
@@ -783,7 +783,7 @@ $lang = array_merge($lang, array(
 	'LOG_USER_DEL_POSTS'	=> '<strong>Poisti kaikki käyttäjän tekemät viestit</strong><br />» %s',
 	'LOG_USER_DEL_SIG'		=> '<strong>Poisti käyttäjän allekirjoituksen</strong><br />» %s',
 	'LOG_USER_INACTIVE'		=> '<strong>Poisti käyttäjän aktivoinnin</strong><br />» %s',
-	'LOG_USER_MOVE_POSTS'	=> '<strong>Siirsi käyttäjän viestit</strong><br />» kirjoittanut ”%1$s” , alueelle ”%2$s”',
+	'LOG_USER_MOVE_POSTS'	=> '<strong>Siirsi käyttäjän viestit</strong><br />» käyttäjän ”%1$s” viestit alueelle ”%2$s”',
 	'LOG_USER_NEW_PASSWORD'	=> '<strong>vaihtoi salasanan käyttäjälle</strong><br />» %s',
 	'LOG_USER_REACTIVATE'	=> '<strong>Pakotti käyttäjän aktivoimaan tilinsä uudelleen</strong><br />» %s',
 	'LOG_USER_REMOVED_NR'	=> '<strong>Poisti käyttäjältä vastikään rekisteröityneen merkinnän</strong><br />» %s',
@@ -799,11 +799,11 @@ $lang = array_merge($lang, array(
 	'LOG_USER_GENERAL'			=> '<strong>Lisäsi merkinnän:</strong><br />» %s',
 	'LOG_USER_INACTIVE_USER'	=> '<strong>Poisti käyttäjätilin aktivoinnin</strong>',
 	'LOG_USER_LOCK'				=> '<strong>Käyttäjä lukitsi oman viestiketjunsa</strong><br />» %s',
-	'LOG_USER_MOVE_POSTS_USER'	=> '<strong>Siirsi kaikki viestit alueelle ”%s”</strong>',
+	'LOG_USER_MOVE_POSTS_USER'	=> '<strong>Siirsi kaikki viestit alueelle</strong>» %s',
 	'LOG_USER_REACTIVATE_USER'	=> '<strong>Pakotti käyttäjätilin uudelleenaktivoinnin</strong>',
 	'LOG_USER_UNLOCK'			=> '<strong>Käyttäjä poisti oman viestiketjunsa lukituksen</strong><br />» %s',
-	'LOG_USER_WARNING'			=> '<strong>Lisäsi varoituksen käyttäjälle</strong><br />»%s',
-	'LOG_USER_WARNING_BODY'		=> '<strong>Tämä varoitus annettiin käyttäjälle</strong><br />»%s',
+	'LOG_USER_WARNING'			=> '<strong>Lisäsi varoituksen käyttäjälle</strong><br />» %s',
+	'LOG_USER_WARNING_BODY'		=> '<strong>Tämä varoitus annettiin käyttäjälle</strong><br />» %s',
 
 	'LOG_USER_GROUP_CHANGE'			=> '<strong>Käyttäjä vaihtoi oletusryhmäänsä</strong><br />» %s',
 	'LOG_USER_GROUP_DEMOTE'			=> '<strong>Käyttäjä on alennettu ryhmän johtajasta</strong><br />» %s',
@@ -813,8 +813,8 @@ $lang = array_merge($lang, array(
 
 	'LOG_WARNING_DELETED'		=> '<strong>Poisti käyttäjän varoituksen</strong><br />» %s',
 	'LOG_WARNINGS_DELETED'		=> array(
-		1 => '<strong>Käyttäjän varoitus poistettu</strong><br />» %1$s',
-		2 => '<strong>Poistettu %2$d käyttäjän varoitusta</strong><br />» %1$s', // Example: '<strong>Deleted 2 user warnings</strong><br />» username'
+		1 => '<strong>Poisti käyttäjän varoituksen</strong><br />» %1$s',
+		2 => '<strong>Poisti käyttäjältä %2$d varoitusta</strong><br />» %1$s', // Example: '<strong>Deleted 2 user warnings</strong><br />» username'
 	),
 	'LOG_WARNINGS_DELETED_ALL'	=> '<strong>Poisti kaikki käyttäjän varoitukset</strong><br />» %s',
 

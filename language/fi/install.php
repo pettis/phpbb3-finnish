@@ -219,7 +219,7 @@ $lang = array_merge($lang, array(
 	'UPDATE_INCOMPLETE_MORE'		=> 'Lue alla olevat tiedot, jotta voisit korjata tämän virheen.',
 	'UPDATE_INCOMPLETE_EXPLAIN'		=> '<h1>Päivitys kesken</h1>
 
-		<p>Huomasimme, että viimeisin phpBB-päivityksesi ei ole edennyt loppuun saakka. Tarkista <a href="%1$s" title="%1$s">tietokannan päivitystyökalusta</a> että <em>Päivitä ainoastaan tietokanta</em> on valittuna ja napsauta <strong>Lähetä</strong>. Älä unohda poistaa ”install”-hakemistoa, kun olet päivittänyt tietokannan onnistuneesti.</p>',
+		<p>Huomasimme, että viimeisin phpBB-päivityksesi ei ole edennyt loppuun saakka. Tarkista <a href="%1$s" title="%1$s">tietokannan päivitystyökalusta</a>, että <em>Päivitä vain tietokanta</em> on valittuna ja napsauta <strong>Lähetä</strong>. Älä unohda poistaa ”install”-hakemistoa, kun olet päivittänyt tietokannan onnistuneesti.</p>',
 
 	//
 	// Server data
@@ -424,7 +424,7 @@ $lang = array_merge($lang, array(
 	'UPDATE_FILES_NOT_FOUND'	=> 'Toimivaa päivityshakemistoa ei löytynyt. Tarkista että siirsit palvelimelle kaikki oleelliset tiedostot.',
 
 	'NO_UPDATE_FILES_UP_TO_DATE'	=> 'Versiosi on ajan tasalla. Päivitystyökalun ajamiselle ei ole tarvetta. Jos haluat tarkistaa tiedostojesi eheyden, varmista, että olet siirtänyt palvelimelle oikeat päivitystiedostot.',
-	'OLD_UPDATE_FILES'				=> 'Päivitystiedostot ovat liian vanhoja. Nämä päivitystiedostot on tarkoitettu phpBB %1$s päivittämiseen versioon phpBB %2$s, mutta viimeisin phpBB-versio on %3$s.',
+	'OLD_UPDATE_FILES'				=> 'Päivitystiedostot ovat liian vanhoja. Nämä päivitystiedostot on tarkoitettu päivittämiseen versiosta phpBB %1$s versioon phpBB %2$s, mutta viimeisin phpBB-versio on %3$s.',
 	'INCOMPATIBLE_UPDATE_FILES'		=> 'Päivitystiedostot eivät ole yhteensopivia asentamasi version kanssa. Asentamasi versio on %1$s ja päivitystiedosto on phpBB-päivitys versiosta %2$s versioon %3$s.',
 ));
 
@@ -473,7 +473,7 @@ $lang = array_merge($lang, array(
 	// File updater
 	'UPDATE_UPDATING_FILES'	=> 'Päivitetään tiedostoja',
 
-	'UPDATE_FILE_UPDATER_HAS_FAILED'	=> 'Tiedoston päivitys ”%1$s” epäonnistui. Asennus yrittää palata takaisin ”%2$s”.',
+	'UPDATE_FILE_UPDATER_HAS_FAILED'	=> 'Tiedostojen päivitystapa ”%1$s” epäonnistui. Asennusohjelma yrittää käyttää sen sijaan tapaa ”%2$s”.',
 	'UPDATE_FILE_UPDATERS_HAVE_FAILED'	=> 'Tiedoston päivitys epäonnistui. Ei muita palautusvaihtoehtoja käytettävissä.',
 
 	'UPDATE_CONTINUE_UPDATE_PROCESS'	=> 'Jatka päivitystä',
@@ -529,7 +529,7 @@ $lang = array_merge($lang, array(
 	// Settings
 	'STAGE_SETTINGS'			=> 'Asetukset',
 	'TABLE_PREFIX_SAME'			=> 'Etuliitteen täytyy olla sama, kuin sen ohjelman, josta olet muuntamassa.<br />» Antamasi etuliite oli %s.',
-	'DEFAULT_PREFIX_IS'			=> 'Muunnin ei löytänyt tauluja annetulla etuliitteellä. Varmista, että olet antanut oikeat tiedot foorumille josta olet muunnosta tekemässä. Oletus etuliite %1$s on <strong>%2$s</strong>.',
+	'DEFAULT_PREFIX_IS'			=> 'Muunnin ei löytänyt tauluja annetulla etuliitteellä. Varmista, että olet antanut oikeat tiedot foorumille, josta olet muunnosta tekemässä. Ohjelmiston %1$s oletusarvoinen taulujen etuliite on <strong>%2$s</strong>.',
 	'SPECIFY_OPTIONS'			=> 'Määrittele muuntimen asetukset',
 	'FORUM_PATH'				=> 'Foorumin polku',
 	'FORUM_PATH_EXPLAIN'		=> 'Tämä on <strong>suhteellinen</strong> levypolku edelliseen foorumiisi suhteessa <strong>tämän phpBB3 asennuksen juureen</strong>.',

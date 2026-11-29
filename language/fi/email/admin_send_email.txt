@@ -1,5 +1,5 @@
 
-Tämän viestin on lähettänyt sinulle ”{SITENAME}” sivuston ylläpitäjä. Mikäli tämä on roskapostia, tai sisältää loukkaavaa materiaalia, ota yhteyttä ylläpitoon lähettämällä sähköpostia osoitteeseen:
+Tämän viestin on lähettänyt sinulle sivuston ”{SITENAME}” ylläpitäjä. Mikäli tämä on roskapostia, tai sisältää loukkaavaa materiaalia, ota yhteyttä ylläpitoon lähettämällä sähköpostia osoitteeseen:
 
 {CONTACT_EMAIL}
 

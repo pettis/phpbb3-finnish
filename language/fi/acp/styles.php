@@ -57,7 +57,7 @@ $lang = array_merge($lang, [
 
 	'PURGED_CACHE'								=> 'Välimuisti tyhjennetty.',
 
-	'REQUIRES_STYLE'							=> 'Tämä tyyli tarvitsee ”%s” olla asennettu.',
+	'REQUIRES_STYLE'							=> 'Tämä tyyli edellyttää, että tyyli ”%s” on asennettu.',
 
 	'STYLE_ACTIVATE'							=> 'Ota käyttöön',
 	'STYLE_ACTIVE'								=> 'Käytössä',
