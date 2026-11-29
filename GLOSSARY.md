@@ -28,6 +28,7 @@ in the pull request description.
 | Board index          | Etusivu                  |                          |                                        |
 | Bookmark             | Kirjanmerkki             |                          |                                        |
 | Bot                  | Botti                    |                          |                                        |
+| Box (private messages) | Laatikko               | kansio                   | Follow the English: box is laatikko, folder is kansio. |
 | Category             | Kategoria                |                          |                                        |
 | Certificate          | Varmenne                 | sertifikaatti            | SSL-varmenne.                          |
 | Clean username       | Normalisoitu käyttäjätunnus | siivottu, puhdistettu | Verb: normalisoi. Siivoa is Prune.     |
@@ -52,6 +53,7 @@ in the pull request description.
 | Extension group      | Tunnisteryhmä            | laajennosryhmä           | Attachments: a group of file extensions. |
 | FAQ                  | UKK                      |                          |                                        |
 | Foe                  | Vihamies                 | hylkäyslista, estetty    | The foes list feature.                 |
+| Folder               | Kansio                   | laatikko                 | Private message folders. Laatikko is Box. |
 | Forum                | Keskustelualue           | foorumi                  | One section of the board. Short form: alue. |
 | Founder              | Perustaja                |                          |                                        |
 | Friend               | Kaveri                   | ystävä                   | The friends list feature only.         |
