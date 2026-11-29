@@ -51,7 +51,7 @@ $lang = array_merge($lang, array(
 
 		<br />
 
-		<p>Katso <a href="https://www.phpbb.com/support/docs/en/3.3/ug/quickstart/permissions/">kohta oikeuksien asettamisesta</a> pikaoppaassa saadaksesi lisätietoa oikeuksien asettamisesta ja hallinnoimisesta.</p>
+		<p>Katso <a href="https://www.phpbb.com/support/docs/en/3.3/ug/quickstart/permissions/">kohta oikeuksien asettamisesta</a> pikaoppaassa saadaksesi lisätietoa oikeuksien asettamisesta ja hallinnasta.</p>
 	',
 
 	'ACL_NEVER'				=> 'Ei koskaan',
@@ -159,7 +159,7 @@ $lang = array_merge($lang, array(
 	'ROLE_ADMIN_FORUM'			=> 'Alueen ylläpitäjä',
 	'ROLE_ADMIN_FULL'			=> 'Täysi ylläpitäjä',
 	'ROLE_ADMIN_STANDARD'		=> 'Normaali ylläpitäjä',
-	'ROLE_ADMIN_USERGROUP'		=> 'Käyttäjän ja ryhmän ylläpitäjä',
+	'ROLE_ADMIN_USERGROUP'		=> 'Käyttäjien ja ryhmien ylläpitäjä',
 	'ROLE_FORUM_BOT'			=> 'Bottioikeudet',
 	'ROLE_FORUM_FULL'			=> 'Täysi pääsy',
 	'ROLE_FORUM_LIMITED'		=> 'Rajoitettu pääsy',
@@ -208,7 +208,7 @@ $lang = array_merge($lang, array(
 
 	'ROLE_DESCRIPTION_EXPLAIN'		=> 'Voit lisätä lyhyen kuvauksen siitä, mitä tämä rooli tekee tai mihin käyttöön se on tarkoitettu. Syöttämäsi teksti näytetään myös oikeussivuilla.',
 	'ROLE_DESCRIPTION_LONG'			=> 'Roolin kuvaus on liian pitkä. Rajoita kuvaus enintään 4000 merkkiin.',
-	'ROLE_DETAILS'					=> 'Roolin yksityiskohdat',
+	'ROLE_DETAILS'					=> 'Roolin tiedot',
 	'ROLE_EDIT_SUCCESS'				=> 'Roolin muokkaus onnistui.',
 	'ROLE_NAME'						=> 'Roolin nimi',
 	'ROLE_NAME_ALREADY_EXIST'		=> 'Valitulle oikeustyypille on jo olemassa rooli nimeltä <strong>%s</strong>.',
@@ -271,8 +271,8 @@ $lang = array_merge($lang, array(
 	'TRACE_TOTAL'							=> 'Yhteensä',
 
 	'USERS_NOT_ASSIGNED'			=> 'Tälle roolille ei ole asetettu käyttäjiä',
-	'USER_IS_MEMBER_OF_DEFAULT'		=> 'On jäsenenä näissä oletusryhmissä',
-	'USER_IS_MEMBER_OF_CUSTOM'		=> 'On jäsenenä näissä mukautetuissa ryhmissä',
+	'USER_IS_MEMBER_OF_DEFAULT'		=> 'on jäsenenä näissä esimääritetyissä ryhmissä',
+	'USER_IS_MEMBER_OF_CUSTOM'		=> 'on jäsenenä näissä käyttäjien määrittelemissä ryhmissä',
 
 	'VIEW_ASSIGNED_ITEMS'	=> 'Näytä määrätyt kohteet',
 	'VIEW_LOCAL_PERMS'		=> 'Paikalliset oikeudet',

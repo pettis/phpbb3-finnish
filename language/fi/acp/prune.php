@@ -60,7 +60,7 @@ $lang = array_merge($lang, array(
 
 	'USER_DEACTIVATE_SUCCESS'	=> 'Valittujen tilien aktivointi on poistettu.',
 	'USER_DELETE_SUCCESS'		=> 'Valitut käyttäjät on poistettu.',
-	'USER_PRUNE_FAILURE'		=> 'Antamillasi asetuksilla ei löytynyt käyttäjiä.',
+	'USER_PRUNE_FAILURE'		=> 'Valitsemillasi kriteereillä ei löytynyt käyttäjiä.',
 
 	'WRONG_ACTIVE_JOINED_DATE'	=> 'Antamasi päivämäärä on väärin, sen täytyy olla <kbd>VVVV-KK-PP</kbd>-muodossa.',
 ));

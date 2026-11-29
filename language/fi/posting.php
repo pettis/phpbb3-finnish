@@ -173,7 +173,7 @@ $lang = array_merge($lang, array(
 		2	=> 'Kirjoita viesti. Siinä voi olla enintään <strong>%d</strong> merkkiä.',
 	),
 	'MESSAGE_DELETED'			=> 'Viestisi on poistettu.',
-	'MORE_SMILIES'				=> 'Katso lisää hymiöitä',
+	'MORE_SMILIES'				=> 'Näytä lisää hymiöitä',
 
 	'NOTIFY_REPLY'				=> 'Ilmoita minulle, kun viestiketjuun vastataan',
 	'NOT_UPLOADED'				=> 'Tiedoston lähetys epäonnistui.',

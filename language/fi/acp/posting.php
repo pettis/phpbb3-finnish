@@ -59,7 +59,7 @@ $lang = array_merge($lang, array(
 	'BBCODE_TAG_DEF_TOO_LONG'	=> 'Antamasi tagin määrittely on liian pitkä. Lyhennä määrittelyä.',
 	'BBCODE_USAGE'				=> 'BBCoden käyttö',
 	'BBCODE_USAGE_EXAMPLE'		=> '[highlight={COLOR}]{TEXT}[/highlight]<br /><br />[font={SIMPLETEXT1}]{SIMPLETEXT2}[/font]',
-	'BBCODE_USAGE_EXPLAIN'		=> 'Tässä määrittelet, kuinka BBCode otetaan käyttöön viesteissä. Korvaa jokainen muuttuva syöte vastaavalla merkillä (%skatso alta%s).',
+	'BBCODE_USAGE_EXPLAIN'		=> 'Tässä määrittelet, kuinka BBCodea käytetään. Korvaa jokainen muuttuva syöte vastaavalla merkillä (%skatso alta%s).',
 
 	'EXAMPLE'						=> 'Esimerkki:',
 	'EXAMPLES'						=> 'Esimerkit:',
@@ -186,9 +186,9 @@ $lang = array_merge($lang, array(
 	'SMILIES_CONFIG'			=> 'Hymiön asetukset',
 	'SMILIES_DELETED'			=> 'Hymiö on poistettu.',
 	'SMILIES_EDIT'				=> 'Muokkaa hymiötä',
-	'SMILIE_NO_CODE'			=> 'Hymiötä ”%s” ei kelpuutettu, koska sille ei ollut koodia.',
-	'SMILIE_NO_EMOTION'			=> 'Hymiötä ”%s” ei kelpuutettu, koska sille ei ollut tunnetilaa.',
-	'SMILIE_NO_FILE'			=> 'Hymiötä ”%s” ei kelpuutettu, koska tiedostoa ei ole olemassa.',
+	'SMILIE_NO_CODE'			=> 'Hymiö ”%s” ohitettiin, koska sille ei annettu koodia.',
+	'SMILIE_NO_EMOTION'			=> 'Hymiö ”%s” ohitettiin, koska sille ei annettu tunnetilaa.',
+	'SMILIE_NO_FILE'			=> 'Hymiö ”%s” ohitettiin, koska tiedosto puuttuu.',
 	'SMILIES_EDITED'			=> array(
 		0	=> 'Hymiöitä ei päivitetty.',
 		1	=> 'Hymiö on päivitetty.',
@@ -210,7 +210,7 @@ $lang = array_merge($lang, array(
 		2	=> 'Hymiöiden enimmäismäärä %d saavutettu.',
 	),
 
-	'WRONG_PAK_TYPE'	=> 'Antamassasi paketissa ei ole kelvollista dataa.',
+	'WRONG_PAK_TYPE'	=> 'Antamassasi paketissa ei ole oikeanlaisia tietoja.',
 ));
 
 // Word censors

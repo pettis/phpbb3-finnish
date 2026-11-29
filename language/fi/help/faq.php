@@ -159,7 +159,7 @@ $lang = array_merge($lang, array(
 	'HELP_FAQ_SEARCH_MEMBERS_QUESTION'	=> 'Miten etsin jäseniä?',
 	'HELP_FAQ_SEARCH_NO_RESULT_ANSWER'	=> 'Hakusi oli todennäköisesti liian epämääräinen ja sisälsi useita yleisiä termejä, joita phpBB ei ole indeksoinut. Ole tarkempi ja käytä Tarkennetun haun valintoja.',
 	'HELP_FAQ_SEARCH_NO_RESULT_QUESTION'	=> 'Miksi hakuni ei löytänyt mitään?',
-	'HELP_FAQ_SEARCH_OWN_ANSWER'	=> 'Omat viestisi näet napsauttamalla ”Katso omia viestejäsi” -linkkiä käyttäjän hallintapaneelissa tai napsauttamalla ”Etsi käyttäjän viesteistä” -linkkiä omalla profiilisivullasi tai napsauttamalla ”Pikalinkit”-valikkoa keskustelufoorumin ylälaidassa. Etsiäksesi omia viestiketjujasi käytä tarkennettua hakua ja täytä sen hakuehdot haluamallasi tavalla.',
+	'HELP_FAQ_SEARCH_OWN_ANSWER'	=> 'Omat viestisi näet napsauttamalla ”Katso omia viestejäsi” -linkkiä käyttäjän hallintapaneelissa tai napsauttamalla ”Etsi käyttäjän viestit” -linkkiä omalla profiilisivullasi tai napsauttamalla ”Pikalinkit”-valikkoa keskustelufoorumin ylälaidassa. Etsiäksesi omia viestiketjujasi käytä tarkennettua hakua ja täytä sen hakuehdot haluamallasi tavalla.',
 	'HELP_FAQ_SEARCH_OWN_QUESTION'	=> 'Miten löydän omat viestini ja viestiketjuni?',
 
 	'HELP_FAQ_USERSETTINGS_AVATAR_ANSWER'	=> 'Viestejä katsottaessa käyttäjätunnuksen vieressä saattaa näkyä kaksi kuvaa. Yksi niistä voi olla arvonimeesi liitetty kuva esimerkiksi tähtien, laatikoiden tai pisteiden muodossa viestimäärästäsi tai asemastasi keskustelufoorumilla riippuen. Toinen, yleensä isompi kuva on avatar, joka on tavallisesti yksilöllinen tai henkilökohtainen jokaiselle käyttäjälle.',

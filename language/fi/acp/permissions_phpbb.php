@@ -53,11 +53,11 @@ $lang = array_merge($lang, array(
 	'ACL_CAT_PM'			=> 'Yksityisviestit',
 	'ACL_CAT_POLLS'			=> 'Äänestykset',
 	'ACL_CAT_POST'			=> 'Viestit',
-	'ACL_CAT_POST_ACTIONS'	=> 'Viestitoimenpiteet',
+	'ACL_CAT_POST_ACTIONS'	=> 'Viestien toiminnot',
 	'ACL_CAT_POSTING'		=> 'Viestien lähetys',
 	'ACL_CAT_PROFILE'		=> 'Profiili',
 	'ACL_CAT_SETTINGS'		=> 'Asetukset',
-	'ACL_CAT_TOPIC_ACTIONS'	=> 'Viestiketjun toimenpiteet',
+	'ACL_CAT_TOPIC_ACTIONS'	=> 'Viestiketjujen toiminnot',
 	'ACL_CAT_USER_GROUP'	=> 'Käyttäjät &amp; ryhmät',
 ));
 
@@ -208,5 +208,5 @@ $lang = array_merge($lang, array(
 	'ACL_A_BOTS'		=> 'Voi hallita botteja',
 	'ACL_A_REASONS'		=> 'Voi hallita raportin ja hylkäyksen syitä',
 	'ACL_A_BACKUP'		=> 'Voi ottaa varmuuskopion tietokannasta/palauttaa tietokannan varmuuskopiosta',
-	'ACL_A_SEARCH'		=> 'Voi hallita hakumoottoreita ja hakuasetuksia',
+	'ACL_A_SEARCH'		=> 'Voi hallita hakukoneita ja hakuasetuksia',
 ));

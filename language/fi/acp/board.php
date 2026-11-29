@@ -57,7 +57,7 @@ $lang = array_merge($lang, array(
 	'OVERRIDE_STYLE_EXPLAIN'		=> 'Korvaa käyttäjän (ja vierailijan) tyylin ”Oletustyyli”-kohdassa määritetyllä tyylillä.',
 	'SITE_DESC'						=> 'Sivuston kuvaus',
 	'SITE_HOME_TEXT'				=> 'Pääsivuston teksti',
-	'SITE_HOME_TEXT_EXPLAIN'		=> 'Tämä teksti näytetään linkkinä verkkosivustosi kotisivulle keskustelufoorumin navigointipolussa. Jos tekstiä ei ole määritetty, oletuksena on ”Koti”.',
+	'SITE_HOME_TEXT_EXPLAIN'		=> 'Tämä teksti näytetään linkkinä verkkosivustosi kotisivulle keskustelufoorumin navigointipolussa. Jos tekstiä ei ole määritetty, oletuksena on ”Kotisivu”.',
 	'SITE_HOME_URL'					=> 'Pääsivuston URL-osoite',
 	'SITE_HOME_URL_EXPLAIN'			=> 'Jos määritetty, tähän osoitteeseen johtava linkki lisätään keskustelufoorumisi navigointipolun alkuun, ja keskustelufoorumin logo linkittyy tähän osoitteeseen keskustelufoorumin etusivun sijaan. Osoitteen on oltava absoluuttinen, esim. <samp>http://www.phpbb.com</samp>.',
 	'SITE_NAME'						=> 'Sivuston nimi',
@@ -146,8 +146,8 @@ $lang = array_merge($lang, array(
 	'BOXES_MAX'					=> 'Enimmäismäärä yksityisviestien kansioita',
 	'BOXES_MAX_EXPLAIN'			=> 'Oletuksena käyttäjä voi luoda vain tämän verran henkilökohtaisia kansioita yksityisviesteillensä.',
 	'ENABLE_PM_ICONS'			=> 'Ota viestiketjujen kuvakkeet käyttöön yksityisviesteissä',
-	'FULL_FOLDER_ACTION'		=> 'Täydessä kansiossa suoritettava oletustoimenpide',
-	'FULL_FOLDER_ACTION_EXPLAIN'=> 'Oletustoimenpide käyttäjän postilaatikon täyttyessä ja jos käyttäjän laatikon asetuksia ei voida käyttää. Ainoa poikkeus on ”Lähetetyt”-kansio, jonka oletustoimenpide on aina vanhojen viestien poistaminen.',
+	'FULL_FOLDER_ACTION'		=> 'Täyden kansion oletustoiminto',
+	'FULL_FOLDER_ACTION_EXPLAIN'=> 'Oletustoiminto, kun käyttäjän kansio on täynnä eikä käyttäjän omaa täyden kansion toimintoa voida käyttää. Ainoa poikkeus on ”Lähetetyt”-kansio, jossa oletustoiminto on aina vanhojen viestien poistaminen.',
 	'HOLD_NEW_MESSAGES'			=> 'Pidätä uudet viestit',
 	'PM_EDIT_TIME'				=> 'Rajoita muokkausaikaa',
 	'PM_EDIT_TIME_EXPLAIN'		=> 'Rajoittaa aikaa, jonka kuluessa vielä toimittamatonta yksityisviestiä voi muokata. Arvo 0 poistaa rajoituksen käytöstä.',
@@ -284,7 +284,7 @@ $lang = array_merge($lang, array(
 	'ACP_FEED_TOPIC'					=> 'Ota syötteet käyttöön viestiketjukohtaisesti',
 	'ACP_FEED_TOPIC_EXPLAIN'			=> 'Valitun viestiketjun uudet viestit.',
 
-	'ACP_FEED_TOPICS_NEW'				=> 'Ota uuden viestiketjun syöte käyttöön',
+	'ACP_FEED_TOPICS_NEW'				=> 'Ota uusien viestiketjujen syöte käyttöön',
 	'ACP_FEED_TOPICS_NEW_EXPLAIN'		=> 'Ottaa käyttöön ”Uudet viestiketjut” -syötteen, joka näyttää uusimmat viestiketjut ja niiden ensimmäisen viestin.',
 	'ACP_FEED_TOPICS_ACTIVE'			=> 'Ota aktiivisten viestiketjujen syöte käyttöön',
 	'ACP_FEED_TOPICS_ACTIVE_EXPLAIN'	=> 'Ottaa käyttöön ”Aktiiviset viestiketjut” -syötteen, joka näyttää viimeisimmät aktiiviset viestiketjut ja niihin tulleet uusimmat viestit.',
@@ -358,9 +358,9 @@ $lang = array_merge($lang, array(
 	'COOKIE_PATH'					=> 'Evästeen polku',
 	'COOKIE_PATH_EXPLAIN'			=> 'Tämä on yleensä sama kuin skriptin polku tai pelkkä kauttaviiva, jolloin eväste on käytettävissä koko verkkotunnuksessa.',
 	'COOKIE_SECURE'					=> 'Suojattu eväste',
-	'COOKIE_SECURE_EXPLAIN'			=> 'Jos palvelimellasi on SSL käytössä, ota tämä käyttöön. Jos tämä on käytössä ja palvelin ei tue SSL:ää, se johtaa ongelmiin uudelleenohjausten kanssa.',
+	'COOKIE_SECURE_EXPLAIN'			=> 'Jos palvelimesi käyttää SSL:ää, ota tämä käyttöön. Muussa tapauksessa jätä tämä pois käytöstä. Jos tämä on käytössä eikä palvelin käytä SSL:ää, uudelleenohjauksissa tapahtuu palvelinvirheitä.',
 	'ONLINE_LENGTH'					=> 'Paikallaolijoiden listan aikaväli',
-	'ONLINE_LENGTH_EXPLAIN'			=> 'Kuinka monta minuuttia käyttäjä pysyy paikallaolijoiden listassa. Pieni arvo tarkoittaa vähemmän kuormitusta.',
+	'ONLINE_LENGTH_EXPLAIN'			=> 'Kuinka monen minuutin toimettomuuden jälkeen käyttäjä poistuu paikallaolijoiden listasta. Mitä suurempi arvo, sitä enemmän listan muodostaminen kuormittaa palvelinta.',
 	'SESSION_LENGTH'				=> 'Istunnon pituus',
 	'SESSION_LENGTH_EXPLAIN'		=> 'Istunto vanhenee tämän ajan jälkeen (sekunteina).',
 	'SESSION_GC'					=> 'Istuntojen siivousväli',
@@ -455,7 +455,7 @@ $lang = array_merge($lang, array(
 	'LDAP_PASSWORD'					=> 'LDAP-salasana',
 	'LDAP_PASSWORD_EXPLAIN'			=> 'Jätä tyhjäksi käyttääksesi anonyymiä sidontaa, muussa tapauksessa anna yllä olevan käyttäjän salasana. Pakollinen Active Directory -palvelimille.<br><em><strong>Varoitus:</strong> Tämä salasana tallennetaan tietokantaan tavallisena tekstinä, ja sen näkevät kaikki, joilla on pääsy tietokantaasi tai jotka voivat katsoa tätä asetussivua.</em>',
 	'LDAP_PORT'						=> 'LDAP-palvelimen portti',
-	'LDAP_PORT_EXPLAIN'				=> 'Vaihtoehtoisesti voit määrittää toisen portin, jos palvelin ei käytä oletusporttia 389.',
+	'LDAP_PORT_EXPLAIN'				=> 'Halutessasi voit määrittää portin, jota käytetään LDAP-palvelimeen yhdistämiseen oletusportin 389 sijaan.',
 	'LDAP_SERVER'					=> 'LDAP-palvelimen nimi',
 	'LDAP_SERVER_EXPLAIN'			=> 'Jos LDAP-tunnistautuminen on käytössä, tämä on LDAP-palvelimen isäntänimi tai IP-osoite. Vaihtoehtoisesti voit määrittää osoitteen muodossa ldap://hostname:port/',
 	'LDAP_UID'						=> 'LDAP-<var>uid</var>',
@@ -463,7 +463,7 @@ $lang = array_merge($lang, array(
 	'LDAP_USER'						=> 'LDAP-käyttäjän <var>dn</var>',
 	'LDAP_USER_EXPLAIN'				=> 'Jätä tyhjäksi käyttääksesi anonyymiä sidontaa. Jos tämä on täytetty, phpBB käyttää annettua DN-nimeä (Distinguished Name) kirjautumisyrityksissä oikean käyttäjän löytämiseen, esim. <samp>uid=Username,ou=MyUnit,o=MyCompany,c=US</samp>. Pakollinen Active Directory -palvelimille.',
 	'LDAP_USER_FILTER'				=> 'LDAP-käyttäjän suodatus',
-	'LDAP_USER_FILTER_EXPLAIN'		=> 'Vaihtoehtoisesti voit rajoittaa etsittyjä objekteja lisäsuodattimilla. Esimerkiksi <samp>objectClass=posixGroup</samp> asettaa käyttöön <samp>(&amp;(uid=$username)(objectClass=posixGroup))</samp>',
+	'LDAP_USER_FILTER_EXPLAIN'		=> 'Halutessasi voit rajoittaa etsittyjä objekteja lisäsuodattimilla. Esimerkiksi <samp>objectClass=posixGroup</samp> asettaa käyttöön <samp>(&amp;(uid=$username)(objectClass=posixGroup))</samp>',
 ));
 
 // Server Settings
@@ -528,7 +528,7 @@ $lang = array_merge($lang, array(
 	'FORWARDED_FOR_VALID'			=> 'Varmenna <var>X_FORWARDED_FOR</var>-otsake',
 	'FORWARDED_FOR_VALID_EXPLAIN'	=> 'Istuntoa jatketaan vain, jos lähetetty <var>X_FORWARDED_FOR</var>-otsake on sama kuin edellisen pyynnön mukana lähetetty. Myös porttikiellot tarkistetaan <var>X_FORWARDED_FOR</var>-otsakkeen IP-osoitteista.',
 	'IP_VALID'						=> 'Istunnon IP-osoitteen varmennus',
-	'IP_VALID_EXPLAIN'				=> 'Määrittää, mitä osaa käyttäjän IP-osoitteesta käytetään istunnon varmentamiseen: <samp>Kaikki</samp> vertaa koko osoitetta, <samp>A.B.C</samp> ensimmäisiä x.x.x, <samp>A.B</samp> ensimmäisiä x.x ja <samp>Ei</samp> poistaa tarkistuksen käytöstä. IPv6-osoitteista <samp>A.B.C</samp> vertaa ensimmäisiä 4 ryhmää ja <samp>A.B</samp> ensimmäisiä 3 ryhmää.',
+	'IP_VALID_EXPLAIN'				=> 'Määrittää, mitä osaa käyttäjän IP-osoitteesta käytetään istunnon varmentamiseen: <samp>Kaikki</samp> vertaa koko osoitetta, <samp>A.B.C</samp> ensimmäisiä x.x.x, <samp>A.B</samp> ensimmäisiä x.x ja <samp>Ei mitään</samp> poistaa tarkistuksen käytöstä. IPv6-osoitteista <samp>A.B.C</samp> vertaa ensimmäisiä 4 ryhmää ja <samp>A.B</samp> ensimmäisiä 3 ryhmää.',
 	'IP_LOGIN_LIMIT_MAX'			=> 'Enimmäismäärä kirjautumisyrityksiä per IP-osoite',
 	'IP_LOGIN_LIMIT_MAX_EXPLAIN'	=> 'Kuinka monta kertaa käyttäjä voi yrittää kirjautumista yhdestä IP-osoitteesta, ennen kuin roskapostituksen estotoimet tulevat käyttöön. Nolla poistaa toiminnon käytöstä.',
 	'IP_LOGIN_LIMIT_TIME'			=> 'IP-osoitteen kirjautumisyritysten vanhenemisaika',
@@ -557,7 +557,7 @@ $lang = array_merge($lang, array(
 
 // Email Settings
 $lang = array_merge($lang, array(
-	'ACP_EMAIL_SETTINGS_EXPLAIN'	=> 'Näitä asetuksia käytetään keskustelufoorumin sähköpostitoimintoihin. Varmista, että antamasi sähköpostiosoite on kelvollinen, sillä palautettavista ja epäonnistuneista viesteistä tulee ilmoitus todennäköisesti juuri tähän osoitteeseen. Jos palvelimesi ei tarjoa PHP:n omaa sähköpostitoimintoa, voit lähettää viestit suoraan SMTP:n avulla. Tämä edellyttää sopivan palvelimen osoitetta (kysy tarvittaessa palveluntarjoajaltasi). Jos palvelin käyttää tunnistautumista (ja vain jos), syötä tarvittava tunnus, salasana ja tunnistautumismenetelmä.',
+	'ACP_EMAIL_SETTINGS_EXPLAIN'	=> 'Näitä asetuksia käytetään keskustelufoorumin sähköpostitoimintoihin. Varmista, että antamasi sähköpostiosoite on kelvollinen, sillä palautettavista ja epäonnistuneista viesteistä tulee ilmoitus todennäköisesti juuri tähän osoitteeseen. Jos palvelimesi ei tarjoa PHP:n omaa sähköpostitoimintoa, voit lähettää viestit suoraan SMTP:n avulla. Tämä edellyttää sopivan palvelimen osoitetta (kysy tarvittaessa palveluntarjoajaltasi). Jos palvelin käyttää tunnistautumista (ja vain jos), syötä tarvittava käyttäjätunnus, salasana ja tunnistautumismenetelmä.',
 
 	'ADMIN_EMAIL'					=> 'Sähköpostin lähettäjän osoite',
 	'ADMIN_EMAIL_EXPLAIN'			=> 'Tätä käytetään kaikkien sähköpostiviestien lähettäjän osoitteena, teknisenä yhteysosoitteena. Sitä käytetään aina sähköpostien <samp>Sender</samp>-osoitteena.',

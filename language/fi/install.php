@@ -127,7 +127,7 @@ $lang = array_merge($lang, array(
 	'INST_ERR_MISSING_DATA'		=> 'Sinun täytyy täyttää tämän osion kaikki kentät.',
 
 	'TIMEOUT_DETECTED_TITLE'	=> 'Asennusohjelma havaitsi aikakatkaisun',
-	'TIMEOUT_DETECTED_MESSAGE'	=> 'Asennusohjelma havaitsi aikakatkaisun. Voit yrittää sivun uudelleenlatausta, joka saattaa johtaa datan korruptoitumiseen. Ehdotamme, että joko kasvatat aikakatkaisun rajaa tai kokeilet käyttää komentoriviä.',
+	'TIMEOUT_DETECTED_MESSAGE'	=> 'Asennusohjelma havaitsi aikakatkaisun. Voit yrittää sivun uudelleenlatausta, mikä saattaa johtaa tietojen vioittumiseen. Ehdotamme, että joko kasvatat aikakatkaisun rajaa tai kokeilet käyttää komentoriviä.',
 ));
 
 // Data obtaining translations
@@ -194,7 +194,7 @@ $lang = array_merge($lang, array(
 	// Errors
 	'INST_ERR_DB'					=> 'Tietokannan asennusvirhe',
 	'INST_ERR_NO_DB'				=> 'Valitun tietokannan PHP-moduulia ei voitu ladata.',
-	'INST_ERR_DB_INVALID_PREFIX'	=> 'Antamasi etuliite ei ole oikein. Sen täytyy alkaa kirjaimella, ja se saa sisältää ainoastaan kirjaimia, numeroita ja alaviivoja.',
+	'INST_ERR_DB_INVALID_PREFIX'	=> 'Antamasi etuliite ei kelpaa. Sen täytyy alkaa kirjaimella, ja se saa sisältää ainoastaan kirjaimia, numeroita ja alaviivoja.',
 	'INST_ERR_PREFIX_TOO_LONG'		=> 'Antamasi taulun etuliite on liian pitkä. Se saa olla korkeintaan %d merkkiä.',
 	'INST_ERR_DB_NO_NAME'			=> 'Tietokannan nimeä ei ole määritelty.',
 	'INST_ERR_DB_FORUM_PATH'		=> 'Määrittelemäsi tietokantatiedosto sijaitsee keskustelufoorumisi hakemistopuussa. Sinun tulisi sijoittaa tämä tiedosto paikkaan, johon ei pääse verkon kautta.',
@@ -237,7 +237,7 @@ $lang = array_merge($lang, array(
 	'CONFIG_SITE_DESC'				=> 'Lyhyt kuvaus keskustelufoorumistasi',
 	'CONFIG_SITENAME'				=> 'verkkotunnuksesi.com',
 
-	'DEFAULT_INSTALL_POST'			=> '<t>Tämä on esimerkkiviesti phpBB3-asennuksessasi. Kaikki näyttää toimivan. Voit halutessasi poistaa tämän viestin ja jatkaa keskustelufoorumisi määrittämistä. Asennuksen aikana ensimmäiselle kategoriallesi ja ensimmäiselle keskustelualueellesi annettiin sopivat oikeudet ennalta määritetyille ryhmille: ylläpitäjät, botit, yleisvalvojat, vierailijat, rekisteröityneet käyttäjät ja rekisteröidyt COPPA-käyttäjät. Jos poistat myös ensimmäisen kategoriasi ja ensimmäisen keskustelualueesi, muista antaa oikeudet kaikille näille ryhmille kaikissa uusissa kategorioissa ja keskustelualueilla, jotka luot. Ensimmäinen kategoria ja ensimmäinen keskustelualue kannattaa nimetä uudelleen ja kopioida niiden oikeudet, kun luot uusia kategorioita ja keskustelualueita. Pidä hauskaa!</t>',
+	'DEFAULT_INSTALL_POST'			=> '<t>Tämä on esimerkkiviesti phpBB3-asennuksessasi. Kaikki näyttää toimivan. Voit halutessasi poistaa tämän viestin ja jatkaa keskustelufoorumisi määrittämistä. Asennuksen aikana ensimmäiselle kategoriallesi ja ensimmäiselle keskustelualueellesi annettiin sopivat oikeudet ennalta määritetyille ryhmille: ylläpitäjät, botit, yleisvalvojat, vierailijat, rekisteröityneet käyttäjät ja rekisteröityneet COPPA-käyttäjät. Jos poistat myös ensimmäisen kategoriasi ja ensimmäisen keskustelualueesi, muista antaa oikeudet kaikille näille ryhmille kaikissa uusissa kategorioissa ja keskustelualueilla, jotka luot. Ensimmäinen kategoria ja ensimmäinen keskustelualue kannattaa nimetä uudelleen ja kopioida niiden oikeudet, kun luot uusia kategorioita ja keskustelualueita. Pidä hauskaa!</t>',
 
 	'FORUMS_FIRST_CATEGORY'			=> 'Ensimmäinen kategoriasi',
 	'FORUMS_TEST_FORUM_DESC'		=> 'Ensimmäisen keskustelualueesi kuvaus.',
@@ -325,7 +325,7 @@ $lang = array_merge($lang, array(
 	'SKIP_TASK'		=> 'Ohita tehtävä ”%s”',
 
 	'TASK_SERVICE_INSTALLER_MISSING'	=> 'Kaikkien asennusohjelman tehtäväpalvelujen nimien tulee alkaa sanalla ”installer”',
-	'TASK_CLASS_NOT_FOUND'				=> 'Asennuksen tehtäväpalvelun määrittely ei ole oikein. Annettu palvelun nimi on ”%1$s”, mutta odotettu luokan nimiavaruus sille on ”%2$s”. Saadaksesi lisätietoja vieraile dokumentaation osassa task_interface.',
+	'TASK_CLASS_NOT_FOUND'				=> 'Asennuksen tehtäväpalvelun määrittely ei kelpaa. Annettu palvelun nimi on ”%1$s”, mutta odotettu luokan nimiavaruus sille on ”%2$s”. Saadaksesi lisätietoja vieraile dokumentaation osassa task_interface.',
 
 	'INSTALLER_CONFIG_NOT_WRITABLE'	=> 'Asennuksen asetustiedostoon ei voida kirjoittaa.',
 ));
@@ -339,14 +339,14 @@ $lang = array_merge($lang, array(
 	'CLI_CONFIG_FILE'				=> 'Käytettävä asetustiedosto',
 	'MISSING_FILE'					=> 'Ei pääsyä tiedostoon %1$s',
 	'MISSING_DATA'					=> 'Asetustiedostosta puuttuu tietoja, tai se saattaa sisältää virheellisiä asetuksia.',
-	'INVALID_YAML_FILE'				=> 'Ei voitu parsia YAML-tiedostoa %1$s',
-	'CONFIGURATION_VALID'			=> 'Asetustiedosto on kunnossa',
+	'INVALID_YAML_FILE'				=> 'YAML-tiedostoa %1$s ei voitu jäsentää',
+	'CONFIGURATION_VALID'			=> 'Asetustiedosto on kelvollinen',
 ));
 
 // Common updater messages
 $lang = array_merge($lang, array(
 	'UPDATE_INSTALLATION'			=> 'Päivitä phpBB-asennus',
-	'UPDATE_INSTALLATION_EXPLAIN'	=> 'Tämän vaihtoehdon avulla voit päivittää phpBB-asennuksesi viimeisimpään versioon.<br />Prosessin aikana kaikkien tiedostojesi eheys tarkistetaan. Voit tarkistaa kaikki erot ja tiedostot ennen päivitystä.<br /><br />Tiedostojen päivittäminen itsessään voidaan tehdä kahdella tavalla.</p><h2>Päivitys käsin</h2><p>Tässä vaihtoehdossa lataat vain henkilökohtaisen kokoelman muuttuneista tiedostoista, jotta voit varmistua siitä, että et menetä mahdollisia tiedostojen muokkauksia. Ladattuasi tämän paketin sinun täytyy siirtää tiedostot oikeisiin sijainteihin phpBB:n juurihakemiston alla. Siirrettyäsi tiedostot voit ajaa tarkistuksen uudelleen varmistuaksesi siitä että ne ovat oikeissa paikoissa.</p><h2>Edistynyt päivitys FTP:llä</h2><p>Tämä vaihtoehto on samankaltainen ensimmäisen kanssa, mutta sinun ei tarvitse ladata muutoksia ja siirtää niitä itse paikoilleen. Nämä asiat tehdään sinulle valmiiksi. Käyttääksesi tätä tapaa sinun tulee tietää FTP-tunnuksesi, koska niitä tullaan kysymään sinulta. Kun tämä on tehty, sinut ohjataan tiedostojen tarkistukseen uudelleen päivityksen onnistumisen varmistamiseksi.<br /><br />',
+	'UPDATE_INSTALLATION_EXPLAIN'	=> 'Tämän vaihtoehdon avulla voit päivittää phpBB-asennuksesi viimeisimpään versioon.<br />Prosessin aikana kaikkien tiedostojesi eheys tarkistetaan. Voit tarkistaa kaikki erot ja tiedostot ennen päivitystä.<br /><br />Tiedostojen päivittäminen itsessään voidaan tehdä kahdella tavalla.</p><h2>Päivitys käsin</h2><p>Tässä vaihtoehdossa lataat vain henkilökohtaisen kokoelman muuttuneista tiedostoista, jotta voit varmistua siitä, että et menetä mahdollisia tiedostojen muokkauksia. Ladattuasi tämän paketin sinun täytyy siirtää tiedostot oikeisiin sijainteihin phpBB:n juurihakemiston alla. Siirrettyäsi tiedostot voit ajaa tarkistuksen uudelleen varmistuaksesi siitä että ne ovat oikeissa paikoissa.</p><h2>Edistynyt päivitys FTP:llä</h2><p>Tämä vaihtoehto on samankaltainen ensimmäisen kanssa, mutta sinun ei tarvitse ladata muutoksia ja siirtää niitä itse paikoilleen. Nämä asiat tehdään sinulle valmiiksi. Käyttääksesi tätä tapaa sinun tulee tietää FTP-kirjautumistietosi, koska niitä tullaan kysymään sinulta. Kun tämä on tehty, sinut ohjataan tiedostojen tarkistukseen uudelleen päivityksen onnistumisen varmistamiseksi.<br /><br />',
 	'UPDATE_INSTRUCTIONS'			=> '
 
 		<h1>Julkaisutiedote</h1>
@@ -410,7 +410,7 @@ $lang = array_merge($lang, array(
 	'UPDATE_FILE_METHOD'			=> 'Tiedoston päivityksen tapa',
 	'UPDATE_FILE_METHOD_DOWNLOAD'	=> 'Lataa muokatut tiedostot pakettina',
 	'UPDATE_FILE_METHOD_FTP'		=> 'Päivitä tiedostot FTP-yhteyden kautta (automaattinen)',
-	'UPDATE_FILE_METHOD_FILESYSTEM'	=> 'Päivitä tiedostot suoraan muuttamalla niitä (automaattinen)',
+	'UPDATE_FILE_METHOD_FILESYSTEM'	=> 'Päivitä tiedostot suoraan tiedostojärjestelmässä (automaattinen)',
 
 	// File updater archives
 	'SELECT_DOWNLOAD_FORMAT'	=> 'Valitse ladattavan paketin muoto',
@@ -454,11 +454,11 @@ $lang = array_merge($lang, array(
 	'FILE_DIFF_NOT_ALLOWED'			=> 'Tiedostoa ei saa vertailla.',
 	'FILE_USED'						=> 'Tiedot otettu kohteesta',			// Single file
 	'FILES_CONFLICT'				=> 'Ristiriitaiset tiedostot',
-	'FILES_CONFLICT_EXPLAIN'		=> 'Seuraavia tiedostoja on muokattu, eivätkä ne vastaa vanhan version alkuperäisiä tiedostoja. phpBB on havainnut, että näiden tiedostojen yhdistäminen aiheuttaa konflikteja. Tutki konfliktit ja yritä ratkaista ne käsin, tai jatka päivitystä valitsemalla haluamasi yhdistämistapa. Jos ratkaiset konfliktit käsin, tarkista tiedostot uudelleen muokattuasi niitä. Voit myös valita yhdistämistavan jokaiselle tiedostolle erikseen. Ensimmäisessä tavassa vanhan tiedostosi konfliktin aiheuttavat rivit menetetään, toisessa uudemman tiedoston muutokset menetetään.',
+	'FILES_CONFLICT_EXPLAIN'		=> 'Seuraavia tiedostoja on muokattu, eivätkä ne vastaa vanhan version alkuperäisiä tiedostoja. phpBB on havainnut, että näiden tiedostojen yhdistäminen aiheuttaa ristiriitoja. Tutki ristiriidat ja yritä ratkaista ne käsin, tai jatka päivitystä valitsemalla haluamasi yhdistämistapa. Jos ratkaiset ristiriidat käsin, tarkista tiedostot uudelleen muokattuasi niitä. Voit myös valita yhdistämistavan jokaiselle tiedostolle erikseen. Ensimmäisessä tavassa vanhan tiedostosi ristiriidan aiheuttavat rivit menetetään, toisessa uudemman tiedoston muutokset menetetään.',
 	'FILES_DELETED'					=> 'Poistetut tiedostot',
 	'FILES_DELETED_EXPLAIN'			=> 'Seuraavat tiedostot eivät ole enää olemassa uudessa versiossa. Nämä tiedostot tulee poistaa asennuksestasi.',
 	'FILES_MODIFIED'				=> 'Muuttuneet tiedostot',
-	'FILES_MODIFIED_EXPLAIN'		=> 'Seuraavat tiedostot ovat muuttuneita ja eivät vastaa vanhan version alkuperäisiä tiedostoja. Päivitetty tiedosto yhdistetään muutostesi ja uuden tiedoston kanssa.',
+	'FILES_MODIFIED_EXPLAIN'		=> 'Seuraavia tiedostoja on muokattu, eivätkä ne vastaa vanhan version alkuperäisiä tiedostoja. Päivitetty tiedosto on yhdistelmä muutoksistasi ja uudesta tiedostosta.',
 	'FILES_NEW'						=> 'Uudet tiedostot',
 	'FILES_NEW_EXPLAIN'				=> 'Seuraavat tiedostot eivät ole olemassa nykyisessä asennuksessasi. Nämä tiedostot lisätään asennukseesi.',
 	'FILES_NEW_CONFLICT'			=> 'Uudet ristiriitaiset tiedostot',
@@ -474,7 +474,7 @@ $lang = array_merge($lang, array(
 	'UPDATE_UPDATING_FILES'	=> 'Päivitetään tiedostoja',
 
 	'UPDATE_FILE_UPDATER_HAS_FAILED'	=> 'Tiedostojen päivitystapa ”%1$s” epäonnistui. Asennusohjelma yrittää käyttää sen sijaan tapaa ”%2$s”.',
-	'UPDATE_FILE_UPDATERS_HAVE_FAILED'	=> 'Tiedoston päivitys epäonnistui. Ei muita palautusvaihtoehtoja käytettävissä.',
+	'UPDATE_FILE_UPDATERS_HAVE_FAILED'	=> 'Tiedostojen päivitys epäonnistui. Muita päivitystapoja ei ole käytettävissä.',
 
 	'UPDATE_CONTINUE_UPDATE_PROCESS'	=> 'Jatka päivitystä',
 	'UPDATE_RECHECK_UPDATE_FILES'		=> 'Tarkista tiedostot uudelleen',
@@ -585,7 +585,7 @@ $lang = array_merge($lang, array(
 	'CONV_ERROR_INSERT_BOT'				=> 'Botin lisääminen users-tauluun epäonnistui.',
 	'CONV_ERROR_INSERT_BOTGROUP'		=> 'Botin lisääminen bots-tauluun epäonnistui.',
 	'CONV_ERROR_INSERT_USER_GROUP'		=> 'Käyttäjän lisääminen user_group-tauluun epäonnistui.',
-	'CONV_ERROR_MESSAGE_PARSER'			=> 'Viestiparserin virhe',
+	'CONV_ERROR_MESSAGE_PARSER'			=> 'Viestin jäsentimen virhe',
 	'CONV_ERROR_NO_AVATAR_PATH'			=> 'Muistutus kehittäjälle: sinun täytyy määritellä $convertor[\'avatar_path\'] käyttääksesi %s.',
 	'CONV_ERROR_NO_FORUM_PATH'			=> 'Suhteellista polkua lähdefoorumiin ei ole määritelty.',
 	'CONV_ERROR_NO_GALLERY_PATH'		=> 'Muistutus kehittäjälle: sinun täytyy määritellä $convertor[\'avatar_gallery_path\'] käyttääksesi %s.',
@@ -602,5 +602,5 @@ $lang = array_merge($lang, array(
 	'CONV_OPTIONS_BODY'					=> 'Tällä sivulla kerätään tiedot, joita tarvitaan lähteenä käytettävään keskustelufoorumiin pääsemiseksi. Anna vanhan foorumisi tietokannan tiedot; muunnin ei muuta mitään alla annetussa tietokannassa. Lähdefoorumi tulisi poistaa käytöstä, jotta muunnos olisi yhdenmukainen.',
 	'CONV_SAVED_MESSAGES'				=> 'Tallennetut viestit',
 
-	'PRE_CONVERT_COMPLETE'			=> 'Kaikki muunnosta edeltävät vaiheet on suoritettu. Voit nyt aloittaa varsinaisen muuntamisen. Huomaa, että saatat joutua tekemään tai säätämään käsin useita asioita. Muunnoksen jälkeen tarkista annetut oikeudet. Rakenna myös hakuindeksi uudelleen, sillä sitä ei muunneta. Tarkista myös, että tiedostot kopioidaan oikein, esimerkiksi avatarit ja hymiöt.',
+	'PRE_CONVERT_COMPLETE'			=> 'Kaikki muunnosta edeltävät vaiheet on suoritettu. Voit nyt aloittaa varsinaisen muuntamisen. Huomaa, että saatat joutua tekemään tai säätämään käsin useita asioita. Muunnoksen jälkeen tarkista annetut oikeudet. Rakenna myös hakuindeksi uudelleen, sillä sitä ei muunneta. Tarkista myös, että tiedostot kopioituivat oikein, esimerkiksi avatarit ja hymiöt.',
 ));

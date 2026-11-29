@@ -35,13 +35,13 @@ if (empty($lang) || !is_array($lang))
 
 $lang = array_merge($lang, array(
 	'ACP_FILES'						=> 'Ylläpidon kielitiedostot',
-	'ACP_LANGUAGE_PACKS_EXPLAIN'	=> 'Täällä voit hallita kielipaketteja. Oletuskieli on merkitty tähtimerkillä (*).',
+	'ACP_LANGUAGE_PACKS_EXPLAIN'	=> 'Täällä voit asentaa ja poistaa kielipaketteja. Oletuskieli on merkitty tähtimerkillä (*).',
 
 	'DELETE_LANGUAGE_CONFIRM'		=> 'Haluatko varmasti poistaa ”%s”?',
 
 	'INSTALLED_LANGUAGE_PACKS'		=> 'Asennetut kielipaketit',
 
-	'LANGUAGE_DETAILS_UPDATED'			=> 'Kielen asetukset on päivitetty.',
+	'LANGUAGE_DETAILS_UPDATED'			=> 'Kielen tiedot on päivitetty.',
 	'LANGUAGE_PACK_ALREADY_INSTALLED'	=> 'Tämä kielipaketti on jo asennettu.',
 	'LANGUAGE_PACK_DELETED'				=> 'Kielipaketti ”%s” on poistettu. Tätä pakettia käyttäneet käyttäjät on asetettu käyttämään keskustelufoorumin oletuskieltä.',
 	'LANGUAGE_PACK_DETAILS'				=> 'Kielipaketin tiedot',

@@ -35,7 +35,7 @@ if (empty($lang) || !is_array($lang))
 
 $lang = array_merge($lang, array(
 	'ACP_SEARCH_INDEX_EXPLAIN'				=> 'Täällä voit hallita hakukoneen hakuindeksejä. Koska normaalisti käytät vain yhtä hakukonetta, kannattaa poistaa kaikki hakuindeksit, joita et käytä. Joidenkin hakuasetusten (esim. merkkien vähimmäis- tai enimmäismäärän) muuttamisen jälkeen hakuindeksi kannattaa ehkä luoda uudelleen, jotta se huomioi muutokset.',
-	'ACP_SEARCH_SETTINGS_EXPLAIN'			=> 'Täällä voit määrittää, mitä hakukonetta käytetään viestien indeksointiin ja hakujen suorittamiseen. Voit asettaa erilaisia vaihtoehtoja, jotka vaikuttavat siihen, kuinka paljon näihin toimintoihin kuluu laskentatehoa. Osa asetuksista on yhteisiä kaikille hakukoneille.',
+	'ACP_SEARCH_SETTINGS_EXPLAIN'			=> 'Täällä voit määrittää, mitä hakukonetta käytetään viestien indeksointiin ja hakujen suorittamiseen. Voit määrittää erilaisia asetuksia, jotka vaikuttavat siihen, kuinka paljon näihin toimintoihin kuluu laskentatehoa. Osa asetuksista on yhteisiä kaikille hakukoneille.',
 
 	'COMMON_WORD_THRESHOLD'					=> 'Yleisen sanan raja',
 	'COMMON_WORD_THRESHOLD_EXPLAIN'			=> 'Sanat, jotka esiintyvät suuremmassa prosenttiosuudessa kaikista viesteistä, katsotaan yleisiksi. Yleiset sanat jätetään huomiotta hauissa. Aseta nolla poistaaksesi toiminnon käytöstä. Tämä tulee voimaan vain, jos viestejä on yli 100. Jos haluat, että tällä hetkellä yleisiksi katsotut sanat arvioidaan uudelleen, sinun täytyy luoda hakuindeksi uudelleen.',
@@ -82,7 +82,7 @@ $lang = array_merge($lang, array(
 	'FULLTEXT_SPHINX_PORT_EXPLAIN'			=> 'Portti, jolla Sphinx-hakupalvelu (searchd) kuuntelee. Jätä tyhjäksi, jos haluat käyttää Sphinxin API:n oletusporttia 9312',
 	'FULLTEXT_SPHINX_WRONG_DATABASE'		=> 'phpBB:n Sphinx-haku tukee vain MySQL:ää ja PostgreSQL:ää.',
 	'FULLTEXT_SPHINX_CONFIG_FILE'			=> 'Sphinx-asetustiedosto',
-	'FULLTEXT_SPHINX_CONFIG_FILE_EXPLAIN'	=> 'Sphinx-asetustiedoston luotu sisältö. Tämä data täytyy liittää sphinx.conf-tiedostoon, jota Sphinx-hakupalvelu käyttää. Korvaa paikkamerkit [dbuser] ja [dbpassword] tietokantasi tunnuksilla.',
+	'FULLTEXT_SPHINX_CONFIG_FILE_EXPLAIN'	=> 'Sphinx-asetustiedoston luotu sisältö. Tämä sisältö täytyy liittää sphinx.conf-tiedostoon, jota Sphinx-hakupalvelu käyttää. Korvaa paikkamerkit [dbuser] ja [dbpassword] tietokantasi käyttäjätunnuksella ja salasanalla.',
 	'FULLTEXT_SPHINX_NO_CONFIG_DATA'		=> 'Sphinxin datahakemiston polkua ei ole määritetty. Määritä polku ja lähetä lomake luodaksesi asetustiedoston.',
 
 	'GENERAL_SEARCH_SETTINGS'				=> 'Yleiset hakuasetukset',

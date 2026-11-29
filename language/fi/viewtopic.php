@@ -106,7 +106,7 @@ $lang = array_merge($lang, array(
 
 	'UNLOCK_TOPIC'			=> 'Poista viestiketjun lukitus',
 
-	'VIEW_INFO'				=> 'Viestin yksityiskohdat',
+	'VIEW_INFO'				=> 'Viestin tiedot',
 	'VIEW_NEXT_TOPIC'		=> 'Seuraava viestiketju',
 	'VIEW_PREVIOUS_TOPIC'	=> 'Edellinen viestiketju',
 	'VIEW_QUOTED_POST'		=> 'Näytä lainattu viesti',

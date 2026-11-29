@@ -34,8 +34,8 @@ if (empty($lang) || !is_array($lang))
 // in a url you again do not need to specify an order e.g., 'Click %sHERE%s' is fine
 
 $lang = array_merge($lang, array(
-	'ACTION'				=> 'Toimenpide',
-	'ACTION_NOTE'			=> 'Toimenpide/Muistiinpanot',
+	'ACTION'				=> 'Toiminto',
+	'ACTION_NOTE'			=> 'Toiminto/Muistiinpanot',
 	'ADD_FEEDBACK'			=> 'Lisää muistiinpano',
 	'ADD_FEEDBACK_EXPLAIN'	=> 'Jos haluat lisätä tästä muistiinpanon, täytä seuraava lomake. Käytä pelkkää tekstiä; HTML, BBCode jne. eivät ole sallittuja.',
 	'ADD_WARNING'		=> 'Lisää varoitus',
@@ -134,7 +134,7 @@ $lang = array_merge($lang, array(
 	'LOGIN_EXPLAIN_MCP'			=> 'Sinun täytyy kirjautua sisään valvoaksesi tätä aluetta.',
 	'LOGVIEW_VIEWPOST'			=> 'Näytä viesti',
 	'LOGVIEW_VIEWTOPIC'			=> 'Näytä viestiketju',
-	'LOGVIEW_VIEWLOGS'			=> 'Katso viestiketjun lokitiedot',
+	'LOGVIEW_VIEWLOGS'			=> 'Näytä viestiketjun lokitiedot',
 	'LOGVIEW_VIEWFORUM'			=> 'Näytä alue',
 	'LOOKUP_ALL'				=> 'Hae kaikkien IP-osoitteiden tiedot',
 	'LOOKUP_IP'					=> 'Hae IP-osoitteen tiedot',
@@ -156,7 +156,7 @@ $lang = array_merge($lang, array(
 	'MCP_MAIN'						=> 'Päävalikko',
 	'MCP_MAIN_FORUM_VIEW'			=> 'Näytä alue',
 	'MCP_MAIN_FRONT'				=> 'Etusivu',
-	'MCP_MAIN_POST_DETAILS'			=> 'Viestin yksityiskohdat',
+	'MCP_MAIN_POST_DETAILS'			=> 'Viestin tiedot',
 	'MCP_MAIN_TOPIC_VIEW'			=> 'Näytä viestiketju',
 	'MCP_MAKE_ANNOUNCEMENT'			=> 'Muuta tiedotteeksi',
 	'MCP_MAKE_ANNOUNCEMENT_CONFIRM'	=> 'Haluatko varmasti muuttaa tämän viestiketjun tiedotteeksi?',
@@ -177,7 +177,7 @@ $lang = array_merge($lang, array(
 
 	'MCP_NOTES'						=> 'Käyttäjän muistiinpanot',
 	'MCP_NOTES_FRONT'				=> 'Etusivu',
-	'MCP_NOTES_USER'				=> 'Käyttäjän yksityiskohdat',
+	'MCP_NOTES_USER'				=> 'Käyttäjän tiedot',
 
 	'MCP_POST_REPORTS'				=> 'Tästä viestistä tehdyt raportit',
 
@@ -189,14 +189,14 @@ $lang = array_merge($lang, array(
 	'MCP_PM_REPORTS_OPEN_EXPLAIN'	=> 'Tässä listassa on kaikki raportoidut yksityisviestit, jotka odottavat toimenpiteitä.',
 
 	'MCP_REPORTS'					=> 'Raportoidut viestit',
-	'MCP_REPORT_DETAILS'			=> 'Raportin yksityiskohdat',
+	'MCP_REPORT_DETAILS'			=> 'Raportin tiedot',
 	'MCP_REPORTS_CLOSED'			=> 'Suljetut raportit',
 	'MCP_REPORTS_CLOSED_EXPLAIN'	=> 'Tässä listassa on kaikki viesteistä tehdyt raportit, jotka on aiemmin ratkaistu.',
 	'MCP_REPORTS_OPEN'				=> 'Avoimet raportit',
 	'MCP_REPORTS_OPEN_EXPLAIN'		=> 'Tässä listassa on kaikki raportoidut viestit, jotka odottavat toimenpiteitä.',
 
 	'MCP_QUEUE'								=> 'Valvontajono',
-	'MCP_QUEUE_APPROVE_DETAILS'				=> 'Hyväksymisen yksityiskohdat',
+	'MCP_QUEUE_APPROVE_DETAILS'				=> 'Hyväksymisen tiedot',
 	'MCP_QUEUE_UNAPPROVED_POSTS'			=> 'Viestit, jotka odottavat hyväksyntää',
 	'MCP_QUEUE_UNAPPROVED_POSTS_EXPLAIN'	=> 'Tässä listassa on kaikki viestit, jotka täytyy hyväksyä, ennen kuin ne näkyvät käyttäjille.',
 	'MCP_QUEUE_UNAPPROVED_TOPICS'			=> 'Viestiketjut, jotka odottavat hyväksyntää',
@@ -304,7 +304,7 @@ $lang = array_merge($lang, array(
 	'REPORT_CLOSED'				=> 'Tämä raportti on jo suljettu.',
 	'REPORT_CLOSED_SUCCESS'		=> 'Valittu raportti on suljettu.',
 	'REPORT_DELETED_SUCCESS'	=> 'Valittu raportti on poistettu.',
-	'REPORT_DETAILS'			=> 'Raportin yksityiskohdat',
+	'REPORT_DETAILS'			=> 'Raportin tiedot',
 	'REPORT_MESSAGE'			=> 'Raportoi tämä viesti',
 	'REPORT_MESSAGE_EXPLAIN'	=> 'Tällä lomakkeella voit raportoida valitsemasi yksityisviestin. Raportointia tulisi käyttää vain, jos viesti rikkoo keskustelufoorumin sääntöjä. <strong>Yksityisviestin raportointi paljastaa sen sisällön kaikille valvojille.</strong>',
 	'REPORT_NOTIFY'				=> 'Ilmoita minulle',
@@ -332,7 +332,7 @@ $lang = array_merge($lang, array(
 	'RETURN_TOPIC_SIMPLE'		=> '%sPalaa viestiketjuun%s',
 
 	'SEARCH_POSTS_BY_USER'				=> 'Etsi viestejä käyttäjältä',
-	'SELECT_ACTION'						=> 'Valitse haluamasi toimenpide',
+	'SELECT_ACTION'						=> 'Valitse haluamasi toiminto',
 	'SELECT_FORUM_GLOBAL_ANNOUNCEMENT'	=> 'Valitse alue, jolla haluat näyttää tämän yleistiedotteen.',
 	'SELECT_FORUM_GLOBAL_ANNOUNCEMENTS'	=> 'Yksi tai useampi valitsemistasi viestiketjuista on yleistiedote. Valitse alue, jolla haluat niiden näkyvän.',
 	'SELECT_MERGE'						=> 'Valitse yhdistämistä varten',

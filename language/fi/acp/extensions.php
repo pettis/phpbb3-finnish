@@ -37,7 +37,7 @@ $lang = array_merge($lang, array(
 	'EXTENSIONS_ADMIN'			=> 'Laajennusten hallinta',
 	'EXTENSIONS_EXPLAIN'		=> 'Laajennusten hallinta on phpBB-keskustelufoorumisi työkalu, jonka avulla voit hallita kaikkien laajennustesi tiloja ja katsoa niitä koskevia tietoja.',
 	'EXTENSION_INVALID_LIST'	=> 'Laajennus ”%s” ei ole kelvollinen.<br />%s<br /><br />',
-	'EXTENSION_NOT_AVAILABLE'	=> 'Valittu laajennus ei ole käytettävissä tälle keskustelufoorumille. Tarkista, että phpBB- ja PHP-versiosi ovat sallittuja (katso yksityiskohtien sivu).',
+	'EXTENSION_NOT_AVAILABLE'	=> 'Valittu laajennus ei ole käytettävissä tälle keskustelufoorumille. Tarkista, että phpBB- ja PHP-versiosi ovat sallittuja (katso laajennuksen tiedot).',
 	'EXTENSION_DIR_INVALID'		=> 'Valitun laajennuksen hakemistorakenne on virheellinen, eikä laajennusta voi ottaa käyttöön.',
 	'EXTENSION_NOT_ENABLEABLE'	=> 'Valittua laajennusta ei voi ottaa käyttöön, tarkista laajennuksen vaatimukset.',
 	'EXTENSION_NOT_INSTALLED'	=> 'Laajennus %s ei ole saatavilla. Tarkista, että olet asentanut sen oikein.',
@@ -117,7 +117,7 @@ $lang = array_merge($lang, array(
 	'NOT_UP_TO_DATE'		=> '%s ei ole ajan tasalla',
 	'UP_TO_DATE'			=> '%s on ajan tasalla',
 	'ANNOUNCEMENT_TOPIC'	=> 'Julkaisutiedote',
-	'DOWNLOAD_LATEST'		=> 'Ladattava versio',
+	'DOWNLOAD_LATEST'		=> 'Lataa versio',
 	'NO_VERSIONCHECK'		=> 'Versiotarkistuksen tietoja ei ole annettu.',
 
 	'VERSIONCHECK_FORCE_UPDATE_ALL'		=> 'Tarkista versiot uudestaan',
