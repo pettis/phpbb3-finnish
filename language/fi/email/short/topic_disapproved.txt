@@ -2,7 +2,7 @@ Subject: Viestiketju hylätty - ”{TOPIC_TITLE}”
 
 Hei {USERNAME},
 
-Valvoja tai ylläpitäjä on hylännyt viestiketjusi ”{TOPIC_TITLE}” sivustolla ”{SITENAME}”.
+Valvoja tai ylläpitäjä on hylännyt aloittamasi viestiketjun ”{TOPIC_TITLE}” sivustolla ”{SITENAME}”.
 
 Hylkäykselle annettiin seuraava syy:
 

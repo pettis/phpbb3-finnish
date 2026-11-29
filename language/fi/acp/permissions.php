@@ -56,7 +56,7 @@ $lang = array_merge($lang, array(
 
 	'ACL_NEVER'				=> 'Ei koskaan',
 	'ACL_SET'				=> 'Oikeuksien asettaminen',
-	'ACL_SET_EXPLAIN'		=> 'Oikeudet perustuvat yksinkertaiseen <strong>KYLLÄ</strong>/<strong>EI</strong>-järjestelmään. Mikäli asetat vaihtoehdon <strong>EI KOSKAAN</strong> käyttäjälle tai ryhmälle, se ohittaa kaikki muut sille määritetyt arvot. Mikäli et halua asettaa tätä vaihtoehtoa käyttäjälle tai ryhmälle, valitse <strong>EI</strong>. Mikäli tälle asetukselle on määritetty arvo toisaalla, sitä käytetään asetuksena, muussa tapauksessa <strong>EI KOSKAAN</strong> on oletuksena. Kaikki merkityt kohteet (valintaruutu niiden edessä) saavat määrittämäsi oikeudet. Huomaa, että ylläpitäjän oikeuksien asettamisella perustajien tileille ei ole vaikutusta, koska perustajilla ylläpitäjän oikeudet ovat aina <strong>KYLLÄ</strong>.',
+	'ACL_SET_EXPLAIN'		=> 'Oikeudet perustuvat yksinkertaiseen <strong>KYLLÄ</strong>/<strong>EI</strong>-järjestelmään. Jos asetat vaihtoehdon <strong>EI KOSKAAN</strong> käyttäjälle tai ryhmälle, se ohittaa kaikki muut sille määritetyt arvot. Jos et halua asettaa tätä vaihtoehtoa käyttäjälle tai ryhmälle, valitse <strong>EI</strong>. Jos tälle asetukselle on määritetty arvo toisaalla, sitä käytetään asetuksena, muussa tapauksessa <strong>EI KOSKAAN</strong> on oletuksena. Kaikki merkityt kohteet (valintaruutu niiden edessä) saavat määrittämäsi oikeudet. Huomaa, että ylläpitäjän oikeuksien asettamisella perustajien tileille ei ole vaikutusta, koska perustajilla ylläpitäjän oikeudet ovat aina <strong>KYLLÄ</strong>.',
 	'ACL_SETTING'			=> 'Asetus',
 
 	'ACL_TYPE_A_'			=> 'Ylläpitäjän oikeudet',
@@ -194,7 +194,7 @@ $lang = array_merge($lang, array(
 	'ROLE_DESCRIPTION_FORUM_POLLS'			=> 'Kuten normaali pääsy, mutta voi myös luoda äänestyksiä.',
 	'ROLE_DESCRIPTION_FORUM_READONLY'		=> 'Voi lukea aluetta, mutta ei voi luoda uusia viestiketjuja eikä vastata viesteihin.',
 	'ROLE_DESCRIPTION_FORUM_STANDARD'		=> 'Voi käyttää suurinta osaa alueen toiminnoista liitetiedostot ja omien viestiketjujen poistaminen mukaan lukien, mutta ei voi lukita omia viestiketjujaan eikä luoda äänestyksiä.',
-	'ROLE_DESCRIPTION_FORUM_NEW_MEMBER'		=> 'Rooli vasta rekisteröityneiden käyttäjien erityisryhmän jäsenille. Sisältää <strong>EI KOSKAAN</strong>-oikeuksia, joilla tiettyjen toimintojen käyttö estetään uusilta käyttäjiltä.',
+	'ROLE_DESCRIPTION_FORUM_NEW_MEMBER'		=> 'Rooli Uudet käyttäjät -erityisryhmän jäsenille. Sisältää <strong>EI KOSKAAN</strong>-oikeuksia, joilla tiettyjen toimintojen käyttö estetään uusilta käyttäjiltä.',
 	'ROLE_DESCRIPTION_MOD_FULL'				=> 'Voi käyttää kaikkia valvojien toimintoja, mukaan lukien porttikieltoja.',
 	'ROLE_DESCRIPTION_MOD_QUEUE'			=> 'Voi käyttää valvontajonoa hyväksyäkseen ja muokatakseen viestejä, mutta ei muuta.',
 	'ROLE_DESCRIPTION_MOD_SIMPLE'			=> 'Voi käyttää vain viestiketjun perustoimintoja. Ei voi lähettää varoituksia tai käyttää valvontajonoa.',
@@ -204,7 +204,7 @@ $lang = array_merge($lang, array(
 	'ROLE_DESCRIPTION_USER_NOAVATAR'		=> 'Käytössä on rajoitettu määrä toimintoja, eikä avataria voi käyttää.',
 	'ROLE_DESCRIPTION_USER_NOPM'			=> 'Käytössä on rajoitettu määrä toimintoja, eikä yksityisviestejä voi käyttää.',
 	'ROLE_DESCRIPTION_USER_STANDARD'		=> 'Pääsee käyttämään suurinta osaa toiminnoista, mutta ei kaikkia toimintoja. Esimerkiksi ei voi vaihtaa käyttäjätunnusta tai ohittaa aikarajoja.',
-	'ROLE_DESCRIPTION_USER_NEW_MEMBER'		=> 'Rooli vasta rekisteröityneiden käyttäjien erityisryhmän jäsenille. Sisältää <strong>EI KOSKAAN</strong>-oikeuksia, joilla tiettyjen toimintojen käyttö estetään uusilta käyttäjiltä.',
+	'ROLE_DESCRIPTION_USER_NEW_MEMBER'		=> 'Rooli Uudet käyttäjät -erityisryhmän jäsenille. Sisältää <strong>EI KOSKAAN</strong>-oikeuksia, joilla tiettyjen toimintojen käyttö estetään uusilta käyttäjiltä.',
 
 	'ROLE_DESCRIPTION_EXPLAIN'		=> 'Voit lisätä lyhyen kuvauksen siitä, mitä tämä rooli tekee tai mihin käyttöön se on tarkoitettu. Syöttämäsi teksti näytetään myös oikeussivuilla.',
 	'ROLE_DESCRIPTION_LONG'			=> 'Roolin kuvaus on liian pitkä. Rajoita kuvaus enintään 4000 merkkiin.',

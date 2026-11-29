@@ -43,7 +43,7 @@ $lang = array_merge($lang, array(
 	'DEACTIVATE_DELETE_EXPLAIN'	=> 'Valitse, haluatko poistaa tilien aktivoinnin vai poistaa käyttäjät kokonaan. Huomaa, että poistettua käyttäjää ei voi palauttaa!',
 	'DELETE_USERS'				=> 'Poista',
 	'DELETE_USER_POSTS'			=> 'Poista myös siivottujen käyttäjien viestit',
-	'DELETE_USER_POSTS_EXPLAIN' => 'Tuhoaa poistettujen käyttäjien tekemät viestit. Tämä asetus ei vaikuta, mikäli tilien aktivointi vain poistetaan.',
+	'DELETE_USER_POSTS_EXPLAIN' => 'Tuhoaa poistettujen käyttäjien tekemät viestit. Tämä asetus ei vaikuta, jos tilien aktivointi vain poistetaan.',
 
 	'JOINED_EXPLAIN'			=> 'Anna päivämäärä <kbd>VVVV-KK-PP</kbd>-muodossa. Voit myös käyttää kumpaakin kenttää määritelläksesi aikavälin tai jättää toisen tyhjäksi määritelläksesi vain toisen aikarajan.',
 

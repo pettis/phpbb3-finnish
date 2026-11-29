@@ -53,7 +53,7 @@ $lang = array_merge($lang, array(
 
 	// Install page
 	'INSTALL_INTRO'			=> 'Tervetuloa asennukseen',
-	'INSTALL_INTRO_BODY'	=> 'Voit asentaa phpBB3:n palvelimellesi valitsemalla tämän vaihtoehdon.</p><p>Jotta voit jatkaa asentamista, tarvitset käytössäsi olevan tietokannan asetukset. Mikäli et tiedä tietokantasi asetuksia, ota yhteyttä palveluntarjoajaasi ja kysy niitä siltä. Et voi jatkaa asennusta eteenpäin, mikäli tiedot puuttuvat. Tarvitset:</p>
+	'INSTALL_INTRO_BODY'	=> 'Voit asentaa phpBB3:n palvelimellesi valitsemalla tämän vaihtoehdon.</p><p>Jotta voit jatkaa asentamista, tarvitset käytössäsi olevan tietokannan asetukset. Jos et tiedä tietokantasi asetuksia, ota yhteyttä palveluntarjoajaasi ja kysy niitä siltä. Et voi jatkaa asennusta eteenpäin, jos tiedot puuttuvat. Tarvitset:</p>
 
 	<ul>
 		<li>Tietokannan tyyppi - käytössäsi oleva tietokanta.</li>
@@ -63,7 +63,7 @@ $lang = array_merge($lang, array(
 		<li>Tietokannan käyttäjätunnus ja salasana - kirjautumistiedot, joita tarvitset ottaessasi yhteyttä tietokantaan.</li>
 	</ul>
 
-	<p><strong>Huomaa:</strong> Mikäli asennat käyttäen SQLiteä, sinun tulisi antaa koko polku tietokannan tiedostoon DSN-kentässä ja jättää käyttäjätunnus- ja salasanakentät tyhjiksi. Tietoturvan vuoksi tietokannan tulisi olla tallennettuna paikkaan, jossa siihen ei pääse käsiksi verkon kautta.</p>
+	<p><strong>Huomaa:</strong> Jos asennat käyttäen SQLiteä, sinun tulisi antaa koko polku tietokannan tiedostoon DSN-kentässä ja jättää käyttäjätunnus- ja salasanakentät tyhjiksi. Tietoturvan vuoksi tietokannan tulisi olla tallennettuna paikkaan, jossa siihen ei pääse käsiksi verkon kautta.</p>
 
 	<p>phpBB3 tukee seuraavia tietokantoja:</p>
 	<ul>
@@ -319,7 +319,7 @@ $lang = array_merge($lang, array(
 	'MODULE_NOT_FOUND_DESCRIPTION'	=> 'Moduulia ei löytynyt, koska palvelua %s ei ole määritetty.',
 
 	'TASK_NOT_FOUND'				=> 'Tehtävää ei löytynyt',
-	'TASK_NOT_FOUND_DESCRIPTION'	=> 'Tehtävää ei löytynyt, koska palvelu %s on määrittelemätön.',
+	'TASK_NOT_FOUND_DESCRIPTION'	=> 'Tehtävää ei löytynyt, koska palvelua %s ei ole määritetty.',
 
 	'SKIP_MODULE'	=> 'Ohita moduuli ”%s”',
 	'SKIP_TASK'		=> 'Ohita tehtävä ”%s”',
@@ -421,7 +421,7 @@ $lang = array_merge($lang, array(
 
 // Requirements messages
 $lang = array_merge($lang, array(
-	'UPDATE_FILES_NOT_FOUND'	=> 'Toimivaa päivityshakemistoa ei löytynyt. Tarkista, että siirsit palvelimelle kaikki oleelliset tiedostot.',
+	'UPDATE_FILES_NOT_FOUND'	=> 'Kelvollista päivityshakemistoa ei löytynyt. Tarkista, että siirsit palvelimelle kaikki oleelliset tiedostot.',
 
 	'NO_UPDATE_FILES_UP_TO_DATE'	=> 'Versiosi on ajan tasalla. Päivitystyökalun ajamiselle ei ole tarvetta. Jos haluat tarkistaa tiedostojesi eheyden, varmista, että olet siirtänyt palvelimelle oikeat päivitystiedostot.',
 	'OLD_UPDATE_FILES'				=> 'Päivitystiedostot ovat liian vanhoja. Nämä päivitystiedostot on tarkoitettu päivittämiseen versiosta phpBB %1$s versioon phpBB %2$s, mutta viimeisin phpBB-versio on %3$s.',
@@ -493,7 +493,7 @@ $lang = array_merge($lang, array(
 $lang = array_merge($lang, array(
 	// Common converter messages
 	'CONVERT_NOT_EXIST'			=> 'Valitsemaasi muunninta ei ole.',
-	'DEV_NO_TEST_FILE'			=> 'Muuntimessa ei ole määritelty arvoa test_file-muuttujalle. Mikäli olet tämän muuntimen käyttäjä, sinun ei pitäisi nähdä tätä ilmoitusta. Raportoi tämä virhe muuntimen kehittäjälle. Mikäli olet kehittänyt tämän muuntimen, sinun tulee antaa lähdefoorumin tiedoston nimi, jotta voimme tarkistaa hakemiston polun.',
+	'DEV_NO_TEST_FILE'			=> 'Muuntimessa ei ole määritelty arvoa test_file-muuttujalle. Jos olet tämän muuntimen käyttäjä, sinun ei pitäisi nähdä tätä ilmoitusta. Raportoi tämä virhe muuntimen kehittäjälle. Jos olet kehittänyt tämän muuntimen, sinun tulee antaa lähdefoorumin tiedoston nimi, jotta voimme tarkistaa hakemiston polun.',
 	'COULD_NOT_COPY'			=> 'Tiedostoa <strong>%1$s</strong> ei voitu kopioida kohteeseen <strong>%2$s</strong><br><br>Tarkista, että kohdehakemisto on olemassa ja että verkkopalvelin voi kirjoittaa siihen.',
 	'COULD_NOT_FIND_PATH'		=> 'Edellisen keskustelufoorumisi polkua ei löytynyt. Tarkista asetuksesi ja yritä uudelleen.<br />» %s oli määritetty lähdepoluksi.',
 	'CONFIG_PHPBB_EMPTY'		=> 'phpBB3-asetusten muuttujan ”%s” arvo on tyhjä.',
@@ -518,7 +518,7 @@ $lang = array_merge($lang, array(
 	// Start conversion
 	'SUB_INTRO'					=> 'Esittely',
 	'CONVERT_INTRO'				=> 'Tervetuloa phpBB Unified Convertor Frameworkiin',
-	'CONVERT_INTRO_BODY'		=> 'Täällä voit tuoda tiedot muista (asennetuista) keskustelufoorumeista. Alla olevassa listassa on kaikki tämänhetkiset muunnosmoduulit. Mikäli haluamaasi muunninta ei löydy listasta, tarkista verkkosivustoltamme, olisiko siellä muita muuntimia ladattavissa.',
+	'CONVERT_INTRO_BODY'		=> 'Täällä voit tuoda tiedot muista (asennetuista) keskustelufoorumeista. Alla olevassa listassa on kaikki tämänhetkiset muunnosmoduulit. Jos haluamaasi muunninta ei löydy listasta, tarkista verkkosivustoltamme, olisiko siellä muita muuntimia ladattavissa.',
 	'AVAILABLE_CONVERTORS'		=> 'Saatavilla olevat muuntimet',
 	'NO_CONVERTORS'				=> 'Ei saatavilla olevia muuntimia.',
 	'CONVERT_OPTIONS'			=> 'Valinnat',
@@ -534,7 +534,7 @@ $lang = array_merge($lang, array(
 	'FORUM_PATH'				=> 'Foorumin polku',
 	'FORUM_PATH_EXPLAIN'		=> 'Tämä on <strong>suhteellinen</strong> levypolku edelliseen foorumiisi suhteessa <strong>tämän phpBB3-asennuksen juureen</strong>.',
 	'REFRESH_PAGE'				=> 'Päivitä sivu jatkaaksesi muunnosta',
-	'REFRESH_PAGE_EXPLAIN'		=> 'Mikäli tämä on asetettu käyttöön, muunnin lataa sivun uudelleen jatkaakseen muunnosta aina yhden vaiheen suorittamisen jälkeen. Mikäli olet muuntamassa ensimmäistä kertaa ja haluat nähdä mahdolliset virheilmoitukset etukäteen, on suositeltavaa, että otat tämän toiminnon pois käytöstä.',
+	'REFRESH_PAGE_EXPLAIN'		=> 'Jos tämä on asetettu käyttöön, muunnin lataa sivun uudelleen jatkaakseen muunnosta aina yhden vaiheen suorittamisen jälkeen. Jos olet muuntamassa ensimmäistä kertaa ja haluat nähdä mahdolliset virheilmoitukset etukäteen, on suositeltavaa, että otat tämän toiminnon pois käytöstä.',
 
 	// Conversion
 	'STAGE_IN_PROGRESS'			=> 'Muunnos käynnissä',
@@ -597,7 +597,7 @@ $lang = array_merge($lang, array(
 	'CONV_ERROR_PM_COUNT'				=> 'Kansion yksityisviestien lukumäärää ei voitu valita.',
 	'CONV_ERROR_REPLACE_CATEGORY'		=> 'Ei voitu lisätä uutta aluetta korvaamalla vanhaa kategoriaa.',
 	'CONV_ERROR_REPLACE_FORUM'			=> 'Ei voitu lisätä uutta aluetta korvaamalla vanhaa aluetta.',
-	'CONV_ERROR_USER_ACCESS'			=> 'Ei voitu saada käyttäjien tunnistamisen tietoja.',
+	'CONV_ERROR_USER_ACCESS'			=> 'Käyttäjän tunnistautumistietoja ei ollut saatavilla.',
 	'CONV_ERROR_WRONG_GROUP'			=> 'Väärä ryhmä ”%1$s” määritelty kohteessa %2$s.',
 	'CONV_OPTIONS_BODY'					=> 'Tällä sivulla kerätään tiedot, joita tarvitaan lähteenä käytettävään keskustelufoorumiin pääsemiseksi. Anna vanhan foorumisi tietokannan tiedot; muunnin ei muuta mitään alla annetussa tietokannassa. Lähdefoorumi tulisi poistaa käytöstä, jotta muunnos olisi yhdenmukainen.',
 	'CONV_SAVED_MESSAGES'				=> 'Tallennetut viestit',

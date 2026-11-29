@@ -84,7 +84,7 @@ $lang = array_merge($lang, array(
 	'ACP_EMAIL_SETTINGS'		=> 'Sähköpostiasetukset',
 	'ACP_EXTENSION_GROUPS'		=> 'Liitetiedostojen tunnisteryhmien hallinta',
 	'ACP_EXTENSION_MANAGEMENT'	=> 'Laajennusten hallinta',
-	'ACP_EXTENSIONS'			=> 'Hallinnoi laajennuksia',
+	'ACP_EXTENSIONS'			=> 'Hallitse laajennuksia',
 
 	'ACP_FORUM_BASED_PERMISSIONS'	=> 'Alueeseen perustuvat oikeudet',
 	'ACP_FORUM_LOGS'				=> 'Keskustelufoorumin lokit',
@@ -303,8 +303,8 @@ $lang = array_merge($lang, array(
 
 	'SETTING_TOO_LOW'		=> 'Antamasi arvo asetukselle ”%1$s” on liian pieni. Vähimmäisarvo on %2$d.',
 	'SETTING_TOO_BIG'		=> 'Antamasi arvo asetukselle ”%1$s” on liian suuri. Enimmäisarvo on %2$d.',
-	'SETTING_TOO_LONG'		=> 'Antamasi arvo asetukselle ”%1$s” on liian pitkä. Suurin sallittu pituus on %2$d.',
-	'SETTING_TOO_SHORT'		=> 'Antamasi arvo asetukselle ”%1$s” ei ole tarpeeksi pitkä. Pienin sallittu pituus on %2$d.',
+	'SETTING_TOO_LONG'		=> 'Antamasi arvo asetukselle ”%1$s” on liian pitkä. Enimmäispituus on %2$d.',
+	'SETTING_TOO_SHORT'		=> 'Antamasi arvo asetukselle ”%1$s” on liian lyhyt. Vähimmäispituus on %2$d.',
 
 	'SHOW_ALL_OPERATIONS'	=> 'Näytä kaikki toimenpiteet',
 
@@ -334,9 +334,9 @@ $lang = array_merge($lang, array(
 
 // Logs
 $lang = array_merge($lang, array(
-	'ACP_ADMIN_LOGS_EXPLAIN'	=> 'Tässä on listattuna kaikki keskustelufoorumin ylläpitäjien suorittamat toimenpiteet. Voit muokata järjestystä käyttäjätunnuksen, päivämäärän, IP:n tai toiminnon mukaan. Voit poistaa yksittäisiä tapahtumia tai koko lokin, mikäli sinulla on tarvittavat oikeudet käytössäsi.',
-	'ACP_CRITICAL_LOGS_EXPLAIN'	=> 'Tässä on listattuna keskustelufoorumin suorittamat toimenpiteet. Tämän lokin tiedoista voi olla apua tiettyjen ongelmien, kuten sähköpostien perillemenon epäonnistumisen, selvittämisessä. Voit muokata järjestystä käyttäjätunnuksen, päivämäärän, IP:n tai toiminnon mukaan. Voit poistaa yksittäisiä tapahtumia tai koko lokin, mikäli sinulla on tarvittavat oikeudet käytössäsi.',
-	'ACP_MOD_LOGS_EXPLAIN'		=> 'Tässä on listattuna kaikki keskustelualueilla, viestiketjuissa ja viesteissä tehdyt toimenpiteet sekä valvojien käyttäjille tekemät toimenpiteet, porttikielto mukaan lukien. Voit muokata järjestystä käyttäjätunnuksen, päivämäärän, IP:n tai toiminnon mukaan. Voit poistaa yksittäisiä tapahtumia tai koko lokin, mikäli sinulla on tarvittavat oikeudet käytössäsi.',
+	'ACP_ADMIN_LOGS_EXPLAIN'	=> 'Tässä on listattuna kaikki keskustelufoorumin ylläpitäjien suorittamat toimenpiteet. Voit muokata järjestystä käyttäjätunnuksen, päivämäärän, IP:n tai toiminnon mukaan. Voit poistaa yksittäisiä tapahtumia tai koko lokin, jos sinulla on tarvittavat oikeudet käytössäsi.',
+	'ACP_CRITICAL_LOGS_EXPLAIN'	=> 'Tässä on listattuna keskustelufoorumin suorittamat toimenpiteet. Tämän lokin tiedoista voi olla apua tiettyjen ongelmien, kuten sähköpostien perillemenon epäonnistumisen, selvittämisessä. Voit muokata järjestystä käyttäjätunnuksen, päivämäärän, IP:n tai toiminnon mukaan. Voit poistaa yksittäisiä tapahtumia tai koko lokin, jos sinulla on tarvittavat oikeudet käytössäsi.',
+	'ACP_MOD_LOGS_EXPLAIN'		=> 'Tässä on listattuna kaikki keskustelualueilla, viestiketjuissa ja viesteissä tehdyt toimenpiteet sekä valvojien käyttäjille tekemät toimenpiteet, porttikielto mukaan lukien. Voit muokata järjestystä käyttäjätunnuksen, päivämäärän, IP:n tai toiminnon mukaan. Voit poistaa yksittäisiä tapahtumia tai koko lokin, jos sinulla on tarvittavat oikeudet käytössäsi.',
 	'ACP_USERS_LOGS_EXPLAIN'	=> 'Tässä on listattuna kaikki käyttäjien tekemät tai käyttäjiin kohdistuvat toimenpiteet (raportit, varoitukset ja käyttäjämuistiinpanot).',
 	'ALL_ENTRIES'				=> 'Kaikki merkinnät',
 

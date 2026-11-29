@@ -35,7 +35,7 @@ if (empty($lang) || !is_array($lang))
 
 $lang = array_merge($lang, array(
 	'ADMIN_SIG_PREVIEW'		=> 'Allekirjoituksen esikatselu',
-	'AT_LEAST_ONE_FOUNDER'	=> 'Et voi muuttaa tätä perustajaa normaaliksi käyttäjäksi. Keskustelufoorumilla täytyy olla vähintään yksi perustaja. Mikäli haluat ottaa perustajan oikeudet pois tältä käyttäjältä, tee ensin jostakin toisesta käyttäjästä perustaja.',
+	'AT_LEAST_ONE_FOUNDER'	=> 'Et voi muuttaa tätä perustajaa normaaliksi käyttäjäksi. Keskustelufoorumilla täytyy olla vähintään yksi perustaja. Jos haluat ottaa perustajan oikeudet pois tältä käyttäjältä, tee ensin jostakin toisesta käyttäjästä perustaja.',
 
 	'BAN_ALREADY_ENTERED'	=> 'Tämä porttikielto on jo annettu. Porttikieltolistaa ei ole päivitetty.',
 	'BAN_SUCCESSFUL'		=> 'Porttikielto on annettu.',
@@ -64,7 +64,7 @@ $lang = array_merge($lang, array(
 	'FOUNDER'						=> 'Perustaja',
 	'FOUNDER_EXPLAIN'				=> 'Perustajilla on kaikki ylläpidon oikeudet, eivätkä muut jäsenet kuin perustajat voi koskaan antaa heille porttikieltoa, poistaa heitä tai muokata heidän tietojaan.',
 
-	'GROUP_APPROVE'					=> 'Hyväksy jäsen',
+	'GROUP_APPROVE'					=> 'Hyväksy',
 	'GROUP_DEFAULT'					=> 'Oletus',
 	'GROUP_DELETE'					=> 'Poista',
 	'GROUP_DEMOTE'					=> 'Alenna',
@@ -78,7 +78,7 @@ $lang = array_merge($lang, array(
 
 	'NO_SPECIAL_RANK'		=> 'Ei arvonimeä määriteltynä',
 	'NO_WARNINGS'			=> 'Ei varoituksia.',
-	'NOT_MANAGE_FOUNDER'	=> 'Yritit muuttaa perustajan asetuksia. Vain perustajat voivat muuttaa toisten perustajien asetuksia.',
+	'NOT_MANAGE_FOUNDER'	=> 'Yritit hallita käyttäjää, jolla on perustajan asema. Vain perustajat voivat hallita toisia perustajia.',
 
 	'QUICK_TOOLS'			=> 'Pikatyökalut',
 
@@ -119,8 +119,8 @@ $lang = array_merge($lang, array(
 	'USER_DELETED'					=> 'Käyttäjä on poistettu.',
 	'USER_GROUP_ADD'				=> 'Lisää käyttäjä ryhmään',
 	'USER_GROUP_NORMAL'				=> 'Käyttäjien määrittelemät ryhmät, joissa käyttäjä on jäsenenä',
-	'USER_GROUP_PENDING'			=> 'Käyttäjä odottaa hyväksymistä näihin ryhmiin',
-	'USER_GROUP_SPECIAL'			=> 'Käyttäjä on näiden erityisryhmien jäsen',
+	'USER_GROUP_PENDING'			=> 'Ryhmät, joihin käyttäjä odottaa hyväksymistä',
+	'USER_GROUP_SPECIAL'			=> 'Erityisryhmät, joissa käyttäjä on jäsenenä',
 	'USER_LIFTED_NR'				=> 'Uuden käyttäjän tilan poisto onnistui.',
 	'USER_NO_ATTACHMENTS'			=> 'Ei näytettäviä liitetiedostoja.',
 	'USER_NO_POSTS_TO_DELETE'			=> 'Tällä käyttäjällä ei ole säilytettäviä tai poistettavia viestejä.',

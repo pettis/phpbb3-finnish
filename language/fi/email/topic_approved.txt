@@ -4,7 +4,7 @@ Hei {USERNAME},
 
 Valvoja tai ylläpitäjä on hyväksynyt aloittamasi viestiketjun ”{TOPIC_TITLE}” sivustolla ”{SITENAME}”.
 
-Jos haluat nähdä viestiketjun, napsauta seuraavaa linkkiä:
+Jos haluat katsoa viestiketjua, napsauta seuraavaa linkkiä:
 {U_VIEW_TOPIC}
 
 {EMAIL_SIG}

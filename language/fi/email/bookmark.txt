@@ -2,7 +2,7 @@ Subject: Vastaus viestiketjussa ”{TOPIC_TITLE}”
 
 Hei {USERNAME},
 
-Kirjanmerkkeihin lisäämääsi viestiketjuun ”{TOPIC_TITLE}” on tullut uusi vastaus viimeisen käyntisi jälkeen sivustolla ”{SITENAME}”. Uusia ilmoituksia ei lähetetä, ennen kuin vierailet viestiketjussa.
+Kirjanmerkkeihin lisäämääsi viestiketjuun ”{TOPIC_TITLE}” on tullut uusi vastaus edellisen käyntisi jälkeen sivustolla ”{SITENAME}”. Uusia ilmoituksia ei lähetetä, ennen kuin vierailet viestiketjussa.
 
 Jos haluat katsoa uusinta viestiä, napsauta seuraavaa linkkiä:
 {U_NEWEST_POST}

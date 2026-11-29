@@ -168,7 +168,7 @@ $lang = array_merge($lang, array(
 	'ACL_A_JABBER'		=> 'Voi muuttaa Jabber-asetuksia',
 	'ACL_A_PHPINFO'		=> 'Voi katsoa PHP-asetuksia',
 
-	'ACL_A_FORUM'		=> 'Voi muokata keskustelualueita',
+	'ACL_A_FORUM'		=> 'Voi hallita keskustelualueita',
 	'ACL_A_FORUMADD'	=> 'Voi lisätä uusia alueita',
 	'ACL_A_FORUMDEL'	=> 'Voi poistaa alueita',
 	'ACL_A_PRUNE'		=> 'Voi siivota alueita',
@@ -184,7 +184,7 @@ $lang = array_merge($lang, array(
 	'ACL_A_GROUPADD'	=> 'Voi lisätä uusia ryhmiä',
 	'ACL_A_GROUPDEL'	=> 'Voi poistaa ryhmiä',
 	'ACL_A_RANKS'		=> 'Voi hallita arvonimiä',
-	'ACL_A_PROFILE'		=> 'Voi muokata mukautettuja profiilikenttiä',
+	'ACL_A_PROFILE'		=> 'Voi hallita mukautettuja profiilikenttiä',
 	'ACL_A_NAMES'		=> 'Voi hallita kiellettyjä nimiä',
 	'ACL_A_BAN'			=> 'Voi hallita porttikieltoja',
 

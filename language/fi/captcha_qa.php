@@ -51,7 +51,7 @@ $lang = array_merge($lang, array(
 	'QUESTION_LANG'				=> 'Kieli',
 	'QUESTION_LANG_EXPLAIN'		=> 'Kieli, jolla tämä kysymys ja sen vastaukset on kirjoitettu.',
 	'QUESTION_STRICT'			=> 'Tarkka vastaus',
-	'QUESTION_STRICT_EXPLAIN'	=> 'Mikäli tämä on käytössä, vaaditaan merkkien täsmääminen täydellisesti (välilyönnit ja kirjainkoko mukaan lukien).',
+	'QUESTION_STRICT_EXPLAIN'	=> 'Jos tämä on käytössä, vaaditaan merkkien täsmääminen täydellisesti (välilyönnit ja kirjainkoko mukaan lukien).',
 
 	'QUESTION_TEXT'				=> 'Kysymys',
 	'QUESTION_TEXT_EXPLAIN'		=> 'Käyttäjälle näytettävä kysymys.',

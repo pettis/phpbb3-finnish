@@ -55,9 +55,9 @@ $lang = array_merge($lang, array(
 
 	'JUMP_TO_POST'			=> 'Hyppää viestiin',
 
-	'LOGIN_EXPLAIN_EGOSEARCH'	=> 'Sinun täytyy olla rekisteröitynyt ja kirjautunut sisään, jotta voit nähdä omat viestisi.',
-	'LOGIN_EXPLAIN_UNREADSEARCH'=> 'Sinun täytyy olla rekisteröitynyt ja kirjautunut sisään, jotta voit nähdä lukemattomat viestisi.',
-	'LOGIN_EXPLAIN_NEWPOSTS'	=> 'Sinun täytyy olla rekisteröitynyt ja kirjautunut sisään, jotta voit nähdä viestit, jotka ovat tulleet edellisen käyntisi jälkeen.',
+	'LOGIN_EXPLAIN_EGOSEARCH'	=> 'Keskustelufoorumi edellyttää, että olet rekisteröitynyt ja kirjautunut sisään nähdäksesi omat viestisi.',
+	'LOGIN_EXPLAIN_UNREADSEARCH'=> 'Keskustelufoorumi edellyttää, että olet rekisteröitynyt ja kirjautunut sisään nähdäksesi lukemattomat viestisi.',
+	'LOGIN_EXPLAIN_NEWPOSTS'	=> 'Keskustelufoorumi edellyttää, että olet rekisteröitynyt ja kirjautunut sisään nähdäksesi edellisen käyntisi jälkeen lähetetyt viestit.',
 
 	'MAX_NUM_SEARCH_KEYWORDS_REFINE'	=> array(
 		1	=> 'Annoit liian monta hakusanaa. Anna enintään %1$d sana.',
@@ -90,12 +90,12 @@ $lang = array_merge($lang, array(
 	'SEARCHED_FOR'				=> 'Käytetyt hakusanat',
 	'SEARCHED_TOPIC'			=> 'Haetut viestiketjut',
 	'SEARCHED_QUERY'			=> 'Etsitty kysely',
-	'SEARCH_ALL_TERMS'			=> 'Hae kaikilla sanoilla tai käytä kirjoitettua hakua',
-	'SEARCH_ANY_TERMS'			=> 'Hae millä tahansa sanalla',
-	'SEARCH_AUTHOR'				=> 'Hae käyttäjätunnuksella',
+	'SEARCH_ALL_TERMS'			=> 'Etsi kaikilla sanoilla tai käytä kirjoitettua hakua',
+	'SEARCH_ANY_TERMS'			=> 'Etsi millä tahansa sanalla',
+	'SEARCH_AUTHOR'				=> 'Etsi käyttäjätunnuksella',
 	'SEARCH_AUTHOR_EXPLAIN'		=> 'Käytä *-merkkiä jokerimerkkinä osittaisiin hakuihin.',
 	'SEARCH_FIRST_POST'			=> 'Vain viestiketjujen ensimmäiset viestit',
-	'SEARCH_FORUMS'				=> 'Hae alueittain',
+	'SEARCH_FORUMS'				=> 'Etsi alueilta',
 	'SEARCH_FORUMS_EXPLAIN'		=> 'Valitse alue tai alueet, joista haluat etsiä. Sisäalueilta etsitään automaattisesti, ellet poista käytöstä alla olevaa asetusta ”Etsi sisäalueilta”.',
 	'SEARCH_IN_RESULTS'			=> 'Etsi näistä tuloksista',
 	'SEARCH_KEYWORDS_EXPLAIN'	=> 'Aseta <strong>+</strong>-merkki sellaisen sanan eteen, jonka on löydyttävä, ja <strong>-</strong>-merkki sellaisen sanan eteen, jota ei saa löytyä. Kirjoita haettavat sanat sulkuihin <strong>|</strong>-merkillä erotettuina, jos vain yhden sanoista on löydyttävä. Käytä *-merkkiä jokerimerkkinä osittaisiin hakuihin.',

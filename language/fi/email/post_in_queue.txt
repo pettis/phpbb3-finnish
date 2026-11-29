@@ -4,7 +4,7 @@ Hei {USERNAME},
 
 Viesti ”{POST_SUBJECT}” sivustolla ”{SITENAME}” odottaa hyväksyntää.
 
-Jos haluat katsoa viestin, napsauta seuraavaa linkkiä:
+Jos haluat katsoa viestiä, napsauta seuraavaa linkkiä:
 {U_VIEW_POST}
 
 Jos haluat katsoa viestiketjua, napsauta seuraavaa linkkiä:

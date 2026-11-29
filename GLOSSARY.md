@@ -67,6 +67,7 @@ in the pull request description.
 | Log                  | Loki                     |                          |                                        |
 | Log in               | Kirjaudu sisään          |                          |                                        |
 | Log out              | Kirjaudu ulos            |                          |                                        |
+| Manage               | Hallitse                 | hallinnoi, muokkaa       | Administer (the board, users): hallinnoi. Muokkaa is Edit. |
 | Mass email           | Joukkosähköposti         | massasähköposti, joukkopostitus |                                 |
 | Maximum, minimum     | Enimmäis-, vähimmäis-    | maksimi-, minimi-        | Enimmäismäärä, vähimmäismäärä.         |
 | Member               | Jäsen                    |                          |                                        |
@@ -130,6 +131,7 @@ in the pull request description.
 | User                 | Käyttäjä                 |                          |                                        |
 | Usergroup            | Ryhmä                    | käyttäjäryhmä            |                                        |
 | Username             | Käyttäjätunnus           | käyttäjänimi             |                                        |
+| Valid                | Kelvollinen              | toimiva, voimassa oleva  | Email addresses, directories, values.  |
 | Validate (session)   | Varmenna                 | vahvista                 | Browser, IP, referrer and X_FORWARDED_FOR checks. Noun: varmennus. |
 | Verify (certificate, value) | Tarkista          | vahvista, varmista       | Noun: tarkistus. Vahvista is Confirm.  |
 | Warning              | Varoitus                 |                          |                                        |

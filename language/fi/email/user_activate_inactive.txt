@@ -2,6 +2,6 @@ Subject: Tilisi aktivointi on poistettu
 
 Hei {USERNAME},
 
-Tilisi aktivointi sivustolla ”{SITENAME}” on poistettu. Tämä johtui todennäköisesti profiiliisi tehdyistä muutoksista. Sivuston ylläpitäjän täytyy aktivoida tilisi uudelleen, ennen kuin voit kirjautua sisään. Saat uuden viestin, kun tilisi on aktivoitu.
+Tilisi aktivointi sivustolla ”{SITENAME}” on poistettu. Tämä johtui todennäköisesti profiiliisi tehdyistä muutoksista. Keskustelufoorumin ylläpitäjän täytyy aktivoida tilisi uudelleen, ennen kuin voit kirjautua sisään. Saat uuden viestin, kun tilisi on aktivoitu.
 
 {EMAIL_SIG}

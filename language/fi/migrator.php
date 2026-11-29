@@ -59,7 +59,7 @@ $lang = array_merge($lang, array(
 	'MIGRATION_REVERT_SCHEMA_RUNNING'	=> 'Palautetaan skeemaa: %s.',
 
 	'MIGRATION_INVALID_DATA_MISSING_CONDITION'		=> 'Migraatio on virheellinen. Ehtolausekkeen apurista puuttuu ehto.',
-	'MIGRATION_INVALID_DATA_MISSING_STEP'			=> 'Migraatio on virheellinen. Ehtolausekkeen apurista puuttuu toimiva migraatiovaiheen kutsu.',
+	'MIGRATION_INVALID_DATA_MISSING_STEP'			=> 'Migraatio on virheellinen. Ehtolausekkeen apurista puuttuu kelvollinen migraatiovaiheen kutsu.',
 	'MIGRATION_INVALID_DATA_CUSTOM_NOT_CALLABLE'	=> 'Migraatio on virheellinen. Mukautettua kutsuttavaa funktiota ei pystytty kutsumaan.',
 	'MIGRATION_INVALID_DATA_UNKNOWN_TYPE'			=> 'Migraatio on virheellinen. Kohdattiin tuntematon migraatiotyökalun tyyppi.',
 	'MIGRATION_INVALID_DATA_UNDEFINED_TOOL'			=> 'Migraatio on virheellinen. Kohdattiin tuntematon migraatiotyökalu.',

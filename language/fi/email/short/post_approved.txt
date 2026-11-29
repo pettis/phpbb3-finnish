@@ -4,10 +4,10 @@ Hei {USERNAME},
 
 Valvoja tai ylläpitäjä on hyväksynyt viestisi ”{POST_SUBJECT}” sivustolla ”{SITENAME}”.
 
-Mikäli haluat nähdä viestin, napsauta seuraavaa linkkiä:
+Jos haluat katsoa viestiä, napsauta seuraavaa linkkiä:
 {U_VIEW_POST}
 
-Jos haluat nähdä viestiketjun, napsauta seuraavaa linkkiä:
+Jos haluat katsoa viestiketjua, napsauta seuraavaa linkkiä:
 {U_VIEW_TOPIC}
 
 {EMAIL_SIG}

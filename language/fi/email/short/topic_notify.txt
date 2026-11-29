@@ -2,12 +2,12 @@ Subject: Vastaus viestiketjussa ”{TOPIC_TITLE}”
 
 Hei {USERNAME},
 
-Viestiketju ”{TOPIC_TITLE}” sai uuden vastauksen<!-- IF AUTHOR_NAME != '' --> käyttäjältä {AUTHOR_NAME}<!-- ENDIF --> edellisen käyntisi jälkeen sivustolla ”{SITENAME}”. Et saa uusia ilmoituksia, ennen kuin vierailet viestiketjussa.
+Viestiketju ”{TOPIC_TITLE}” sai uuden vastauksen<!-- IF AUTHOR_NAME != '' --> käyttäjältä {AUTHOR_NAME}<!-- ENDIF --> edellisen käyntisi jälkeen sivustolla ”{SITENAME}”. Uusia ilmoituksia ei lähetetä, ennen kuin vierailet viestiketjussa.
 
-Jos haluat nähdä uusimman viestin viime käyntisi jälkeen, napsauta seuraavaa linkkiä:
+Jos haluat katsoa edellisen käyntisi jälkeen kirjoitettua uusinta viestiä, napsauta seuraavaa linkkiä:
 {U_NEWEST_POST}
 
-Mikäli et enää halua seurata tämän viestiketjun vastauksia, napsauta seuraavaa linkkiä:
+Jos et enää halua seurata tätä viestiketjua, napsauta seuraavaa linkkiä:
 {U_STOP_WATCHING_TOPIC}
 
 {EMAIL_SIG}

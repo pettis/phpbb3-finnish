@@ -3,13 +3,13 @@ List-Unsubscribe: <{U_STOP_WATCHING_FORUM}>
 
 Hei {USERNAME},
 
-Keskustelualueelle ”{FORUM_NAME}” on tullut uusi vastaus viestiketjuun ”{TOPIC_TITLE}”<!-- IF AUTHOR_NAME != '' --> käyttäjältä {AUTHOR_NAME}<!-- ENDIF --> viimeisen käyntisi jälkeen sivustolla ”{SITENAME}”. Uusia ilmoituksia ei lähetetä, ennen kuin vierailet viestiketjussa.
+Keskustelualueelle ”{FORUM_NAME}” on tullut uusi vastaus viestiketjuun ”{TOPIC_TITLE}”<!-- IF AUTHOR_NAME != '' --> käyttäjältä {AUTHOR_NAME}<!-- ENDIF --> edellisen käyntisi jälkeen sivustolla ”{SITENAME}”. Uusia ilmoituksia ei lähetetä, ennen kuin vierailet viestiketjussa.
 {U_NEWEST_POST}
 
-Voit katsoa viestiketjua alla olevasta linkistä:
+Jos haluat katsoa viestiketjua, napsauta seuraavaa linkkiä:
 {U_TOPIC}
 
-Voit katsoa keskustelualuetta alla olevasta linkistä:
+Jos haluat katsoa keskustelualuetta, napsauta seuraavaa linkkiä:
 {U_FORUM}
 
 Jos et enää halua seurata tätä keskustelualuetta, napsauta seuraavaa linkkiä:

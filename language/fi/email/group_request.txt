@@ -1,6 +1,6 @@
 Subject: Jäsenhakemus ryhmään
 
-Hyvä {USERNAME},
+Hei {USERNAME},
 
 Käyttäjä ”{REQUEST_USERNAME}” on pyytänyt jäsenyyttä ryhmään ”{GROUP_NAME}”, jonka johtaja olet sivustolla ”{SITENAME}”.
 Voit hyväksyä tai hylätä hakemuksen seuraavan linkin kautta:

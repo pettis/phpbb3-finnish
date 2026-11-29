@@ -39,7 +39,7 @@ $lang = array_merge($lang, array(
 
 	'COMMON_WORD_THRESHOLD'					=> 'Yleisen sanan raja',
 	'COMMON_WORD_THRESHOLD_EXPLAIN'			=> 'Sanat, jotka esiintyvät suuremmassa prosenttiosuudessa kaikista viesteistä, katsotaan yleisiksi. Yleiset sanat jätetään huomiotta hauissa. Aseta nolla poistaaksesi toiminnon käytöstä. Tämä tulee voimaan vain, jos viestejä on yli 100. Jos haluat, että tällä hetkellä yleisiksi katsotut sanat arvioidaan uudelleen, sinun täytyy luoda hakuindeksi uudelleen.',
-	'CONFIRM_SEARCH_BACKEND'				=> 'Haluatko varmasti siirtyä käyttämään toista hakukonetta? Mikäli vaihdat, sinun täytyy luoda hakuindeksi uudelle hakukoneelle. Voit poistaa vanhan hakukoneen hakuindeksin vapauttaaksesi järjestelmän resursseja, jos et aio sitä enää käyttää.',
+	'CONFIRM_SEARCH_BACKEND'				=> 'Haluatko varmasti siirtyä käyttämään toista hakukonetta? Jos vaihdat, sinun täytyy luoda hakuindeksi uudelle hakukoneelle. Voit poistaa vanhan hakukoneen hakuindeksin vapauttaaksesi järjestelmän resursseja, jos et aio sitä enää käyttää.',
 	'CONTINUE_DELETING_INDEX'				=> 'Jatka edellistä hakuindeksin poistoa',
 	'CONTINUE_DELETING_INDEX_EXPLAIN'		=> 'Hakuindeksin poisto on aloitettu. Päästäksesi hakuindeksin sivulle sinun täytyy suorittaa se loppuun tai peruuttaa se.',
 	'CONTINUE_INDEXING'						=> 'Jatka edellistä indeksointia',
@@ -102,7 +102,7 @@ $lang = array_merge($lang, array(
 	'MIN_SEARCH_CHARS'						=> 'Hakuindeksiin lisättävien sanojen vähimmäispituus',
 	'MIN_SEARCH_CHARS_EXPLAIN'				=> 'Sanat, joissa on vähintään näin monta merkkiä, lisätään hakuindeksiin.',
 	'MIN_SEARCH_AUTHOR_CHARS'				=> 'Kirjoittajan nimen merkkien vähimmäismäärä',
-	'MIN_SEARCH_AUTHOR_CHARS_EXPLAIN'		=> 'Käyttäjien täytyy antaa vähintään näin monta merkkiä nimestä hakiessaan kirjoittajaa jokerimerkillä. Jos kirjoittajan käyttäjätunnus on tätä lukua lyhyempi, voit silti hakea kirjoittajan viestit antamalla koko käyttäjätunnuksen.',
+	'MIN_SEARCH_AUTHOR_CHARS_EXPLAIN'		=> 'Käyttäjien täytyy antaa vähintään näin monta merkkiä nimestä etsiessään kirjoittajaa jokerimerkillä. Jos kirjoittajan käyttäjätunnus on tätä lukua lyhyempi, voit silti etsiä kirjoittajan viestit antamalla koko käyttäjätunnuksen.',
 
 	'PROGRESS_BAR'							=> 'Edistyminen',
 
