@@ -74,7 +74,7 @@ $lang = array_merge($lang, array(
 
 	'LAST_ACTIVE'			=> 'Viimeksi ollut aktiivinen',
 
-	'MOVE_POSTS_EXPLAIN'	=> 'Ole hyvä ja valitse keskustelualue, johon haluat siirtää kaikki käyttäjän lähettämät viestit.',
+	'MOVE_POSTS_EXPLAIN'	=> 'Valitse keskustelualue, johon haluat siirtää kaikki käyttäjän lähettämät viestit.',
 
 	'NO_SPECIAL_RANK'		=> 'Ei arvonimeä määriteltynä',
 	'NO_WARNINGS'			=> 'Ei varoituksia.',

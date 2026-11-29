@@ -56,7 +56,7 @@ $lang = array_merge($lang, array(
 	'CP_LANG_NAME'				=> 'Kentän nimi/otsikko, joka näytetään käyttäjälle',
 	'CP_LANG_OPTIONS'			=> 'Vaihtoehdot',
 	'CREATE_NEW_FIELD'			=> 'Luo uusi kenttä',
-	'CUSTOM_FIELDS_NOT_TRANSLATED'	=> 'Ainakin yksi mukautetuista profiilikentistä on kääntämättä. Ole hyvä ja syötä puuttuva tieto painamalla ”Käännä”-linkkiä.',
+	'CUSTOM_FIELDS_NOT_TRANSLATED'	=> 'Ainakin yksi mukautetuista profiilikentistä on kääntämättä. Syötä puuttuva tieto painamalla ”Käännä”-linkkiä.',
 
 	'DEFAULT_ISO_LANGUAGE'			=> 'Oletuskieli [%s]',
 	'DEFAULT_LANGUAGE_NOT_FILLED'	=> 'Oletuskielen kielimäärityksiä ei ole täytetty tälle profiilikentälle.',

@@ -202,7 +202,7 @@ $lang = array_merge($lang, array(
 	'INST_ERR_DB_NO_WRITABLE'		=> 'Sekä tietokantaan että sen sisältävään hakemistoon tulee voida kirjoittaa.',
 	'INST_ERR_DB_NO_ERROR'			=> 'Virheilmoitusta ei annettu.',
 	'INST_ERR_PREFIX'				=> 'Tietokantataulut antamallasi etuliitteellä ovat jo olemassa. Anna joku toinen vaihtoehto.',
-	'INST_ERR_DB_NO_MYSQLI'			=> 'Tällä koneella käytössä oleva MySQL-versio ei ole yhteensopiva valitsemasi ”MySQL MySQLi-laajennuksella” -vaihtoehdon kanssa. Ole hyvä ja yritä ”MySQL”-vaihtoehtoa.',
+	'INST_ERR_DB_NO_MYSQLI'			=> 'Tällä koneella käytössä oleva MySQL-versio ei ole yhteensopiva valitsemasi ”MySQL MySQLi-laajennuksella” -vaihtoehdon kanssa. Kokeile ”MySQL”-vaihtoehtoa.',
 	'INST_ERR_DB_NO_SQLITE3'		=> 'Tällä koneella oleva SQLite-laajennus on liian vanha. Se tulee päivittää vähintään versioon 3.6.15.',
 	'INST_ERR_DB_NO_ORACLE'			=> 'Tällä koneella oleva Oracle-versio vaatii, että määrittelet <var>NLS_CHARACTERSET</var>-parametrin arvoksi <var>UTF8</var>. Voit joko päivittää asennuksesi versioon 9.2+ tai vaihtaa parametrin.',
 	'INST_ERR_DB_NO_POSTGRES'		=> 'Valitsemaasi tietokantaa ei ole luotu <var>UNICODE</var>- tai <var>UTF8</var>-merkistökoodauksella. Kokeile asentamista tietokannalla, jossa on <var>UNICODE</var>- tai <var>UTF8</var>-merkistökoodaus.',
@@ -493,7 +493,7 @@ $lang = array_merge($lang, array(
 $lang = array_merge($lang, array(
 	// Common converter messages
 	'CONVERT_NOT_EXIST'			=> 'Valitsemaasi muunninta ei ole.',
-	'DEV_NO_TEST_FILE'			=> 'Muuntimessa ei ole määritelty arvoa test_file-muuttujalle. Mikäli olet tämän muuntimen käyttäjä, sinun ei pitäisi nähdä tätä ilmoitusta. Ole hyvä ja raportoi tämä virhe muuntimen kehittäjälle. Mikäli olet kehittänyt tämän muuntimen, sinun tulee antaa lähdefoorumin tiedoston nimi, jotta voimme tarkistaa hakemiston polun.',
+	'DEV_NO_TEST_FILE'			=> 'Muuntimessa ei ole määritelty arvoa test_file-muuttujalle. Mikäli olet tämän muuntimen käyttäjä, sinun ei pitäisi nähdä tätä ilmoitusta. Raportoi tämä virhe muuntimen kehittäjälle. Mikäli olet kehittänyt tämän muuntimen, sinun tulee antaa lähdefoorumin tiedoston nimi, jotta voimme tarkistaa hakemiston polun.',
 	'COULD_NOT_COPY'			=> 'Tiedostoa <strong>%1$s</strong> ei voitu kopioida kohteeseen <strong>%2$s</strong><br><br>Tarkista, että kohdehakemisto on olemassa ja että verkkopalvelin voi kirjoittaa siihen.',
 	'COULD_NOT_FIND_PATH'		=> 'Edellisen keskustelufoorumisi polkua ei löytynyt. Tarkista asetuksesi ja yritä uudelleen.<br />» %s oli määritetty lähdepoluksi.',
 	'CONFIG_PHPBB_EMPTY'		=> 'phpBB3-asetusten muuttujan ”%s” arvo on tyhjä.',

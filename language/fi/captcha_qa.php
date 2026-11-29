@@ -56,6 +56,6 @@ $lang = array_merge($lang, array(
 	'QUESTION_TEXT'				=> 'Kysymys',
 	'QUESTION_TEXT_EXPLAIN'		=> 'Käyttäjälle näytettävä kysymys.',
 
-	'QA_ERROR_MSG'				=> 'Ole hyvä ja täytä kaikki kentät ja anna ainakin yksi oikea vastaus.',
+	'QA_ERROR_MSG'				=> 'Täytä kaikki kentät ja anna ainakin yksi oikea vastaus.',
 	'QA_LAST_QUESTION'			=> 'Et voi poistaa kaikkia kysymyksiä tämän liitännäisen ollessa edelleen käytössä.',
 ));

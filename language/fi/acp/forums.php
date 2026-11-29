@@ -145,7 +145,7 @@ $lang = array_merge($lang, array(
 	'NO_PERMISSION_FORUM_ADD'		=> 'Sinulla ei ole tarvittavia oikeuksia uusien alueiden lisäämiseen.',
 	'NO_PERMISSION_FORUM_DELETE'	=> 'Sinulla ei ole tarvittavia oikeuksia alueiden poistamiseen.',
 
-	'PARENT_IS_LINK_FORUM'		=> 'Valitsemasi isäntäalue on linkki. Linkkinä toimivat alueet eivät voi pitää sisällään muita alueita. Ole hyvä ja valitse isäntäalueeksi kategoria tai alue.',
+	'PARENT_IS_LINK_FORUM'		=> 'Valitsemasi isäntäalue on linkki. Linkkinä toimivat alueet eivät voi pitää sisällään muita alueita. Valitse isäntäalueeksi kategoria tai alue.',
 	'PARENT_NOT_EXIST'			=> 'Isäntäaluetta ei ole olemassa.',
 	'PRUNE_ANNOUNCEMENTS'		=> 'Siivoa tiedotteet',
 	'PRUNE_STICKY'				=> 'Siivoa kiinnitetyt viestiketjut',

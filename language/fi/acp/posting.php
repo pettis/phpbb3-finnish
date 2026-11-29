@@ -72,7 +72,7 @@ $lang = array_merge($lang, array(
 	'TOKENS'				=> 'Merkit',
 	'TOKENS_EXPLAIN'		=> 'Merkit ovat paikkamerkkejä käyttäjän syötteelle. Syöte hyväksytään vain, jos se vastaa vastaavaa määrittelyä. Voit tarvittaessa numeroida ne lisäämällä numeron viimeiseksi merkiksi aaltosulkeiden sisään, esim. {TEXT1}, {TEXT2}.<br /><br />HTML-korvauksessa voit käyttää myös mitä tahansa language/-hakemiston kielitiedostoissa olevaa merkkijonoa tähän tapaan: {L_<em>&lt;STRINGNAME&gt;</em>}, missä <em>&lt;STRINGNAME&gt;</em> on sen käännetyn merkkijonon nimi, jonka haluat lisätä. Esimerkiksi {L_WROTE} näytetään muodossa ”kirjoitti” tai käyttäjän kielen mukaisena käännöksenä.<br /><br /><strong>Huomaa, että mukautetun BBCoden kanssa voi käyttää vain alapuolella lueteltuja merkkejä.</strong>',
 	'TOKEN_DEFINITION'		=> 'Mitä se voi olla?',
-	'TOO_MANY_BBCODES'		=> 'Et voi lisätä uutta BBCodea. Ole hyvä ja poista yksi tai useampi BBCode ja yritä uudelleen.',
+	'TOO_MANY_BBCODES'		=> 'Et voi lisätä uutta BBCodea. Poista yksi tai useampi BBCode ja yritä uudelleen.',
 
 	'tokens'	=>	array(
 		'TEXT'			=> 'Mikä tahansa teksti, mukaan lukien vieraat kirjoitusmerkit, numerot jne.',

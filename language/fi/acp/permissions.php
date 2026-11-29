@@ -51,7 +51,7 @@ $lang = array_merge($lang, array(
 
 		<br />
 
-		<p>Ole hyvä ja katso <a href="https://www.phpbb.com/support/docs/en/3.3/ug/quickstart/permissions/">kohta oikeuksien asettamisesta</a> pikaoppaassa saadaksesi lisätietoa oikeuksien asettamisesta ja hallinnoimisesta.</p>
+		<p>Katso <a href="https://www.phpbb.com/support/docs/en/3.3/ug/quickstart/permissions/">kohta oikeuksien asettamisesta</a> pikaoppaassa saadaksesi lisätietoa oikeuksien asettamisesta ja hallinnoimisesta.</p>
 	',
 
 	'ACL_NEVER'				=> 'Ei koskaan',
@@ -138,7 +138,7 @@ $lang = array_merge($lang, array(
 	'NO_ROLE_ASSIGNED'			=> 'Ei määrättyä roolia…',
 	'NO_ROLE_ASSIGNED_EXPLAIN'	=> 'Vaihtaminen tähän rooliin ei muuta oikealla puolella olevia oikeuksia. Jos haluat poistaa kaikki oikeudet, käytä linkkiä ”Kaikki <strong>EI</strong>”.',
 	'NO_ROLE_AVAILABLE'			=> 'Ei roolia saatavilla',
-	'NO_ROLE_NAME_SPECIFIED'	=> 'Ole hyvä ja anna roolille nimi.',
+	'NO_ROLE_NAME_SPECIFIED'	=> 'Anna roolille nimi.',
 	'NO_ROLE_SELECTED'			=> 'Roolia ei löytynyt.',
 	'NO_USER_GROUP_SELECTED'	=> 'Et ole valinnut yhtään käyttäjää tai ryhmää.',
 

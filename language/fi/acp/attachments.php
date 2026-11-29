@@ -135,7 +135,7 @@ $lang = array_merge($lang, array(
 	'NO_FILE_CAT'				=> 'Ei mitään',
 	'NO_IMAGE'					=> 'Ei kuvaa',
 	'NO_UPLOAD_DIR'				=> 'Antamaasi hakemistoa liitetiedostoille ei löytynyt.',
-	'NO_WRITE_UPLOAD'			=> 'Antamaasi liitetiedostojen hakemistoon ei voitu kirjoittaa. Ole hyvä ja muuta hakemiston oikeuksia salliaksesi palvelimen kirjoittamisen.',
+	'NO_WRITE_UPLOAD'			=> 'Antamaasi liitetiedostojen hakemistoon ei voitu kirjoittaa. Muuta hakemiston oikeuksia salliaksesi palvelimen kirjoittamisen.',
 
 	'ONLY_ALLOWED_IN_PM'	=> 'Sallittu vain yksityisviesteissä',
 	'ORDER_ALLOW_DENY'		=> 'Salli',

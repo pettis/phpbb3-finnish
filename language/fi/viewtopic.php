@@ -39,7 +39,7 @@ $lang = array_merge($lang, array(
 	'ATTACHMENT_FUNCTIONALITY_DISABLED'	=> 'Liitetiedostot on poistettu käytöstä.',
 
 	'BOOKMARK_ADDED'		=> 'Viestiketju on lisätty kirjanmerkkeihin.',
-	'BOOKMARK_ERR'			=> 'Viestiketjun lisääminen kirjanmerkkeihin epäonnistui. Ole hyvä ja yritä uudelleen.',
+	'BOOKMARK_ERR'			=> 'Viestiketjun lisääminen kirjanmerkkeihin epäonnistui. Yritä uudelleen.',
 	'BOOKMARK_REMOVED'		=> 'Viestiketju on poistettu kirjanmerkeistä.',
 	'BOOKMARK_TOPIC'		=> 'Lisää viestiketju kirjanmerkkeihin',
 	'BOOKMARK_TOPIC_REMOVE'	=> 'Poista kirjanmerkeistä',
