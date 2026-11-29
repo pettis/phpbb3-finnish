@@ -129,8 +129,8 @@ $lang = array_merge($lang, array(
 	'NO_FIELD_ENTRIES'			=> 'Merkintöjä ei ole määritelty',
 	'NO_FIELD_ID'				=> 'Kentän tunnistetta ei ole määritelty.',
 	'NO_FIELD_TYPE'				=> 'Kentän tyyppiä ei ole määritelty.',
-	'NO_VALUE_OPTION'			=> 'Annettu vaihtoehto on sama kuin tyhjä kenttä',
-	'NO_VALUE_OPTION_EXPLAIN'	=> 'Tyhjän kentän arvo. Käyttäjä saa virheilmoituksen täyttäessään kentän väärin, mikäli tämä on asetettu pakolliseksi.',
+	'NO_VALUE_OPTION'			=> 'Tyhjää arvoa vastaava vaihtoehto',
+	'NO_VALUE_OPTION_EXPLAIN'	=> 'Arvo, joka tarkoittaa, ettei valintaa ole tehty. Jos kenttä on pakollinen, käyttäjä saa virheilmoituksen valitessaan tässä valitun vaihtoehdon.',
 	'NUMBERS_ONLY'				=> 'Vain numerot (0-9)',
 
 	'PROFILE_BASIC_OPTIONS'		=> 'Perusvaihtoehdot',

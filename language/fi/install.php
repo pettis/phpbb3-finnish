@@ -87,14 +87,14 @@ $lang = array_merge($lang, array(
 $lang = array_merge($lang, array(
 	// Filesystem requirements
 	'FILE_NOT_EXISTS'						=> 'Tiedostoa ei löydy',
-	'FILE_NOT_EXISTS_EXPLAIN'				=> 'Asentaaksesi phpBB:n, tiedosto %1$s tulee olla olemassa.',
+	'FILE_NOT_EXISTS_EXPLAIN'				=> 'Jotta phpBB voidaan asentaa, tiedoston %1$s täytyy olla olemassa.',
 	'FILE_NOT_EXISTS_EXPLAIN_OPTIONAL'		=> 'On suositeltavaa, että tiedosto %1$s on olemassa, jotta keskustelufoorumin käyttökokemus olisi parempi.',
 	'FILE_NOT_WRITABLE'						=> 'Tiedostoon ei voida kirjoittaa',
 	'FILE_NOT_WRITABLE_EXPLAIN'				=> 'Jotta phpBB voidaan asentaa, tiedostoon %1$s pitää pystyä kirjoittamaan.',
 	'FILE_NOT_WRITABLE_EXPLAIN_OPTIONAL'	=> 'On suositeltavaa, että tiedostoon %1$s voi kirjoittaa, jotta keskustelufoorumin käyttökokemus olisi parempi.',
 
 	'DIRECTORY_NOT_EXISTS'						=> 'Hakemistoa ei löydy',
-	'DIRECTORY_NOT_EXISTS_EXPLAIN'				=> 'Asentaaksesi phpBB:n, hakemisto %1$s tulee olla olemassa.',
+	'DIRECTORY_NOT_EXISTS_EXPLAIN'				=> 'Jotta phpBB voidaan asentaa, hakemiston %1$s täytyy olla olemassa.',
 	'DIRECTORY_NOT_EXISTS_EXPLAIN_OPTIONAL'		=> 'On suositeltavaa, että hakemisto %1$s on olemassa, jotta keskustelufoorumin käyttökokemus olisi parempi.',
 	'DIRECTORY_NOT_WRITABLE'					=> 'Hakemistoon ei voida kirjoittaa',
 	'DIRECTORY_NOT_WRITABLE_EXPLAIN'			=> 'Jotta phpBB voidaan asentaa, hakemistoon %1$s tulee voida kirjoittaa.',
@@ -420,7 +420,7 @@ $lang = array_merge($lang, array(
 	'UPDATE_FILES_NOT_FOUND'	=> 'Toimivaa päivityshakemistoa ei löytynyt. Tarkista että siirsit palvelimelle kaikki oleelliset tiedostot.',
 
 	'NO_UPDATE_FILES_UP_TO_DATE'	=> 'Versiosi on ajan tasalla. Päivitystyökalun ajamiselle ei ole tarvetta. Jos haluat tarkistaa asennuksen eheyden, tarkista että olet siirtänyt palvelimelle oikeat asetustiedostot.',
-	'OLD_UPDATE_FILES'				=> 'Päivitystiedostot ovat liian vanhoja. Nämä päivitystiedostot ovat tarkoitettu phpBB %1$s päivittämiseen versioon phpBB %2$s, mutta viimeisin phpBB-versio on %3$s.',
+	'OLD_UPDATE_FILES'				=> 'Päivitystiedostot ovat liian vanhoja. Nämä päivitystiedostot on tarkoitettu phpBB %1$s päivittämiseen versioon phpBB %2$s, mutta viimeisin phpBB-versio on %3$s.',
 	'INCOMPATIBLE_UPDATE_FILES'		=> 'Päivitystiedostot eivät ole yhteensopivia asentamasi version kanssa. Asentamasi versio on %1$s ja päivitystiedosto on phpBB-päivitys versiosta %2$s versioon %3$s.',
 ));
 
@@ -450,7 +450,7 @@ $lang = array_merge($lang, array(
 	'FILE_DIFF_NOT_ALLOWED'			=> 'Tiedostoa ei saa vertailla.',
 	'FILE_USED'						=> 'Tiedot otettu kohteesta',			// Single file
 	'FILES_CONFLICT'				=> 'Ristiriitaiset tiedostot',
-	'FILES_CONFLICT_EXPLAIN'		=> 'Seuraavat tiedostot ovat muokattuja ja ne eivät ole kelvollisia vertailutiedostoja alkuperäisille tiedostoille. phpBB on havainnut, että nämä tiedostot aiheuttavat konflikteja, jos niiden yhdistämistä yritetään. Tutki tiedostoja ja koita ratkaista konflikteja aiheuttavat kohdat tai valitse haluamasi yhdistämistapa. Mikäli ratkaisit konfliktit. Tarkista tiedostot uudelleen sen jälkeen, kun olet muokannut niitä. Voit valita haluamasi yhdistämismenetelmän jokaiselle tiedostolle erikseen. Ensimmäinen antaa tuloksena tiedoston, jossa konfliktin aiheuttavat rivit vanhoista tiedostoista ovat poistettu ja toinen vaihtoehto antaa tiedoston, jossa uuden tiedoston muutokset menetetään.',
+	'FILES_CONFLICT_EXPLAIN'		=> 'Seuraavat tiedostot ovat muokattuja ja ne eivät ole kelvollisia vertailutiedostoja alkuperäisille tiedostoille. phpBB on havainnut, että nämä tiedostot aiheuttavat konflikteja, jos niiden yhdistämistä yritetään. Tutki tiedostoja ja koita ratkaista konflikteja aiheuttavat kohdat tai valitse haluamasi yhdistämistapa. Mikäli ratkaisit konfliktit. Tarkista tiedostot uudelleen sen jälkeen, kun olet muokannut niitä. Voit valita haluamasi yhdistämismenetelmän jokaiselle tiedostolle erikseen. Ensimmäinen antaa tuloksena tiedoston, jossa konfliktin aiheuttavat rivit vanhoista tiedostoista on poistettu ja toinen vaihtoehto antaa tiedoston, jossa uuden tiedoston muutokset menetetään.',
 	'FILES_DELETED'					=> 'Poistetut tiedostot',
 	'FILES_DELETED_EXPLAIN'			=> 'Seuraavat tiedostot eivät ole enää olemassa uudessa versiossa. Nämä tiedostot tulee poistaa asennuksestasi.',
 	'FILES_MODIFIED'				=> 'Muuttuneet tiedostot',

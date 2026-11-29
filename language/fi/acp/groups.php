@@ -107,7 +107,7 @@ $lang = array_merge($lang, array(
 
 	'GROUP_USERS_ADDED'				=> 'Uudet käyttäjät on lisätty ryhmään.',
 	'GROUP_USERS_EXIST'				=> 'Valitut käyttäjät ovat jo jäseniä.',
-	'GROUP_USERS_REMOVE'			=> 'Käyttäjät ovat poistettu ryhmästä ja oletukset on asetettu.',
+	'GROUP_USERS_REMOVE'			=> 'Käyttäjät on poistettu ryhmästä ja uudet oletukset on asetettu.',
 	'GROUP_USERS_INVALID'			=> 'Yhtään käyttäjää ei lisätty ryhmään, koska seuraavia käyttäjätunnuksia ei ole olemassa: %s',
 
 	'LEGEND_EXPLAIN'				=> 'Nämä ryhmät näkyvät ryhmien selitteessä:',

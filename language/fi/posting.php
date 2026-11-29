@@ -132,7 +132,7 @@ $lang = array_merge($lang, array(
 	'FONT_SMALL'				=> 'Pieni',
 	'FONT_TINY'					=> 'Erittäin pieni',
 
-	'GENERAL_UPLOAD_ERROR'		=> 'En voinut siirtää liitetiedostoja %s.',
+	'GENERAL_UPLOAD_ERROR'		=> 'Liitetiedostoa ei voitu siirtää kohteeseen %s.',
 
 	'IMAGES_ARE_OFF'			=> '[img] on <em>poissa käytöstä</em>',
 	'IMAGES_ARE_ON'				=> '[img] on <em>käytössä</em>',
@@ -222,7 +222,7 @@ $lang = array_merge($lang, array(
 	'POST_REVIEW_EDIT_EXPLAIN'	=> 'Toinen käyttäjä on muokannut tätä viestiä sillä aikaa, kun itse muokkasit sitä. Voit halutessasi tarkistaa viestin nykyisen version ja muuttaa omia muokkauksiasi.',
 	'POST_REVIEW_EXPLAIN'		=> 'Tähän viestiketjuun on tullut ainakin yksi vastaus. Saatat haluta tarkistaa viestiäsi tämän varjolla.',
 	'POST_STORED'				=> 'Viestisi on lähetetty.',
-	'POST_STORED_MOD'			=> 'Viestisi on tallennettu, mutta se vaatii vielä valvojan hyväksynnän.',
+	'POST_STORED_MOD'			=> 'Viestisi on lähetetty, mutta valvojan täytyy hyväksyä se, ennen kuin se näkyy julkisesti.',
 	'POST_TOPIC_AS'				=> 'Lähetä viestiketju tyyppinä',
 	'PROGRESS_BAR'				=> 'Edistyminen',
 
