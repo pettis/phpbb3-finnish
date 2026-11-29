@@ -55,10 +55,10 @@ $lang = array_merge($lang, [
 	'RECAPTCHA_V3_PRIVATE_EXPLAIN'	=> 'Salainen reCAPTCHA-avaimesi. Avaimia voi hankkia osoitteesta <a href="https://www.google.com/recaptcha">www.google.com/recaptcha</a>. Käytä reCAPTCHA v3 -tyyppiä.',
 
 	'RECAPTCHA_V3_DOMAIN'				=> 'Pyynnön verkkotunnus',
-	'RECAPTCHA_V3_DOMAIN_EXPLAIN'		=> 'Verkkotunnus, josta komentosarja haetaan ja jota käytetään pyynnön vahvistamisessa.<br>Käytä verkkotunnusta <samp>recaptcha.net</samp>, jos <samp>google.com</samp> ei ole saavutettavissa.',
+	'RECAPTCHA_V3_DOMAIN_EXPLAIN'		=> 'Verkkotunnus, josta komentosarja haetaan ja jota käytetään pyynnön tarkistamisessa.<br>Käytä verkkotunnusta <samp>recaptcha.net</samp>, jos <samp>google.com</samp> ei ole saavutettavissa.',
 
 	'RECAPTCHA_V3_METHOD'				=> 'Pyyntötapa',
-	'RECAPTCHA_V3_METHOD_EXPLAIN'		=> 'Tapa, jota käytetään pyynnön vahvistamisessa.<br>Poissa käytöstä olevat vaihtoehdot eivät ole käytettävissä asetuksillasi.',
+	'RECAPTCHA_V3_METHOD_EXPLAIN'		=> 'Tapa, jota käytetään pyynnön tarkistamisessa.<br>Poissa käytöstä olevat vaihtoehdot eivät ole käytettävissä asetuksillasi.',
 	'RECAPTCHA_V3_METHOD_CURL'			=> 'cURL',
 	'RECAPTCHA_V3_METHOD_POST'			=> 'POST',
 	'RECAPTCHA_V3_METHOD_SOCKET'		=> 'Socket',
@@ -71,5 +71,5 @@ $lang = array_merge($lang, [
 	'RECAPTCHA_V3_THRESHOLD_REPORT'				=> 'Raportin raja-arvo',
 	'RECAPTCHA_V3_THRESHOLDS'					=> 'Raja-arvot',
 	'RECAPTCHA_V3_THRESHOLDS_EXPLAIN'			=> 'reCAPTCHA v3 palauttaa pistemäärän (<samp>1.0</samp> on hyvin todennäköisesti aito käyttäjä, <samp>0.0</samp> hyvin todennäköisesti botti). Tässä voit asettaa kullekin toiminnolle vähimmäispistemäärän.',
-	'EMPTY_RECAPTCHA_V3_REQUEST_METHOD'			=> 'reCAPTCHA v3 vaatii, että valitset käytettävissä olevan pyyntötavan, jota käytetään pyynnön vahvistamisessa.',
+	'EMPTY_RECAPTCHA_V3_REQUEST_METHOD'			=> 'reCAPTCHA v3 vaatii, että valitset käytettävissä olevan pyyntötavan, jota käytetään pyynnön tarkistamisessa.',
 ]);

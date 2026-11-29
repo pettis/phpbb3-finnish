@@ -27,6 +27,7 @@ in the pull request description.
 | Bookmark             | Kirjanmerkki             |                          |                                        |
 | Bot                  | Botti                    |                          |                                        |
 | Category             | Kategoria                |                          |                                        |
+| Certificate          | Varmenne                 | sertifikaatti            | SSL-varmenne.                          |
 | Clean username       | Normalisoitu käyttäjätunnus | siivottu, puhdistettu | Verb: normalisoi. Siivoa is Prune.     |
 | Click                | Napsauta                 | klikkaa                  | Links and buttons, also in emails.     |
 | Confirm              | Vahvista                 | varmista, hyväksy        | Confirmation code: vahvistuskoodi. Hyväksy is Approve. |
@@ -122,6 +123,8 @@ in the pull request description.
 | User                 | Käyttäjä                 |                          |                                        |
 | Usergroup            | Ryhmä                    | käyttäjäryhmä            |                                        |
 | Username             | Käyttäjätunnus           | käyttäjänimi             |                                        |
+| Validate (session)   | Varmenna                 | vahvista                 | Browser, IP, referrer and X_FORWARDED_FOR checks. Noun: varmennus. |
+| Verify (certificate, value) | Tarkista          | vahvista, varmista       | Noun: tarkistus. Vahvista is Confirm.  |
 | Warning              | Varoitus                 |                          |                                        |
 | Word censoring       | Sanasensuuri             |                          |                                        |
 

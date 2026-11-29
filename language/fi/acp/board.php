@@ -551,8 +551,8 @@ $lang = array_merge($lang, array(
 	'REFERRER_VALID_EXPLAIN'		=> 'Mikäli käytössä, POST-pyynnön viittaaja tarkistetaan isännän ja skriptin polun mukaan. Tämä saattaa aiheuttaa ongelmia, jos keskustelufoorumi käyttää useaa osoitetta tai ulkopuolisia kirjautumisia.',
 	'TPL_ALLOW_PHP'					=> 'Salli PHP:n käyttö mallineissa',
 	'TPL_ALLOW_PHP_EXPLAIN'			=> 'Mikäli tämä vaihtoehto on käytössä, <code>PHP</code>- ja <code>INCLUDEPHP</code> -käskyt tunnistetaan mallineissa ja suoritetaan.',
-	'UPLOAD_CERT_VALID'				=> 'Vahvista latauksen varmenne',
-	'UPLOAD_CERT_VALID_EXPLAIN'		=> 'Jos tämä on käytössä, etälatausten varmenteet vahvistetaan. Tämä vaatii, että CA-nippu on määritetty php.ini-tiedostosi asetuksessa <samp>openssl.cafile</samp> tai <samp>curl.cainfo</samp>.',
+	'UPLOAD_CERT_VALID'				=> 'Tarkista latauksen varmenne',
+	'UPLOAD_CERT_VALID_EXPLAIN'		=> 'Jos tämä on käytössä, etälatausten varmenteet tarkistetaan. Tämä vaatii, että CA-nippu on määritetty php.ini-tiedostosi asetuksessa <samp>openssl.cafile</samp> tai <samp>curl.cainfo</samp>.',
 ));
 
 // Email Settings
@@ -581,8 +581,8 @@ $lang = array_merge($lang, array(
 	'ENABLE_EMAIL_EXPLAIN'			=> 'Mikäli tämä on poissa käytöstä, keskustelufoorumi ei lähetä yhtäkään sähköpostiviestiä. <em>Huomaa, että käyttäjän ja ylläpitäjän suorittama tilin aktivointi edellyttää tämän asetuksen olevan käytössä. Jos aktivointiasetuksissa on valittu ”käyttäjä” tai ”ylläpitäjä”, tämän asetuksen poistaminen käytöstä estää rekisteröitymisen.</em>',
 	'SEND_TEST_EMAIL'				=> 'Lähetä testisähköposti',
 	'SEND_TEST_EMAIL_EXPLAIN'		=> 'Tämä lähettää testisähköpostin tilillesi määritettyyn sähköpostiosoitteeseen.',
-	'SMTP_ALLOW_SELF_SIGNED'		=> 'Salli itse allekirjoitetut SSL-sertifikaatit',
-	'SMTP_ALLOW_SELF_SIGNED_EXPLAIN'=> 'Salli yhteydet SMTP-palvelimelle, jossa on itse allekirjoitettu SSL-sertifikaatti. <br><em><strong>Varoitus:</strong> Itse allekirjoitettujen SSL-sertifikaattien salliminen voi vaarantaa tietoturvan.</em>',
+	'SMTP_ALLOW_SELF_SIGNED'		=> 'Salli itse allekirjoitetut SSL-varmenteet',
+	'SMTP_ALLOW_SELF_SIGNED_EXPLAIN'=> 'Salli yhteydet SMTP-palvelimelle, jossa on itse allekirjoitettu SSL-varmenne. <br><em><strong>Varoitus:</strong> Itse allekirjoitettujen SSL-varmenteiden salliminen voi vaarantaa tietoturvan.</em>',
 	'SMTP_AUTH_METHOD'				=> 'SMTP:n tunnistautumismenetelmä',
 	'SMTP_AUTH_METHOD_EXPLAIN'		=> 'Tätä käytetään vain, mikäli käyttäjätunnus/salasana on asetettu. Kysy palveluntarjoajaltasi, jos et ole varma, mitä menetelmää tulisi käyttää.',
 	'SMTP_CRAM_MD5'					=> 'CRAM-MD5',
@@ -599,10 +599,10 @@ $lang = array_merge($lang, array(
 	'SMTP_SETTINGS'					=> 'SMTP-asetukset',
 	'SMTP_USERNAME'					=> 'SMTP-käyttäjätunnus',
 	'SMTP_USERNAME_EXPLAIN'			=> 'Anna käyttäjätunnus vain, jos palvelin sitä vaatii.',
-	'SMTP_VERIFY_PEER'				=> 'Vahvista SSL-sertifikaatti',
-	'SMTP_VERIFY_PEER_EXPLAIN'		=> 'Vaadi SMTP-palvelimen käyttämän SSL-sertifikaatin varmistus. <br><em><strong>Varoitus:</strong> Yhdistäminen palvelimeen, jossa on vahvistamaton SSL-sertifikaatti, voi vaarantaa tietoturvan.</em>',
-	'SMTP_VERIFY_PEER_NAME'			=> 'Vahvista SMTP-palvelimen osoite',
-	'SMTP_VERIFY_PEER_NAME_EXPLAIN'	=> 'Vaadi SSL / TLS -yhteyttä käyttävien SMTP-palvelimien osoitteen varmistus. <br><em><strong>Varoitus:</strong> Yhdistäminen vahvistamattomiin palvelimiin voi vaarantaa tietoturvan.</em>',
+	'SMTP_VERIFY_PEER'				=> 'Tarkista SSL-varmenne',
+	'SMTP_VERIFY_PEER_EXPLAIN'		=> 'Vaadi SMTP-palvelimen käyttämän SSL-varmenteen tarkistus. <br><em><strong>Varoitus:</strong> Yhdistäminen palvelimeen, jonka SSL-varmennetta ei ole tarkistettu, voi vaarantaa tietoturvan.</em>',
+	'SMTP_VERIFY_PEER_NAME'			=> 'Tarkista SMTP-palvelimen osoite',
+	'SMTP_VERIFY_PEER_NAME_EXPLAIN'	=> 'Vaadi SSL / TLS -yhteyttä käyttävien SMTP-palvelimien osoitteen tarkistus. <br><em><strong>Varoitus:</strong> Yhdistäminen palvelimiin, joiden osoitetta ei ole tarkistettu, voi vaarantaa tietoturvan.</em>',
 	'TEST_EMAIL_SENT'				=> 'Testisähköposti on lähetetty.<br>Jos et saanut sitä, tarkista sähköpostisi asetukset.<br><br>Jos tarvitset apua, vieraile <a href="https://www.phpbb.com/community/">phpBB:n tukialueilla</a>.',
 
 	'USE_SMTP'						=> 'Käytä SMTP-palvelinta sähköpostin lähettämiseen',
@@ -613,8 +613,8 @@ $lang = array_merge($lang, array(
 $lang = array_merge($lang, array(
 	'ACP_JABBER_SETTINGS_EXPLAIN'	=> 'Täällä voit ottaa Jabberin käyttöön ja hallita sen käyttöä pikaviestintään ja keskustelufoorumin ilmoituksiin. Jabber on avoimeen lähdekoodiin perustuva protokolla ja siksi kaikkien käytettävissä. Joissakin Jabber-palvelimissa on yhdyskäytäviä tai siirtopalveluja, joilla voit ottaa yhteyttä toisissa verkoissa oleviin käyttäjiin. Kaikki palvelimet eivät tarjoa kaikkia siirtopalveluja, ja protokollien muutokset voivat estää siirtopalvelujen toiminnan. Varmista, että syötät jo rekisteröidyn tilin tiedot. phpBB käyttää tässä antamiasi tietoja sellaisinaan.',
 
-	'JAB_ALLOW_SELF_SIGNED'			=> 'Salli itse allekirjoitetut SSL-sertifikaatit',
-	'JAB_ALLOW_SELF_SIGNED_EXPLAIN'	=> 'Sallii yhteyden Jabber-palvelimelle, jossa on itse allekirjoitettu sertifikaatti. <br><em><strong>Varoitus:</strong> Itse allekirjoitettujen SSL-sertifikaattien salliminen voi vaarantaa tietoturvan.</em>',
+	'JAB_ALLOW_SELF_SIGNED'			=> 'Salli itse allekirjoitetut SSL-varmenteet',
+	'JAB_ALLOW_SELF_SIGNED_EXPLAIN'	=> 'Salli yhteydet Jabber-palvelimelle, jossa on itse allekirjoitettu SSL-varmenne. <br><em><strong>Varoitus:</strong> Itse allekirjoitettujen SSL-varmenteiden salliminen voi vaarantaa tietoturvan.</em>',
 	'JAB_ENABLE'					=> 'Ota Jabber käyttöön',
 	'JAB_ENABLE_EXPLAIN'			=> 'Ottaa Jabber-viestinnän ja ilmoitukset käyttöön.',
 	'JAB_GTALK_NOTE'				=> 'Huomaa, että GTalk ei toimi, koska <samp>dns_get_record</samp>-funktiota ei löytynyt. Tätä funktiota ei ole saatavilla PHP4-ympäristössä ja sitä ei ole Windows-alustalla. Tällä hetkellä se ei myöskään toimi BSD-järjestelmissä, joihin myös Mac OS kuuluu.',
@@ -631,8 +631,8 @@ $lang = array_merge($lang, array(
 	'JAB_USE_SSL_EXPLAIN'			=> 'Mikäli tämä on käytössä, yritetään käyttää suojattua yhteyttä. Käytettävä portti muutetaan arvoon 5223, jos portti 5222 on määritetty.',
 	'JAB_USERNAME'					=> 'Jabber-käyttäjätunnus tai JID',
 	'JAB_USERNAME_EXPLAIN'			=> 'Anna rekisteröity käyttäjätunnus tai kelvollinen JID. Käyttäjätunnuksen oikeellisuutta ei tarkisteta. Jos annat vain käyttäjätunnuksen, JID muodostetaan käyttäjätunnuksesta ja yllä määrittämästäsi palvelimesta. Muussa tapauksessa anna kelvollinen JID, esimerkiksi user@jabber.org.',
-	'JAB_VERIFY_PEER'				=> 'Tarkista SSL-sertifikaatti',
-	'JAB_VERIFY_PEER_EXPLAIN'		=> 'Vaadi Jabber-palvelimen käyttämän SSL-sertifikaatin tarkistus. <br><em><strong>Varoitus:</strong> Yhdistäminen palvelimelle, jossa on vahvistamaton SSL-sertifikaatti, voi vaarantaa tietoturvan.</em>',
+	'JAB_VERIFY_PEER'				=> 'Tarkista SSL-varmenne',
+	'JAB_VERIFY_PEER_EXPLAIN'		=> 'Vaadi Jabber-palvelimen käyttämän SSL-varmenteen tarkistus. <br><em><strong>Varoitus:</strong> Yhdistäminen palvelimeen, jonka SSL-varmennetta ei ole tarkistettu, voi vaarantaa tietoturvan.</em>',
 	'JAB_VERIFY_PEER_NAME'			=> 'Tarkista Jabber-palvelimen osoite',
-	'JAB_VERIFY_PEER_NAME_EXPLAIN'	=> 'Vaatii SSL / TLS -yhteyttä käyttävän Jabber-palvelimen osoitteen tarkistuksen. <br><em><strong>Varoitus:</strong> Yhdistäminen vahvistamattomiin osoitteisiin voi vaarantaa tietoturvan.</em>',
+	'JAB_VERIFY_PEER_NAME_EXPLAIN'	=> 'Vaadi SSL / TLS -yhteyttä käyttävien Jabber-palvelimien osoitteen tarkistus. <br><em><strong>Varoitus:</strong> Yhdistäminen palvelimiin, joiden osoitetta ei ole tarkistettu, voi vaarantaa tietoturvan.</em>',
 ));
