@@ -423,7 +423,7 @@ $lang = array_merge($lang, array(
 		),
 		'DESCRIPTION' => array(
 			'WAREZ'		=> 'Viesti sisältää linkin laittomasti levityksessä olevaan ohjelmistoon.',
-			'SPAM'		=> 'Raportoidun viestin ainoa tarkoitus on mainostaa nettisivua tai tuotetta.',
+			'SPAM'		=> 'Raportoidun viestin ainoa tarkoitus on mainostaa verkkosivustoa tai muuta tuotetta.',
 			'OFF_TOPIC'	=> 'Viesti on harhautunut alkuperäisestä aiheesta.',
 			'OTHER'		=> 'Raportoitu viesti ei sovi mihinkään muuhun luokkaan. Kirjoita tarkempi kuvaus lisätietokenttään.',
 		),

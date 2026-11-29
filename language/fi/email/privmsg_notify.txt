@@ -9,6 +9,6 @@ Voit katsoa viestin napsauttamalla seuraavaa linkkiä:
 
 {U_VIEW_MESSAGE}
 
-Olet pyytänyt ilmoitusta uusista yksityisviesteistä. Muistathan, että voit aina lopettaa ilmoitukset uusista viesteistä muuttamalla asetusta profiilissasi.
+Olet pyytänyt ilmoitusta uusista yksityisviesteistä. Muista, että voit aina lopettaa ilmoitukset uusista viesteistä muuttamalla asetusta profiilissasi.
 
 {EMAIL_SIG}

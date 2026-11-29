@@ -178,6 +178,6 @@ $lang = array_merge($lang, array(
 	'HELP_FAQ_USERSETTINGS_RANK_QUESTION'	=> 'Mikä on arvonimi ja miten vaihdan sen?',
 	'HELP_FAQ_USERSETTINGS_SERVERTIME_ANSWER'	=> 'Jos olet varmasti valinnut oikean aikavyöhykkeen ja aika on silti väärin, on palvelimen kellonaika väärin. Ilmoita asiasta ylläpitäjälle, jotta hän voi korjata ongelman.',
 	'HELP_FAQ_USERSETTINGS_SERVERTIME_QUESTION'	=> 'Vaihdoin aikavyöhykkeen ja kellonaika on silti väärin!',
-	'HELP_FAQ_USERSETTINGS_TIMEZONE_ANSWER'	=> 'On mahdollista, että näytetty aika on eri aikavyöhykkeeltä kuin se, jossa itse olet. Tässä tapauksessa valitse käyttäjän hallintapaneelista oma aikavyöhykkeesi, esim. Lontoo, Pariisi, New York, Sydney, jne. Huomaathan, että aikavyöhykkeen vaihtaminen, kuten useimmat muutkin asetukset, on mahdollista vain rekisteröityneille käyttäjille. Jos et ole rekisteröitynyt, tämä on hyvä aika tehdä niin.',
+	'HELP_FAQ_USERSETTINGS_TIMEZONE_ANSWER'	=> 'On mahdollista, että näytetty aika on eri aikavyöhykkeeltä kuin se, jossa itse olet. Tässä tapauksessa valitse käyttäjän hallintapaneelista oma aikavyöhykkeesi, esim. Lontoo, Pariisi, New York, Sydney, jne. Huomaa, että aikavyöhykkeen vaihtaminen, kuten useimmat muutkin asetukset, on mahdollista vain rekisteröityneille käyttäjille. Jos et ole rekisteröitynyt, tämä on hyvä aika tehdä niin.',
 	'HELP_FAQ_USERSETTINGS_TIMEZONE_QUESTION'	=> 'Ajat ovat väärin!',
 ));

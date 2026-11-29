@@ -518,7 +518,7 @@ $lang = array_merge($lang, array(
 	// Start conversion
 	'SUB_INTRO'					=> 'Johdanto',
 	'CONVERT_INTRO'				=> 'Tervetuloa phpBB Unified Convertor Frameworkiin',
-	'CONVERT_INTRO_BODY'		=> 'Täällä voit tuoda tiedot muista (asennetuista) keskustelufoorumeista. Alla olevassa listassa on kaikki tämänhetkiset muunnosmoduulit. Mikäli haluamaasi muunninta ei löydy listasta, tarkista nettisivuiltamme, olisiko siellä muita muuntimia ladattavissa.',
+	'CONVERT_INTRO_BODY'		=> 'Täällä voit tuoda tiedot muista (asennetuista) keskustelufoorumeista. Alla olevassa listassa on kaikki tämänhetkiset muunnosmoduulit. Mikäli haluamaasi muunninta ei löydy listasta, tarkista verkkosivustoltamme, olisiko siellä muita muuntimia ladattavissa.',
 	'AVAILABLE_CONVERTORS'		=> 'Saatavilla olevat muuntimet',
 	'NO_CONVERTORS'				=> 'Ei saatavilla olevia muuntimia.',
 	'CONVERT_OPTIONS'			=> 'Valinnat',

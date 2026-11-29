@@ -144,9 +144,9 @@ $lang = array_merge($lang, array(
 	'LOGIN_EXPLAIN_BUMP'		=> 'Sinun täytyy kirjautua sisään, ennen kuin voit tönäistä viestiketjuja tällä alueella.',
 	'LOGIN_EXPLAIN_DELETE'		=> 'Sinun täytyy kirjautua sisään, ennen kuin voit poistaa viestejä tällä alueella.',
 	'LOGIN_EXPLAIN_SOFT_DELETE'	=> 'Sinun täytyy kirjautua sisään, ennen kuin voit piilottaa viestejä tällä alueella.',
-	'LOGIN_EXPLAIN_POST'		=> 'Sinun pitää kirjautua sisään kirjoittaaksesi viestejä tällä alueella.',
+	'LOGIN_EXPLAIN_POST'		=> 'Sinun täytyy kirjautua sisään kirjoittaaksesi viestejä tällä alueella.',
 	'LOGIN_EXPLAIN_QUOTE'		=> 'Sinun täytyy kirjautua sisään, ennen kuin voit lainata viestejä tällä alueella.',
-	'LOGIN_EXPLAIN_REPLY'		=> 'Sinun pitää kirjautua sisään vastataksesi viestiketjuihin tällä alueella.',
+	'LOGIN_EXPLAIN_REPLY'		=> 'Sinun täytyy kirjautua sisään vastataksesi viestiketjuihin tällä alueella.',
 
 	'MAX_ATTACHMENT_FILESIZE'	=> 'Liitetiedoston enimmäiskoko: %s.',
 	'MAX_FONT_SIZE_EXCEEDED'	=> 'Fontin enimmäiskoko on %d.',
