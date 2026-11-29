@@ -14,7 +14,9 @@ into Finnish.
 ## Translation rules
 - Translate against the English files of the same phpBB version, and say
   in the pull request which version that is.
-- Never add, remove or rename language keys.
+- Never add, remove or rename language keys relative to the English
+  file. When a new phpBB version adds keys or files, add them in the same
+  position as in English.
 - Mirror the English file exactly: same key order, same comments, same
   blank lines, same tab alignment. Only the string values differ.
 - Keep placeholders and markup intact: `%s`, `%1$s`, `%d`, `{USERNAME}`,
@@ -33,6 +35,10 @@ into Finnish.
 - Plain standard Finnish (yleiskieli). No slang, and no anglicisms when an
   established Finnish term exists.
 - Sentence case for labels and buttons, as in the English source.
+- Quotation marks in running text are the Finnish ”…” (the same mark on
+  both sides), not “…” or "…". Straight quotes stay in HTML attributes,
+  code and BBCode examples.
+- Emails open with `Hei {USERNAME},`.
 - Same string, same translation everywhere. Check
   [GLOSSARY.md](GLOSSARY.md) first, then search the existing files.
 

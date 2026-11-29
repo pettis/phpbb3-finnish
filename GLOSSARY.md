@@ -11,6 +11,7 @@ in the pull request description.
 
 | English              | Finnish                  | Do not use               | Notes                                  |
 |----------------------|--------------------------|--------------------------|----------------------------------------|
+| Account              | Tili                     | käyttäjätunnus, tunnus   | Käyttäjätili where a bare tili is unclear. Käyttäjätunnus is Username. |
 | Administrator        | Ylläpitäjä               |                          |                                        |
 | Advanced update package | Edistynyt päivityspaketti | automaattinen päivityspaketti | Was Automatic Update Package before 3.3. |
 | AI crawlers          | Tekoälybotit             | tekoälyrobotit, tekoälyhakurobotit | The `G_AI_CRAWLERS` group.    |
@@ -27,8 +28,11 @@ in the pull request description.
 | Bot                  | Botti                    |                          |                                        |
 | Category             | Kategoria                |                          |                                        |
 | Clean username       | Normalisoitu käyttäjätunnus | siivottu, puhdistettu | Verb: normalisoi. Siivoa is Prune.     |
+| Click                | Napsauta                 | klikkaa                  | Links and buttons, also in emails.     |
 | Confirm              | Vahvista                 | varmista, hyväksy        | Confirmation code: vahvistuskoodi. Hyväksy is Approve. |
 | Control panel        | Hallintapaneeli          | asetukset                | ACP: Ylläpidon hallintapaneeli. UCP: Käyttäjän hallintapaneeli. |
+| Conversion           | Muunnos                  | muunto, konvertointi     | From another board software. Verb: muunna. |
+| Convertor            | Muunnin                  | muuntaja                 | The conversion tool.                   |
 | Custom profile field | Mukautettu profiilikenttä |                         |                                        |
 | Database             | Tietokanta               |                          |                                        |
 | Deactivate (account) | Poista aktivointi        | sulje, suljettu          | Deactivated: aktivointi poistettu. Styles, bots, extensions: poista käytöstä. |
@@ -88,6 +92,7 @@ in the pull request description.
 | Register             | Rekisteröidy             |                          |                                        |
 | Reply                | Vastaus                  |                          | Verb: vastaa.                          |
 | Report               | Raportti                 | ilmoitus                 | Verb: raportoi. Ilmoitus is Notification. |
+| Reset (password)     | Nollaa                   | palauta, alusta          | Noun: nollaus. Reset link: nollauslinkki. Palauta is Restore. |
 | Role                 | Rooli                    |                          |                                        |
 | Schema               | Skeema                   | malli                    | Database schema.                       |
 | Search               | Haku                     |                          | Verb: etsi.                            |
