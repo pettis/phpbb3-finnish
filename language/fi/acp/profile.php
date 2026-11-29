@@ -35,7 +35,7 @@ if (empty($lang) || !is_array($lang))
 
 // Custom profile fields
 $lang = array_merge($lang, array(
-	'ADDED_PROFILE_FIELD'	=> 'Profiilikenttä on lisätty',
+	'ADDED_PROFILE_FIELD'	=> 'Mukautettu profiilikenttä on lisätty',
 	'ALPHA_DOTS'			=> 'Kirjaimet, numerot ja ", ."',
 	'ALPHA_ONLY'			=> 'Kirjaimet ja numerot',
 	'ALPHA_SPACERS'			=> 'Kirjaimet, numerot ja " "',
@@ -63,18 +63,18 @@ $lang = array_merge($lang, array(
 	'DEFAULT_VALUE'					=> 'Oletusarvo',
 	'DELETE_PROFILE_FIELD'			=> 'Poista profiilikenttä',
 	'DELETE_PROFILE_FIELD_CONFIRM'	=> 'Haluatko varmasti poistaa tämän kentän profiilista?',
-	'DISPLAY_AT_PROFILE'			=> 'Näytä omissa asetuksissa',
-	'DISPLAY_AT_PROFILE_EXPLAIN'	=> 'Käyttäjä voi muuttaa tätä kenttää omissa asetuksissaan.',
+	'DISPLAY_AT_PROFILE'			=> 'Näytä käyttäjän hallintapaneelissa',
+	'DISPLAY_AT_PROFILE_EXPLAIN'	=> 'Käyttäjä voi muuttaa tätä profiilikenttää käyttäjän hallintapaneelissa.',
 	'DISPLAY_AT_REGISTER'			=> 'Näytä rekisteröityessä',
-	'DISPLAY_AT_REGISTER_EXPLAIN'	=> 'Kenttä näytetään rekisteröityessä mikäli tämä vaihtoehto on valittuna.',
+	'DISPLAY_AT_REGISTER_EXPLAIN'	=> 'Jos tämä vaihtoehto on käytössä, kenttä näytetään rekisteröitymisen yhteydessä.',
 	'DISPLAY_ON_MEMBERLIST'			=> 'Näytä jäsenlistassa',
-	'DISPLAY_ON_MEMBERLIST_EXPLAIN'	=> 'Kenttä näytetään jäsenlistassa mikäli tämä vaihtoehto on valittuna.',
+	'DISPLAY_ON_MEMBERLIST_EXPLAIN'	=> 'Jos tämä vaihtoehto on käytössä, kenttä näytetään käyttäjien riveillä jäsenlistassa.',
 	'DISPLAY_ON_PM'					=> 'Näytä yksityisviesteissä',
-	'DISPLAY_ON_PM_EXPLAIN'			=> 'Kenttä näytetään yksityisviesteissä mikäli tämä vaihtoehto on valittuna.',
-	'DISPLAY_ON_VT'					=> 'Näytä viestisivulla',
-	'DISPLAY_ON_VT_EXPLAIN'			=> 'Mikäli käytössä, tämä näytetään viestisivulla pienen profiilin yhteydessä.',
+	'DISPLAY_ON_PM_EXPLAIN'			=> 'Jos tämä vaihtoehto on käytössä, kenttä näytetään yksityisviestinäkymän pienessä profiilissa.',
+	'DISPLAY_ON_VT'					=> 'Näytä viestiketjun sivulla',
+	'DISPLAY_ON_VT_EXPLAIN'			=> 'Jos tämä vaihtoehto on käytössä, kenttä näytetään viestiketjun sivulla pienessä profiilissa.',
 	'DISPLAY_PROFILE_FIELD'			=> 'Näytä kenttä julkisesti profiilissa',
-	'DISPLAY_PROFILE_FIELD_EXPLAIN'	=> 'Tämä profiilissa oleva kenttä näytetään viestien katselussa/profiilissa/käyttäjälistassa/jne sivuilla.',
+	'DISPLAY_PROFILE_FIELD_EXPLAIN'	=> 'Profiilikenttä näytetään kaikissa paikoissa, jotka kuormituksen asetukset sallivat. Jos tämä asetetaan arvoon “Ei”, kenttä piilotetaan viestiketjun sivuilta, profiileista ja jäsenlistasta.',
 	'DROPDOWN_ENTRIES_EXPLAIN'		=> 'Laita vaihtoehdot nyt. Jokainen vaihtoehto omalle rivillensä',
 
 	'EDIT_DROPDOWN_LANG_EXPLAIN'	=> 'Huomaa, vaikka voit muuttaa vaihtoehtojen tekstiä ja voit lisätä vaihtoehtoja loppuun. Ei ole suositeltavaa lisätä uusia vaihtoehtoja jo käytössäolevien vaihtoehtojen väliin. Tämä voi aiheuttaa väärien vaihtoehtojen asettamisen käyttäjälle. Tämä voi tapahtua myös, jos poistat välissä olevia vaihtoehtoja. Vaihtoehtojen poistaminen lopusta muuttaa tämän valinnan tehneiden käyttäjien valinnan takaisin oletusarvoksi.',
@@ -107,7 +107,7 @@ $lang = array_merge($lang, array(
 	'FIRST_OPTION'				=> 'Ensimmäinen vaihtoehto',
 
 	'HIDE_PROFILE_FIELD'			=> 'Piilota profiilikenttä',
-	'HIDE_PROFILE_FIELD_EXPLAIN'	=> 'Piilottaa tämän kentän kaikilta muilta, paitsi ylläpitäjiltä ja valvojilta. Mikäli tämä on piilossa käyttäjän asetuksissa, vain ylläpitäjät voivat muokata.',
+	'HIDE_PROFILE_FIELD_EXPLAIN'	=> 'Piilottaa profiilikentän kaikilta muilta käyttäjiltä paitsi ylläpitäjiltä ja valvojilta, jotka näkevät kentän edelleen. Jos asetus “Näytä käyttäjän hallintapaneelissa” ei ole käytössä, käyttäjä ei näe tai voi muuttaa tätä kenttää, ja vain ylläpitäjät voivat muuttaa sitä.',
 
 	'INVALID_CHARS_FIELD_IDENT'	=> 'Kentän tunniste voi sisältää vain pieniä kirjaimia a-z ja _',
 	'INVALID_FIELD_IDENT_LEN'	=> 'Kentän tunniste saa olla enintään 17 merkin pituinen',
@@ -134,7 +134,7 @@ $lang = array_merge($lang, array(
 	'NUMBERS_ONLY'				=> 'Vain numerot (0-9)',
 
 	'PROFILE_BASIC_OPTIONS'		=> 'Perusvaihtoehdot',
-	'PROFILE_FIELD_ACTIVATED'	=> 'Profiilikenttä on aktivoitu',
+	'PROFILE_FIELD_ACTIVATED'	=> 'Profiilikenttä on otettu käyttöön',
 	'PROFILE_FIELD_DEACTIVATED'	=> 'Profiilikenttä on poistettu käytöstä',
 	'PROFILE_LANG_OPTIONS'		=> 'Kielikohtaiset vaihtoehdot',
 	'PROFILE_TYPE_OPTIONS'		=> 'Profiilin tyyppiin sidotut asetukset',
@@ -142,7 +142,7 @@ $lang = array_merge($lang, array(
 	'RADIO_BUTTONS'				=> 'Valintanapit',
 	'REMOVED_PROFILE_FIELD'		=> 'Profiilikenttä on poistettu.',
 	'REQUIRED_FIELD'			=> 'Pakollinen kenttä',
-	'REQUIRED_FIELD_EXPLAIN'	=> 'Pakota kentän täyttäminen tai anna käyttäjän määritellä. Mikäli kenttää ei näytetä rekisteröityessä, sen täyttäminen vaaditaan vasta profiilia muokatessa.',
+	'REQUIRED_FIELD_EXPLAIN'	=> 'Edellytä, että käyttäjä tai ylläpitäjä täyttää tai määrittää profiilikentän. Jos asetus “Näytä rekisteröityessä” ei ole käytössä, kenttä vaaditaan vasta, kun käyttäjä muokkaa profiiliaan.',
 	'ROWS'						=> 'Rivit',
 
 	'SAVE'							=> 'Tallenna',
@@ -157,8 +157,8 @@ $lang = array_merge($lang, array(
 	'STEP_2_EXPLAIN_EDIT'			=> 'Täällä voit muokata joitain yleisiä vaihtoehtoja.<br /><strong>Huomaa, että muutokset profiilikenttiin eivät vaikuta jo olemassaoleviin kenttiin, joita käyttäjät ovat täyttäneet.</strong>',
 	'STEP_2_TITLE_CREATE'			=> 'Profiilin tyyppiin sidotut vaihtoehdot',
 	'STEP_2_TITLE_EDIT'				=> 'Profiilin tyyppiin sidotut vaihtoehdot',
-	'STEP_3_EXPLAIN_CREATE'			=> 'Koska käytössäsi on enemmän kuin yksi kielipaketti, myös näiden kielien versiot tulisi täyttää. Profiilikenttä näytetään oletuskielen asetuksen mukaan ja halutessasi voit täyttää loput kielet myöhemmin.',
-	'STEP_3_EXPLAIN_EDIT'			=> 'Koska käytössäsi on enemmän kuin yksi kielipaketti, myös näiden kielien versiot tulisi täyttää. Profiilikenttä näytetään oletuskielellä.',
+	'STEP_3_EXPLAIN_CREATE'			=> 'Koska keskustelufoorumillesi on asennettu useampi kuin yksi kielipaketti, sinun tulee täyttää myös muiden kielten versiot. Jos et täytä niitä, tälle mukautetulle profiilikentälle käytetään oletuskielen asetusta. Voit täyttää loput kielet myös myöhemmin.',
+	'STEP_3_EXPLAIN_EDIT'			=> 'Koska keskustelufoorumillesi on asennettu useampi kuin yksi kielipaketti, voit nyt muuttaa tai lisätä myös muiden kielten versiot. Jos et lisää niitä, tälle mukautetulle profiilikentälle käytetään oletuskielen asetusta.',
 	'STEP_3_TITLE_CREATE'			=> 'Jäljellä olevat kielet',
 	'STEP_3_TITLE_EDIT'				=> 'Kielen määritelmät',
 	'STRING_DEFAULT_VALUE_EXPLAIN'	=> 'Laita oletusfraasi, joka näytetään käyttäjälle tai jätä tyhjäksi, jos haluat sen olevan tyhjänä.',

@@ -1,10 +1,10 @@
-Subject: Ilmoitus viestistä - "{TOPIC_TITLE}"
+Subject: Raportti viestistä - "{TOPIC_TITLE}"
 
 Hei {USERNAME},
 
-Viesti "{POST_SUBJECT}" sivustolla  "{SITENAME}" on ilmoitettu.
+Viesti "{POST_SUBJECT}" sivustolla "{SITENAME}" on raportoitu.
 
-Jos haluat katsoa ilmoitusta, klikkaa seuraavaa linkkiä:
+Jos haluat katsoa raporttia, klikkaa seuraavaa linkkiä:
 {U_VIEW_REPORT}
 
 Jos haluat katsoa viestiä, klikkaa seuraavaa linkkiä:

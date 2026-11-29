@@ -1,4 +1,4 @@
-Subject: Jäsenhakemus käyttäjäryhmään
+Subject: Jäsenhakemus ryhmään
 
 Hyvä {USERNAME},
 

@@ -53,19 +53,19 @@ $lang = array_merge($lang, array(
 
 	'BBCODE_INVALID_TAG_NAME'	=> 'Antamasi BBCode-tagin nimi on jo olemassa.',
 	'BBCODE_INVALID'			=> 'Käyttämäsi BBCode-muotoilu on rakenteeltaan epäkelpo.',
-	'BBCODE_INVALID_TEMPLATE'	=> 'Käyttämäsi BBCode pohja on virheellinen.',
+	'BBCODE_INVALID_TEMPLATE'	=> 'Käyttämäsi BBCoden malline on virheellinen.',
 	'BBCODE_TAG'				=> 'Tag',
 	'BBCODE_TAG_TOO_LONG'		=> 'Tagille antamasi nimi on liian pitkä. Ole hyvä ja lyhennä sitä.',
 	'BBCODE_TAG_DEF_TOO_LONG'	=> 'Tagille antamasi kuvaus on liian pitkä. Ole hyvä ja lyhennä sitä.',
 	'BBCODE_USAGE'				=> 'BBCoden käyttö',
-	'BBCODE_USAGE_EXAMPLE'		=> '[colour={COLOR}]{TEXT}[/colour]<br /><br />[font={TEXT1}]{TEXT2}[/font]',
+	'BBCODE_USAGE_EXAMPLE'		=> '[highlight={COLOR}]{TEXT}[/highlight]<br /><br />[font={SIMPLETEXT1}]{SIMPLETEXT2}[/font]',
 	'BBCODE_USAGE_EXPLAIN'		=> 'Tässä määrittelet, kuinka BBCode otetaan käyttöön viesteissä. Vaihda jokainen muuttuja asiaankuuluvalla merkillä (%sKatso alhaalta%s)',
 
 	'EXAMPLE'						=> 'Esimerkki:',
 	'EXAMPLES'						=> 'Esimerkit:',
 
 	'HTML_REPLACEMENT'				=> 'HTML:n korvaus',
-	'HTML_REPLACEMENT_EXAMPLE'		=> '&lt;font color="{COLOR}"&gt;{TEXT}&lt;/font&gt;<br /><br />&lt;font face="{TEXT1}"&gt;{TEXT2}&lt;/font&gt;',
+	'HTML_REPLACEMENT_EXAMPLE'		=> '&lt;span style="background-color: {COLOR};"&gt;{TEXT}&lt;/span&gt;<br /><br />&lt;span style="font-family: {SIMPLETEXT1};"&gt;{SIMPLETEXT2}&lt;/span&gt;',
 	'HTML_REPLACEMENT_EXPLAIN'		=> 'Täällä voit määritellä oletuksen HTML:n korvaamiselle (Jokaisella mallineella voi olla oma HTML-korvaus). Älä unohda laittaa yläpuolella käytettyjä merkkejä takaisin!',
 
 	'TOKEN'					=> 'Merkki',
@@ -90,8 +90,8 @@ $lang = array_merge($lang, array(
 
 // Smilies and topic icons
 $lang = array_merge($lang, array(
-	'ACP_ICONS_EXPLAIN'		=> 'Tällä sivulla voit lisätä, poistaa ja muokata kuvakkeita, joita käyttäjät voivat laittaa aloittamiinsa viestiketjuihin. Nämä kuvakkeet näytetään yleensä viestin otsikon yhteydessä. Voit myös luoda ja asentaa uusia kuvakkeita.',
-	'ACP_SMILIES_EXPLAIN'	=> 'Hymiöt tai emootiot ovat yleensä pieniä ja joskus myös animoituja kuvakkeita, joita käytetään kuvaamassa tunnetiloja. Tällä sivulla voit lisätä, poistaa ja muokata hymiöitä, joita käyttäjät voivat laittaa viesteihinsä. Voit myös asentaa ja luoda uusia hymiöitä.',
+	'ACP_ICONS_EXPLAIN'		=> 'Tällä sivulla voit lisätä, poistaa ja muokata kuvakkeita, joita käyttäjät voivat lisätä viestiketjuihinsa tai viesteihinsä. Nämä kuvakkeet näytetään yleensä viestiketjujen otsikoiden vieressä keskustelualueen listauksessa tai viestien otsikoiden vieressä viestiketjujen listauksissa. Voit myös asentaa ja luoda uusia kuvakepaketteja.',
+	'ACP_SMILIES_EXPLAIN'	=> 'Hymiöt eli emootiot ovat yleensä pieniä, joskus animoituja kuvia, joilla ilmaistaan tunnetilaa. Tällä sivulla voit lisätä, poistaa ja muokata hymiöitä, joita käyttäjät voivat käyttää viesteissään ja yksityisviesteissään. Voit myös asentaa ja luoda uusia hymiöpaketteja.',
 	'ADD_SMILIES'			=> 'Lisää useita hymiöitä',
 	'ADD_SMILEY_CODE'		=> 'Lisää hymiökoodia',
 	'ADD_ICONS'				=> 'Lisää useita kuvakkeita',
@@ -201,27 +201,27 @@ $lang = array_merge($lang, array(
 
 // Word censors
 $lang = array_merge($lang, array(
-	'ACP_WORDS_EXPLAIN'		=> 'Tässä hallintapaneelissa voit lisätä, muokata ja poistaa sanoja, jotka sensuroidaan automaattisesti. Käyttäjät voivat kuitenkin rekisteröidä tunnuksia, joissa on kiellettyjä sanoja. Jokerimerkkien (*) käyttö nimissä on sallittua.',
+	'ACP_WORDS_EXPLAIN'		=> 'Tässä hallintapaneelissa voit lisätä, muokata ja poistaa sanoja, jotka sensuroidaan automaattisesti keskustelufoorumillasi. Käyttäjät voivat silti rekisteröityä käyttäjätunnuksilla, jotka sisältävät näitä sanoja. Sanakentässä voi käyttää jokerimerkkejä (*), esimerkiksi *test* täsmää sanaan detestable, test* sanaan testing ja *test sanaan detest.',
 	'ADD_WORD'				=> 'Lisää uusi sana',
 
-	'EDIT_WORD'		=> 'Muokkaa sanojen sensurointia',
+	'EDIT_WORD'		=> 'Muokkaa sanasensuuria',
 	'ENTER_WORD'	=> 'Sinun täytyy antaa sana ja sen korvaava sana',
 
 	'NO_WORD'	=> 'Et ole valinnut sanaa muokattavaksi',
 
 	'REPLACEMENT'	=> 'Korvaus',
 
-	'UPDATE_WORD'	=> 'Päivitä sanojen sensurointi',
+	'UPDATE_WORD'	=> 'Päivitä sanasensuuri',
 
 	'WORD'				=> 'Sana',
-	'WORD_ADDED'		=> 'Sensuroitava sana on lisätty',
-	'WORD_REMOVED'		=> 'Valitsemasi sana on poistettu',
-	'WORD_UPDATED'		=> 'Valitsemasi sana on päivitetty',
+	'WORD_ADDED'		=> 'Sanasensuuri on lisätty',
+	'WORD_REMOVED'		=> 'Valitsemasi sanasensuuri on poistettu',
+	'WORD_UPDATED'		=> 'Valitsemasi sanasensuuri on päivitetty',
 ));
 
 // Ranks
 $lang = array_merge($lang, array(
-	'ACP_RANKS_EXPLAIN'		=> 'Tällä lomakkeella voi lisätä, muokata, katsoa ja poistaa arvonimiä. Voit myös luoda mukautettuja arvonimiä, jota voit antaa käyttäjille käyttäjien hallinnassa.',
+	'ACP_RANKS_EXPLAIN'		=> 'Tällä lomakkeella voit lisätä, muokata, katsoa ja poistaa arvonimiä. Voit myös luoda erityisiä arvonimiä, joita voit antaa käyttäjille käyttäjien hallinnassa.',
 	'ADD_RANK'				=> 'Lisää uusi arvonimi',
 
 	'MUST_SELECT_RANK'		=> 'Valitse arvonimi.',
@@ -231,7 +231,7 @@ $lang = array_merge($lang, array(
 	'NO_UPDATE_RANKS'		=> 'Arvonimen poisto onnistui, mutta käyttäjiä, joilla tämä oli käytössä, ei ole päivitetty. Näiden käyttäjien arvonimi täytyy muuttaa manuaalisesti.',
 
 	'RANK_ADDED'			=> 'Arvonimi on lisätty.',
-	'RANK_IMAGE'			=> 'Arvon kuvake',
+	'RANK_IMAGE'			=> 'Arvonimen kuvake',
 	'RANK_IMAGE_EXPLAIN'	=> 'Anna pieni kuvake arvonimelle. Kuvan polku on suhteessa phpBB:n juurihakemistoon.',
 	'RANK_IMAGE_IN_USE'		=> '(Käytössä)',
 	'RANK_MINIMUM'			=> 'Vähimmäismäärä viestejä',
@@ -243,11 +243,11 @@ $lang = array_merge($lang, array(
 
 // Disallow Usernames
 $lang = array_merge($lang, array(
-	'ACP_DISALLOW_EXPLAIN'	=> 'Täällä voit määritellä käyttäjätunnuksia, joiden käyttö ei ole sallittu. Kielletyissä nimimerkeissä voi käyttää myös erikoismerkkiä *.',
-	'ADD_DISALLOW_EXPLAIN'	=> 'Voit käyttää tähtimerkkiä (*) korvaamassa mitä tahansa muuta kirjoitusmerkkiä',
+	'ACP_DISALLOW_EXPLAIN'	=> 'Täällä voit määritellä käyttäjätunnuksia, joiden käyttö ei ole sallittu. Kielletyissä käyttäjätunnuksissa voi käyttää myös jokerimerkkiä *.',
+	'ADD_DISALLOW_EXPLAIN'	=> 'Voit kieltää käyttäjätunnuksen käyttämällä jokerimerkkiä * vastaamaan mitä tahansa merkkiä.',
 	'ADD_DISALLOW_TITLE'	=> 'Lisää kielletty käyttäjätunnus',
 
-	'DELETE_DISALLOW_EXPLAIN'	=> 'Voit poistaa kielletyn nimimerkin valitsemalla sen tästä listasta ja valitsemalla "lähetä"',
+	'DELETE_DISALLOW_EXPLAIN'	=> 'Voit poistaa kielletyn käyttäjätunnuksen valitsemalla sen tästä listasta ja napsauttamalla Lähetä-painiketta.',
 	'DELETE_DISALLOW_TITLE'		=> 'Poista kielletty käyttäjätunnus',
 	'DISALLOWED_ALREADY'		=> 'Antamasi nimi on jo kielletty.',
 	'DISALLOWED_DELETED'		=> 'Kielletty käyttäjätunnus on poistettu',
@@ -259,30 +259,30 @@ $lang = array_merge($lang, array(
 
 // Reasons
 $lang = array_merge($lang, array(
-	'ACP_REASONS_EXPLAIN'	=> 'Täällä voit hallita syitä, joita käytetään ilmoituksissa ja hylkäyksissä, kun hylkäät viestin. Oletussyy on merkitty tähtimerkillä (*) ja et voi poistaa sitä, sillä sitä käytetään, jos mikään muu syy ei päde.',
+	'ACP_REASONS_EXPLAIN'	=> 'Täällä voit hallita syitä, joita käytetään raporteissa ja hylkäysviesteissä, kun hylkäät viestejä. Yhtä oletussyytä (merkitty *-merkillä) et voi poistaa. Sitä käytetään yleensä mukautetuissa viesteissä, jos mikään muu syy ei sovi.',
 	'ADD_NEW_REASON'		=> 'Lisää uusi syy',
 	'AVAILABLE_TITLES'		=> 'Saatavilla olevat lokalisoidut syiden otsikot',
 
 	'IS_NOT_TRANSLATED'			=> 'Tätä syytä <strong>ei</strong> ole lokalisoitu',
-	'IS_NOT_TRANSLATED_EXPLAIN'	=> 'Tätä syytä <strong>ei</strong> ole lokalisoitu. Mikäli haluat lokalisoida tämän sinun tulee tehdä se oikeaan avaimeen ilmoituksen syiden hallinnassa.',
+	'IS_NOT_TRANSLATED_EXPLAIN'	=> 'Tätä syytä <strong>ei</strong> ole lokalisoitu. Jos haluat antaa lokalisoidun muodon, määritä oikea avain kielitiedostojen raporttien syiden osiosta.',
 	'IS_TRANSLATED'				=> 'Tämä syy on lokalisoitu',
-	'IS_TRANSLATED_EXPLAIN'		=> 'Tämä syy on lokalisoitu. Mikäli tässä antamasi otsikko on määritelty kielitiedostoissa ilmoituksen syyt osiossa. Lokalisoitu versio tästä syystä pidetään käytössä.',
+	'IS_TRANSLATED_EXPLAIN'		=> 'Tämä syy on lokalisoitu. Jos tässä antamasi otsikko on määritelty kielitiedostojen raporttien syiden osiossa, käytetään otsikon ja kuvauksen lokalisoitua muotoa.',
 
 	'NO_REASON'					=> 'Syytä ei löytynyt',
 	'NO_REASON_INFO'			=> 'Sinun täytyy antaa otsikko ja kuvaus tälle syylle.',
 	'NO_REMOVE_DEFAULT_REASON'	=> 'Et voi poistaa tätä oletus syytä "Muu".',
 
-	'REASON_ADD'				=> 'Lisää ilmoituksen/hylkäyksen syitä',
-	'REASON_ADDED'				=> 'Ilmoituksen ja hylkäyksen syy on lisätty',
+	'REASON_ADD'				=> 'Lisää raportin/hylkäyksen syy',
+	'REASON_ADDED'				=> 'Raportin ja hylkäyksen syy on lisätty',
 	'REASON_ALREADY_EXIST'		=> 'Tällä otsikollaoleva syy on jo olemassa. Ole hyvä ja anna uusi otsikko.',
 	'REASON_DESCRIPTION'		=> 'Syyn kuvaus',
 	'REASON_DESC_TRANSLATED'	=> 'Näytettävän syyn kuvaus',
-	'REASON_EDIT'				=> 'Muokkaa ilmoitusten/hylkäysten syitä',
+	'REASON_EDIT'				=> 'Muokkaa raportin/hylkäyksen syytä',
 	'REASON_EDIT_EXPLAIN'		=> 'Täällä voit lisätä tai muokata syitä. Mikäli tästä syystä on olemassa lokalisoitu versio, sitä käytetään tämän tilalla.',
-	'REASON_REMOVED'			=> 'Ilmoitus/hylkäys on poistettu',
+	'REASON_REMOVED'			=> 'Raportin ja hylkäyksen syy on poistettu',
 	'REASON_TITLE'				=> 'Syyn otsikko',
 	'REASON_TITLE_TRANSLATED'	=> 'Näkyvissä oleva otsikko syylle',
-	'REASON_UPDATED'			=> 'Ilmoituksen ja hylkäyksen syy on lisätty',
+	'REASON_UPDATED'			=> 'Raportin ja hylkäyksen syy on päivitetty',
 
-	'USED_IN_REPORTS'		=> 'Ilmoituksien lukumäärä',
+	'USED_IN_REPORTS'		=> 'Käytetty raporteissa',
 ));

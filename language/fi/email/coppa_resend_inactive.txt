@@ -2,7 +2,7 @@ Subject: Tervetuloa {SITENAME} -keskustelufoorumeille
 
 {WELCOME_MSG}
 
-Yhdysvaltain COPPA-lain mukaisesti käyttäjätunnuksesi on suljettu, kunnes saamme vahvistuksen.
+Yhdysvaltain COPPA-lain mukaisesti käyttäjätunnuksesi on tällä hetkellä aktivoimaton.
 
 Ole hyvä ja tulosta tämä lomake paperille ja pyydä vanhempiasi tai holhoajaasi allekirjoittamaan ja lisäämään päiväys. Lähetä täytetty lomake faksilla:
 

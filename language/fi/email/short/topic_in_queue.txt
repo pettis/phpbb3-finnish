@@ -1,13 +1,13 @@
-Subject: Aihe odottaa hyväksyntää - "{TOPIC_TITLE}"
+Subject: Viestiketju odottaa hyväksyntää - "{TOPIC_TITLE}"
 
 Hei {USERNAME},
 
-Aihe "{TOPIC_TITLE}" sivustolla "{SITENAME}" odottaa hyväksyntää.
+Viestiketju "{TOPIC_TITLE}" sivustolla "{SITENAME}" odottaa hyväksyntää.
 
-Jos haluat katsoa aihetta, klikkaa seuraavaa linkkiä:
+Jos haluat katsoa viestiketjua, klikkaa seuraavaa linkkiä:
 {U_VIEW_TOPIC}
 
-Jos tahdot katsoa forumia, klikkaa seuraavaa linkkiä:
+Jos haluat katsoa keskustelualuetta, klikkaa seuraavaa linkkiä:
 {U_FORUM}
 
 {EMAIL_SIG}

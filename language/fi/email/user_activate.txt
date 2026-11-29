@@ -2,7 +2,7 @@ Subject: Aktivoi tunnuksesi uudelleen
 
 Terve {USERNAME},
 
-Käyttäjätunnuksesi "{SITENAME}" -sivustolla on suljettu ja vaatii uudelleenaktivointia. Tämä tapahtui todennäköisesti siksi, koska muokkasit profiiliasi. Aktivoidaksesi tunnuksesi uudelleen, napsauta alapuolella olevaa linkkiä:
+Käyttäjätunnuksesi aktivointi "{SITENAME}" -sivustolla on poistettu. Tämä tapahtui todennäköisesti siksi, koska muokkasit profiiliasi. Aktivoidaksesi tunnuksesi uudelleen, napsauta alapuolella olevaa linkkiä:
 
 {U_ACTIVATE}
 

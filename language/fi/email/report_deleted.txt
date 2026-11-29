@@ -1,7 +1,7 @@
-Subject: Ilmoitus on suljettu - {POST_SUBJECT}
+Subject: Raportti on poistettu - {POST_SUBJECT}
 
 Terve {USERNAME},
 
-Sait tämän viestin, koska ilmoituksesi viestistä "{POST_SUBJECT}" joka on ketjussa "{TOPIC_TITLE}", {SITENAME}-sivustolla on poistettu valvojan tai ylläpitäjän toimesta.
+Sait tämän viestin, koska viestistä "{POST_SUBJECT}" viestiketjussa "{TOPIC_TITLE}" sivustolla {SITENAME} tekemäsi raportti on poistettu valvojan tai ylläpitäjän toimesta.
 
 {EMAIL_SIG}

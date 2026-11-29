@@ -2,9 +2,9 @@ Subject: Yksityisviestin raportti - "{SUBJECT}"
 
 Hei {USERNAME},
 
-Saat tämän ilmoituksen koska yksityisviesti "{SUBJECT}" tekijä "{AUTHOR_NAME}" sivulla "{SITENAME}" on raportoitu.
+Saat tämän ilmoituksen, koska yksityisviesti "{SUBJECT}" käyttäjältä "{AUTHOR_NAME}" sivustolla "{SITENAME}" on raportoitu.
 
-Jos haluat katsoa raporttia, klikkaa seuraavaa linkkiä
+Jos haluat katsoa raporttia, klikkaa seuraavaa linkkiä:
 {U_VIEW_REPORT}
 
 {EMAIL_SIG}

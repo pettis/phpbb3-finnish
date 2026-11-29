@@ -2,9 +2,7 @@ Subject: Olet saanut uuden yksityisviestin
 
 Terve {USERNAME},
 
-Olet saanut uuden yksityisviestin {SITENAME} -sivustolla käyttäjältä {AUTHOR_NAME}. 
-Viestin otsikko:
-
+Olet saanut uuden yksityisviestin {SITENAME} -sivustolla käyttäjältä {AUTHOR_NAME}. Viestin otsikko:
 {SUBJECT}
 
 Voit katsoa viestin napsauttamalla alapuolella olevaa linkkiä:

@@ -46,7 +46,7 @@ $lang = array_merge($lang, array(
 
 	// Support page
 	'SUPPORT_TITLE'		=> 'Tuki',
-	'SUPPORT_BODY'		=> 'phpBB3:lle tarjotaan ilmaiseksi täydellinen tuotetuki viimeisimmälle stabiilille versiolle. Tähän kuuluu:</p><ul><li>asennus</li><li>konfigurointi</li><li>tekniset kysymykset</li><li>mahdolliset ongelmat ohjemistovirheiden kanssa</li><li>päivittäminen julkaisukandidaateista (RC) uusimpaan vakaaseen versioon</li><li>muunnos phpBB 2.0.x -versiosta phpBB3-versioon</li><li>muunnos toisista ohjelmista phpBB3-versioon (ole hyvä ja katso <a href="https://www.phpbb.com/community/viewforum.php?f=486">muuntajien foorumi</a>)</li></ul><p>Suosittelemme käyttäjille, jotka käyttävät phpBB3-betaversioita poistamaan asennuksensa ja korvaamaan sen puhtaalla asennuksella uusimmasta phpBB3-versiosta.</p><h2>MODit / tyylit</h2><p>MODeihin liittyvistä ongelmista olkaa hyvä ja kirjoittakaa viesti <a href="https://www.phpbb.com/community/viewforum.php?f=451">laajennosten foorumille</a>.<br />Tyyleihin liittyvissä ongelmissa, teemoissa, mallineissa ja kuvapaketeissa olkaa hyvä ja kirjoittakaa <a href="https://www.phpbb.com/community/viewforum.php?f=471">tyylien foorumille</a>.<br /><br />Mikäli kysymys koskee jotain tiettyä pakettia, olkaa hyvä ja kirjoittakaa suoraan sen paketin omaan viestiketjuun.</p><h2>Lisätietoa käyttötuesta</h2><p><a href="https://www.phpbb.com/support/">Tukialue</a><br /><a href="https://www.phpbb.com/support/docs/en/3.3/ug/quickstart/">pikaopas aloitukseen</a><br /><br />Varmistaaksesi, että foorumisi pysyy ajan tasalla ja saadaksesi uutiset uusimmista versioista, seuraa meitä <a href="https://www.x.com/phpbb/">X:ssä</a> ja <a href="https://www.facebook.com/phpbb/">Facebookissa</a><br /><br />',
+	'SUPPORT_BODY'		=> 'phpBB3:lle tarjotaan ilmaiseksi täydellinen tuotetuki viimeisimmälle stabiilille versiolle. Tähän kuuluu:</p><ul><li>asennus</li><li>konfigurointi</li><li>tekniset kysymykset</li><li>ohjelmistovirheisiin liittyvät mahdolliset ongelmat</li><li>päivittäminen julkaisukandidaateista (RC) uusimpaan vakaaseen versioon</li><li>muunnos phpBB 2.0.x -versiosta phpBB3-versioon</li><li>muunnos toisista ohjelmista phpBB3-versioon (ole hyvä ja katso <a href="https://www.phpbb.com/community/viewforum.php?f=486">muuntajien keskustelualue</a>)</li></ul><p>Suosittelemme käyttäjille, jotka käyttävät phpBB3-betaversioita poistamaan asennuksensa ja korvaamaan sen puhtaalla asennuksella uusimmasta phpBB3-versiosta.</p><h2>Laajennukset / tyylit</h2><p>Laajennuksiin liittyvissä ongelmissa kirjoita viesti sopivalle <a href="https://www.phpbb.com/community/viewforum.php?f=451">laajennusten keskustelualueelle</a>.<br />Tyyleihin, mallineisiin ja teemoihin liittyvissä ongelmissa kirjoita sopivalle <a href="https://www.phpbb.com/community/viewforum.php?f=471">tyylien keskustelualueelle</a>.<br /><br />Jos kysymys koskee jotain tiettyä pakettia, kirjoita suoraan sen paketin omaan viestiketjuun.</p><h2>Tuen saaminen</h2><p><a href="https://www.phpbb.com/support/">Tukialue</a><br /><a href="https://www.phpbb.com/support/docs/en/3.3/ug/quickstart/">pikaopas aloitukseen</a><br /><br />Pysyäksesi ajan tasalla uusimmista uutisista ja julkaisuista seuraa meitä <a href="https://www.x.com/phpbb/">X:ssä</a> ja <a href="https://www.facebook.com/phpbb/">Facebookissa</a><br /><br />',
 
 	// License
 	'LICENSE_TITLE'		=> 'General Public License',
@@ -77,7 +77,7 @@ $lang = array_merge($lang, array(
 
 	<p>Vain palvelimesi tukemat tietokannat näytetään.',
 
-	'ACP_LINK'	=> 'Vie minut <a href="%1$s">hallintapaneeliin</a>',
+	'ACP_LINK'	=> 'Vie minut <a href="%1$s">ylläpidon hallintapaneeliin</a>',
 
 	'INSTALL_PHPBB_INSTALLED'		=> 'phpBB on jo asennettu.',
 	'INSTALL_PHPBB_NOT_INSTALLED'	=> 'phpBB ei ole vielä asennettu.',
@@ -88,17 +88,17 @@ $lang = array_merge($lang, array(
 	// Filesystem requirements
 	'FILE_NOT_EXISTS'						=> 'Tiedostoa ei löydy',
 	'FILE_NOT_EXISTS_EXPLAIN'				=> 'Asentaaksesi phpBB:n, tiedosto %1$s tulee olla olemassa.',
-	'FILE_NOT_EXISTS_EXPLAIN_OPTIONAL'		=> 'On suositeltavaa, että tiedosto %1$s on olemassa, jotta foorumin käyttökokemus olisi parempi.',
+	'FILE_NOT_EXISTS_EXPLAIN_OPTIONAL'		=> 'On suositeltavaa, että tiedosto %1$s on olemassa, jotta keskustelufoorumin käyttökokemus olisi parempi.',
 	'FILE_NOT_WRITABLE'						=> 'Tiedostoon ei voida kirjoittaa',
 	'FILE_NOT_WRITABLE_EXPLAIN'				=> 'Jotta phpBB voidaan asentaa, tiedostoon %1$s pitää pystyä kirjoittamaan.',
-	'FILE_NOT_WRITABLE_EXPLAIN_OPTIONAL'	=> 'On suositeltavaa, että tiedostoon %1$s voi kirjoittaa, jotta foorumin käyttökokemus olisi parempi.',
+	'FILE_NOT_WRITABLE_EXPLAIN_OPTIONAL'	=> 'On suositeltavaa, että tiedostoon %1$s voi kirjoittaa, jotta keskustelufoorumin käyttökokemus olisi parempi.',
 
 	'DIRECTORY_NOT_EXISTS'						=> 'Hakemistoa ei löydy',
 	'DIRECTORY_NOT_EXISTS_EXPLAIN'				=> 'Asentaaksesi phpBB:n, hakemisto %1$s tulee olla olemassa',
-	'DIRECTORY_NOT_EXISTS_EXPLAIN_OPTIONAL'		=> 'On suositeltavaa, että hakemisto %1$s on olemassa, jotta foorumin käyttökokemus olisi parempi.',
+	'DIRECTORY_NOT_EXISTS_EXPLAIN_OPTIONAL'		=> 'On suositeltavaa, että hakemisto %1$s on olemassa, jotta keskustelufoorumin käyttökokemus olisi parempi.',
 	'DIRECTORY_NOT_WRITABLE'					=> 'Hakemistoon ei voida kirjoittaa',
 	'DIRECTORY_NOT_WRITABLE_EXPLAIN'			=> 'Jotta phpBB voidaan asentaa, hakemistoon %1$s tulee voida kirjoittaa.',
-	'DIRECTORY_NOT_WRITABLE_EXPLAIN_OPTIONAL'	=> 'On suositeltavaa, että hakemistoon %1$s voi kirjoittaa, jotta foorumin käyttökokemus olisi parempi.',
+	'DIRECTORY_NOT_WRITABLE_EXPLAIN_OPTIONAL'	=> 'On suositeltavaa, että hakemistoon %1$s voi kirjoittaa, jotta keskustelufoorumin käyttökokemus olisi parempi.',
 
 	// Server requirements
 	'PHP_VERSION_REQD'					=> 'PHP versio',
@@ -106,11 +106,11 @@ $lang = array_merge($lang, array(
 	'PHP_GETIMAGESIZE_SUPPORT'			=> 'PHP:n getimagesize() -funktio tarvitaan',
 	'PHP_GETIMAGESIZE_SUPPORT_EXPLAIN'	=> 'Jotta phpBB toimisi oikein, getimagesize funktion tulee olla käytettävissä.',
 	'PCRE_UTF_SUPPORT'					=> 'PCRE UTF-8 tuki',
-	'PCRE_UTF_SUPPORT_EXPLAIN'			=> 'phpBB ei toimi, jos PHP-asennuksesi ei ole käännetty UTF-8 tuella PCRE laajennoksessa.',
+	'PCRE_UTF_SUPPORT_EXPLAIN'			=> 'phpBB ei toimi, jos PHP-asennuksesi ei ole käännetty UTF-8-tuella PCRE-laajennuksessa.',
 	'PHP_JSON_SUPPORT'					=> 'PHP JSON-tuki',
-	'PHP_JSON_SUPPORT_EXPLAIN'			=> 'Jotta phpBB toimisi oikein, PHP:n JSON-laajennos tulee olla käytettävissä.',
+	'PHP_JSON_SUPPORT_EXPLAIN'			=> 'Jotta phpBB toimisi oikein, PHP:n JSON-laajennus tulee olla käytettävissä.',
 	'PHP_XML_SUPPORT'					=> 'PHP XML/DOM-tuki',
-	'PHP_XML_SUPPORT_EXPLAIN'			=> 'Jotta phpBB toimisi oikein, PHP XML/DOM-laajennos tulee olla käytettävissä.',
+	'PHP_XML_SUPPORT_EXPLAIN'			=> 'Jotta phpBB toimisi oikein, PHP:n XML/DOM-laajennuksen tulee olla käytettävissä.',
 	'PHP_SUPPORTED_DB'					=> 'Tuetut tietokannat',
 	'PHP_SUPPORTED_DB_EXPLAIN'			=> 'Sinulla tulee olla ainakin yksi PHP:ssä tuettu tietokanta. Jos tietokantamoduuleita ei ole käytettävissä, sinun tulee otta yhteyttä kotisivutilasi palveluntarjoajaan tai tarkastaa asiaan liittyvät PHP-asennuksen dokumentaatiot saadaksesi apua.',
 
@@ -134,7 +134,7 @@ $lang = array_merge($lang, array(
 	//
 	// Admin data
 	//
-	'STAGE_ADMINISTRATOR'	=> 'Ylläpidon tiedot',
+	'STAGE_ADMINISTRATOR'	=> 'Ylläpitäjän tiedot',
 
 	// Form labels
 	'ADMIN_CONFIG'				=> 'Ylläpitäjän määrittely',
@@ -156,10 +156,10 @@ $lang = array_merge($lang, array(
 	// Board data
 	//
 	// Form labels
-	'BOARD_CONFIG'		=> 'Foorumin asetukset',
+	'BOARD_CONFIG'		=> 'Keskustelufoorumin asetukset',
 	'DEFAULT_LANGUAGE'	=> 'Oletuskieli',
-	'BOARD_NAME'		=> 'Title of the board',
-	'BOARD_DESCRIPTION'	=> 'Foorumin lyhyt kuvaus',
+	'BOARD_NAME'		=> 'Keskustelufoorumin otsikko',
+	'BOARD_DESCRIPTION'	=> 'Keskustelufoorumin lyhyt kuvaus',
 
 	//
 	// Database data
@@ -183,7 +183,7 @@ $lang = array_merge($lang, array(
 	// Database options
 	'DB_OPTION_MSSQL_ODBC'	=> 'MSSQL Server 2000+ ODBC:n kautta',
 	'DB_OPTION_MSSQLNATIVE'	=> 'MSSQL Server 2005+ [ Natiivi ]',
-	'DB_OPTION_MYSQLI'		=> 'MySQL MySQLi-laajennoksella',
+	'DB_OPTION_MYSQLI'		=> 'MySQL MySQLi-laajennuksella',
 	'DB_OPTION_ORACLE'		=> 'Oracle',
 	'DB_OPTION_POSTGRES'	=> 'PostgreSQL',
 	'DB_OPTION_SQLITE3'		=> 'SQLite 3',
@@ -194,13 +194,13 @@ $lang = array_merge($lang, array(
 	'INST_ERR_DB_INVALID_PREFIX'	=> 'Antamasi etuliite ei ole oikein. Sen täytyy alkaa kirjaimella ja saa sisältää ainoastaan kirjaimia, numeroita ja alaviivoja.',
 	'INST_ERR_PREFIX_TOO_LONG'		=> 'Antamasi taulun etuliite on liian pitkä. Se saa olla korkeintaan %d merkkiä.',
 	'INST_ERR_DB_NO_NAME'			=> 'Tietokannan nimeä ei ole määritelty.',
-	'INST_ERR_DB_FORUM_PATH'		=> 'Määrittelemäsi tietokantatiedosto on foorumisi hakemistossa. Sinun tulee sijoittaa tämä tiedosto hakemistoon, joka ei suoraan web-hakemistosta verkkoon näkyvissä.',
+	'INST_ERR_DB_FORUM_PATH'		=> 'Määrittelemäsi tietokantatiedosto sijaitsee keskustelufoorumisi hakemistopuussa. Sinun tulisi sijoittaa tämä tiedosto paikkaan, johon ei pääse verkon kautta.',
 	'INST_ERR_DB_CONNECT'			=> 'Tietokantaan yhdistäminen ei onnistunut. Tarkista virheilmoitus alta.',
 	'INST_ERR_DB_NO_WRITABLE'		=> 'Sekä tietokantaan että sen sisältävään hakemistoon tulee voida kirjoittaa.',
 	'INST_ERR_DB_NO_ERROR'			=> 'Virheilmoitusta ei annettu.',
 	'INST_ERR_PREFIX'				=> 'Tietokantataulut antamallasi etuliitteellä ovat jo olemassa. Anna joku toinen vaihtoehto.',
-	'INST_ERR_DB_NO_MYSQLI'			=> 'Tällä koneella käytössä oleva MySQL-versio ei ole yhteensopiva valitsemasi "MySQL, MySQLi-laajennuksen tuella" -vaihtoehdon kanssa. Ole hyvä ja yritä "MySQL"-vaihtoehtoa.',
-	'INST_ERR_DB_NO_SQLITE3'		=> 'Tällä koneella oleva SQLite-laajennos on liian vanha. Se tulee päivittää vähintään versioon 3.6.15.',
+	'INST_ERR_DB_NO_MYSQLI'			=> 'Tällä koneella käytössä oleva MySQL-versio ei ole yhteensopiva valitsemasi "MySQL MySQLi-laajennuksella" -vaihtoehdon kanssa. Ole hyvä ja yritä "MySQL"-vaihtoehtoa.',
+	'INST_ERR_DB_NO_SQLITE3'		=> 'Tällä koneella oleva SQLite-laajennus on liian vanha. Se tulee päivittää vähintään versioon 3.6.15.',
 	'INST_ERR_DB_NO_ORACLE'			=> 'Tällä koneella oleva Oracle-versio vaatii että määrittelet <var>NLS_CHARACTERSET</var>-parametrin arvoksi <var>UTF8</var>. Voit joko päivittää asennuksesi versioksi 9.2+ tai vaihtaa parametrin.',
 	'INST_ERR_DB_NO_POSTGRES'		=> 'Valitsemasi tietokanta ei ole luotu käyttäen <var>UNICODE</var> tai <var>UTF8</var> merkistökoodausta. Kokeile asentamista tietokannalla, jossa on <var>UNICODE</var> tai <var>UTF8</var> merkistökoodaus.',
 	'INST_SCHEMA_FILE_NOT_WRITABLE'	=> 'Tietokannan tauluun ei voida kirjoittaa',
@@ -231,20 +231,20 @@ $lang = array_merge($lang, array(
 // Default database schema entries...
 $lang = array_merge($lang, array(
 	'CONFIG_BOARD_EMAIL_SIG'		=> 'Terveisin, ylläpito',
-	'CONFIG_SITE_DESC'				=> 'Lyhyt kuvaus foorumistasi',
+	'CONFIG_SITE_DESC'				=> 'Lyhyt kuvaus keskustelufoorumistasi',
 	'CONFIG_SITENAME'				=> 'verkkotunnuksesi.com',
 
-	'DEFAULT_INSTALL_POST'			=> '<t>Tämä on malli phpBB3-viestistä. Voit halutessasi poistaa tämän viestin, viestiketjun tai vaikka koko alueen, koska kaikki näyttäisi toimivan oikein! Asennuksen aikana ensimmäiselle ketegorialle ja alueelle annettiin yleisesti toimivat oikeudet. Mikäli poistat nämä alueet, joudut antamaan oikeudet käsin luomillesi alueille. Alue ja kategoria kannattaa vain nimetä uudelleen ja kopioida siitä toimivat oikeudet ja asetukset uusille alueille. Pidä hauskaa!</t>',
+	'DEFAULT_INSTALL_POST'			=> '<t>Tämä on esimerkkiviesti phpBB3-asennuksessasi. Kaikki näyttää toimivan. Voit halutessasi poistaa tämän viestin ja jatkaa keskustelufoorumisi määrittämistä. Asennuksen aikana ensimmäiselle kategoriallesi ja ensimmäiselle keskustelualueellesi annettiin sopivat oikeudet ennalta määritetyille ryhmille: ylläpitäjät, botit, yleisvalvojat, vierailijat, rekisteröityneet käyttäjät ja rekisteröidyt COPPA-käyttäjät. Jos poistat myös ensimmäisen kategoriasi ja ensimmäisen keskustelualueesi, muista antaa oikeudet kaikille näille ryhmille kaikissa uusissa kategorioissa ja keskustelualueilla, jotka luot. Ensimmäinen kategoria ja ensimmäinen keskustelualue kannattaa nimetä uudelleen ja kopioida niiden oikeudet, kun luot uusia kategorioita ja keskustelualueita. Pidä hauskaa!</t>',
 
 	'FORUMS_FIRST_CATEGORY'			=> 'Ensimmäinen kategoriasi',
-	'FORUMS_TEST_FORUM_DESC'		=> 'Ensimmäisen foorumin kuvaus.',
-	'FORUMS_TEST_FORUM_TITLE'		=> 'Ensimmäinen foorumisi',
+	'FORUMS_TEST_FORUM_DESC'		=> 'Ensimmäisen keskustelualueesi kuvaus.',
+	'FORUMS_TEST_FORUM_TITLE'		=> 'Ensimmäinen keskustelualueesi',
 
 	'RANKS_SITE_ADMIN_TITLE'		=> 'Ylläpitäjä',
 	'REPORT_WAREZ'					=> 'Viestissä on linkkejä laittomuuksiin- tai piraattituotteisiin.',
-	'REPORT_SPAM'					=> 'Ilmoitetun viestin ainoa tarkoitus on mainostaa nettisivua tai tuotetta.',
-	'REPORT_OFF_TOPIC'				=> 'Viesti on harhautunut alkuperäisestä aiheesta.',
-	'REPORT_OTHER'					=> 'Ilmoitettu viesti ei sovi edellä mainittuihin luokkiin. Anna oma selite.',
+	'REPORT_SPAM'					=> 'Raportoidun viestin ainoa tarkoitus on mainostaa verkkosivustoa tai muuta tuotetta.',
+	'REPORT_OFF_TOPIC'				=> 'Raportoitu viesti on aiheen vierestä.',
+	'REPORT_OTHER'					=> 'Raportoitu viesti ei sovi mihinkään muuhun kategoriaan. Anna oma selite lisätietokenttään.',
 
 	'SMILIES_ARROW'					=> 'Nuoli',
 	'SMILIES_CONFUSED'				=> 'Hämmentynyt',
@@ -301,7 +301,7 @@ $lang = array_merge($lang, array(
 	'TASK_CREATE_SEARCH_INDEX'	=> 'Luodaan hakuindeksi',
 
 	// Install finish tasks
-	'TASK_INSTALL_EXTENSIONS'	=> 'Asennetaan pakatut laajennokset',
+	'TASK_INSTALL_EXTENSIONS'	=> 'Asennetaan mukana toimitetut laajennukset',
 	'TASK_NOTIFY_USER'			=> 'Lähetetään ilmoitussähköposti',
 	'TASK_POPULATE_MIGRATIONS'	=> 'Täytetään muutoksia',
 
@@ -342,7 +342,7 @@ $lang = array_merge($lang, array(
 // Common updater messages
 $lang = array_merge($lang, array(
 	'UPDATE_INSTALLATION'			=> 'Päivitä phpBB asennus',
-	'UPDATE_INSTALLATION_EXPLAIN'	=> 'Tämän vaihtoehdon avulla voit päivittää phpBB-asennuksesi viimeisimpään versioon.<br />Prosessin aikana kaikkien tiedostojesi eheys tarkistetaan. Voit tarkistaa kaikki erot ja tiedostot ennen päivitystä.<br /><br />Tiedostojen päivittäminen itsessään voidaan tehdä kahdella tavalla</p><h2>Päivitys käsin</h2><p>Tässä vaihtoehdossa lataat vain henkilökohtaisen kokoelman muuttuneista tiedostoista, jotta voit varmistua siitä, että et menetä mahdollisia tiedostojen muokkauksia. Ladattuasi tämän paketin, sinun täytyy siirtää tiedostot oikeisiin sijainteihin phpBB:n juurihakemiston alla. Siirrettyäsi tiedostot, voit ajaa tarkistuksen uudelleen varmistuaksesi siitä että ne ovat oikeissa paikoissa.</p><h2>Automaattinen päivitys FTP:llä</h2><p>Tämä vaihtoehto on samankaltainen ensimmäisen kanssa, mutta sinun ei tarvitse ladata muutoksia ja siirtää niitä itse paikoilleen. Nämä asiat tehdään sinulle valmiiksi. Käyttääksesi tätä tapaa, sinun tulee tietää FTP-tunnuksesi, koska niitä tullaan kysymään sinulta. Kun tämä on tehty, sinut ohjataan tiedostojen tarkistukseen uudelleen päivityksen onnistumisen varmistamiseksi.<br /><br />',
+	'UPDATE_INSTALLATION_EXPLAIN'	=> 'Tämän vaihtoehdon avulla voit päivittää phpBB-asennuksesi viimeisimpään versioon.<br />Prosessin aikana kaikkien tiedostojesi eheys tarkistetaan. Voit tarkistaa kaikki erot ja tiedostot ennen päivitystä.<br /><br />Tiedostojen päivittäminen itsessään voidaan tehdä kahdella tavalla</p><h2>Päivitys käsin</h2><p>Tässä vaihtoehdossa lataat vain henkilökohtaisen kokoelman muuttuneista tiedostoista, jotta voit varmistua siitä, että et menetä mahdollisia tiedostojen muokkauksia. Ladattuasi tämän paketin, sinun täytyy siirtää tiedostot oikeisiin sijainteihin phpBB:n juurihakemiston alla. Siirrettyäsi tiedostot, voit ajaa tarkistuksen uudelleen varmistuaksesi siitä että ne ovat oikeissa paikoissa.</p><h2>Edistynyt päivitys FTP:llä</h2><p>Tämä vaihtoehto on samankaltainen ensimmäisen kanssa, mutta sinun ei tarvitse ladata muutoksia ja siirtää niitä itse paikoilleen. Nämä asiat tehdään sinulle valmiiksi. Käyttääksesi tätä tapaa, sinun tulee tietää FTP-tunnuksesi, koska niitä tullaan kysymään sinulta. Kun tämä on tehty, sinut ohjataan tiedostojen tarkistukseen uudelleen päivityksen onnistumisen varmistamiseksi.<br /><br />',
 	'UPDATE_INSTRUCTIONS'			=> '
 
 		<h1>Julkaisutiedote</h1>
@@ -353,16 +353,16 @@ $lang = array_merge($lang, array(
 		
 		<h1>Kuinka päivittää asennus täydellä paketilla</h1>
 
-		<p>Suositeltu tapa asennuksen päivittämiseen on käyttää täyttä pakettia. Jos phpBB:n ydintiedostoja on muokattu, saatat haluta käyttää automaattista päivityspakettia, jotta et menettäisi näitä muutoksia. Voit myös päivittää asetuksesi muilla tavoilla, jotka on mainittu INSTALL.html dokumentissa. Vaiheet phpBB3:n päivittämiseen täyttä pakettia käyttäen ovat:</p>
+		<p>Suositeltu tapa asennuksen päivittämiseen on käyttää täyttä pakettia. Jos phpBB:n ydintiedostoja on muokattu, saatat haluta käyttää edistynyttä päivityspakettia, jotta et menettäisi näitä muutoksia. Voit päivittää asennuksesi myös muilla tavoilla, jotka on mainittu INSTALL.html-dokumentissa. Vaiheet phpBB3:n päivittämiseen täyttä pakettia käyttäen ovat:</p>
 
 		<ol style="margin-left: 20px; font-size: 1.1em;">
-			<li><strong class="error">Varmuuskopioi kaikki foorumin tiedostot ja tietokanta.</strong></li>
+			<li><strong class="error">Varmuuskopioi kaikki keskustelufoorumin tiedostot ja tietokanta.</strong></li>
 			<li>Mene  <a href="https://www.phpbb.com/downloads/" title="https://www.phpbb.com/downloads/">phpBB.com lataussivulle</a> ja lataa viimeisin "täysi paketti" -arkisto.</li>
 			<li>Pura pakattu tiedosto.</li>
 			<li>Poista  <code class="inline">config.php</code>-tiedosto ja <code class="inline">/images</code>, <code class="inline">/store</code> ja <code class="inline">/files</code> hakemistot <em>paketista</em> (ei sivustoltasi).</li>
-			<li>Mene hallintapaneeliin, Keskustelufoorumin asetukset ja varmista että prosilver on asetettu oletustyyliksi. Jos se ei ole, aseta oletustyyliksi prosilver.</li>
+			<li>Mene ylläpidon hallintapaneeliin, kohtaan Keskustelufoorumin asetukset, ja varmista, että prosilver on asetettu oletustyyliksi. Jos se ei ole, aseta oletustyyliksi prosilver.</li>
 			<li>Poista <code class="inline">/vendor</code> ja <code class="inline">/cache</code> -hakemistot foorumisi juurihakemistosta palvelimella.</li>
-			<li>FTP tai SSH -tiedostonsiirron avulla, lataa loput tiedostot ja hakemistot (siis phpBB3-hakemiston loput tiedostot) palvelimella olevan foorumisi juurihakemistoon, ylikirjoittaen olemassa olevat tiedostot. (Huomaa: varo ettet poista yhtään laajennosta <code class="inline">/ext</code>-hakemistossasi, siirtäessäsi uutta phpBB3-sisältöä.)</li>
+			<li>FTP tai SSH -tiedostonsiirron avulla, lataa loput tiedostot ja hakemistot (siis phpBB3-hakemiston loput tiedostot) palvelimella olevan foorumisi juurihakemistoon, ylikirjoittaen olemassa olevat tiedostot. (Huomaa: varo, ettet poista yhtään laajennusta <code class="inline">/ext</code>-hakemistossasi, siirtäessäsi uutta phpBB3-sisältöä.)</li>
 			<li><strong><a href="%1$s" title="%1$s">Aloita sitten päivitysprosessi menemällä selaimellasi install-hakemistoon</a>.</strong></li>
 			<li>Seuraa tietokannan päivityksen vaiheita ja odota sen päättymistä.</li>
 			<li>Poista <code class="inline">/install</code>-hakemisto FTP tai SSH-yhteyden avulla, asennetun foorumisi juurihakemistosta.<br><br></li>
@@ -374,12 +374,12 @@ $lang = array_merge($lang, array(
 			<li>Päivitä tyylisi<br><br></li>			
 		</ul>
 		
-		<h1>Kuinka voit päivittää asennuksesi automaattisella päivityspaketilla</h1>
+		<h1>Kuinka voit päivittää asennuksesi edistyneellä päivityspaketilla</h1>
 
-		<p>Automaattista päivityspakettia suositellaan vain jos phpBB:n ydintiedostoja on muokattu. Voit myös päivittää asennuksesi INSTALL.html -dokumentissa mainituilla tavoilla. Automaattisen phpBB3-päivityksen vaiheet ovat:</p>
+		<p>Edistynyttä päivityspakettia suositellaan vain kokeneille käyttäjille, jos phpBB:n ydintiedostoja on muokattu. Voit päivittää asennuksesi myös INSTALL.html-dokumentissa mainituilla tavoilla. Vaiheet phpBB3:n päivittämiseen edistyneellä päivityspaketilla ovat:</p>
 
 		<ol style="margin-left: 20px; font-size: 1.1em;">
-			<li>Mene <a href="https://www.phpbb.com/downloads/" title="https://www.phpbb.com/downloads/">phpBB.com-lataussivulle</a> ja lataa "Automatic Update Package" -paketti.</li>
+			<li>Mene <a href="https://www.phpbb.com/downloads/" title="https://www.phpbb.com/downloads/">phpBB.com-lataussivulle</a> ja lataa "Edistynyt päivityspaketti" -arkisto.</li>
 			<li>Pura paketti.</li>
 			<li>Siirrä puretut "install" ja "vendor" -hakemistot kokonaisuudessaan phpBB:n juurihakemistoon (sama hakemisto missä config.php-tiedosto sijaitsee).<br><br></li>
 		</ol>
@@ -387,7 +387,7 @@ $lang = array_merge($lang, array(
 		<p>Kun olet siirtänyt tiedostot, keskustelufoorumi sulkeutuu normaaleilta käyttäjiltä, koska asennushakemisto on siirretty palvelimelle.<br /><br />
 		<strong><a href="%1$s" title="%1$s">Nyt voit aloittaa päivityksen osoittamalla selaimesi asennustiedostot sisältävään hakemistoon (install)</a>.</strong><br />
 		<br />
-		Sinut ohjataan päivityksen läpi ja saat tiedon, koska päivitys on suoritettu.
+		Sinut ohjataan päivityksen läpi ja saat tiedon, kun päivitys on suoritettu.
 		</p>
 	',
 ));
@@ -441,7 +441,7 @@ $lang = array_merge($lang, array(
 	'UPDATE_CONTINUE_FILE_UPDATE'	=> 'Päivitä tiedostot',
 
 	'DOWNLOAD'							=> 'Lataa',
-	'DOWNLOAD_CONFLICTS'				=> 'Lataa tiedostot jotka ovat ristiriidassa',
+	'DOWNLOAD_CONFLICTS'				=> 'Lataa yhdistämisristiriitojen paketti',
 	'DOWNLOAD_CONFLICTS_EXPLAIN'		=> 'Etsi &lt;&lt;&lt; -kohtia huomataksesi ristiriidat',
 	'DOWNLOAD_UPDATE_METHOD'			=> 'Lataa muutettujen tiedostojen paketti',
 	'DOWNLOAD_UPDATE_METHOD_EXPLAIN'	=> 'Ladattuasi paketin, sinun tulisi purkaa se. Löydät paketista muokatut tiedostot, jotka sinun tulisi siirtää phpBB:n juurihakemistoon palvelimella. Sen jälkeen siirrä tiedostot oikeisiin sijainteihin. Kun olet siirtänyt tiedostot palvelimelle, voit jaktaa päivittämistä.',
@@ -482,7 +482,7 @@ $lang = array_merge($lang, array(
 
 	'INLINE_UPDATE_SUCCESSFUL'		=> 'Tietokannan päivitys onnistui.',
 
-	'TASK_UPDATE_EXTENSIONS'	=> 'Päivitetään laajennoksia',
+	'TASK_UPDATE_EXTENSIONS'	=> 'Päivitetään laajennuksia',
 ));
 
 // Converter
@@ -546,14 +546,14 @@ $lang = array_merge($lang, array(
 	'DB_ERR_SELECT'				=> 'Virhe suorittaessa <code>SELECT</code>-kyselyä.',
 	'STEP_PERCENT_COMPLETED'	=> 'Vaihe <strong>%d</strong> / <strong>%d</strong>',
 	'FINAL_STEP'				=> 'Suorita viimeinen vaihe',
-	'SYNC_FORUMS'				=> 'Aloitetaan foorumien sykronointia',
+	'SYNC_FORUMS'				=> 'Aloitetaan keskustelualueiden synkronointi',
 	'SYNC_POST_COUNT'			=> 'Synkronoidaan viestilaskureita',
 	'SYNC_POST_COUNT_ID'		=> 'Synkronoidaan post_counts <var>entry</var> %1$s - %2$s.',
-	'SYNC_TOPICS'				=> 'Aloitetaan aiheiden synkronointi',
-	'SYNC_TOPIC_ID'				=> 'Synkronoidaan <var>topic_id</var> %1$s - %2$s.',
+	'SYNC_TOPICS'				=> 'Aloitetaan viestiketjujen synkronointi',
+	'SYNC_TOPIC_ID'				=> 'Synkronoidaan viestiketjuja <var>topic_id</var>-arvosta %1$s arvoon %2$s.',
 	'PROCESS_LAST'					=> 'Suoritetaan viimeisiä lausekkeita',
-	'UPDATE_TOPICS_POSTED'		=> 'Luodaan lähetettyjen viestien tietoja',
-	'UPDATE_TOPICS_POSTED_ERR'	=> 'Tapahtui virhe luotaessa lähetettyjen viestien tietoja. Voit yrittää tätä vaihetta hallintapaneelissa muuntamisen jälkeen.',
+	'UPDATE_TOPICS_POSTED'		=> 'Luodaan tietoja viestiketjuista, joihin käyttäjät ovat kirjoittaneet',
+	'UPDATE_TOPICS_POSTED_ERR'	=> 'Tapahtui virhe luotaessa tietoja viestiketjuista, joihin käyttäjät ovat kirjoittaneet. Voit yrittää tätä vaihetta uudelleen ylläpidon hallintapaneelissa muunnoksen jälkeen.',
 	'CONTINUE_LAST'				=> 'Jatka viimeisiä lausekkeita',
 	'CLEAN_VERIFY'				=> 'Siivotaan ja varmistetaan lopullinen rakenne',
 	'NOT_UNDERSTAND'			=> 'Ei voitu ymmärtää %s #%d, taulu %s (“%s”)',
@@ -561,11 +561,11 @@ $lang = array_merge($lang, array(
 
 	// Finish conversion
 	'CONVERT_COMPLETE'			=> 'Muunto suoritettu',
-	'CONVERT_COMPLETE_EXPLAIN'	=> 'Olet onnistuneesti muuntanut foorumisi phpBB3.3 foorumiksi. Voit nyt kirjautua sisään ja <a href="../">siirtyä foorumillesi</a>. Varmista, että asetukset siirtyivät oikein ennen kuin otat foorumin käyttöön poistamalla install-hakemiston. Muista että apua phpBB:n käyttämisessä on saatavilla verkosta <a href="https://www.phpbb.com/support/docs/en/3.3/ug/">dokumentaatiossa</a> ja <a href="https://www.phpbb.com/community/viewforum.php?f=661">tukifoorumilla</a>.',
+	'CONVERT_COMPLETE_EXPLAIN'	=> 'Olet onnistuneesti muuntanut keskustelufoorumisi phpBB 3.3 -versioon. Voit nyt kirjautua sisään ja <a href="../">siirtyä keskustelufoorumillesi</a>. Varmista, että asetukset siirtyivät oikein, ennen kuin otat foorumin käyttöön poistamalla install-hakemiston. Muista, että apua phpBB:n käyttöön on saatavilla verkossa <a href="https://www.phpbb.com/support/docs/en/3.3/ug/">dokumentaatiosta</a> ja <a href="https://www.phpbb.com/community/viewforum.php?f=661">tuen keskustelualueilta</a>.',
 
-	'CONV_ERROR_ATTACH_FTP_DIR'			=> 'FTP-siirtotapa liitetiedostoille on käytössä vanhalla keskustelufoorumillasi. Ole hyvä ja kopioi kaikki liitetiedostot pääsyn sallivaan hakemistoon. Poista FTP-siirto käytöstä ja varmista, että annoit oikean hakemiston. Kun olet tehnyt tämän, aloita muuntaminen uudelleen.',
+	'CONV_ERROR_ATTACH_FTP_DIR'			=> 'Liitetiedostojen FTP-lataus on käytössä vanhalla keskustelufoorumillasi. Poista FTP-lataus käytöstä ja varmista, että oikea latauskansio on määritetty. Kopioi sen jälkeen kaikki liitetiedostot tähän uuteen hakemistoon, johon pääsee verkon kautta. Kun olet tehnyt tämän, käynnistä muuntaja uudelleen.',
 	'CONV_ERROR_CONFIG_EMPTY'			=> 'Asetustietoja ei ole saatavilla muunnosta varten.',
-	'CONV_ERROR_FORUM_ACCESS'			=> 'Foorumin pääsyn tietoja ei ole saatavilla.',
+	'CONV_ERROR_FORUM_ACCESS'			=> 'Keskustelualueen pääsytietoja ei voitu hakea.',
 	'CONV_ERROR_GET_CATEGORIES'			=> 'Kategorioita ei ole saatavilla.',
 	'CONV_ERROR_GET_CONFIG'				=> 'Foorumin asetuksien haku ei onnistunut.',
 	'CONV_ERROR_COULD_NOT_READ'			=> 'Ei pääsyä tai ei voitu lukea: “%s”.',
@@ -588,7 +588,7 @@ $lang = array_merge($lang, array(
 	'CONV_ERROR_REPLACE_FORUM'			=> 'Ei voitu lisätä uutta aluetta korvaamaalla vanhaa aluetta.',
 	'CONV_ERROR_USER_ACCESS'			=> 'Ei voitu saada käyttäjien tunnistamisen tietoja.',
 	'CONV_ERROR_WRONG_GROUP'			=> 'Väärä ryhmä “%1$s” määritelty kohteessa %2$s.',
-	'CONV_OPTIONS_BODY'					=> 'Tällä sivulla kerätään tarvittavat tiedot, joiden avulla otetaan yhteys lähteenä käytettävään foorumiin. Muuntaja ei muuta mitään tietoja tässä antamassasi tietokannassa. Lähdefoorumi tulisi sulkea muunnoksen ajaksi, jotta saat yhdenmukaisen muunnoksen.',
+	'CONV_OPTIONS_BODY'					=> 'Tällä sivulla kerätään tiedot, joita tarvitaan lähteenä käytettävään keskustelufoorumiin pääsemiseksi. Anna vanhan foorumisi tietokannan tiedot; muuntaja ei muuta mitään alla annetussa tietokannassa. Lähdefoorumi tulisi poistaa käytöstä, jotta muunnos olisi yhdenmukainen.',
 	'CONV_SAVED_MESSAGES'				=> 'Tallennetut viestit',
 
 	'PRE_CONVERT_COMPLETE'			=> 'Kaikki muunnosta edeltävät vaiheet on suoritettu. Voit nyt aloittaa varsinaisen muuntamisen. Huomaa, että saatat joutua tekemään tai säätämään käsin useita asioita. Muunnon jälkeen tarkista annetut oikeudet. Rakenna myös hakuindeksi uudelleen, sillä sitä ei muunneta. Tarkista myös, että tiedostot kopioidaan oikein, esimerkiksi avatarit ja hymiöt.',

@@ -35,27 +35,27 @@ if (empty($lang) || !is_array($lang))
 
 $lang = array_merge($lang, array(
 	'APPROVE'								=> 'Hyväksy',
-	'ATTACHMENT'						=> 'Liitteet',
-	'ATTACHMENT_FUNCTIONALITY_DISABLED'	=> 'Liitetiedostot eivät ole käytettävissä.',
+	'ATTACHMENT'						=> 'Liitetiedosto',
+	'ATTACHMENT_FUNCTIONALITY_DISABLED'	=> 'Liitetiedostot on poistettu käytöstä.',
 
-	'BOOKMARK_ADDED'		=> 'Kirjanmerkki on lisätty.',
-	'BOOKMARK_ERR'			=> 'Kirjanmerkin lisääminen epäonnistui. Ole hyvä ja yritä uudelleen.',
-	'BOOKMARK_REMOVED'		=> 'Kirjanmerkki on poistettu.',
-	'BOOKMARK_TOPIC'		=> 'Lisää kirjanmerkki',
+	'BOOKMARK_ADDED'		=> 'Viestiketju on lisätty kirjanmerkkeihin.',
+	'BOOKMARK_ERR'			=> 'Viestiketjun lisääminen kirjanmerkkeihin epäonnistui. Ole hyvä ja yritä uudelleen.',
+	'BOOKMARK_REMOVED'		=> 'Viestiketju on poistettu kirjanmerkeistä.',
+	'BOOKMARK_TOPIC'		=> 'Lisää viestiketju kirjanmerkkeihin',
 	'BOOKMARK_TOPIC_REMOVE'	=> 'Poista kirjanmerkeistä',
 	'BUMPED_BY'				=> '%1$s on tönäissyt viestiketjua viimeksi klo %2$s',
-	'BUMP_TOPIC'			=> 'Tönäise viestiä',
+	'BUMP_TOPIC'			=> 'Tönäise viestiketjua',
 
 	'DELETE_TOPIC'			=> 'Poista viestiketju',
 	'DELETED_INFORMATION'	=> '%1$s poistanut %2$s',
-	'DISAPPROVE'					=> 'Hylkäys',
+	'DISAPPROVE'					=> 'Hylkää',
 	'DOWNLOAD_NOTICE'		=> 'Sinulla ei ole tarvittavia oikeuksia nähdäksesi tämän viestin liitetiedostoja.',
 
 	'EDITED_TIMES_TOTAL'	=> array(
 		1	=> 'Viimeksi muokannut %2$s, %3$s. Yhteensä muokattu %1$d kertaa.',
 		2	=> 'Viimeksi muokannut %2$s, %3$s. Yhteensä muokattu %1$d kertaa.',
 	),
-	'EMAIL_TOPIC'			=> 'Lähetä kaverille',
+	'EMAIL_TOPIC'			=> 'Lähetä viestiketju sähköpostitse',
 	'ERROR_NO_ATTACHMENT'	=> 'Valitsemaasi liitetiedostoa ei ole olemassa',
 
 	'FILE_NOT_FOUND_404'	=> 'Tiedostoa <strong>%s</strong> ei ole.',
@@ -63,13 +63,13 @@ $lang = array_merge($lang, array(
 	'FULL_EDITOR'			=> 'Täysi editori ja esikatselu',
 
 	'LINKAGE_FORBIDDEN'		=> 'Sinulla ei ole oikeuksia nähdä, ladata tai linkittää tältä sivulta.',
-	'LOGIN_NOTIFY_TOPIC'	=> 'Teille on ilmoitettu tästä viestistä. Kirjaudu sisään nähdäksesi sen.',
-	'LOGIN_VIEWTOPIC'		=> 'Ylläpito on määrännyt, että sinun pitää olla rekisteröitynyt käyttäjä ja kirjautua sisään nähdäksesi tämän viestin.',
+	'LOGIN_NOTIFY_TOPIC'	=> 'Sinulle on ilmoitettu tästä viestiketjusta. Kirjaudu sisään nähdäksesi sen.',
+	'LOGIN_VIEWTOPIC'		=> 'Keskustelufoorumi edellyttää, että olet rekisteröitynyt ja kirjautunut sisään nähdäksesi tämän viestiketjun.',
 
 	'MAKE_ANNOUNCE'				=> 'Muuta tiedotteeksi',
 	'MAKE_GLOBAL'				=> 'Muuta yleistiedotteeksi',
-	'MAKE_NORMAL'				=> 'Muuta normaaliksi',
-	'MAKE_STICKY'				=> 'Muuta pysyväksi',
+	'MAKE_NORMAL'				=> 'Muuta normaaliksi viestiketjuksi',
+	'MAKE_STICKY'				=> 'Muuta kiinnitetyksi',
 	'MAX_OPTIONS_SELECT'		=> array(
 		1	=> 'Voit valita <strong>%d</strong> vaihtoehdon',
 		2	=> 'Voit valita enintään <strong>%d</strong> vaihtoehtoa',
@@ -78,12 +78,12 @@ $lang = array_merge($lang, array(
 	'MOVE_TOPIC'				=> 'Siirrä viestiketju',
 
 	'NO_ATTACHMENT_SELECTED'=> 'Et ole valinnut yhtäkään liitetiedostoa nähtäväksi tai ladattavaksi.',
-	'NO_NEWER_TOPICS'		=> 'Tällä alueella ei ole uudempia viestejä',
-	'NO_OLDER_TOPICS'		=> 'Tällä alueella ei ole vanhempia viestejä',
-	'NO_UNREAD_POSTS'		=> 'Tässä viestiketjussa ei ole uusia viestejä.',
+	'NO_NEWER_TOPICS'		=> 'Tällä alueella ei ole uudempia viestiketjuja.',
+	'NO_OLDER_TOPICS'		=> 'Tällä alueella ei ole vanhempia viestiketjuja.',
+	'NO_UNREAD_POSTS'		=> 'Tässä viestiketjussa ei ole uusia lukemattomia viestejä.',
 	'NO_VOTE_OPTION'		=> 'Anna äänestykselle vaihtoehto.',
 	'NO_VOTES'				=> 'Ei ääniä',
-	'NO_AUTH_PRINT_TOPIC'	=> 'Sinulla ei ole oikeutta tulostusnäkymään.',
+	'NO_AUTH_PRINT_TOPIC'	=> 'Sinulla ei ole oikeutta tulostaa viestiketjuja.',
 
 	'POLL_ENDED_AT'			=> 'Äänestys päättyi %s',
 	'POLL_RUN_TILL'			=> 'Äänestys on voimassa %s asti',
@@ -94,9 +94,9 @@ $lang = array_merge($lang, array(
 	'QUICK_MOD'				=> 'Valvojan työkalut',
 	'QUICKREPLY'			=> 'Pikavastaus',
 
-	'REPLY_TO_TOPIC'		=> 'Vastaa viestiin',
+	'REPLY_TO_TOPIC'		=> 'Vastaa viestiketjuun',
 	'RESTORE'				=> 'Palauta',
-	'RESTORE_TOPIC'			=> 'Palauta aihe',
+	'RESTORE_TOPIC'			=> 'Palauta viestiketju',
 	'RETURN_POST'			=> '%sPalaa viestiin%s',
 
 	'SUBMIT_VOTE'			=> 'Äänestä',
@@ -104,7 +104,7 @@ $lang = array_merge($lang, array(
 	'TOPIC_TOOLS'			=> 'Viestiketjun työkalut',
 	'TOTAL_VOTES'			=> 'Ääniä yhteensä',
 
-	'UNLOCK_TOPIC'			=> 'Avaa viestiketju',
+	'UNLOCK_TOPIC'			=> 'Poista viestiketjun lukitus',
 
 	'VIEW_INFO'				=> 'Viestin yksityiskohdat',
 	'VIEW_NEXT_TOPIC'		=> 'Seuraava viestiketju',

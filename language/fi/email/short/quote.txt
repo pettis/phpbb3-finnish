@@ -1,8 +1,8 @@
-Subject: Lainaus aiheessa "{TOPIC_TITLE}"
+Subject: Lainaus viestiketjussa "{TOPIC_TITLE}"
 
 Hei {USERNAME},
 
-"{AUTHOR_NAME}" lainasi sinua aiheessa "{TOPIC_TITLE}" sivulla "{SITENAME}".
+"{AUTHOR_NAME}" lainasi sinua viestiketjussa "{TOPIC_TITLE}" sivulla "{SITENAME}".
 
 Jos haluat katsoa lainattua viestiä, klikkaa seuraavaa linkkiä:
 {U_VIEW_POST}

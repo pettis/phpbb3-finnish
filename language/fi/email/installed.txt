@@ -14,6 +14,6 @@ Keskustelufoorumin osoite: {U_BOARD}
 
 Saat lisätietoja phpBB-ohjelmistosta palvelimella sijaitsevasta docs-kansiosta ja suoraan sivustoltamme - https://www.phpbb.com/support/
 
-Pitääksesi keskustelualueesi turvassa, suosittelemme uusimman mahdollisen ohjelmistoversion käyttöä. Käytettävissäsi on postituslistamme, joka löytyy yllä olevasta osoitteesta.
+Pitääksesi keskustelufoorumisi turvassa, suosittelemme uusimman mahdollisen ohjelmistoversion käyttöä. Käytettävissäsi on postituslistamme, joka löytyy yllä olevasta osoitteesta.
 
 {EMAIL_SIG}

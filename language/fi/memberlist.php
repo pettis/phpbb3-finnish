@@ -45,31 +45,31 @@ $lang = array_merge($lang, array(
 
 	'BEFORE'				=> 'Ennen',
 
-	'CC_SENDER'				=> 'Lähetä kopio itselleni',
-	'CONTACT_ADMIN'			=> 'Yhteystiedot käyttäjälle',
+	'CC_SENDER'				=> 'Lähetä kopio tästä sähköpostista itselleni',
+	'CONTACT_ADMIN'			=> 'Ota yhteyttä keskustelufoorumin ylläpitäjään',
 
 	'DEST_LANG'				=> 'Kieli',
 	'DEST_LANG_EXPLAIN'		=> 'Valitse vastaanottajan kieli. (Jos saatavilla)',
 
-	'EDIT_PROFILE'			=> 'Muuta tietoja',
+	'EDIT_PROFILE'			=> 'Muokkaa profiilia',
 
 	'EMAIL_BODY_EXPLAIN'	=> 'Tämä viesti lähetetään pelkkänä tekstinä. Älä käytä HTML:ää tai BBCode:a. Palautusosoitteeksi laitetaan sinun sähköpostiosoite.',
 	'EMAIL_DISABLED'		=> 'Pahoittelut, mutta kaikki sähköpostiin liittyvät toiminnot ovat poissa käytöstä.',
 	'EMAIL_SENT'			=> 'Sähköposti on lähetetty.',
 	'EMAIL_TOPIC_EXPLAIN'	=> 'Tämä viesti lähetetään pelkkänä tekstinä. Älä käytä HTML:ää tai BBCode:a. Huomaa, että viestiketjun tiedot on jo lisätty viestiin. Palautusosoitteeksi laitetaan sinun sähköpostiosoitteesi.',
 	'EMPTY_ADDRESS_EMAIL'	=> 'Anna toimiva vastaanottajan sähköpostiosoite.',
-	'EMPTY_MESSAGE_EMAIL'	=> 'Kirjoita viesti.',
+	'EMPTY_MESSAGE_EMAIL'	=> 'Kirjoita lähetettävä sähköpostiviesti.',
 	'EMPTY_MESSAGE_IM'		=> 'Kirjoita viesti.',
 	'EMPTY_NAME_EMAIL'		=> 'Anna vastaanottajan oikea nimi.',
-	'EMPTY_SENDER_EMAIL'	=> 'Anna voimassa oleva email osoite.',
+	'EMPTY_SENDER_EMAIL'	=> 'Anna voimassa oleva sähköpostiosoite.',
 	'EMPTY_SENDER_NAME'		=> 'Anna lähettäjän nimi.',
 	'EMPTY_SUBJECT_EMAIL'	=> 'Anna sähköpostille otsikko.',
 	'EQUAL_TO'				=> 'Saman arvoinen',
 
-	'FIND_USERNAME_EXPLAIN'	=> 'Käytä tätä lomaketta etsiäksesi käyttäjiä. Sinun ei tarvitse täyttää kaikkia kenttiä ja voit hakea myös osittaisia vastaavuuksia käyttämällä tähtimerkkiä (*) jokerimerkkinä. Käytä päivämäärissä <kbd>VVVV-KK-PP</kbd>-muotoa, esim. <samp>2002-01-01</samp> tarkoittamaan vuoden 2002 tammikuun ensimmäistä päivää. Voit käyttää valintaruutuja valitaksesi yhden tai useamman käyttäjätunnuksen (riippuen lomakkeesta, voit mahdollisesti laittaa usean käyttäjätunnuksen kerralla). Vaihtoehtoisesti voit valita haluamasi käyttäjät laittamalla rastin ruutuun ja napsauttamalla "Valitse merkityt" nappulaa.',
+	'FIND_USERNAME_EXPLAIN'	=> 'Tällä lomakkeella voit etsiä tiettyjä jäseniä. Kaikkia kenttiä ei tarvitse täyttää. Osittaisia osumia voit hakea käyttämällä tähteä (*) jokerimerkkinä. Anna päivämäärät muodossa <kbd>VVVV-KK-PP</kbd>, esim. <samp>2004-02-29</samp>. Valitse yksi tai useampi käyttäjätunnus valintaruuduilla (lomakkeesta riippuen voit mahdollisesti valita useita käyttäjätunnuksia) ja palaa edelliseen lomakkeeseen napsauttamalla Valitse merkityt -painiketta.',
 	'FLOOD_EMAIL_LIMIT'		=> 'Et voi lähettää uutta sähköpostia näin pian edellisen jälkeen. Yritä hetken päästä uudelleen.',
 
-	'GROUP_LEADER'			=> 'Ryhmänvalvoja',
+	'GROUP_LEADER'			=> 'Ryhmän johtaja',
 
 	'HIDE_MEMBER_SEARCH'	=> 'Piilota jäsenhaku',
 
@@ -80,7 +80,7 @@ $lang = array_merge($lang, array(
 	'IM_MESSAGE'			=> 'Viestisi',
 	'IM_NAME'				=> 'Nimesi',
 	'IM_NO_DATA'			=> 'Tälle käyttäjälle ei ole kontakti-informaatiota.',
-	'IM_NO_JABBER'			=> 'Pahoittelut, mutta suora viestintä Jabber käyttäjien kanssa ei ole tuettuna tällä palvelimella. Sinulla täytyy olla Jabber-ohjelma asennettuna ottaaksesi yhteyttä yläpuolella olevaan henkilöön.',
+	'IM_NO_JABBER'			=> 'Pahoittelut, mutta suora viestintä Jabber-käyttäjien kanssa ei ole tuettu tällä keskustelufoorumilla. Sinulla täytyy olla Jabber-ohjelma asennettuna ottaaksesi yhteyttä yläpuolella olevaan henkilöön.',
 	'IM_RECIPIENT'			=> 'Vastaanottaja',
 	'IM_SEND'				=> 'Lähetä viesti',
 	'IM_SEND_MESSAGE'		=> 'Lähetä viesti',
@@ -93,18 +93,18 @@ $lang = array_merge($lang, array(
 		1	=> '%d käyttäjä',
 		2	=> '%d käyttäjää',
 	),
-	'LOGIN_EXPLAIN_TEAM'		=> 'Kirjaudu sisään katsoaksesi henkilökunnan tietoja.',
-	'LOGIN_EXPLAIN_MEMBERLIST'	=> 'Kirjaudu sisään katsoaksesi jäsenluetteloa.',
-	'LOGIN_EXPLAIN_SEARCHUSER'	=> 'Kirjaudu sisään etsiäksesi käyttäjien tietoja.',
-	'LOGIN_EXPLAIN_VIEWPROFILE'	=> 'Kirjaudu sisään katsoaksesi tätä profiilia.',
+	'LOGIN_EXPLAIN_TEAM'		=> 'Keskustelufoorumi edellyttää, että olet rekisteröitynyt ja kirjautunut sisään nähdäksesi tiimisivun.',
+	'LOGIN_EXPLAIN_MEMBERLIST'	=> 'Keskustelufoorumi edellyttää, että olet rekisteröitynyt ja kirjautunut sisään käyttääksesi jäsenluetteloa.',
+	'LOGIN_EXPLAIN_SEARCHUSER'	=> 'Keskustelufoorumi edellyttää, että olet rekisteröitynyt ja kirjautunut sisään etsiäksesi käyttäjiä.',
+	'LOGIN_EXPLAIN_VIEWPROFILE'	=> 'Keskustelufoorumi edellyttää, että olet rekisteröitynyt ja kirjautunut sisään nähdäksesi profiileja.',
 
 	'MANAGE_GROUP'			=> 'Hallitse ryhmää',
 	'MORE_THAN'				=> 'Enemmän kuin',
 
-	'NO_CONTACT_FORM'		=> 'Ylläpidon yhteyslomake ei ole käytössä.',
-	'NO_CONTACT_PAGE'		=> 'Ylläpidon yhteyssivu ei ole käytössä.',
+	'NO_CONTACT_FORM'		=> 'Keskustelufoorumin ylläpitäjän yhteyslomake on poistettu käytöstä.',
+	'NO_CONTACT_PAGE'		=> 'Keskustelufoorumin ylläpitäjän yhteyssivu on poistettu käytöstä.',
 	'NO_EMAIL'				=> 'Et voi lähettää sähköpostia tälle käyttäjälle.',
-	'NO_VIEW_USERS'			=> 'Sinulla ei ole oikeuksia katsoa käyttäjälistaa tai profiileja.',
+	'NO_VIEW_USERS'			=> 'Sinulla ei ole oikeuksia katsoa jäsenluetteloa tai profiileja.',
 
 	'ORDER'					=> 'Järjestys',
 	'OTHER'					=> 'Muu',
@@ -114,7 +114,7 @@ $lang = array_merge($lang, array(
 	'REAL_NAME'				=> 'Vastaanottajan nimi',
 	'RECIPIENT'				=> 'Vastaanottaja',
 	'REMOVE_FOE'			=> 'Poista vihamies',
-	'REMOVE_FRIEND'			=> 'Poista ystävä',
+	'REMOVE_FRIEND'			=> 'Poista kaveri',
 
 	'SELECT_MARKED'			=> 'Valitse merkityt',
 	'SELECT_SORT_METHOD'	=> 'Lajittele:',
@@ -132,14 +132,14 @@ $lang = array_merge($lang, array(
 	'USERNAME_BEGINS_WITH'	=> 'Käyttäjätunnuksen ensimmäinen kirjain',
 	'USER_ADMIN'			=> 'Hallinnoi käyttäjää',
 	'USER_BAN'				=> 'Porttikielto',
-	'USER_FORUM'			=> 'Tilastot',
+	'USER_FORUM'			=> 'Käyttäjän tilastot',
 	'USER_LAST_REMINDED'	=> array(
 		0		=> 'Ei lähetettyjä muistutuksia',
 		1		=> '%1$d muistutus lähetetty<br />» %2$s',
 		2		=> '%1$d muistutusta lähetetty<br />» %2$s',
 	),
 	'USER_ONLINE'			=> 'Paikalla',
-	'USER_PRESENCE'			=> 'Läsnäolo alueella',
+	'USER_PRESENCE'			=> 'Läsnäolo keskustelufoorumilla',
 	'USERS_PER_PAGE'		=> 'Käyttäjiä sivulla',
 
 	'VIEWING_PROFILE'		=> '%s - Profiili',

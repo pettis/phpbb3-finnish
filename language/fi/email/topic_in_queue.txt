@@ -1,13 +1,13 @@
-Subject: Aiheen valvonnan ilmoitus - "{TOPIC_TITLE}"
+Subject: Viestiketju odottaa hyväksyntää - "{TOPIC_TITLE}"
 
 Hei {USERNAME},
 
-Saat tämän ilmoituksen koska aihe "{TOPIC_TITLE}" sivulla "{SITENAME}" pitää hyväksyä.
+Saat tämän ilmoituksen, koska viestiketju "{TOPIC_TITLE}" sivustolla "{SITENAME}" odottaa hyväksyntää.
 
-Jos haluat katsoa aihetta, klikkaa seuraavaav linkkiä:
+Jos haluat katsoa viestiketjua, klikkaa seuraavaa linkkiä:
 {U_VIEW_TOPIC}
 
-Jos tahdot katsoa forumia, klikkaa seuraavaa linkkiä:
+Jos haluat katsoa keskustelualuetta, klikkaa seuraavaa linkkiä:
 {U_FORUM}
 
 {EMAIL_SIG}

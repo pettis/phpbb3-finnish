@@ -1,10 +1,10 @@
-Subject: Viesti on hyväksytty - {TOPIC_TITLE}
+Subject: Viestiketju on hyväksytty - {TOPIC_TITLE}
 
 Terve {USERNAME},
 
-Viestisi "{TOPIC_TITLE}" sivustolla {SITENAME} on hyväksytty valvojan tai ylläpitäjän toimesta.
+Viestiketjusi "{TOPIC_TITLE}" sivustolla {SITENAME} on hyväksytty valvojan tai ylläpitäjän toimesta.
 
-Jos haluat nähdä viestisi, napsauta alla olevaa linkkiä:
+Jos haluat nähdä viestiketjun, napsauta alla olevaa linkkiä:
 {U_VIEW_TOPIC}
 
 {EMAIL_SIG}

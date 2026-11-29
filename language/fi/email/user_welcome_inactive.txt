@@ -10,7 +10,7 @@ Käyttäjätunnus: {USERNAME}
 Keskustelufoorumin osoite: {U_BOARD}
 ----------------------------
 
-Käyttäjätunnuksesi on tällä hetkellä suljettu. Et voi käyttää sitä ennen kuin aktivoit sen vierailemalla alapuolella olevassa linkissä:
+Käyttäjätunnuksesi on tällä hetkellä aktivoimaton. Et voi käyttää sitä ennen kuin aktivoit sen vierailemalla alapuolella olevassa linkissä:
 
 {U_ACTIVATE}
 

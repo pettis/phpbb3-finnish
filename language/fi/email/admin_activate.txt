@@ -2,12 +2,12 @@ Subject: Aktivoi käyttäjätunnus
 
 Terve,
 
-Käyttäjätunnus "{USERNAME}" on suljettu tai se on luotu äskettäin. Voit tarkistaa käyttäjän tiedot vierailemalla alapuolella olevassa linkissä.
+Käyttäjän "{USERNAME}" tunnus on poistettu aktivoinnista tai se on luotu äskettäin. Tarkista tarvittaessa käyttäjän tiedot ja käsittele tunnus asianmukaisesti.
 
-Linkin avulla voit tarkastella käyttäjän tietoja:
+Voit katsoa käyttäjän profiilin tästä linkistä:
 {U_USER_DETAILS}
 
-Voit aktivoida tunnuksen käyttämällä tätä linkkiä.
+Voit aktivoida tunnuksen heti napsauttamalla tätä linkkiä:
 {U_ACTIVATE}
 
 {EMAIL_SIG}

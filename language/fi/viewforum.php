@@ -40,24 +40,24 @@ $lang = array_merge($lang, array(
 	'FORUM_PERMISSIONS'		=> 'Keskustelualueen oikeudet',
 
 	'ICON_ANNOUNCEMENT'		=> 'Tiedote',
-	'ICON_STICKY'			=> 'Pysyvä',
+	'ICON_STICKY'			=> 'Kiinnitetty',
 
-	'LOGIN_NOTIFY_FORUM'	=> 'Teille on kerrottu tästä keskustelufoorumista. Kirjaudu sisään nähdäksesi sen.',
+	'LOGIN_NOTIFY_FORUM'	=> 'Sinulle on ilmoitettu tästä keskustelualueesta. Kirjaudu sisään nähdäksesi sen.',
 
-	'MARK_TOPICS_READ'		=> 'Merkitse viestit luetuiksi',
+	'MARK_TOPICS_READ'		=> 'Merkitse viestiketjut luetuiksi',
 
 	'NEW_POSTS_HOT'			=> 'Uusia viestejä [ Suosittu ]',	// Not used anymore
 	'NEW_POSTS_LOCKED'		=> 'Uusia viestejä [ Lukittu ]',	// Not used anymore
 	'NO_NEW_POSTS_HOT'		=> 'Ei uusia viestejä [ Suosittu ]',	// Not used anymore
 	'NO_NEW_POSTS_LOCKED'	=> 'Ei uusia viestejä [ Lukittu ]',	// Not used anymore
-	'NO_READ_ACCESS'		=> 'Käytössäsi olevat oikeudet eivät salli tämän alueen viestien katselemista tai lukemista.',
+	'NO_READ_ACCESS'		=> 'Sinulla ei ole tarvittavia oikeuksia nähdä tai lukea tämän alueen viestiketjuja.',
 	'NO_FORUMS_IN_CATEGORY'	=> 'Tässä kategoriassa ei ole alueita.',
 	'NO_UNREAD_POSTS_HOT'		=> 'Ei lukemattomia viestejä [ Suosittu ]',
 	'NO_UNREAD_POSTS_LOCKED'	=> 'Ei lukemattomia viestejä [ Lukittu ]',
 
 	'POST_FORUM_LOCKED'		=> 'Alue on lukittu',
 
-	'TOPICS_MARKED'			=> 'Tämän alueen viestit ovat merkitty luetuiksi.',
+	'TOPICS_MARKED'			=> 'Tämän alueen viestiketjut on nyt merkitty luetuiksi.',
 
 	'UNREAD_POSTS_HOT'		=> 'Lukemattomia viestejä [ Suosittu ]',
 	'UNREAD_POSTS_LOCKED'	=> 'Lukemattomia viestejä [ Lukittu ]',

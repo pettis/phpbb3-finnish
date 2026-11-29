@@ -47,7 +47,7 @@ if (empty($lang) || !is_array($lang))
 $lang = array_merge($lang, array(
 	'ACL_CAT_ACTIONS'		=> 'Toimenpiteet',
 	'ACL_CAT_CONTENT'		=> 'Sisältö',
-	'ACL_CAT_FORUMS'		=> 'Forums',
+	'ACL_CAT_FORUMS'		=> 'Keskustelualueet',
 	'ACL_CAT_MISC'			=> 'Sekal',
 	'ACL_CAT_PERMISSIONS'	=> 'Oikeudet',
 	'ACL_CAT_PM'			=> 'Yksityisviestit',
@@ -63,7 +63,7 @@ $lang = array_merge($lang, array(
 
 // User Permissions
 $lang = array_merge($lang, array(
-	'ACL_U_VIEWPROFILE'	=> 'Voi katsoa profiilia',
+	'ACL_U_VIEWPROFILE'	=> 'Voi katsoa profiileja, jäsenluetteloa ja paikallaolijoiden luetteloa',
 	'ACL_U_CHGNAME'		=> 'Voi vaihtaa käyttäjätunnusta',
 	'ACL_U_CHGPASSWD'	=> 'Voi vaihtaa salasanaa',
 	'ACL_U_CHGEMAIL'	=> 'Voi vaihtaa sähköpostiosoitetta',
@@ -74,12 +74,12 @@ $lang = array_merge($lang, array(
 	'ACL_U_ATTACH'		=> 'Voi lisätä liitetiedoston',
 	'ACL_U_DOWNLOAD'	=> 'Voi ladata tiedostoja',
 	'ACL_U_SAVEDRAFTS'	=> 'Voi tallentaa luonnoksia',
-	'ACL_U_CHGCENSORS'	=> 'Voi ohittaa sanasensuroinnin',
+	'ACL_U_CHGCENSORS'	=> 'Voi poistaa sanasensuurin käytöstä',
 	'ACL_U_SIG'			=> 'Voi käyttää allekirjoitusta',
-	'ACL_U_EMOJI'		=> 'Voit käyttää emojimerkkejä ja muotoilua viestin otsikossa',
+	'ACL_U_EMOJI'		=> 'Voi käyttää emojimerkkejä ja muotoilua viestiketjun otsikossa',
 
 	'ACL_U_SENDPM'		=> 'Voi lähettää yksityisviestejä',
-	'ACL_U_MASSPM'		=> 'Voi lähettää yksityisviestin monelle vastaanottajalle',
+	'ACL_U_MASSPM'		=> 'Voi lähettää yksityisviestin usealle käyttäjälle',
 	'ACL_U_MASSPM_GROUP'=> 'Voi lähettää yksityisviestin ryhmälle',
 	'ACL_U_READPM'		=> 'Voi lukea yksityisviestejä',
 	'ACL_U_PM_EDIT'		=> 'Voi muokata omia yksityisviestejään',
@@ -98,14 +98,14 @@ $lang = array_merge($lang, array(
 	'ACL_U_SENDIM'		=> 'Voi lähettää pikaviestin',
 	'ACL_U_IGNOREFLOOD'	=> 'Voi ohittaa viestin lähetyksen aikarajan',
 	'ACL_U_HIDEONLINE'	=> 'Voi piilottaa paikallaolonsa',
-	'ACL_U_VIEWONLINE'	=> 'Voi nähdä kaikki paikallaolijat',
-	'ACL_U_SEARCH'		=> 'Voi käyttää hakutoimintoa',
+	'ACL_U_VIEWONLINE'	=> 'Voi nähdä piilotetut paikallaolijat',
+	'ACL_U_SEARCH'		=> 'Voi etsiä keskustelufoorumilta',
 ));
 
 // Forum Permissions
 $lang = array_merge($lang, array(
 	'ACL_F_LIST'		=> 'Näkee alueen',
-	'ACL_F_LIST_TOPICS' => 'Voi katsella aiheita',
+	'ACL_F_LIST_TOPICS' => 'Voi katsella viestiketjuja',
 	'ACL_F_READ'		=> 'Voi lukea alueen',
 	'ACL_F_SEARCH'		=> 'Voi etsiä keskustelualueita',
 	'ACL_F_SUBSCRIBE'	=> 'Voi seurata aluetta',
@@ -114,16 +114,16 @@ $lang = array_merge($lang, array(
 	'ACL_F_BUMP'		=> 'Voi tönäistä viestiketjua',
 	'ACL_F_USER_LOCK'	=> 'Voi lukita omat viestiketjunsa',
 	'ACL_F_DOWNLOAD'	=> 'Voi ladata tiedostoja',
-	'ACL_F_REPORT'		=> 'Voi ilmoittaa viestejä',
+	'ACL_F_REPORT'		=> 'Voi raportoida viestejä',
 
-	'ACL_F_POST'		=> 'Voi kirjoittaa alueelle',
-	'ACL_F_STICKY'		=> 'Voi kirjoittaa pysyvän tiedotteen',
+	'ACL_F_POST'		=> 'Voi aloittaa uusia viestiketjuja',
+	'ACL_F_STICKY'		=> 'Voi kirjoittaa kiinnitettyjä viestiketjuja',
 	'ACL_F_ANNOUNCE'	=> 'Voi kirjoittaa tiedotteen',
-	'ACL_F_ANNOUNCE_GLOBAL'	=> 'Voi kirjoittaa foorumin laajuisen tiedotteen',
-	'ACL_F_REPLY'		=> 'Voi vastata viestiin',
+	'ACL_F_ANNOUNCE_GLOBAL'	=> 'Voi kirjoittaa yleistiedotteen',
+	'ACL_F_REPLY'		=> 'Voi vastata viestiketjuihin',
 	'ACL_F_EDIT'		=> 'Voi muokata viestejään',
 	'ACL_F_DELETE'		=> 'Voi poistaa omia viestejään',
-	'ACL_F_SOFTDELETE'	=> 'Voi piilottaa oman viestin<br /><em>Tukihenkilöt, jotka hyväksyvät viestejä, voi palauttaa viestin.</em>',
+	'ACL_F_SOFTDELETE'	=> 'Voi piilottaa omia viestejään<br /><em>Valvojat, joilla on oikeus hyväksyä viestejä, voivat palauttaa piilotetut viestit.</em>',
 	'ACL_F_IGNOREFLOOD' => 'Voi ohittaa aikarajat',
 	'ACL_F_POSTCOUNT'	=> 'Nosta viestilaskurin lukemaa<br /><em>Huomioi, että tämä asetus vaikuttaa vain uusiin viesteihin.</em>',
 	'ACL_F_NOAPPROVE'	=> 'Voi lähettää viestin ilman hyväksyntää',
@@ -137,7 +137,7 @@ $lang = array_merge($lang, array(
 	'ACL_F_SMILIES'		=> 'Voi käyttää hymiöitä',
 
 	'ACL_F_POLL'		=> 'Voi luoda äänestyksiä',
-	'ACL_F_VOTE'		=> 'Voi äänestää',
+	'ACL_F_VOTE'		=> 'Voi äänestää äänestyksissä',
 	'ACL_F_VOTECHG'		=> 'Voi muuttaa antamaansa ääntä',
 ));
 
@@ -145,10 +145,10 @@ $lang = array_merge($lang, array(
 $lang = array_merge($lang, array(
 	'ACL_M_EDIT'		=> 'Voi muokata viestejä',
 	'ACL_M_DELETE'		=> 'Voi poistaa viestejä',
-	'ACL_M_SOFTDELETE'	=> 'Voi piilottaa viestejä<br /><em>Tukihenkilöt, jotka hyväksyvät viestejä, voi palauttaa viestin.</em>',
+	'ACL_M_SOFTDELETE'	=> 'Voi piilottaa viestejä<br /><em>Valvojat, joilla on oikeus hyväksyä viestejä, voivat palauttaa piilotetut viestit.</em>',
 	'ACL_M_APPROVE'		=> 'Voi hyväksyä viestejä',
-	'ACL_M_REPORT'		=> 'Voi sulkea ja poistaa ilmoitettuja viestejä',
-	'ACL_M_CHGPOSTER'	=> 'Voi muuttaa viestin lähettäjää',
+	'ACL_M_REPORT'		=> 'Voi sulkea ja poistaa raportteja',
+	'ACL_M_CHGPOSTER'	=> 'Voi muuttaa viestin kirjoittajaa',
 
 	'ACL_M_MOVE'	=> 'Voi siirtää viestiketjuja',
 	'ACL_M_LOCK'	=> 'Voi lukita viestiketjuja',
@@ -174,7 +174,7 @@ $lang = array_merge($lang, array(
 	'ACL_A_PRUNE'		=> 'Voi siivota alueita',
 
 	'ACL_A_ICONS'		=> 'Voi muuttaa viestien/viestiketjun kuvakkeita ja hymiöitä',
-	'ACL_A_WORDS'		=> 'Voi muokata sanojen sensurointia',
+	'ACL_A_WORDS'		=> 'Voi muokata sanasensuuria',
 	'ACL_A_BBCODE'		=> 'Voi määritellä BBCode-tageja',
 	'ACL_A_ATTACH'		=> 'Voi muuttaa liitetiedostoihin liittyviä asetuksia',
 
@@ -189,11 +189,11 @@ $lang = array_merge($lang, array(
 	'ACL_A_BAN'			=> 'Voi hallita porttikieltoja',
 
 	'ACL_A_VIEWAUTH'	=> 'Voi katsoa oikeuksien maskeja',
-	'ACL_A_AUTHGROUPS'	=> 'Voi muuttaa käyttäjäryhmän oikeuksia',
+	'ACL_A_AUTHGROUPS'	=> 'Voi muuttaa yksittäisten ryhmien oikeuksia',
 	'ACL_A_AUTHUSERS'	=> 'Voi muuttaa käyttäjien oikeuksia',
 	'ACL_A_FAUTH'		=> 'Voi muuttaa alueen oikeuksia',
-	'ACL_A_MAUTH'		=> 'Voi muuttaa valvojan asetuksia',
-	'ACL_A_AAUTH'		=> 'Voi muuttaa ylläpitäjän asetuksia',
+	'ACL_A_MAUTH'		=> 'Voi muuttaa valvojan oikeuksia',
+	'ACL_A_AAUTH'		=> 'Voi muuttaa ylläpitäjän oikeuksia',
 	'ACL_A_UAUTH'		=> 'Voi muuttaa käyttäjän oikeuksia',
 	'ACL_A_ROLES'		=> 'Voi hallita rooleja',
 	'ACL_A_SWITCHPERM'	=> 'Voi käyttää toisten oikeuksia',
@@ -206,7 +206,7 @@ $lang = array_merge($lang, array(
 	'ACL_A_LANGUAGE'	=> 'Voi hallita kielipaketteja',
 	'ACL_A_EMAIL'		=> 'Voi lähettää joukkosähköpostia',
 	'ACL_A_BOTS'		=> 'Voi hallita botteja',
-	'ACL_A_REASONS'		=> 'Voi hallita ilmoituksia/hylkäyksen syitä',
+	'ACL_A_REASONS'		=> 'Voi hallita raportin ja hylkäyksen syitä',
 	'ACL_A_BACKUP'		=> 'Voi ottaa varmuuskopion tietokannasta/palauttaa tietokannan varmuuskopiosta',
 	'ACL_A_SEARCH'		=> 'Voi hallita hakukoneita ja asetuksia',
 ));

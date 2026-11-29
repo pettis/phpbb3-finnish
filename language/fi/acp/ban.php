@@ -39,12 +39,12 @@ $lang = array_merge($lang, array(
 	'30_MINS'		=> '30 minuuttia',
 	'6_HOURS'		=> '6 tuntia',
 
-	'ACP_BAN_EXPLAIN'	=> 'Täällä voit hallita käyttäjien porttikieltoja nimen, IP:n tai sähköpostin perusteella. Voit estää käyttäjän pääsyn minne tahansa keskustelufoorumin alueelle valitsemalla jonkun vaihtoehdoista. Voit myös antaa lyhyen (enintään 3000 merkkiä) selityksen porttikiellon syistä. Tämä näytetään ylläpidon lokitiedoissa. Porttikiellon pituus voidaan myös määritellä. Mikäli haluat porttikiellon päättyvän tiettynä päivänä. Valitse <span style="text-decoration: underline;">Porttikiellon pituus:</span>-kohdasta porttikiellon pituus ja anna päivämäärä <kbd>VVVV-KK-PP</kbd>-muodossa.',
+	'ACP_BAN_EXPLAIN'	=> 'Täällä voit hallita käyttäjien porttikieltoja käyttäjätunnuksen, IP-osoitteen tai sähköpostiosoitteen perusteella. Nämä keinot estävät käyttäjää pääsemästä mihinkään keskustelufoorumin osaan. Voit halutessasi antaa lyhyen (enintään 3000 merkkiä) syyn porttikiellolle. Tämä näytetään ylläpidon lokissa. Myös porttikiellon kesto voidaan määrittää. Jos haluat porttikiellon päättyvän tiettynä päivänä etkä tietyn ajan kuluttua, valitse porttikiellon pituudeksi <span style="text-decoration: underline;">Kunnes -&gt;</span> ja anna päivämäärä <kbd>VVVV-KK-PP</kbd>-muodossa.',
 
 	'BAN_EXCLUDE'			=> 'Älä huomioi porttikieltoa',
 	'BAN_LENGTH'			=> 'Porttikiellon pituus',
 	'BAN_REASON'			=> 'Porttikiellon syy',
-	'BAN_GIVE_REASON'		=> 'Näytettävä syy',
+	'BAN_GIVE_REASON'		=> 'Porttikiellossa olevalle näytettävä syy',
 	'BAN_UPDATE_SUCCESSFUL'	=> 'Porttikieltolistat ovat päivitetty',
 	'BANNED_UNTIL_DATE'		=> '%s asti', // Example: "until Mon 13.Jul.2009, 14:44"
 	'BANNED_UNTIL_DURATION'	=> '%1$s (%2$s asti)', // Example: "7 days (until Tue 14.Jul.2009, 14:44)"
@@ -74,7 +74,7 @@ $lang = array_merge($lang, array(
 	'UNTIL'						=> 'Kunnes',
 	'USER_BAN'					=> 'Anna porttikielto yhdelle tai useammalle käyttäjätunnukselle',
 	'USER_BAN_EXCLUDE_EXPLAIN'	=> 'Ota tämä käyttöön jättääksesi käyttäjätunnuksen huomioimatta kaikissa käyttäjätunnuksen porttikielloissa.',
-	'USER_BAN_EXPLAIN'			=> 'Voit asettaa usean käyttäjätunnuksen porttikieltoon asettamalla jokaisen tunnuksen omalle rivillensä. Käytä <span style="text-decoration: underline;">Etsi käyttäjä</span> -toimintoa etsiäksesi käyttäjiä ja lisätäksesi heidät automaattisesti listaan.',
+	'USER_BAN_EXPLAIN'			=> 'Voit asettaa usean käyttäjätunnuksen porttikieltoon asettamalla jokaisen tunnuksen omalle rivillensä. Käytä <span style="text-decoration: underline;">Etsi jäsen</span> -toimintoa etsiäksesi käyttäjiä ja lisätäksesi heidät automaattisesti listaan.',
 	'USER_NO_BANNED'			=> 'Ei porttikiellossa olevia käyttäjätunnuksia',
 	'USER_UNBAN'				=> 'Poista porttikielto tai ota käyttäjätunnukset huomioon',
 	'USER_UNBAN_EXPLAIN'		=> 'Voit poistaa porttikiellon (tai jättää huomioimatta) useita käyttäjiä käyttämällä näppäimistöä ja hiirtä. Huomioiduilla käyttäjillä on värillinen tausta.',

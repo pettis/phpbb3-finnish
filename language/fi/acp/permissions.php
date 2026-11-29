@@ -35,19 +35,19 @@ if (empty($lang) || !is_array($lang))
 
 $lang = array_merge($lang, array(
 	'ACP_PERMISSIONS_EXPLAIN'	=> '
-		<p>Oikeudet ovat monipuoliset ja ne ovat ryhmitetty neljään pääluokkaan, jotka ovat:</p>
+		<p>Oikeudet ovat hyvin yksityiskohtaisia, ja ne on ryhmitelty neljään pääosioon, jotka ovat:</p>
 
-		<h2>Yleiset asetukset</h2>
-		<p>Nämä asetukset ovat yleisiä asetuksia ja ne ovat voimassa kaikkialla keskustelufoorumilla. Nämä ovat vielä jaettuna käyttäjän oikeuksiin, ryhmän oikeuksiin, ylläpitäjiin ja päävalvojiin.</p>
+		<h2>Yleiset oikeudet</h2>
+		<p>Näillä oikeuksilla hallitaan pääsyä yleisellä tasolla, ja ne ovat voimassa koko keskustelufoorumilla. Ne on jaettu edelleen käyttäjän oikeuksiin, ryhmän oikeuksiin, ylläpitäjiin ja yleisvalvojiin.</p>
 
 		<h2>Alueeseen perustuvat oikeudet</h2>
-		<p>Nämä asetukset määrittelevät oikeuksia keskustelualue kohtaisesti. Nämä ovat vielä jaettuna alueen oikeuksiin, alueen valvojien oikeuksiin, käyttäjän alueen oikeuksiin ja ryhmien oikeuksiin.</p>
+		<p>Näillä oikeuksilla hallitaan pääsyä keskustelualuekohtaisesti. Ne on jaettu edelleen alueen oikeuksiin, alueen valvojien oikeuksiin, käyttäjän alueen oikeuksiin ja ryhmän alueen oikeuksiin.</p>
 
 		<h2>Oikeuksien roolit</h2>
-		<p>Näillä asetuksilla luodaan paketteja, jotka ovat varustettu erilaisilla oikeuksilla. Näillä paketeilla voidaan määritellä oikeudet myöhemmässä vaiheessa rooleina. Oletus roolit pitävät sisällään niin ison, kuin pienenkin foorumin koko ylläpidon. Kuitenkin jokaisessa neljästä pääryhmässä, voit lisätä, muokata ja poistaa haluamiasi rooleja.</p>
+		<p>Näillä luodaan erilaisia oikeuksien joukkoja eri oikeustyypeille, jotta oikeudet voidaan myöhemmin antaa roolien mukaan. Oletusroolien pitäisi kattaa sekä suurten että pienten keskustelufoorumien ylläpito, mutta voit silti lisätä, muokata ja poistaa rooleja haluamallasi tavalla jokaisessa neljässä osiossa.</p>
 
-		<h2>Oikeuksien maski</h2>
-		<p>Näitä käytetään, kun halutaan katsoa käyttäjillä, valvojilla (pää ja tavallinen), ylläpitäjällä ja alueella voimassa olevia oikeuksia.</p>
+		<h2>Oikeuksien maskit</h2>
+		<p>Näillä voit katsoa käyttäjille, valvojille (alueen valvojille ja yleisvalvojille), ylläpitäjille ja alueille määritettyjä voimassa olevia oikeuksia.</p>
 
 		<br />
 
@@ -56,7 +56,7 @@ $lang = array_merge($lang, array(
 
 	'ACL_NEVER'				=> 'Ei koskaan',
 	'ACL_SET'				=> 'Aseta oikeuksia',
-	'ACL_SET_EXPLAIN'		=> 'Oikeudet perustuvat yksinkertaiseen <strong>KYLLÄ</strong>/<strong>EI</strong>-järjestelmään. Mikäli asetat vaihtoehdon <strong>EI KOSKAAN</strong> käyttäjälle tai käyttäjäryhmälle, se ohittaa kaiken muun sille määritetyn asetuksen. Mikäli et halua asettaa tätä vaihtoehtoa käyttäjälle tai ryhmälle, valitse <strong>EI</strong>. Mikäli tälle asetukselle on määritetty arvo toisaalla, sitä käytetään asetuksena, muussa tapauksessa <strong>EI KOSKAAN</strong> on oletuksena. Kaikki merkityt kohteet (valintaruutu niiden edessä) kopioivat oikeudet määrittämästäsi paketista.',
+	'ACL_SET_EXPLAIN'		=> 'Oikeudet perustuvat yksinkertaiseen <strong>KYLLÄ</strong>/<strong>EI</strong>-järjestelmään. Mikäli asetat vaihtoehdon <strong>EI KOSKAAN</strong> käyttäjälle tai ryhmälle, se ohittaa kaiken muun sille määritetyn asetuksen. Mikäli et halua asettaa tätä vaihtoehtoa käyttäjälle tai ryhmälle, valitse <strong>EI</strong>. Mikäli tälle asetukselle on määritetty arvo toisaalla, sitä käytetään asetuksena, muussa tapauksessa <strong>EI KOSKAAN</strong> on oletuksena. Kaikki merkityt kohteet (valintaruutu niiden edessä) kopioivat oikeudet määrittämästäsi paketista. Huomaa, että ylläpitäjän oikeuksien asettamisella perustajien tileille ei ole vaikutusta, koska perustajilla ylläpitäjän oikeudet ovat aina asetuksessa <strong>KYLLÄ</strong>.',
 	'ACL_SETTING'			=> 'Asetus',
 
 	'ACL_TYPE_A_'			=> 'Ylläpitäjän oikeudet',
@@ -66,13 +66,13 @@ $lang = array_merge($lang, array(
 
 	'ACL_TYPE_GLOBAL_A_'	=> 'Ylläpitäjän oikeudet',
 	'ACL_TYPE_GLOBAL_U_'	=> 'Käyttäjän oikeudet',
-	'ACL_TYPE_GLOBAL_M_'	=> 'Päävalvojan oikeudet',
+	'ACL_TYPE_GLOBAL_M_'	=> 'Yleisvalvojan oikeudet',
 	'ACL_TYPE_LOCAL_M_'		=> 'Alueen valvojan oikeudet',
 	'ACL_TYPE_LOCAL_F_'		=> 'Alueen oikeudet',
 
 	'ACL_NO'				=> 'Ei',
 	'ACL_VIEW'				=> 'Oikeuksien katsominen',
-	'ACL_VIEW_EXPLAIN'		=> 'Voit katsoa käyttäjäryhmällä voimassaolevat oikeudet. Punainen neliö tarkoittaa, että käyttäjällä/ryhmällä ei ole oikeutta suorittaa toimintoa. Vihreä neliö tarkoittaa, että käyttäjällä/ryhmällä on oikeus toiminnon suorittamiseen.',
+	'ACL_VIEW_EXPLAIN'		=> 'Täällä voit katsoa käyttäjällä tai ryhmällä voimassa olevat oikeudet. Punainen neliö tarkoittaa, että käyttäjällä/ryhmällä ei ole oikeutta suorittaa toimintoa. Vihreä neliö tarkoittaa, että käyttäjällä/ryhmällä on oikeus toiminnon suorittamiseen.',
 	'ACL_YES'				=> 'Kyllä',
 
 	'ACP_ADMINISTRATORS_EXPLAIN'				=> 'Täällä voit liittää ylläpitäjän oikeuksia käyttäjille tai ryhmille. Kaikki käyttäjät, joilla on ylläpitäjän oikeudet, voivat katsoa ylläpidon hallintapaneelia.',
@@ -80,18 +80,18 @@ $lang = array_merge($lang, array(
 	'ACP_FORUM_PERMISSIONS_EXPLAIN'				=> 'Täällä voit määrätä, mitkä käyttäjät ja ryhmät pääsevät katsomaan mitäkin alueita. Määrittääksesi valvojia tai ylläpitäjiä. Ole hyvä ja käytä asiaankuuluvaa sivua siihen tarkoitukseen.',
 	'ACP_FORUM_PERMISSIONS_COPY_EXPLAIN'		=> 'Täällä voit kopioida oikeuksia yhdelle tai useammalle alueelle.',
 	'ACP_GLOBAL_MODERATORS_EXPLAIN'				=> 'Täällä voit antaa yleisvalvojan oikeudet käyttäjälle tai ryhmälle. Yleisvalvojat ovat muuten samanlaisia kuin tavalliset valvojat, mutta heidän oikeutensa ovat voimassa jokaisella alueella.',
-	'ACP_GROUPS_FORUM_PERMISSIONS_EXPLAIN'		=> 'Täällä voit antaa foorumin oikeuksia ryhmille.',
-	'ACP_GROUPS_PERMISSIONS_EXPLAIN'			=> 'Täällä voit laittaa yleiset oikeudet ryhmille - käyttäjän oikeudet, yleiset valvojan- ja ylläpitäjän oikeudet. Käyttäjän oikeuksiin liittyvät asiat kuten avatarin käyttö, yksityisviestit, jne. Yleisiin valvojan oikeuksiin liittyvät viestien hyväksyminen, viestiketjujen hallinta, porttikieltojen hallinta, jne. Ylläpitäjän oikeuksiin liittyvät oikeuksien hallinta, mukautetut BB-koodit, alueiden hallinta, jne. Käyttäjäkohtaisia oikeuksia ei pitäisi muuttaa koskaan suoraan. Kannattaa aina muokata oikeuksia käyttäjäryhmän kautta ja asettaa käyttäjät näihin ryhmiin.',
+	'ACP_GROUPS_FORUM_PERMISSIONS_EXPLAIN'		=> 'Täällä voit antaa keskustelualueen oikeuksia ryhmille.',
+	'ACP_GROUPS_PERMISSIONS_EXPLAIN'			=> 'Täällä voit antaa ryhmille yleisiä oikeuksia: käyttäjän oikeuksia, yleisvalvojan oikeuksia ja ylläpitäjän oikeuksia. Käyttäjän oikeuksiin kuuluvat esimerkiksi avatarin käyttö ja yksityisviestien lähettäminen, yleisvalvojan oikeuksiin esimerkiksi viestien hyväksyminen, viestiketjujen hallinta ja porttikieltojen hallinta sekä ylläpitäjän oikeuksiin esimerkiksi oikeuksien muuttaminen, mukautettujen BBCode-tagien määrittely ja alueiden hallinta. Yksittäisten käyttäjien oikeuksia tulisi muuttaa vain harvoin. Suositeltavaa on asettaa käyttäjät ryhmiin ja antaa oikeudet ryhmälle.',
 	'ACP_ADMIN_ROLES_EXPLAIN'					=> 'Täällä voit hallita ylläpitäjän roolin oikeuksia. Roolit ovat voimassaolevia oikeuksia. Roolin muokkaaminen muuttaa myös kaikkien tämän roolin omaavien kohteiden oikeuksia.',
 	'ACP_FORUM_ROLES_EXPLAIN'					=> 'Täällä voit hallita alueen oikeuksien rooleja. Roolit ovat voimassaolevia oikeuksia. Roolin muokkaaminen muuttaa myös kaikkien tämän roolin omaavien kohteiden oikeuksia.',
 	'ACP_MOD_ROLES_EXPLAIN'						=> 'Täällä voit hallita valvojien oikeuksien rooleja. Roolit ovat voimassaolevia oikeuksia. Roolin muokkaaminen muuttaa myös kaikkien tämän roolin omaavien kohteiden oikeuksia.',
 	'ACP_USER_ROLES_EXPLAIN'					=> 'Täällä voit hallita käyttäjän oikeuksien rooleja. Roolit ovat voimassaolevia oikeuksia. Roolin muokkaaminen muuttaa myös kaikkien tämän roolin omaavien kohteiden oikeuksia.',
 	'ACP_USERS_FORUM_PERMISSIONS_EXPLAIN'		=> 'Täällä voit liittää keskustelualueen oikeuksia käyttäjille.',
-	'ACP_USERS_PERMISSIONS_EXPLAIN'				=> 'Täällä voit laittaa yleiset oikeudet käyttäjille - käyttäjän oikeudet, yleiset valvojan- ja ylläpitäjän oikeudet. Käyttäjän oikeuksiin liittyvät asiat kuten avatarin käyttö, yksityisviestit, jne. Yleisiin valvojan oikeuksiin liittyvät viestien hyväksyminen, viestiketjujen hallinta, porttikieltojen hallinta, jne. Ylläpitäjän oikeuksiin liittyvät oikeuksien hallinta, mukautetut BB-koodit, alueiden hallinta, jne. Oikeuksien muokkaaminen usealle käyttäjälle kerralla on helppoa käyttäjäryhmien kautta. Käyttäjien henkilökohtaisia oikeuksia ei yleensä tarvitse muuttaa suoraan.',
+	'ACP_USERS_PERMISSIONS_EXPLAIN'				=> 'Täällä voit antaa käyttäjille yleisiä oikeuksia: käyttäjän oikeuksia, yleisvalvojan oikeuksia ja ylläpitäjän oikeuksia. Käyttäjän oikeuksiin kuuluvat esimerkiksi avatarin käyttö ja yksityisviestien lähettäminen, yleisvalvojan oikeuksiin esimerkiksi viestien hyväksyminen, viestiketjujen hallinta ja porttikieltojen hallinta sekä ylläpitäjän oikeuksiin esimerkiksi oikeuksien muuttaminen, mukautettujen BBCode-tagien määrittely ja alueiden hallinta. Jos haluat muuttaa näitä asetuksia usealle käyttäjälle, ryhmien oikeudet ovat suositeltava tapa. Yksittäisten käyttäjien oikeuksia tulisi muuttaa vain harvoin. Suositeltavaa on asettaa käyttäjät ryhmiin ja antaa oikeudet ryhmälle.',
 	'ACP_VIEW_ADMIN_PERMISSIONS_EXPLAIN'		=> 'Täällä voit katsoa ylläpitäjän oikeuksia käyttäjälle tai ryhmälle.',
 	'ACP_VIEW_GLOBAL_MOD_PERMISSIONS_EXPLAIN'	=> 'Täällä voit katsoa yleisvalvojan oikeuksia valitsemillesi käyttäjille tai ryhmille.',
 	'ACP_VIEW_FORUM_PERMISSIONS_EXPLAIN'		=> 'Täällä voit katsoa keskustelualueen oikeuksia tietyille käyttäjille tai ryhmille.',
-	'ACP_VIEW_FORUM_MOD_PERMISSIONS_EXPLAIN'	=> 'Täällä voit katsoa keskustelualueen oikeuksia valitsemiltasi käyttäjiltä, ryhmiltä tai keskustelualueilta.',
+	'ACP_VIEW_FORUM_MOD_PERMISSIONS_EXPLAIN'	=> 'Täällä voit katsoa valituille käyttäjille, ryhmille ja keskustelualueille määritettyjä alueen valvojan oikeuksia.',
 	'ACP_VIEW_USER_PERMISSIONS_EXPLAIN'			=> 'Täällä voit katsoa voimassaolevat oikeudet valitsemiltasi käyttäjilta tai ryhmiltä.',
 
 	'ADD_GROUPS'				=> 'Lisää ryhmiä',
@@ -109,8 +109,8 @@ $lang = array_merge($lang, array(
 	'AUTH_UPDATED'				=> 'Oikeudet päivitetty.',
 
 	'COPY_PERMISSIONS_CONFIRM'				=> 'Haluatko varmasti suorittaa toiminnon? Huomaa, että tämä toiminto ylikirjoittaa kohdealueen oikeudet.',
-	'COPY_PERMISSIONS_FORUM_FROM_EXPLAIN'	=> 'Lähde, josta haluat kopioida oikeudet.',
-	'COPY_PERMISSIONS_FORUM_TO_EXPLAIN'		=> 'Kohde, johon haluat siirtää oikeudet.',
+	'COPY_PERMISSIONS_FORUM_FROM_EXPLAIN'	=> 'Lähdealue, jolta haluat kopioida oikeudet.',
+	'COPY_PERMISSIONS_FORUM_TO_EXPLAIN'		=> 'Kohdealueet, joille haluat asettaa kopioidut oikeudet.',
 	'COPY_PERMISSIONS_FROM'					=> 'Kopioi oikeudet',
 	'COPY_PERMISSIONS_TO'					=> 'Liitä oikeudet',
 
@@ -128,7 +128,7 @@ $lang = array_merge($lang, array(
 
 	'GROUPS_NOT_ASSIGNED'		=> 'Tälle roolille ei ole asetettu ryhmiä',
 
-	'LOOK_UP_GROUP'				=> 'Etsi käyttäjäryhmä',
+	'LOOK_UP_GROUP'				=> 'Etsi ryhmä',
 	'LOOK_UP_USER'				=> 'Etsi käyttäjä',
 
 	'MANAGE_GROUPS'		=> 'Hallitse ryhmiä',
@@ -136,7 +136,7 @@ $lang = array_merge($lang, array(
 
 	'NO_AUTH_SETTING_FOUND'		=> 'Oikeusasetuksia ei ole määritelty.',
 	'NO_ROLE_ASSIGNED'			=> 'Ei määrättyä roolia...',
-	'NO_ROLE_ASSIGNED_EXPLAIN'	=> 'Vaihtaminen tähän rooliin ei muuta oikealla puolella olevia asetuksia. Mikäli haluat poistaa kaikki oikeudet käytöstä. Käytä "Kaikki <strong>EI</strong>" linkkiä.',
+	'NO_ROLE_ASSIGNED_EXPLAIN'	=> 'Vaihtaminen tähän rooliin ei muuta oikealla puolella olevia oikeuksia. Jos haluat poistaa kaikki oikeudet, käytä linkkiä “Kaikki <strong>EI</strong>”.',
 	'NO_ROLE_AVAILABLE'			=> 'Ei roolia saatavilla',
 	'NO_ROLE_NAME_SPECIFIED'	=> 'Ole hyvä ja anna roolille nimi.',
 	'NO_ROLE_SELECTED'			=> 'Roolia ei löytynyt.',
@@ -171,7 +171,7 @@ $lang = array_merge($lang, array(
 	'ROLE_FORUM_STANDARD'		=> 'Normaali pääsy',
 	'ROLE_FORUM_NEW_MEMBER'		=> 'Uuden käyttäjän oikeudet',
 	'ROLE_MOD_FULL'				=> 'Täysi valvoja',
-	'ROLE_MOD_QUEUE'			=> 'Jonon valvoja',
+	'ROLE_MOD_QUEUE'			=> 'Valvontajonon valvoja',
 	'ROLE_MOD_SIMPLE'			=> 'Yksinkertainen valvoja',
 	'ROLE_MOD_STANDARD'			=> 'Normaali valvoja',
 	'ROLE_USER_FULL'			=> 'Kaikki toiminnot',
@@ -185,26 +185,26 @@ $lang = array_merge($lang, array(
 	'ROLE_DESCRIPTION_ADMIN_FULL'			=> 'Saa täydelliset oikeudet keskustelufoorumin ylläpitämiseen.<br />Ei suositeltava toimenpide.',
 	'ROLE_DESCRIPTION_ADMIN_STANDARD'		=> 'Saa oikeudet useimpiin ylläpidon asetuksiin, mutta ei saa käyttää palvelimen tai järjestelmän työkaluja.',
 	'ROLE_DESCRIPTION_ADMIN_USERGROUP'		=> 'Voi hallita ryhmiä ja käyttäjiä: Voi muuttaa oikeuksia, asetuksia, hallita porttikieltoja ja hallita arvonimiä.',
-	'ROLE_DESCRIPTION_FORUM_BOT'			=> 'Tämä rooli on tarkoitettu boteille ja hakukoneiden spidereille.',
-	'ROLE_DESCRIPTION_FORUM_FULL'			=> 'Voi käyttää kaikkia alueen toimintoja, tiedotteiden luominen mukaan lukien. Voi myös ohittaa aikarajat.<br />Tätä ei suositella normaalille käyttäjälle.',
+	'ROLE_DESCRIPTION_FORUM_BOT'			=> 'Tätä roolia suositellaan boteille ja hakukoneiden boteille.',
+	'ROLE_DESCRIPTION_FORUM_FULL'			=> 'Voi käyttää kaikkia alueen toimintoja, tiedotteiden ja kiinnitettyjen viestiketjujen luominen mukaan lukien. Voi myös ohittaa aikarajat.<br />Tätä ei suositella normaalille käyttäjälle.',
 	'ROLE_DESCRIPTION_FORUM_LIMITED'		=> 'Voi käyttää joitakin alueen toimintoja, mutta ei voi lähettää liitetiedostoja tai käyttää viestien kuvakkeita.',
 	'ROLE_DESCRIPTION_FORUM_LIMITED_POLLS'	=> 'Kuten rajoitettu pääsy, mutta voi luoda äänestyksiä.',
 	'ROLE_DESCRIPTION_FORUM_NOACCESS'		=> 'Ei näe eikä pääse tälle alueelle.',
-	'ROLE_DESCRIPTION_FORUM_ONQUEUE'		=> 'Voi käyttää suurinta osaa alueen toiminnoista liitetiedostot mukaanlukien, mutta viestit ja avaukset täytyy hyväksyttää valvojilla.',
+	'ROLE_DESCRIPTION_FORUM_ONQUEUE'		=> 'Voi käyttää suurinta osaa alueen toiminnoista liitetiedostot mukaan lukien, mutta valvojan täytyy hyväksyä viestit ja viestiketjut.',
 	'ROLE_DESCRIPTION_FORUM_POLLS'			=> 'Kuten normaalit oikeudet, mutta saa myös luoda äänestyksiä.',
-	'ROLE_DESCRIPTION_FORUM_READONLY'		=> 'Voi lukea aluetta, mutta ei voi vastata tai kirjoittaa uutta avausta.',
-	'ROLE_DESCRIPTION_FORUM_STANDARD'		=> 'Voi käyttää suurinta osaa alueen toiminnoista liitetiedostot mukaanlukien, mutta ei voi lukita tai poistaa omaa viestiään tai luoda äänestystä.',
-	'ROLE_DESCRIPTION_FORUM_NEW_MEMBER'		=> 'Rooli uusien käyttäjien ryhmälle. Asetuksissa <strong>EI KOSKAAN</strong> estääkseen tiettyjen toimintojen käytön uusilta käyttäjiltä.',
+	'ROLE_DESCRIPTION_FORUM_READONLY'		=> 'Voi lukea aluetta, mutta ei voi luoda uusia viestiketjuja eikä vastata viesteihin.',
+	'ROLE_DESCRIPTION_FORUM_STANDARD'		=> 'Voi käyttää suurinta osaa alueen toiminnoista liitetiedostot ja omien viestiketjujen poistaminen mukaan lukien, mutta ei voi lukita omia viestiketjujaan eikä luoda äänestyksiä.',
+	'ROLE_DESCRIPTION_FORUM_NEW_MEMBER'		=> 'Rooli vasta rekisteröityneiden käyttäjien erityisryhmän jäsenille. Sisältää <strong>EI KOSKAAN</strong>-oikeuksia, joilla tiettyjen toimintojen käyttö estetään uusilta käyttäjiltä.',
 	'ROLE_DESCRIPTION_MOD_FULL'				=> 'Voi käyttää kaikkia valvojien toimintoja, mukaan lukien porttikieltoja',
-	'ROLE_DESCRIPTION_MOD_QUEUE'			=> 'Voi käyttää valvojien viestijonoa hyväksyäkseen ja muokatakseen viestejä, mutta ei muuta.',
-	'ROLE_DESCRIPTION_MOD_SIMPLE'			=> 'Voi käyttää viestiketjun perustoimintoja. Ei voi lähettää varoituksia tai valvoa viestijonoa.',
-	'ROLE_DESCRIPTION_MOD_STANDARD'			=> 'Voi käyttää useimpia valvojien työkaluja, mutta ei voi antaa porttikieltoa tai vaihtaa viestin kirjoittajaa.',
-	'ROLE_DESCRIPTION_USER_FULL'			=> 'Voi käyttää kaikkia käyttäjille tarjolla olevia toimintoja, Mukaanluettuna käyttäjätunnuksen vaihtaminen ja aikarajojen ohittaminen.<br />Ei suositeltava toimenpide.',
+	'ROLE_DESCRIPTION_MOD_QUEUE'			=> 'Voi käyttää valvontajonoa hyväksyäkseen ja muokatakseen viestejä, mutta ei muuta.',
+	'ROLE_DESCRIPTION_MOD_SIMPLE'			=> 'Voi käyttää vain viestiketjun perustoimintoja. Ei voi lähettää varoituksia tai käyttää valvontajonoa.',
+	'ROLE_DESCRIPTION_MOD_STANDARD'			=> 'Voi käyttää useimpia valvojien työkaluja, mutta ei voi antaa käyttäjille porttikieltoa tai vaihtaa viestin kirjoittajaa.',
+	'ROLE_DESCRIPTION_USER_FULL'			=> 'Voi käyttää kaikkia käyttäjille tarjolla olevia keskustelufoorumin toimintoja, käyttäjätunnuksen vaihtaminen ja aikarajojen ohittaminen mukaan lukien.<br />Ei suositeltava toimenpide.',
 	'ROLE_DESCRIPTION_USER_LIMITED'			=> 'Voi käyttää joitakin käyttäjien toimintoja. Liitetiedostot, sähköposti ja pikaviestit eivät ole sallittuja.',
 	'ROLE_DESCRIPTION_USER_NOAVATAR'		=> 'Rajoitetut oikeudet eikä saa käyttää avataria.',
 	'ROLE_DESCRIPTION_USER_NOPM'			=> 'Rajoitetut oikeudet ja ei saa käyttää yksityisviestejä.',
-	'ROLE_DESCRIPTION_USER_STANDARD'		=> 'Pääsee käyttämään suurinta osaa toiminnoista, mutta ei kaikkia toimintoja. Esimerkiksi ei voi vaihtaa käyttäjän nimeä tai ohittaa aikarajoja.',
-	'ROLE_DESCRIPTION_USER_NEW_MEMBER'		=> 'Rooli uusien käyttäjien ryhmälle. Oikeuksissa joitain <strong>EI KOSKAAN</strong> asetuksia estääkseen tiettyjen toimintojen käytön.',
+	'ROLE_DESCRIPTION_USER_STANDARD'		=> 'Pääsee käyttämään suurinta osaa toiminnoista, mutta ei kaikkia toimintoja. Esimerkiksi ei voi vaihtaa käyttäjätunnusta tai ohittaa aikarajoja.',
+	'ROLE_DESCRIPTION_USER_NEW_MEMBER'		=> 'Rooli vasta rekisteröityneiden käyttäjien erityisryhmän jäsenille. Sisältää <strong>EI KOSKAAN</strong>-oikeuksia, joilla tiettyjen toimintojen käyttö estetään uusilta käyttäjiltä.',
 
 	'ROLE_DESCRIPTION_EXPLAIN'		=> 'Voit lisätä lyhyen kuvauksen mitä tämä rooli tekee tai mihin käyttöön se on tarkoitettu. Syöttämäsi teksti näytetään myös oikeudet sivulla.',
 	'ROLE_DESCRIPTION_LONG'			=> 'Roolin kuvaus on liian pitkä. Ole hyvä ja rajoita kuvaus alle 4000 merkkiin.',
@@ -254,7 +254,7 @@ $lang = array_merge($lang, array(
 	'TRACE_USER_KEPT'						=> 'Käyttäjän oikeus on <strong>EI</strong>, joten vanha yhteisarvo pidetään.',
 	'TRACE_USER_KEPT_LOCAL'					=> 'Käyttäjän oikeudet tälle alueelle on asetettu <strong>EI</strong>, joten vanha arvo pidetään.',
 	'TRACE_USER_NEVER_TOTAL_NEVER'			=> 'Käyttäjän oikeus on asetettu <strong>EI KOSKAAN</strong> ja yhteisarvo on <strong>EI KOSKAAN</strong>, joten mitään ei muuteta.',
-	'TRACE_USER_NEVER_TOTAL_NEVER_LOCAL'	=> 'Käyttäjän oikeus on asetettu <strong>EI KOSKAAN</strong> ja yhteisarvo on asetettu <strong>EI KOSKAAN</strong>, joten mitään ei muuteta.',
+	'TRACE_USER_NEVER_TOTAL_NEVER_LOCAL'	=> 'Käyttäjän oikeudet tälle alueelle on asetettu <strong>EI KOSKAAN</strong> ja yhteisarvo on asetettu <strong>EI KOSKAAN</strong>, joten mitään ei muuteta.',
 	'TRACE_USER_NEVER_TOTAL_NO'				=> 'Käyttäjän oikeus on asetettu <strong>EI KOSKAAN</strong> josta tulee yhteisarvo, koska asetus oli EI.',
 	'TRACE_USER_NEVER_TOTAL_NO_LOCAL'		=> 'Käyttäjän oikeuksiksi tälle alueelle on asetettu <strong>EI KOSKAAN</strong>, josta tulee yhteisarvo, koska asetus oli EI.',
 	'TRACE_USER_NEVER_TOTAL_YES'			=> 'Käyttäjän oikeus on asetettu <strong>EI KOSKAAN</strong> ja se ylikirjoittaa asetuksen <strong>KYLLÄ</strong>.',

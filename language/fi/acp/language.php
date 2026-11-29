@@ -51,7 +51,7 @@ $lang = array_merge($lang, array(
 	'LANGUAGE_PACK_LOCALNAME'			=> 'Paikallinen nimi',
 	'LANGUAGE_PACK_NAME'				=> 'Nimi',
 	'LANGUAGE_PACK_NOT_EXIST'			=> 'Valitsemaasi kielipakettia ei ole olemassa.',
-	'LANGUAGE_PACK_USED_BY'				=> 'Käyttäjät (sisältäen robotit)',
+	'LANGUAGE_PACK_USED_BY'				=> 'Käyttäjät (botit mukaan lukien)',
 	'LANGUAGE_VARIABLE'					=> 'Kielen muuttuja',
 	'LANG_AUTHOR'						=> 'Kielipaketin kirjoittaja',
 	'LANG_ENGLISH_NAME'					=> 'Englanninkielinen nimi',
@@ -63,7 +63,7 @@ $lang = array_merge($lang, array(
 
 	'NO_FILE_SELECTED'				=> 'Et ole määritellyt kielitiedostoa.',
 	'NO_LANG_ID'					=> 'Et ole määritellyt kielipakettia',
-	'NO_REMOVE_DEFAULT_LANG'		=> 'Et voi poistaa oletuskieltä.<br />Jos haluat poistaa tämän kielipaketin, vaihda oletuskieli ensin.',
+	'NO_REMOVE_DEFAULT_LANG'		=> 'Et voi poistaa oletuskielipakettia.<br />Jos haluat poistaa tämän kielipaketin, vaihda ensin keskustelufoorumisi oletuskieli.',
 	'NO_UNINSTALLED_LANGUAGE_PACKS'	=> 'Ei poistettuja kielipaketteja',
 
 	'THOSE_MISSING_LANG_FILES'			=> 'Nämä kielipaketin tarvitsemat tiedostot puuttuvat kielen “%s” hakemistosta',

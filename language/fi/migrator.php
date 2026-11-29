@@ -43,7 +43,7 @@ $lang = array_merge($lang, array(
 	'MIGRATION_DATA_IN_PROGRESS'		=> 'Installoin tiedostoa: %1$s; aika: %2$.2f sekuntia',
 	'MIGRATION_DATA_RUNNING'			=> 'Asennan tiedostoa: %s.',
 	'MIGRATION_EFFECTIVELY_INSTALLED'	=> 'Asennus on jo suoritettu : %s',
-	'MIGRATION_EXCEPTION_ERROR'			=> 'Jotain meni pieleen pyynnön aikana ja poikkeus heitettiin. Ennen virhettä tehdyt muutokset peruttiin parhaan kykymme mukaan, mutta sinun tulisi tarkistaa foorumi virheiden varalta.',
+	'MIGRATION_EXCEPTION_ERROR'			=> 'Jotain meni pieleen pyynnön aikana ja poikkeus heitettiin. Ennen virhettä tehdyt muutokset peruttiin parhaan kykymme mukaan, mutta sinun tulisi tarkistaa keskustelufoorumi virheiden varalta.',
 	'MIGRATION_NOT_FULFILLABLE'			=> 'Asennusta "%1$s" ei voi suorittaa loppuun, puuttuva asennus "%2$s".',
 	'MIGRATION_NOT_INSTALLED'			=> 'Muunnosta "%s" ei ole asennettu.',
 	'MIGRATION_NOT_VALID'				=> '%s ei ole hyväksyttävä asennus.',
@@ -65,14 +65,14 @@ $lang = array_merge($lang, array(
 	'MIGRATION_INVALID_DATA_UNDEFINED_TOOL'			=> 'Muunnos on virheellinen. Kohdattiin tuntematon muuntotyökalu.',
 	'MIGRATION_INVALID_DATA_UNDEFINED_METHOD'		=> 'Muunnos on virheellinen. Kohdattiin tuntematon muuntotyökalun metodi',
 
-	'MODULE_ERROR'						=> 'Virhe kun luotiin modulia: %s',
-	'MODULE_EXISTS'						=> 'Moduli on jo olemassa: %s',
-	'MODULE_EXIST_MULTIPLE'				=> 'Useita moduleita annetulla isäntä moduulilla langname on jo olemassa: %s. Yritä käyttää ennen/jälkeen avaimia selvittääksesi moduulin sijainnin.',
+	'MODULE_ERROR'						=> 'Moduulin luonnissa tapahtui virhe: %s',
+	'MODULE_EXISTS'						=> 'Moduuli on jo olemassa: %s',
+	'MODULE_EXIST_MULTIPLE'				=> 'Annetun isäntämoduulin langname-nimellä on jo useita moduuleja: %s. Yritä käyttää before- ja after-avaimia selvittääksesi moduulin sijainnin.',
 	'MODULE_INFO_FILE_NOT_EXIST'		=> 'Tarvittava moduulin info tiedosto puuttuu: %2$s',
-	'MODULE_NOT_EXIST'					=> 'Tarvittavaa modulia ei löydy: %s',
+	'MODULE_NOT_EXIST'					=> 'Tarvittavaa moduulia ei löydy: %s',
 
 	'PARENT_MODULE_FIND_ERROR'			=> 'Ei voitu selvittää isäntämoduulin tunnistetta: %s',
 	'PERMISSION_NOT_EXIST'				=> 'Ei mahdollista muuttaa "%s" oikeuksia.',
 
-	'ROLE_NOT_EXIST'					=> 'Ei mahdollista muuttaa "%s" oikeuksia.',
+	'ROLE_NOT_EXIST'					=> 'Oikeusroolia "%s" ei yllättäen ole olemassa.',
 ));

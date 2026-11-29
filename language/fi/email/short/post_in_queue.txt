@@ -7,7 +7,7 @@ Viesti "{POST_SUBJECT}" sivustolla "{SITENAME}" odottaa hyväksyntää.
 Jos haluat katsoa viestin, klikkaa oheista linkkiä:
 {U_VIEW_POST}
 
-Jos haluat katsoa viestin aihetta, klikkaa oheista linkkiä:
+Jos haluat katsoa viestiketjua, klikkaa oheista linkkiä:
 {U_TOPIC}
 
 {EMAIL_SIG}

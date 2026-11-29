@@ -32,7 +32,7 @@ if (empty($lang) || !is_array($lang))
 // in a url you again do not need to specify an order e.g., 'Click %sHERE%s' is fine
 
 $lang = array_merge($lang, array(
-	'CLI_APCU_CACHE_NOTICE'				=> 'APCu välimuisti täytyy tyhjentää Ylläpidon hallintapaneelista.',
+	'CLI_APCU_CACHE_NOTICE'				=> 'APCu välimuisti täytyy tyhjentää ylläpidon hallintapaneelista.',
 
 	'CLI_CONFIG_CANNOT_CACHED'			=> 'Valitse tämä asetus jos konfigurointi muuttuu niin nopeasti ettei sitä ole cache muistissa.',
 	'CLI_CONFIG_CURRENT'				=> 'Nykyinen asetusarvo, käytä 0 tai 1 (boolean luku) sen tilalla',
@@ -53,16 +53,16 @@ $lang = array_merge($lang, array(
 	'CLI_DESCRIPTION_DB_MIGRATE'				=> 'Tietokannan päivitys (migration).',
 	'CLI_DESCRIPTION_DB_REVERT'					=> 'Peruuta muunnos.',
 	'CLI_DESCRIPTION_DELETE_CONFIG'				=> 'Nollaa asetusarvo',
-	'CLI_DESCRIPTION_DISABLE_EXTENSION'			=> 'Pysäytä määrätty laajennus.',
-	'CLI_DESCRIPTION_ENABLE_EXTENSION'			=> 'Salli määrätty laajennus.',
+	'CLI_DESCRIPTION_DISABLE_EXTENSION'			=> 'Poista määrätty laajennus käytöstä.',
+	'CLI_DESCRIPTION_ENABLE_EXTENSION'			=> 'Ota määrätty laajennus käyttöön.',
 	'CLI_DESCRIPTION_FIND_MIGRATIONS'			=> 'Etsi muutokset joilla ei ole riippuvuuksia.',
-	'CLI_DESCRIPTION_FIX_LEFT_RIGHT_IDS'		=> 'Korjaa foorumin ja moduulien puurakenteen.',
+	'CLI_DESCRIPTION_FIX_LEFT_RIGHT_IDS'		=> 'Korjaa keskustelualueiden ja moduulien puurakenne.',
 	'CLI_DESCRIPTION_GET_CONFIG'				=> 'Hae asetusarvo',
 	'CLI_DESCRIPTION_INCREMENT_CONFIG'			=> 'Kasvata asetuksen kokonaislukuarvoa',
 	'CLI_DESCRIPTION_LIST_EXTENSIONS'			=> 'Näytä kaikki tietokannan ja tiedostojärjestelmän laajennukset.',
 
 	'CLI_DESCRIPTION_OPTION_ENV'				=> 'Ympäristön nimi.',
-	'CLI_DESCRIPTION_OPTION_SAFE_MODE'			=> 'Huolto tila (Safe Mode, without extensions).',
+	'CLI_DESCRIPTION_OPTION_SAFE_MODE'			=> 'Suorita vikasietotilassa (ilman laajennuksia).',
 	'CLI_DESCRIPTION_OPTION_SHELL'				=> 'Aukaise komento ikkuna (shell).',
 
 	'CLI_DESCRIPTION_PURGE_EXTENSION'			=> 'Poista määrätty laajennus.',
@@ -84,7 +84,7 @@ $lang = array_merge($lang, array(
 	'CLI_DESCRIPTION_THUMBNAIL_GENERATE'				=> 'Luo kaikki puuttuvat esikatselukuvat.',
 	'CLI_DESCRIPTION_THUMBNAIL_RECREATE'				=> 'Luo uudelleen kaikki esikatselukuvat.',
 
-	'CLI_DESCRIPTION_UPDATE_CHECK'					=> 'Tarkista onko foorumi ajantasalla.',
+	'CLI_DESCRIPTION_UPDATE_CHECK'					=> 'Tarkista, onko keskustelufoorumi ajantasalla.',
 	'CLI_DESCRIPTION_UPDATE_CHECK_ARGUMENT_1'		=> 'Tarkistettavan laajennuksen nimi (jos all, tarkistaa kaikki)',
 	'CLI_DESCRIPTION_UPDATE_CHECK_OPTION_CACHE'		=> 'Aja tarkistuskomento välimuistin kanssa.',
 	'CLI_DESCRIPTION_UPDATE_CHECK_OPTION_STABILITY'	=> 'Aja tämä komento tarkistaaksesi ainoastaan vakaat tai epävakaat versiot.',
@@ -93,40 +93,40 @@ $lang = array_merge($lang, array(
 
 	'CLI_ERROR_INVALID_STABILITY' => '"%s" pitää olla "stable" tai "unstable".',
 
-	'CLI_DESCRIPTION_USER_ACTIVATE'				=> 'Aktivoi (tai poista käytöstä) käyttäjätili.',
+	'CLI_DESCRIPTION_USER_ACTIVATE'				=> 'Aktivoi käyttäjätili (tai poista sen aktivointi).',
 	'CLI_DESCRIPTION_USER_ACTIVATE_USERNAME'	=> 'Aktivoitavan käyttäjän käyttäjätunnus.',
-	'CLI_DESCRIPTION_USER_ACTIVATE_DEACTIVATE'	=> 'Poista käytöstä tämän käyttäjän tunnukset',
+	'CLI_DESCRIPTION_USER_ACTIVATE_DEACTIVATE'	=> 'Poista käyttäjän tilin aktivointi',
 	'CLI_DESCRIPTION_USER_ACTIVATE_ACTIVE'		=> 'Käyttäjä on jo aktivoitu',
-	'CLI_DESCRIPTION_USER_ACTIVATE_INACTIVE'	=> 'Käyttäjä on jo poistettu käytöstä.',
+	'CLI_DESCRIPTION_USER_ACTIVATE_INACTIVE'	=> 'Käyttäjän aktivointi on jo poistettu.',
 	'CLI_DESCRIPTION_USER_ADD'					=> 'Lisää uusi käyttäjä.',
-	'CLI_DESCRIPTION_USER_ADD_OPTION_USERNAME'	=> 'Uuden käyttäjän tunnus',
+	'CLI_DESCRIPTION_USER_ADD_OPTION_USERNAME'	=> 'Uuden käyttäjän käyttäjätunnus',
 	'CLI_DESCRIPTION_USER_ADD_OPTION_PASSWORD'	=> 'Uuden käyttäjän salasana',
 	'CLI_DESCRIPTION_USER_ADD_OPTION_EMAIL'		=> 'Uuden käyttäjän sähköpostiosoite',
-	'CLI_DESCRIPTION_USER_ADD_OPTION_NOTIFY'	=> 'Lähetä tilin aktivointiviesti uudelle käyttäjälle (ei lähetetä automaattisesti)',
+	'CLI_DESCRIPTION_USER_ADD_OPTION_NOTIFY'	=> 'Lähetä tilin aktivointisähköposti uudelle käyttäjälle (ei lähetetä automaattisesti)',
 	'CLI_DESCRIPTION_USER_DELETE'				=> 'Poista käyttäjätili.',
-	'CLI_DESCRIPTION_USER_DELETE_USERNAME'		=> 'Poistettavan käyttäjän tunnus',
+	'CLI_DESCRIPTION_USER_DELETE_USERNAME'		=> 'Poistettavan käyttäjän käyttäjätunnus',
 	'CLI_DESCRIPTION_USER_DELETE_OPTION_POSTS'	=> 'Poista kaikki käyttäjän viestit. Ilman tätä valintaa, käyttäjän viestit säilyvät.',
-	'CLI_DESCRIPTION_USER_RECLEAN'				=> 'Siivoa käyttäjänimet uudelleen.',
+	'CLI_DESCRIPTION_USER_RECLEAN'				=> 'Normalisoi käyttäjätunnukset uudelleen.',
 
-	'CLI_EXTENSION_DISABLE_FAILURE'		=> 'Ei voi pysäyttää laajennusta %s',
-	'CLI_EXTENSION_DISABLE_SUCCESS'		=> 'Pysäytetty onnistuneesti laajennus %s',
-	'CLI_EXTENSION_DISABLED'			=> 'Laajennos %s ei ole käytössä',
-	'CLI_EXTENSION_ENABLE_FAILURE'		=> 'Ei voi aktivoida laajennusta %s',
-	'CLI_EXTENSION_ENABLE_SUCCESS'		=> 'Onnistunut aktivointi laajennukselle %s',
-	'CLI_EXTENSION_ENABLED'				=> 'Laajennos %s on jo käytössä',
-	'CLI_EXTENSION_NOT_EXIST'			=> 'Laajennosta %s ei ole',
+	'CLI_EXTENSION_DISABLE_FAILURE'		=> 'Laajennusta %s ei voitu poistaa käytöstä',
+	'CLI_EXTENSION_DISABLE_SUCCESS'		=> 'Laajennus %s poistettiin käytöstä onnistuneesti',
+	'CLI_EXTENSION_DISABLED'			=> 'Laajennus %s ei ole käytössä',
+	'CLI_EXTENSION_ENABLE_FAILURE'		=> 'Laajennusta %s ei voitu ottaa käyttöön',
+	'CLI_EXTENSION_ENABLE_SUCCESS'		=> 'Laajennus %s otettiin käyttöön onnistuneesti',
+	'CLI_EXTENSION_ENABLED'				=> 'Laajennus %s on jo käytössä',
+	'CLI_EXTENSION_NOT_EXIST'			=> 'Laajennusta %s ei ole',
 	'CLI_EXTENSION_NAME'				=> 'Laajennuksen nimi',
 	'CLI_EXTENSION_PURGE_FAILURE'		=> 'Ei voi poistaa laajennusta %s',
 	'CLI_EXTENSION_PURGE_SUCCESS'		=> 'Onnistuneesti poistettu laajennus %s',
-	'CLI_EXTENSION_UPDATE_FAILURE'		=> 'Ei voitu päivittää laajennosta %s',
-	'CLI_EXTENSION_UPDATE_SUCCESS'		=> 'Laajennos päivitettiin onnistuneesti: %s',
+	'CLI_EXTENSION_UPDATE_FAILURE'		=> 'Laajennusta %s ei voitu päivittää',
+	'CLI_EXTENSION_UPDATE_SUCCESS'		=> 'Laajennus %s päivitettiin onnistuneesti',
 	'CLI_EXTENSION_NOT_FOUND'			=> 'Ei laajennuksia käytössä.',
-	'CLI_EXTENSION_NOT_ENABLEABLE'		=> 'Laajennos %s ei ole otettavissa käyttöön.',
+	'CLI_EXTENSION_NOT_ENABLEABLE'		=> 'Laajennus %s ei ole otettavissa käyttöön.',
 	'CLI_EXTENSIONS_AVAILABLE'			=> 'Käytettävissä',
-	'CLI_EXTENSIONS_DISABLED'			=> 'Estetty',
-	'CLI_EXTENSIONS_ENABLED'			=> 'Sallittu',
+	'CLI_EXTENSIONS_DISABLED'			=> 'Poissa käytöstä',
+	'CLI_EXTENSIONS_ENABLED'			=> 'Käytössä',
 
-	'CLI_FIXUP_FIX_LEFT_RIGHT_IDS_SUCCESS'		=> 'Foorumien ja moduulien puurakenne on korjattu onnistuneesti.',
+	'CLI_FIXUP_FIX_LEFT_RIGHT_IDS_SUCCESS'		=> 'Keskustelualueiden ja moduulien puurakenne on korjattu onnistuneesti.',
 	'CLI_FIXUP_UPDATE_HASH_BCRYPT_SUCCESS'		=> 'Salasanan tiivisteet päivitettiin onnistuneesti bcryptiin.',
 
 	'CLI_MIGRATION_NAME'					=> 'Muunnoksen nimi, sisältäen nimiavaruuden (käytä kauttaviivoja kenoviivojen sijaan välttääksesi ongelmat).',
@@ -154,21 +154,21 @@ $lang = array_merge($lang, array(
 
 	'CLI_USER_ADD_SUCCESS'			=> 'Onnistuneesti lisättiin käyttäjä %s.',
 	'CLI_USER_DELETE_CONFIRM'		=> 'Haluatko varmasti poistaa ‘%s’? [y/N]',
-	'CLI_USER_RECLEAN_START'		=> 'Uudelleensiivotaan käyttäjänimet',
+	'CLI_USER_RECLEAN_START'		=> 'Normalisoidaan käyttäjätunnukset uudelleen',
 	'CLI_USER_RECLEAN_DONE'			=> [
-		0	=> 'Uudelleensiivous päättyi. Ei siivottavia tunnuksia.',
-		1	=> 'Uudelleensiivous päättyi. %d tunnus poistettu.',
-		2	=> 'Uudelleensiivous päättyi. %d tunnusta poistettu.',
+		0	=> 'Uudelleennormalisointi päättyi. Yhtään käyttäjätunnusta ei tarvinnut normalisoida.',
+		1	=> 'Uudelleennormalisointi päättyi. %d käyttäjätunnus normalisoitiin.',
+		2	=> 'Uudelleennormalisointi päättyi. %d käyttäjätunnusta normalisoitiin.',
 	],
 ));
 
 // Additional help for commands.
 $lang = array_merge($lang, array(
-	'CLI_HELP_CRON_RUN'			=> $lang['CLI_DESCRIPTION_CRON_RUN'] . ' Optionally you can specify a cron task name to run only the specified cron task.',
-	'CLI_HELP_USER_ACTIVATE'	=> 'Activate a user account, or deactivate an account using the <info>--deactivate</info> option.
-To optionally send an activation email to the user, use the <info>--send-email</info> option.',
-	'CLI_HELP_USER_ADD'			=> 'The <info>%command.name%</info> command adds a new user:
-If this command is run without options, you will be prompted to enter them.
-To optionally send an email to the new user, use the <info>--send-email</info> option.',
-	'CLI_HELP_USER_RECLEAN'		=> 'Re-clean usernames will check all stored usernames and ensure clean versions are also stored. Cleaned usernames are a case insensitive form, NFC normalized and transformed to ASCII.',
+	'CLI_HELP_CRON_RUN'			=> $lang['CLI_DESCRIPTION_CRON_RUN'] . ' Voit halutessasi antaa cron-tehtävän nimen, jolloin vain kyseinen tehtävä suoritetaan.',
+	'CLI_HELP_USER_ACTIVATE'	=> 'Aktivoi käyttäjätili tai poista tilin aktivointi käyttämällä <info>--deactivate</info>-valintaa.
+Jos haluat lähettää käyttäjälle aktivointisähköpostin, käytä <info>--send-email</info>-valintaa.',
+	'CLI_HELP_USER_ADD'			=> 'Komento <info>%command.name%</info> lisää uuden käyttäjän:
+Jos komento suoritetaan ilman valintoja, sinua pyydetään antamaan ne.
+Jos haluat lähettää uudelle käyttäjälle sähköpostin, käytä <info>--send-email</info>-valintaa.',
+	'CLI_HELP_USER_RECLEAN'		=> 'Käyttäjätunnusten uudelleennormalisointi käy läpi kaikki tallennetut käyttäjätunnukset ja varmistaa, että myös niiden normalisoidut versiot on tallennettu. Normalisoitu käyttäjätunnus on kirjainkoosta riippumaton, NFC-normalisoitu ja ASCII-merkeiksi muunnettu muoto.',
 ));

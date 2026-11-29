@@ -1,7 +1,13 @@
-Subject: Ilmoitus on suljettu - {POST_SUBJECT}
+Subject: Raportti on suljettu - {POST_SUBJECT}
 
 Terve {USERNAME},
 
-Sait tämän viestin, koska ilmoittamaasi viestiä "{POST_SUBJECT}", joka sijaitsee ketjussa "{TOPIC_TITLE}" palvelimella {SITENAME}, on käsitelty valvojan tai ylläpitäjän toimesta. Ilmoitus on suljettu. Mikäli sinulla on kysyttävää, ota yhteyttä ilmoitukseen sulkijaan ({CLOSER_NAME}) yksityisviestillä.
+Raportin, jonka teit käyttäjän "{AUTHOR_NAME}" viestistä "{POST_SUBJECT}" viestiketjussa "{TOPIC_TITLE}" sivustolla "{SITENAME}", on käsitellyt valvoja tai ylläpitäjä. Raportti suljettiin käsittelyn jälkeen. Jos sinulla on lisäkysymyksiä, ota yhteyttä käyttäjään {CLOSER_NAME} yksityisviestillä.
+
+Voit katsoa raportoimaasi viestiä napsauttamalla seuraavaa linkkiä:
+
+{U_VIEW_POST}
+
+Olet pyytänyt ilmoitusta tästä tapahtumasta. Muista, että voit aina lopettaa ilmoitukset suljetuista viestiraporteista muuttamalla asianmukaista asetusta profiilissasi.
 
 {EMAIL_SIG}

@@ -34,7 +34,7 @@ if (empty($lang) || !is_array($lang))
 // in a url you again do not need to specify an order e.g., 'Click %sHERE%s' is fine
 
 $lang = array_merge($lang, [
-	'ACP_STYLES_EXPLAIN'						=> 'Täällä voit muokata käytettävissä olevia tyylejä. Voit muokata jo asennettuja tyylejä, poistaa, poistaa käytöstä, ottaa käyttöön asentaa uusia. Voit katsoa miltä uusi tyyli näyttää käyttämällä esikatselua. Tilasto näyttää myös kuinka monta käyttäjää on asettanut tietyntyylin omaksi tyylikseen. Huomaa, että käyttäjän tyylin ohitus ei näy tässä listassa.',
+	'ACP_STYLES_EXPLAIN'						=> 'Täällä voit hallita keskustelufoorumillasi käytettävissä olevia tyylejä.<br>Huomaa, että tyyliä “<strong>prosilver</strong>” ei voi poistaa, koska se on phpBB:n oletustyyli ja ensisijainen päätyyli.',
 
 	'CANNOT_BE_INSTALLED'						=> 'Ei voi asentaa',
 	'CONFIRM_UNINSTALL_STYLES'					=> 'Haluatko varmasti poistaa valitsemasi tyylit?',
@@ -42,8 +42,8 @@ $lang = array_merge($lang, [
 
 	'DEACTIVATE_DEFAULT'						=> 'Et voi poistaa oletustyyliä käytöstä.',
 	'DELETE_FROM_FS'							=> 'Poista tiedostojärjestelmästä',
-	'DELETE_STYLE_FILES_FAILED'					=> 'Virhe style tiedoston poistossa "%s".',
-	'DELETE_STYLE_FILES_SUCCESS'				=> 'Style tiedosto "%s" poistettu.',
+	'DELETE_STYLE_FILES_FAILED'					=> 'Virhe poistettaessa tyylin "%s" tiedostoja.',
+	'DELETE_STYLE_FILES_SUCCESS'				=> 'Tyylin "%s" tiedostot on poistettu.',
 	'DETAILS'									=> 'Tiedot',
 
 	'INHERITING_FROM'							=> 'Lainaa komponentteja tyylistä',
@@ -59,12 +59,12 @@ $lang = array_merge($lang, [
 
 	'REQUIRES_STYLE'							=> 'Tämä tyyli tarvitsee "%s" olla asennettu.',
 
-	'STYLE_ACTIVATE'							=> 'Aktivoi',
-	'STYLE_ACTIVE'								=> 'Aktiivinen',
-	'STYLE_DEACTIVATE'							=> 'Deaktivoi',
+	'STYLE_ACTIVATE'							=> 'Ota käyttöön',
+	'STYLE_ACTIVE'								=> 'Käytössä',
+	'STYLE_DEACTIVATE'							=> 'Poista käytöstä',
 	'STYLE_DEFAULT'								=> 'Aseta oletustyyliksi',
-	'STYLE_DEFAULT_CHANGE_INACTIVE'				=> 'Tyyli pitää ensin aktivoida ja senjälkeen asettaa se oletustyyliksi.',
-	'STYLE_ERR_INVALID_PARENT'					=> 'Annettu nimi ei kelpaa.',
+	'STYLE_DEFAULT_CHANGE_INACTIVE'				=> 'Tyyli täytyy ensin ottaa käyttöön, ennen kuin sen voi asettaa oletustyyliksi.',
+	'STYLE_ERR_INVALID_PARENT'					=> 'Päätyyli ei kelpaa.',
 	'STYLE_ERR_NAME_EXIST'						=> 'Tämän niminen tyyli on jo olemassa',
 	'STYLE_ERR_STYLE_NAME'						=> 'Sinun täytyy antaa nimi tälle tyylille',
 	'STYLE_INSTALLED'							=> 'Tyyli "%s" on asennettu.',
@@ -78,7 +78,7 @@ $lang = array_merge($lang, [
 	'STYLE_UNINSTALL_DEPENDENT'					=> 'Tyyliä "%s" ei voi poistaa koska sillä on alatyylejä.',
 	'STYLE_UNINSTALLED'							=> 'Tyyli "%s" poistettu.',
 	'STYLE_PHPBB_VERSION'						=> 'phpBB-versio',
-	'STYLE_USED_BY'								=> 'Käyttäjien lkm',
+	'STYLE_USED_BY'								=> 'Käyttäjät (botit mukaan lukien)',
 	'STYLE_VERSION'								=> 'Tyylin versio',
 
 	'UNINSTALL_PROSILVER'						=> 'Et voi poistaa tyyliä "prosilver".',

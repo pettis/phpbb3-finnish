@@ -1,8 +1,7 @@
-Subject: Ilmoitus poistettu - "{PM_SUBJECT}"
+Subject: Raportti poistettu - "{PM_SUBJECT}"
 
 Terve {USERNAME},
 
-Sait tämän viestin, koska ilmoittamasi yksityisviesti otsikolla "{PM_SUBJECT}", "{SITENAME}" -sivustolla on poistettu ylläpitäjän tai valvojan toimesta.
-
+Yksityisviestistä "{PM_SUBJECT}" sivustolla "{SITENAME}" tekemäsi raportti on poistettu valvojan tai ylläpitäjän toimesta.
 
 {EMAIL_SIG}
