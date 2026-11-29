@@ -29,12 +29,7 @@ Releases are tagged `v<phpBB version>.<pack revision>`, for example
 matches, the fourth is the revision of the translation.
 
 ## Translators
-* Lurttinen
-* harritapio
-* Pettis
-* Coder
-* Potku
-* n.lintulaakso
+See [language/fi/AUTHORS.md](language/fi/AUTHORS.md).
 
 ## Licence
 GNU General Public License, version 2. See [LICENSE](LICENSE).

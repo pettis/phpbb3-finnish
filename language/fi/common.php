@@ -38,7 +38,7 @@ if (empty($lang) || !is_array($lang))
 //
 
 $lang = array_merge($lang, array(
-	'TRANSLATION_INFO'	=> 'Käännös: phpBB Suomi (lurttinen, harritapio, Pettis)',
+	'TRANSLATION_INFO'	=> 'Suomenkielinen käännös: <a href="https://www.phpbbsuomi.com">phpBB Suomi</a>',
 	'DIRECTION'			=> 'ltr',
 	'DATE_FORMAT'		=> '|d.m.Y|',	// 01 Jan 2007 (with Relative days enabled)
 	'DATETIME_FORMAT'	=> '|d.m.Y, H:i|',	// 01 Jan 2007, 13:37 (with Relative days enabled)

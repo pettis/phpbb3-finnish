@@ -69,9 +69,10 @@ in strings. If accepted, add them to `GLOSSARY.md` in the same pull request.
   message.
 
 ## Credit
-- Add yourself to the Translators list in [README.md](README.md) in your
-  first pull request. Append your name at the end; the list is in order
-  of first contribution.
+- Add yourself to the Translators list in
+  [language/fi/AUTHORS.md](language/fi/AUTHORS.md) in your first pull
+  request. Append your name at the end; the list is in order of first
+  contribution. The file ships with the language pack.
 - Use the name or nickname you want to be credited under. No GitHub
   account, real name or email is required to be listed.
 - Sent a fix some other way, for example through phpbbsuomi.com? The
