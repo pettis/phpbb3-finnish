@@ -36,7 +36,7 @@ $lang = array_merge($lang, array(
 	'EXTENSIONS'				=> 'Laajennukset',
 	'EXTENSIONS_ADMIN'			=> 'Laajennusten hallinta',
 	'EXTENSIONS_EXPLAIN'		=> 'Laajennusten hallinta on phpBB-keskustelufoorumisi työkalu, jonka avulla voit hallita kaikkien laajennustesi tiloja ja katsoa niitä koskevia tietoja.',
-	'EXTENSION_INVALID_LIST'	=> 'Laajennus “%s” ei ole kelvollinen.<br />%s<br /><br />',
+	'EXTENSION_INVALID_LIST'	=> 'Laajennus ”%s” ei ole kelvollinen.<br />%s<br /><br />',
 	'EXTENSION_NOT_AVAILABLE'	=> 'Valittu laajennus ei ole käytettävissä tälle keskustelufoorumille. Tarkista, että phpBB- ja PHP-versiosi ovat sallittuja (katso yksityiskohtien sivu).',
 	'EXTENSION_DIR_INVALID'		=> 'Valitun laajennuksen hakemistorakenne on virheellinen, eikä laajennusta voi ottaa käyttöön.',
 	'EXTENSION_NOT_ENABLEABLE'	=> 'Valittua laajennusta ei voi ottaa käyttöön, tarkista laajennuksen vaatimukset.',
@@ -44,6 +44,7 @@ $lang = array_merge($lang, array(
 
 	'DETAILS'				=> 'Yksityiskohdat',
 
+	'EXTENSIONS_NOT_INSTALLED'	=> 'Asentamattomat laajennukset',
 	'EXTENSIONS_DISABLED'		=> 'Käytöstä poistetut laajennukset',
 	'EXTENSIONS_ENABLED'		=> 'Käytössä olevat laajennukset',
 
@@ -86,9 +87,9 @@ $lang = array_merge($lang, array(
 			<li>Poista laajennuksen tiedostot tiedostojärjestelmästä</li>
 		</ol>',
 
-	'EXTENSION_DELETE_DATA_CONFIRM'	=> 'Haluatko varmasti poistaa laajennukseen “%s” liittyvät tiedot?<br /><br />Tämä poistaa kaikki sen tiedot ja asetukset, eikä toimintoa voi perua!',
-	'EXTENSION_DISABLE_CONFIRM'		=> 'Haluatko varmasti poistaa käytöstä laajennuksen “%s”?',
-	'EXTENSION_ENABLE_CONFIRM'		=> 'Haluatko varmasti ottaa käyttöön laajennuksen “%s”?',
+	'EXTENSION_DELETE_DATA_CONFIRM'	=> 'Haluatko varmasti poistaa laajennukseen ”%s” liittyvät tiedot?<br /><br />Tämä poistaa kaikki sen tiedot ja asetukset, eikä toimintoa voi perua!',
+	'EXTENSION_DISABLE_CONFIRM'		=> 'Haluatko varmasti poistaa käytöstä laajennuksen ”%s”?',
+	'EXTENSION_ENABLE_CONFIRM'		=> 'Haluatko varmasti ottaa käyttöön laajennuksen ”%s”?',
 	'EXTENSION_FORCE_UNSTABLE_CONFIRM'	=> 'Haluatko varmasti ottaa epävakaan version käyttöön?',
 
 	'RETURN_TO_EXTENSION_LIST'	=> 'Paluu laajennusten luetteloon',

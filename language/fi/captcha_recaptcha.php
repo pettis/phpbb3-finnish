@@ -49,8 +49,10 @@ $lang = array_merge($lang, [
 
 	'RECAPTCHA_PUBLIC'				=> 'Sivuston avain',
 	'RECAPTCHA_PUBLIC_EXPLAIN'		=> 'Sivustosi reCAPTCHA-avain. Avaimia voi hankkia osoitteesta <a href="https://www.google.com/recaptcha">www.google.com/recaptcha</a>. Käytä reCAPTCHA v2 &gt; Invisible reCAPTCHA badge -tyyppiä.',
+	'RECAPTCHA_V3_PUBLIC_EXPLAIN'	=> 'Sivustosi reCAPTCHA-avain. Avaimia voi hankkia osoitteesta <a href="https://www.google.com/recaptcha">www.google.com/recaptcha</a>. Käytä reCAPTCHA v3 -tyyppiä.',
 	'RECAPTCHA_PRIVATE'				=> 'Salainen avain',
 	'RECAPTCHA_PRIVATE_EXPLAIN'		=> 'Salainen reCAPTCHA-avaimesi. Avaimia voi hankkia osoitteesta <a href="https://www.google.com/recaptcha">www.google.com/recaptcha</a>. Käytä reCAPTCHA v2 &gt; Invisible reCAPTCHA badge -tyyppiä.',
+	'RECAPTCHA_V3_PRIVATE_EXPLAIN'	=> 'Salainen reCAPTCHA-avaimesi. Avaimia voi hankkia osoitteesta <a href="https://www.google.com/recaptcha">www.google.com/recaptcha</a>. Käytä reCAPTCHA v3 -tyyppiä.',
 
 	'RECAPTCHA_V3_DOMAIN'				=> 'Pyynnön verkkotunnus',
 	'RECAPTCHA_V3_DOMAIN_EXPLAIN'		=> 'Verkkotunnus, josta komentosarja haetaan ja jota käytetään pyynnön vahvistamisessa.<br>Käytä verkkotunnusta <samp>recaptcha.net</samp>, jos <samp>google.com</samp> ei ole saavutettavissa.',

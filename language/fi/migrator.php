@@ -34,9 +34,9 @@ if (empty($lang) || !is_array($lang))
 // in a url you again do not need to specify an order e.g., 'Click %sHERE%s' is fine
 
 $lang = array_merge($lang, array(
-	'CONFIG_NOT_EXIST'					=> 'Asetusarvoa "%s" ei löydy.',
+	'CONFIG_NOT_EXIST'					=> 'Asetusarvoa ”%s” ei löydy.',
 
-	'GROUP_NOT_EXIST'					=> 'Ryhmää "%s" ei löydy.',
+	'GROUP_NOT_EXIST'					=> 'Ryhmää ”%s” ei löydy.',
 
 	'MIGRATION_APPLY_DEPENDENCIES'		=> 'Suorita kohteen %s riippuvuudet.',
 	'MIGRATION_DATA_DONE'				=> 'Asennetut tiedot: %1$s; aika: %2$.2f sekuntia',
@@ -44,8 +44,8 @@ $lang = array_merge($lang, array(
 	'MIGRATION_DATA_RUNNING'			=> 'Asennetaan tietoja: %s.',
 	'MIGRATION_EFFECTIVELY_INSTALLED'	=> 'Migraatio on jo käytännössä asennettu (ohitettu): %s',
 	'MIGRATION_EXCEPTION_ERROR'			=> 'Jotain meni pieleen pyynnön aikana ja poikkeus heitettiin. Ennen virhettä tehdyt muutokset peruttiin parhaan kykymme mukaan, mutta sinun tulisi tarkistaa keskustelufoorumi virheiden varalta.',
-	'MIGRATION_NOT_FULFILLABLE'			=> 'Migraatiota "%1$s" ei voi suorittaa, koska migraatio "%2$s" puuttuu.',
-	'MIGRATION_NOT_INSTALLED'			=> 'Migraatiota "%s" ei ole asennettu.',
+	'MIGRATION_NOT_FULFILLABLE'			=> 'Migraatiota ”%1$s” ei voi suorittaa, koska migraatio ”%2$s” puuttuu.',
+	'MIGRATION_NOT_INSTALLED'			=> 'Migraatiota ”%s” ei ole asennettu.',
 	'MIGRATION_NOT_VALID'				=> '%s ei ole kelvollinen migraatio.',
 	'MIGRATION_SCHEMA_DONE'				=> 'Asennettu skeema: %1$s; aika: %2$.2f sekuntia',
 	'MIGRATION_SCHEMA_IN_PROGRESS'		=> 'Asennetaan skeemaa: %1$s; aika: %2$.2f sekuntia',
@@ -72,7 +72,8 @@ $lang = array_merge($lang, array(
 	'MODULE_NOT_EXIST'					=> 'Tarvittavaa moduulia ei löydy: %s',
 
 	'PARENT_MODULE_FIND_ERROR'			=> 'Ei voitu selvittää isäntämoduulin tunnistetta: %s',
-	'PERMISSION_NOT_EXIST'				=> 'Oikeusasetusta "%s" ei yllättäen ole olemassa.',
+	'PERMISSION_NOT_EXIST'				=> 'Oikeusasetusta ”%s” ei yllättäen ole olemassa.',
 
-	'ROLE_NOT_EXIST'					=> 'Oikeusroolia "%s" ei yllättäen ole olemassa.',
+	'ROLE_ASSIGNED_NOT_EXIST'			=> 'Ryhmälle ”%1$s” määritettyä oikeusroolia ei yllättäen ole olemassa. Roolin ID: ”%2$s”',
+	'ROLE_NOT_EXIST'					=> 'Oikeusroolia ”%s” ei yllättäen ole olemassa.',
 ));

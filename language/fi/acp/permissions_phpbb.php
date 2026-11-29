@@ -76,7 +76,7 @@ $lang = array_merge($lang, array(
 	'ACL_U_SAVEDRAFTS'	=> 'Voi tallentaa luonnoksia',
 	'ACL_U_CHGCENSORS'	=> 'Voi poistaa sanasensuurin käytöstä',
 	'ACL_U_SIG'			=> 'Voi käyttää allekirjoitusta',
-	'ACL_U_EMOJI'		=> 'Voi käyttää emojimerkkejä ja muotoilua viestiketjun otsikossa',
+	'ACL_U_EMOJI'		=> 'Voi käyttää emojeja ja muita erikoismerkkejä viestiketjun otsikossa',
 
 	'ACL_U_SENDPM'		=> 'Voi lähettää yksityisviestejä',
 	'ACL_U_MASSPM'		=> 'Voi lähettää yksityisviestin usealle käyttäjälle',

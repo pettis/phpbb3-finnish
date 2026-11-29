@@ -10,9 +10,9 @@ Käyttäjätunnus: {USERNAME}
 Keskustelufoorumin osoite: {U_BOARD}
 ----------------------------
 
-Käyttäjätunnuksesi on tällä hetkellä aktivoimaton, ja sivuston ylläpitäjän täytyy aktivoida se, ennen kuin voit kirjautua sisään. Saat toisen ilmoituksen, kun tunnuksesi on käytössä.
+Tilisi on tällä hetkellä aktivoimaton, ja sivuston ylläpitäjän täytyy aktivoida se, ennen kuin voit kirjautua sisään. Saat uuden sähköpostin, kun tilisi on aktivoitu.
 
-Älä unohda salasanaasi, sillä se on salakirjoitettuna tietokannassamme, emmekä voi sitä sieltä sinulle hakea. Mikäli unohdat salasanasi, voit pyytää uutta käyttämällä samaa sähköpostiosoitetta, kuin rekisteröityessäsi.
+Salasanasi on tallennettu turvallisesti tietokantaamme, eikä sitä voi palauttaa. Jos unohdat salasanasi, voit nollata sen tiliisi liitetyn sähköpostiosoitteen avulla.
 
 Kiitos rekisteröitymisestä.
 

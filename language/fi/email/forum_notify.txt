@@ -1,9 +1,9 @@
 Subject: Uusi vastaus keskustelualueella - {FORUM_NAME}
 List-Unsubscribe: <{U_STOP_WATCHING_FORUM}>
 
-Terve {USERNAME},
+Hei {USERNAME},
 
-Keskustelualueelle "{FORUM_NAME}" on tullut uusi vastaus viestiketjuun "{TOPIC_TITLE}"<!-- IF AUTHOR_NAME != '' --> käyttäjältä {AUTHOR_NAME}<!-- ENDIF --> viimeisen käyntisi jälkeen sivustolla "{SITENAME}". Uusia ilmoituksia ei lähetetä ennen kuin vierailet viestiketjussa.
+Keskustelualueelle ”{FORUM_NAME}” on tullut uusi vastaus viestiketjuun ”{TOPIC_TITLE}”<!-- IF AUTHOR_NAME != '' --> käyttäjältä {AUTHOR_NAME}<!-- ENDIF --> viimeisen käyntisi jälkeen sivustolla ”{SITENAME}”. Uusia ilmoituksia ei lähetetä ennen kuin vierailet viestiketjussa.
 {U_NEWEST_POST}
 
 Voit katsoa viestiketjua alla olevasta linkistä:

@@ -1,16 +1,16 @@
-Subject: Vastaus viestiketjussa "{TOPIC_TITLE}"
+Subject: Vastaus viestiketjussa ”{TOPIC_TITLE}”
 
 Hei {USERNAME},
 
-Kirjanmerkkeihin lisäämääsi viestiketjuun "{TOPIC_TITLE}" on tullut uusi vastaus viimeisen käyntisi jälkeen sivustolla "{SITENAME}". Uusia ilmoituksia ei lähetetä ennen kuin vierailet viestiketjussa.
+Kirjanmerkkeihin lisäämääsi viestiketjuun ”{TOPIC_TITLE}” on tullut uusi vastaus viimeisen käyntisi jälkeen sivustolla ”{SITENAME}”. Uusia ilmoituksia ei lähetetä ennen kuin vierailet viestiketjussa.
 
-Jos haluat katsoa uusinta viestiä, klikkaa oheista linkkiä:
+Jos haluat katsoa uusinta viestiä, napsauta seuraavaa linkkiä:
 {U_NEWEST_POST}
 
-Jos haluat katsoa viestiketjua, klikkaa oheista linkkiä:
+Jos haluat katsoa viestiketjua, napsauta seuraavaa linkkiä:
 {U_TOPIC}
 
-Jos haluat katsoa keskustelualuetta, klikkaa oheista linkkiä:
+Jos haluat katsoa keskustelualuetta, napsauta seuraavaa linkkiä:
 {U_FORUM}
 
 Jos et enää halua ilmoituksia kirjanmerkkeihin lisäämiesi viestiketjujen vastauksista, voit muuttaa ilmoitusasetuksiasi täällä:

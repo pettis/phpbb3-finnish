@@ -37,15 +37,15 @@ $lang = array_merge($lang, array(
 	'ACP_FILES'						=> 'Ylläpidon kielitiedostot',
 	'ACP_LANGUAGE_PACKS_EXPLAIN'	=> 'Täällä voit hallita kielipaketteja. Oletuskieli on merkitty tähtimerkillä (*).',
 
-	'DELETE_LANGUAGE_CONFIRM'		=> 'Haluatko varmasti poistaa “%s”?',
+	'DELETE_LANGUAGE_CONFIRM'		=> 'Haluatko varmasti poistaa ”%s”?',
 
 	'INSTALLED_LANGUAGE_PACKS'		=> 'Asennetut kielipaketit',
 
 	'LANGUAGE_DETAILS_UPDATED'			=> 'Kielen asetukset on päivitetty.',
 	'LANGUAGE_PACK_ALREADY_INSTALLED'	=> 'Tämä kielipaketti on jo asennettu.',
-	'LANGUAGE_PACK_DELETED'				=> 'Kielipaketti “%s” on poistettu. Tätä pakettia käyttäneet käyttäjät on asetettu käyttämään keskustelufoorumin oletuskieltä.',
+	'LANGUAGE_PACK_DELETED'				=> 'Kielipaketti ”%s” on poistettu. Tätä pakettia käyttäneet käyttäjät on asetettu käyttämään keskustelufoorumin oletuskieltä.',
 	'LANGUAGE_PACK_DETAILS'				=> 'Kielipaketin tiedot',
-	'LANGUAGE_PACK_INSTALLED'			=> 'Kielipaketti “%s” on asennettu onnistuneesti.',
+	'LANGUAGE_PACK_INSTALLED'			=> 'Kielipaketti ”%s” on asennettu onnistuneesti.',
 	'LANGUAGE_PACK_CPF_UPDATE'			=> 'Mukautettujen profiilikenttien tekstit on kopioitu oletuskielestä. Voit muuttaa niitä tarvittaessa.',
 	'LANGUAGE_PACK_ISO'					=> 'ISO',
 	'LANGUAGE_PACK_LOCALNAME'			=> 'Paikallinen nimi',
@@ -66,8 +66,8 @@ $lang = array_merge($lang, array(
 	'NO_REMOVE_DEFAULT_LANG'		=> 'Et voi poistaa oletuskielipakettia.<br />Jos haluat poistaa tämän kielipaketin, vaihda ensin keskustelufoorumisi oletuskieli.',
 	'NO_UNINSTALLED_LANGUAGE_PACKS'	=> 'Ei asentamattomia kielipaketteja',
 
-	'THOSE_MISSING_LANG_FILES'			=> 'Nämä kielipaketin tarvitsemat tiedostot puuttuvat kielen “%s” hakemistosta',
-	'THOSE_MISSING_LANG_VARIABLES'		=> 'Nämä kielitiedoston muuttujat puuttuvat “%s” kielipaketista',
+	'THOSE_MISSING_LANG_FILES'			=> 'Nämä kielipaketin tarvitsemat tiedostot puuttuvat kielen ”%s” hakemistosta',
+	'THOSE_MISSING_LANG_VARIABLES'		=> 'Nämä kielitiedoston muuttujat puuttuvat ”%s” kielipaketista',
 
 	'UNINSTALLED_LANGUAGE_PACKS'	=> 'Asentamattomat kielipaketit',
 

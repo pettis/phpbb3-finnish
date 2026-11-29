@@ -74,10 +74,10 @@ $lang = array_merge($lang, array(
 
 	'DEFINE_ALLOWED_IPS'			=> 'Määritä sallitut IP:t/isäntänimet',
 	'DEFINE_DISALLOWED_IPS'			=> 'Määritä kielletyt IP:t/isäntänimet',
-	'DOWNLOAD_ADD_IPS_EXPLAIN'		=> 'Jos haluat määrittää useita IP-osoitteita tai isäntänimiä, kirjoita jokainen omalle rivilleen. IP-osoitealueen voit määrittää erottamalla alun ja lopun yhdysmerkillä (-), ja jokerimerkkinä voit käyttää merkkiä “*”.',
+	'DOWNLOAD_ADD_IPS_EXPLAIN'		=> 'Jos haluat määrittää useita IP-osoitteita tai isäntänimiä, kirjoita jokainen omalle rivilleen. IP-osoitealueen voit määrittää erottamalla alun ja lopun yhdysmerkillä (-), ja jokerimerkkinä voit käyttää merkkiä ”*”.',
 	'DOWNLOAD_REMOVE_IPS_EXPLAIN'	=> 'Voit poistaa useita IP-osoitteita (tai kumota niiden poissulkemisen) kerralla käyttämällä tietokoneellesi ja selaimellesi sopivaa hiiren ja näppäimistön yhdistelmää. Poissuljetut IP-osoitteet näkyvät sinisellä taustalla.',
 	'DISPLAY_INLINED'				=> 'Näytä kuvat viesteissä',
-	'DISPLAY_INLINED_EXPLAIN'		=> 'Jos asetus on “Ei”, liitetiedostoina olevat kuvat näytetään linkkeinä.',
+	'DISPLAY_INLINED_EXPLAIN'		=> 'Jos asetus on ”Ei”, liitetiedostoina olevat kuvat näytetään linkkeinä.',
 	'DISPLAY_ORDER'					=> 'Liitetiedostojen näyttämisjärjestys',
 	'DISPLAY_ORDER_EXPLAIN'			=> 'Näytä liitetiedostot aikajärjestyksessä.',
 
@@ -149,7 +149,7 @@ $lang = array_merge($lang, array(
 	'SECURE_ALLOW_DENY_EXPLAIN'		=> 'Muuta sallittujen ja kiellettyjen osoitteiden listan oletustoiminta, kun turvalliset lataukset ovat käytössä, <strong>sallittujen listaksi</strong> (Salli) tai <strong>kiellettyjen listaksi</strong> (Kiellä).',
 	'SECURE_DOWNLOADS'				=> 'Ota turvalliset lataukset käyttöön',
 	'SECURE_DOWNLOADS_EXPLAIN'		=> 'Mikäli tämä on käytössä, lataukset on rajoitettu määrittämiisi IP-osoitteisiin ja isäntänimiin.',
-	'SECURE_DOWNLOAD_NOTICE'		=> 'Turvalliset lataukset eivät ole käytössä. Alapuolella olevia asetuksia voidaan muokata mikäli otat turvalliset lataukset käyttöön.',
+	'SECURE_DOWNLOAD_NOTICE'		=> 'Turvalliset lataukset eivät ole käytössä. Alla olevat asetukset tulevat voimaan, kun otat turvalliset lataukset käyttöön.',
 	'SECURE_DOWNLOAD_UPDATE_SUCCESS'=> 'IP-osoitteiden lista on päivitetty onnistuneesti.',
 	'SECURE_EMPTY_REFERRER'			=> 'Salli tyhjä viittaaja',
 	'SECURE_EMPTY_REFERRER_EXPLAIN'	=> 'Turvalliset lataukset perustuvat viittaajiin. Haluatko sallia latauksen heille, jotka piilottavat viittauksensa?',
@@ -161,10 +161,11 @@ $lang = array_merge($lang, array(
 	'SUCCESS_EXTENSION_GROUP_EDIT'	=> 'Tunnisteryhmä on päivitetty.',
 
 	'UPLOADING_FILES'				=> 'Siirrän tiedostoja palvelimelle',
-	'UPLOADING_FILE_TO'				=> 'Siirrän tiedostoa "%1$s" viestiin numero %2$d...',
-	'UPLOAD_DENIED_FORUM'			=> 'Sinulla ei ole oikeutta lisätä liitetiedostoja alueelle “%s”.',
+	'UPLOADING_FILE_TO'				=> 'Siirrän tiedostoa ”%1$s” viestiin numero %2$d...',
+	'UPLOAD_DENIED_FORUM'			=> 'Sinulla ei ole oikeutta lisätä liitetiedostoja alueelle ”%s”.',
 	'UPLOAD_DIR'					=> 'Liitetiedostojen hakemisto',
 	'UPLOAD_DIR_EXPLAIN'			=> 'Tallennuspolku liitetiedostoille. Huomaa, että jos vaihdat hakemistoa, kun liitetiedostoja on jo siirretty palvelimelle, tiedostot täytyy kopioida käsin uuteen sijaintiin.',
 	'UPLOAD_ICON'					=> 'Liitetiedoston kuvake',
 	'UPLOAD_NOT_DIR'				=> 'Määrittämäsi liitetiedostojen hakemisto ei näytä olevan hakemisto.',
+	'UPLOAD_POST_NOT_EXIST'			=> 'Tiedostoa ”%1$s” ei voi siirtää viestiin numero %2$d, koska viestiä ei ole olemassa.',
 ));

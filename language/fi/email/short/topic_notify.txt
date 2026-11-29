@@ -1,13 +1,13 @@
 Subject: Vastaus viestiketjuun {TOPIC_TITLE}
 
-Terve {USERNAME},
+Hei {USERNAME},
 
-Viestiketju "{TOPIC_TITLE}" sai uuden vastauksen <!-- IF AUTHOR_NAME != '' --> käyttäjältä {AUTHOR_NAME}<!-- ENDIF --> edellisen käyntisi jälkeen sivustolla {SITENAME}. Et saa muita ilmoituksia, ennen kuin olet käynyt viestiketjussa.
+Viestiketju ”{TOPIC_TITLE}” sai uuden vastauksen <!-- IF AUTHOR_NAME != '' --> käyttäjältä {AUTHOR_NAME}<!-- ENDIF --> edellisen käyntisi jälkeen sivustolla {SITENAME}. Et saa muita ilmoituksia, ennen kuin olet käynyt viestiketjussa.
 
-Jos haluat nähdä uusimman viestin viime käyntisi jälkeen, napsauta alla olevaa linkkiä:
+Jos haluat nähdä uusimman viestin viime käyntisi jälkeen, napsauta seuraavaa linkkiä:
 {U_NEWEST_POST}
 
-Mikäli et enää halua seurata tämän viestiketjun vastauksia, voit klikata alla olevaa linkkiä:
+Mikäli et enää halua seurata tämän viestiketjun vastauksia, napsauta seuraavaa linkkiä:
 {U_STOP_WATCHING_TOPIC}
 
 {EMAIL_SIG}

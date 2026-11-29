@@ -1,7 +1,7 @@
-Subject: Käyttäjätunnuksesi aktivointi on poistettu
+Subject: Tilisi aktivointi on poistettu
 
-Terve {USERNAME},
+Hei {USERNAME},
 
-Käyttäjätunnuksesi aktivointi "{SITENAME}" -sivustolla on poistettu. Tämä tapahtui todennäköisesti siksi, koska muokkasit profiiliasi. Sivuston ylläpitäjän täytyy aktivoida tunnuksesi uudelleen, ennen kuin voit kirjautua sisään. Saat uuden viestin, kun tunnuksesi on aktivoitu.
+Tilisi aktivointi sivustolla ”{SITENAME}” on poistettu. Tämä johtui todennäköisesti profiiliisi tehdyistä muutoksista. Sivuston ylläpitäjän täytyy aktivoida tilisi uudelleen, ennen kuin voit kirjautua sisään. Saat uuden viestin, kun tilisi on aktivoitu.
 
 {EMAIL_SIG}

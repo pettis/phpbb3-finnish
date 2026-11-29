@@ -36,11 +36,11 @@ if (empty($lang) || !is_array($lang))
 // Custom profile fields
 $lang = array_merge($lang, array(
 	'ADDED_PROFILE_FIELD'	=> 'Mukautettu profiilikenttä on lisätty.',
-	'ALPHA_DOTS'			=> 'Kirjaimet, numerot ja ", ."',
-	'ALPHA_ONLY'			=> 'Kirjaimet ja numerot',
-	'ALPHA_SPACERS'			=> 'Kirjaimet, numerot ja " "',
-	'ALPHA_UNDERSCORE'		=> 'Kirjaimet, numerot ja "_"',
-	'ALPHA_PUNCTUATION'		=> 'Kirjaimet, numerot ", . _" ja "-" kun sana alkaa kirjaimella',
+	'ALPHA_DOTS'			=> 'Kirjaimet a–z, numerot ja pisteet',
+	'ALPHA_ONLY'			=> 'Vain kirjaimet a–z ja numerot',
+	'ALPHA_SPACERS'			=> 'Kirjaimet a–z, numerot, välilyönnit ja merkit -+_[]',
+	'ALPHA_UNDERSCORE'		=> 'Kirjaimet a–z, numerot ja alaviivat',
+	'ALPHA_PUNCTUATION'		=> 'Kirjaimet a–z, numerot, pilkut, pisteet, alaviivat ja yhdysmerkit; ensimmäisenä kirjain',
 	'ALWAYS_TODAY'			=> 'Aina nykyinen päivämäärä',
 
 	'BOOL_ENTRIES_EXPLAIN'	=> 'Lisää vaihtoehdot nyt',
@@ -56,10 +56,10 @@ $lang = array_merge($lang, array(
 	'CP_LANG_NAME'				=> 'Kentän nimi/otsikko, joka näytetään käyttäjälle',
 	'CP_LANG_OPTIONS'			=> 'Vaihtoehdot',
 	'CREATE_NEW_FIELD'			=> 'Luo uusi kenttä',
-	'CUSTOM_FIELDS_NOT_TRANSLATED'	=> 'Ainakin yksi mukautetuista profiilikentistä on kääntämättä. Ole hyvä ja syötä puuttuva tieto painamalla “Käännä”-linkkiä.',
+	'CUSTOM_FIELDS_NOT_TRANSLATED'	=> 'Ainakin yksi mukautetuista profiilikentistä on kääntämättä. Ole hyvä ja syötä puuttuva tieto painamalla ”Käännä”-linkkiä.',
 
 	'DEFAULT_ISO_LANGUAGE'			=> 'Oletuskieli [%s]',
-	'DEFAULT_LANGUAGE_NOT_FILLED'	=> 'Oletuskielen käyttämää kielitiedostoa ei ole päivitetty tälle profiilikentälle.',
+	'DEFAULT_LANGUAGE_NOT_FILLED'	=> 'Oletuskielen kielimäärityksiä ei ole täytetty tälle profiilikentälle.',
 	'DEFAULT_VALUE'					=> 'Oletusarvo',
 	'DELETE_PROFILE_FIELD'			=> 'Poista profiilikenttä',
 	'DELETE_PROFILE_FIELD_CONFIRM'	=> 'Haluatko varmasti poistaa tämän kentän profiilista?',
@@ -74,11 +74,11 @@ $lang = array_merge($lang, array(
 	'DISPLAY_ON_VT'					=> 'Näytä viestiketjun sivulla',
 	'DISPLAY_ON_VT_EXPLAIN'			=> 'Jos tämä vaihtoehto on käytössä, kenttä näytetään viestiketjun sivulla pienessä profiilissa.',
 	'DISPLAY_PROFILE_FIELD'			=> 'Näytä kenttä julkisesti profiilissa',
-	'DISPLAY_PROFILE_FIELD_EXPLAIN'	=> 'Profiilikenttä näytetään kaikissa paikoissa, jotka kuormituksen asetukset sallivat. Jos tämä asetetaan arvoon “Ei”, kenttä piilotetaan viestiketjun sivuilta, profiileista ja jäsenlistasta.',
+	'DISPLAY_PROFILE_FIELD_EXPLAIN'	=> 'Profiilikenttä näytetään kaikissa paikoissa, jotka kuormituksen asetukset sallivat. Jos tämä asetetaan arvoon ”Ei”, kenttä piilotetaan viestiketjun sivuilta, profiileista ja jäsenlistasta.',
 	'DROPDOWN_ENTRIES_EXPLAIN'		=> 'Laita vaihtoehdot nyt. Jokainen vaihtoehto omalle rivillensä.',
 
 	'EDIT_DROPDOWN_LANG_EXPLAIN'	=> 'Huomaa, vaikka voit muuttaa vaihtoehtojen tekstiä ja voit lisätä vaihtoehtoja loppuun. Ei ole suositeltavaa lisätä uusia vaihtoehtoja jo käytössäolevien vaihtoehtojen väliin. Tämä voi aiheuttaa väärien vaihtoehtojen asettamisen käyttäjälle. Tämä voi tapahtua myös, jos poistat välissä olevia vaihtoehtoja. Vaihtoehtojen poistaminen lopusta muuttaa tämän valinnan tehneiden käyttäjien valinnan takaisin oletusarvoksi.',
-	'EMPTY_FIELD_IDENT'				=> 'Tyhjän kentän tunnistus',
+	'EMPTY_FIELD_IDENT'				=> 'Anna kentän tunniste',
 	'EMPTY_USER_FIELD_NAME'			=> 'Anna kentän nimi/otsikko',
 	'ENTRIES'						=> 'Lisäykset',
 	'EVERYTHING_OK'					=> 'Kaikki OK',
@@ -95,7 +95,7 @@ $lang = array_merge($lang, array(
 	'FIELD_IDENT_EXPLAIN'		=> 'Kentän tunniste on nimi, jolla kenttä löytyy tietokannasta ja mallineesta.',
 	'FIELD_INT'					=> 'Numerot',
 	'FIELD_IS_CONTACT'			=> 'Näytä kenttä yhteyskenttänä',
-	'FIELD_IS_CONTACT_EXPLAIN'	=> 'Yhteys kentät näytetään käyttäjäprofiilin yhteysosassa, mini profiilissa ja yksityisviesteissä. Käytä <samp>%s</samp> korvaamaan käyttäjän antama tieto.',
+	'FIELD_IS_CONTACT_EXPLAIN'	=> 'Yhteyskentät näytetään käyttäjäprofiilin yhteystieto-osiossa, ja viestien ja yksityisviestien vieressä olevassa miniprofiilissa ne näytetään eri tavalla. Voit käyttää merkintää <samp>%s</samp> paikkamerkkinä, joka korvataan käyttäjän antamalla arvolla.',
 	'FIELD_LENGTH'				=> 'Kirjoituslaatikon pituus',
 	'FIELD_NOT_FOUND'			=> 'Profiilikenttää ei löytynyt.',
 	'FIELD_STRING'				=> 'Pelkkä tekstikenttä',
@@ -107,7 +107,7 @@ $lang = array_merge($lang, array(
 	'FIRST_OPTION'				=> 'Ensimmäinen vaihtoehto',
 
 	'HIDE_PROFILE_FIELD'			=> 'Piilota profiilikenttä',
-	'HIDE_PROFILE_FIELD_EXPLAIN'	=> 'Piilottaa profiilikentän kaikilta muilta käyttäjiltä paitsi ylläpitäjiltä ja valvojilta, jotka näkevät kentän edelleen. Jos asetus “Näytä käyttäjän hallintapaneelissa” ei ole käytössä, käyttäjä ei näe tai voi muuttaa tätä kenttää, ja vain ylläpitäjät voivat muuttaa sitä.',
+	'HIDE_PROFILE_FIELD_EXPLAIN'	=> 'Piilottaa profiilikentän kaikilta muilta käyttäjiltä paitsi ylläpitäjiltä ja valvojilta, jotka näkevät kentän edelleen. Jos asetus ”Näytä käyttäjän hallintapaneelissa” ei ole käytössä, käyttäjä ei näe tai voi muuttaa tätä kenttää, ja vain ylläpitäjät voivat muuttaa sitä.',
 
 	'INVALID_CHARS_FIELD_IDENT'	=> 'Kentän tunniste voi sisältää vain pieniä kirjaimia a-z ja _',
 	'INVALID_FIELD_IDENT_LEN'	=> 'Kentän tunniste saa olla enintään 17 merkin pituinen',
@@ -115,11 +115,11 @@ $lang = array_merge($lang, array(
 
 	'LANG_SPECIFIC_OPTIONS'		=> 'Kielikohtaiset vaihtoehdot [<strong>%s</strong>]',
 
-	'LETTER_NUM_DOTS'			=> 'Kirjaimet, numerot, piste ja pilkku',
-	'LETTER_NUM_ONLY'			=> 'Kirjaimet ja numerot',
-	'LETTER_NUM_PUNCTUATION'	=> 'Kirjaimet, numerot, ", . _" ja "-" kun sana alkaa kirjaimella',
-	'LETTER_NUM_SPACERS'		=> 'Kirjaimet, numerot ja " "',
-	'LETTER_NUM_UNDERSCORE'		=> 'Kirjaimet, numerot ja "_"',
+	'LETTER_NUM_DOTS'			=> 'Mitkä tahansa kirjaimet, numerot ja pisteet',
+	'LETTER_NUM_ONLY'			=> 'Mitkä tahansa kirjaimet ja numerot',
+	'LETTER_NUM_PUNCTUATION'	=> 'Mitkä tahansa kirjaimet, numerot, pilkut, pisteet, alaviivat ja yhdysmerkit; ensimmäisenä kirjain',
+	'LETTER_NUM_SPACERS'		=> 'Mitkä tahansa kirjaimet, numerot, välilyönnit ja merkit -+_[]',
+	'LETTER_NUM_UNDERSCORE'		=> 'Mitkä tahansa kirjaimet, numerot ja alaviivat',
 
 	'MAX_FIELD_CHARS'		=> 'Kirjoitusmerkkien enimmäismäärä',
 	'MAX_FIELD_NUMBER'		=> 'Korkein sallittu numero',
@@ -142,7 +142,7 @@ $lang = array_merge($lang, array(
 	'RADIO_BUTTONS'				=> 'Valintanapit',
 	'REMOVED_PROFILE_FIELD'		=> 'Profiilikenttä on poistettu.',
 	'REQUIRED_FIELD'			=> 'Pakollinen kenttä',
-	'REQUIRED_FIELD_EXPLAIN'	=> 'Edellytä, että käyttäjä tai ylläpitäjä täyttää tai määrittää profiilikentän. Jos asetus “Näytä rekisteröityessä” ei ole käytössä, kenttä vaaditaan vasta, kun käyttäjä muokkaa profiiliaan.',
+	'REQUIRED_FIELD_EXPLAIN'	=> 'Edellytä, että käyttäjä tai ylläpitäjä täyttää tai määrittää profiilikentän. Jos asetus ”Näytä rekisteröityessä” ei ole käytössä, kenttä vaaditaan vasta, kun käyttäjä muokkaa profiiliaan.',
 	'ROWS'						=> 'Rivit',
 
 	'SAVE'							=> 'Tallenna',

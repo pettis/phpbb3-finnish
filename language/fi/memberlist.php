@@ -84,7 +84,7 @@ $lang = array_merge($lang, array(
 	'IM_RECIPIENT'			=> 'Vastaanottaja',
 	'IM_SEND'				=> 'Lähetä viesti',
 	'IM_SEND_MESSAGE'		=> 'Lähetä viesti',
-	'IM_SENT_JABBER'		=> 'Viestisi %1$s on lähetetty.',
+	'IM_SENT_JABBER'		=> 'Viestisi käyttäjälle %1$s on lähetetty.',
 	'IM_USER'				=> 'Lähetä pikaviesti',
 
 	'LAST_ACTIVE'				=> 'Viimeisin käynti',
@@ -117,7 +117,7 @@ $lang = array_merge($lang, array(
 	'REMOVE_FRIEND'			=> 'Poista kaveri',
 
 	'SELECT_MARKED'			=> 'Valitse merkityt',
-	'SELECT_SORT_METHOD'	=> 'Lajittele:',
+	'SELECT_SORT_METHOD'	=> 'Valitse lajittelutapa',
 	'SENDER_EMAIL_ADDRESS'	=> 'Sähköpostiosoitteesi',
 	'SENDER_NAME'			=> 'Anna lähettäjän nimi',
 	'SEND_ICQ_MESSAGE'		=> 'Lähetä ICQ-viesti',

@@ -43,7 +43,7 @@ $lang = array_merge($lang, array(
 	'CHANGED_DEFAULT_GROUP'		=> 'Oletusryhmä on muutettu.',
 
 	'GROUP_AVATAR'						=> 'Ryhmän avatar',
-	'GROUP_CHANGE_DEFAULT'				=> 'Haluatko varmasti vaihtaa oletusryhmäksesi ryhmän “%s”?',
+	'GROUP_CHANGE_DEFAULT'				=> 'Haluatko varmasti vaihtaa oletusryhmäksesi ryhmän ”%s”?',
 	'GROUP_CLOSED'						=> 'Suljettu',
 	'GROUP_DESC'						=> 'Ryhmän kuvaus',
 	'GROUP_HIDDEN'						=> 'Piilotettu',
@@ -85,7 +85,7 @@ $lang = array_merge($lang, array(
 
 	'REMOVE_SELECTED'		=> 'Poista valitut',
 
-	'USER_GROUP_CHANGE'			=> 'Siirretty ryhmästä "%1$s" ryhmään "%2$s"',
+	'USER_GROUP_CHANGE'			=> 'Siirretty ryhmästä ”%1$s” ryhmään ”%2$s”',
 	'USER_GROUP_DEMOTE'			=> 'Poista johtajuus',
 	'USER_GROUP_DEMOTE_CONFIRM'	=> 'Haluatko varmasti luopua ryhmän johtajuudesta valitussa ryhmässä?',
 	'USER_GROUP_DEMOTED'		=> 'Johtajuutesi poistaminen onnistui.',

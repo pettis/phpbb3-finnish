@@ -1,8 +1,8 @@
 Subject: {SITENAME} - Lähetä sähköpostia kaverille
 
-Terve {TO_USERNAME},
+Hei {TO_USERNAME},
 
-Tämä sähköposti on lähetetty "{SITENAME}" -sivustolta käyttäjän {FROM_USERNAME} toimesta. Hän arveli sinun olevan kiinnostunut seuraavasta viestiketjusta:
+Tämä sähköposti on lähetetty ”{SITENAME}” -sivustolta käyttäjän {FROM_USERNAME} toimesta. Hän arveli sinun olevan kiinnostunut seuraavasta viestiketjusta:
 
 {TOPIC_NAME}
 

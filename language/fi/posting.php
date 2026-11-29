@@ -148,6 +148,7 @@ $lang = array_merge($lang, array(
 	'LOGIN_EXPLAIN_QUOTE'		=> 'Sinun täytyy kirjautua sisään ennen kuin voit lainata viestejä tällä alueella.',
 	'LOGIN_EXPLAIN_REPLY'		=> 'Sinun pitää kirjautua sisään vastataksesi viestiketjuihin tällä alueella.',
 
+	'MAX_ATTACHMENT_FILESIZE'	=> 'Liitetiedoston enimmäiskoko: %s.',
 	'MAX_FONT_SIZE_EXCEEDED'	=> 'Fontin enimmäiskoko on %d.',
 	'MAX_FLASH_HEIGHT_EXCEEDED'	=> array(
 		1	=> 'Flash-tiedosto voi olla enintään %d pikselin korkuinen.',

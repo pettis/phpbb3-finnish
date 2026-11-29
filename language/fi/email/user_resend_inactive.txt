@@ -1,4 +1,4 @@
-Subject: Tervetuloa "{SITENAME}"
+Subject: Tervetuloa ”{SITENAME}”
 
 {WELCOME_MSG}
 
@@ -8,9 +8,9 @@ Pidä tämä viesti tallessa. Tilisi tiedot ovat seuraavat:
 Käyttäjätunnus: {USERNAME}
 ----------------------------
 
-Älä unohda salasanaasi, sillä se on salakirjoitettu tietokantaamme emmekä voi hakea sitä sieltä sinulle. Voit pyytää uuden salasanan käyttämällä tunnuksillasi olevaa sähköpostia.
+Salasanasi on tallennettu turvallisesti tietokantaamme, eikä sitä voi palauttaa. Jos unohdat salasanasi, voit nollata sen tiliisi liitetyn sähköpostiosoitteen avulla.
 
-Aktivoi käyttäjätunnuksesi avaamalla seuraava linkki:
+Aktivoi tilisi avaamalla seuraava linkki:
 
 {U_ACTIVATE}
 

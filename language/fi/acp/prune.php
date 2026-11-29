@@ -35,15 +35,15 @@ if (empty($lang) || !is_array($lang))
 
 // User pruning
 $lang = array_merge($lang, array(
-	'ACP_PRUNE_USERS_EXPLAIN'	=> 'Täällä voit poistaa keskustelufoorumin käyttäjiä tai poistaa heidän käyttäjätunnustensa aktivoinnin. Käyttäjätunnuksia voi suodattaa monin eri tavoin, esimerkiksi viestien määrän tai viimeisimmän aktiivisuuden mukaan. Kriteerejä voi yhdistää, jolloin kohteena olevat käyttäjätunnukset rajautuvat tarkemmin. Voit esimerkiksi siivota käyttäjät, joilla on alle kymmenen viestiä ja jotka eivät ole myöskään olleet aktiivisia 2002-01-01 jälkeen. Käytä *-merkkiä jokerimerkkinä tekstikentissä. Voit myös ohittaa kriteerien valinnan kokonaan antamalla käyttäjät tekstikentässä yksitellen omille riveilleen. Ole tarkkana! Kun käyttäjä on poistettu, toimintoa ei voi perua.',
+	'ACP_PRUNE_USERS_EXPLAIN'	=> 'Täällä voit poistaa keskustelufoorumin käyttäjiä tai poistaa heidän tiliensä aktivoinnin. Tilejä voi suodattaa monin eri tavoin, esimerkiksi viestien määrän tai viimeisimmän aktiivisuuden mukaan. Kriteerejä voi yhdistää, jolloin kohteena olevat tilit rajautuvat tarkemmin. Voit esimerkiksi siivota käyttäjät, joilla on alle kymmenen viestiä ja jotka eivät ole myöskään olleet aktiivisia 2002-01-01 jälkeen. Käytä *-merkkiä jokerimerkkinä tekstikentissä. Voit myös ohittaa kriteerien valinnan kokonaan antamalla käyttäjät tekstikentässä yksitellen omille riveilleen. Ole tarkkana! Kun käyttäjä on poistettu, toimintoa ei voi perua.',
 
 	'CRITERIA'				=> 'Kriteeri',
 
 	'DEACTIVATE_DELETE'			=> 'Poista aktivointi tai poista käyttäjät',
-	'DEACTIVATE_DELETE_EXPLAIN'	=> 'Valitse, haluatko poistaa tunnusten aktivoinnin vai poistaa käyttäjät kokonaan. Huomaa, että poistettua käyttäjää ei voi palauttaa!',
+	'DEACTIVATE_DELETE_EXPLAIN'	=> 'Valitse, haluatko poistaa tilien aktivoinnin vai poistaa käyttäjät kokonaan. Huomaa, että poistettua käyttäjää ei voi palauttaa!',
 	'DELETE_USERS'				=> 'Poista',
 	'DELETE_USER_POSTS'			=> 'Poista myös siivottujen käyttäjien viestit',
-	'DELETE_USER_POSTS_EXPLAIN' => 'Tuhoaa poistettujen käyttäjien tekemät viestit. Tämä asetus ei vaikuta, mikäli käyttäjätunnusten aktivointi vain poistetaan.',
+	'DELETE_USER_POSTS_EXPLAIN' => 'Tuhoaa poistettujen käyttäjien tekemät viestit. Tämä asetus ei vaikuta, mikäli tilien aktivointi vain poistetaan.',
 
 	'JOINED_EXPLAIN'			=> 'Anna päivämäärä <kbd>VVVV-KK-PP</kbd>-muodossa. Voit myös käyttää kumpaakin kenttää määritelläksesi aikavälin tai jättää toisen tyhjäksi määritelläksesi vain toisen aikarajan.',
 
@@ -53,12 +53,12 @@ $lang = array_merge($lang, array(
 	'PRUNE_USERS_GROUP_EXPLAIN'	=> 'Rajaa valitun ryhmän käyttäjiin.',
 	'PRUNE_USERS_GROUP_NONE'	=> 'Kaikki ryhmät',
 	'PRUNE_USERS_LIST'				=> 'Siivottavat käyttäjät',
-	'PRUNE_USERS_LIST_DELETE'		=> 'Valitsemiesi siivouskriteerien mukaisesti nämä käyttäjätunnukset poistetaan. Voit poistaa listasta yksittäisiä käyttäjiä poistamalla valinnan käyttäjätunnuksen vierestä.',
-	'PRUNE_USERS_LIST_DEACTIVATE'	=> 'Valitsemiesi siivouskriteerien mukaisesti näiden käyttäjätunnusten aktivointi poistetaan. Voit poistaa listasta yksittäisiä käyttäjiä poistamalla valinnan käyttäjätunnuksen vierestä.',
+	'PRUNE_USERS_LIST_DELETE'		=> 'Valitsemiesi siivouskriteerien mukaisesti nämä tilit poistetaan. Voit poistaa listasta yksittäisiä käyttäjiä poistamalla valinnan käyttäjätunnuksen vierestä.',
+	'PRUNE_USERS_LIST_DEACTIVATE'	=> 'Valitsemiesi siivouskriteerien mukaisesti näiden tilien aktivointi poistetaan. Voit poistaa listasta yksittäisiä käyttäjiä poistamalla valinnan käyttäjätunnuksen vierestä.',
 
 	'SELECT_USERS_EXPLAIN'		=> 'Anna tähän tietyt käyttäjätunnukset. Niitä käytetään ensisijaisesti yllä olevien kriteerien sijaan. Perustajia ei voi siivota.',
 
-	'USER_DEACTIVATE_SUCCESS'	=> 'Valittujen käyttäjätunnusten aktivointi on poistettu.',
+	'USER_DEACTIVATE_SUCCESS'	=> 'Valittujen tilien aktivointi on poistettu.',
 	'USER_DELETE_SUCCESS'		=> 'Valitut käyttäjät on poistettu.',
 	'USER_PRUNE_FAILURE'		=> 'Antamillasi asetuksilla ei löytynyt käyttäjiä.',
 

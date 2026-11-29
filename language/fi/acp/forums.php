@@ -107,7 +107,7 @@ $lang = array_merge($lang, array(
 	'FORUM_PRUNE_SETTINGS'				=> 'Alueen siivousasetukset',
 	'FORUM_PRUNE_SHADOW'				=> 'Ota varjoviestiketjujen automaattinen siivous käyttöön',
 	'FORUM_PRUNE_SHADOW_EXPLAIN'			=> 'Siivoaa alueelta varjoviestiketjut. Aseta tiheyden ja iän parametrit alla.',
-	'FORUM_RESYNCED'					=> 'Alue “%s” on synkronoitu uudelleen',
+	'FORUM_RESYNCED'					=> 'Alue ”%s” on synkronoitu uudelleen',
 	'FORUM_RULES_EXPLAIN'				=> 'Alueen säännöt voidaan näyttää kaikilla alueen sivuilla.',
 	'FORUM_RULES_LINK'					=> 'Linkki alueen sääntöihin',
 	'FORUM_RULES_LINK_EXPLAIN'			=> 'Voit lisätä URL:in sivuun tai viestiin, jossa on tämän alueen säännöt. Tämä asetus ohittaa kirjoittamasi säännöt.',
@@ -127,11 +127,11 @@ $lang = array_merge($lang, array(
 
 	'LINK'						=> 'Linkki',
 	'LIMIT_SUBFORUMS'			=> 'Rajoita selite suoriin sisäalueisiin',
-	'LIMIT_SUBFORUMS_EXPLAIN'	=> 'Rajoittaa näytettävät sisäalueet niihin sisäalueisiin, jotka ovat nykyisen alueen suoria jälkeläisiä (lapsia). Kun tämä on poistettu käytöstä, selitteessä näytetään kaikki sisäalueet, joilla on käytössä “Näytä sisäalueet selitteessä” -asetus, syvyydestä riippumatta.',
+	'LIMIT_SUBFORUMS_EXPLAIN'	=> 'Rajoittaa näytettävät sisäalueet niihin sisäalueisiin, jotka ovat nykyisen alueen suoria jälkeläisiä (lapsia). Kun tämä on poistettu käytöstä, selitteessä näytetään kaikki sisäalueet, joilla on käytössä ”Näytä sisäalueet selitteessä” -asetus, syvyydestä riippumatta.',
 	'LIST_INDEX'				=> 'Näytä sisäalue isäntäalueen selitteessä',
-	'LIST_INDEX_EXPLAIN'		=> 'Näyttää tämän alueen etusivulla ja muualla linkkinä isäntäalueensa selitteessä, jos isäntäalueen “Näytä sisäalueet selitteessä” -asetus on käytössä.',
+	'LIST_INDEX_EXPLAIN'		=> 'Näyttää tämän alueen etusivulla ja muualla linkkinä isäntäalueensa selitteessä, jos isäntäalueen ”Näytä sisäalueet selitteessä” -asetus on käytössä.',
 	'LIST_SUBFORUMS'			=> 'Näytä sisäalueet selitteessä',
-	'LIST_SUBFORUMS_EXPLAIN'	=> 'Näyttää tämän alueen sisäalueet etusivulla ja muualla linkkinä selitteessä, jos niiden “Näytä sisäalue isäntäalueen selitteessä” -asetus on käytössä.',
+	'LIST_SUBFORUMS_EXPLAIN'	=> 'Näyttää tämän alueen sisäalueet etusivulla ja muualla linkkinä selitteessä, jos niiden ”Näytä sisäalue isäntäalueen selitteessä” -asetus on käytössä.',
 	'LOCKED'					=> 'Lukittu',
 
 	'MOVE_POSTS_NO_POSTABLE_FORUM'	=> 'Valitsemallesi alueelle ei voi siirtää viestejä. Ole hyvä, ja valitse alue, jolle voi lähettää viestejä.',

@@ -1,10 +1,10 @@
 Subject: Viestiketju on hyväksytty - {TOPIC_TITLE}
 
-Terve {USERNAME},
+Hei {USERNAME},
 
-Viestiketjusi "{TOPIC_TITLE}" sivustolla {SITENAME} on hyväksytty valvojan tai ylläpitäjän toimesta.
+Viestiketjusi ”{TOPIC_TITLE}” sivustolla {SITENAME} on hyväksytty valvojan tai ylläpitäjän toimesta.
 
-Jos haluat nähdä viestiketjun, napsauta alla olevaa linkkiä:
+Jos haluat nähdä viestiketjun, napsauta seuraavaa linkkiä:
 {U_VIEW_TOPIC}
 
 {EMAIL_SIG}

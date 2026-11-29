@@ -10,11 +10,11 @@ Käyttäjätunnus: {USERNAME}
 Keskustelufoorumin osoite: {U_BOARD}
 ----------------------------
 
-Aktivoi käyttäjätunnuksesi avaamalla seuraava linkki:
+Aktivoi tilisi avaamalla seuraava linkki:
 
 {U_ACTIVATE}
 
-Älä unohda salasanaasi, sillä se on salakirjoitettu tietokantaamme emmekä voi hakea sitä sieltä sinulle. Mikäli kuitenkin unohdat salasanasi, voit pyytää uuden käyttämällä sähköpostiosoitettasi.
+Salasanasi on tallennettu turvallisesti tietokantaamme, eikä sitä voi palauttaa. Jos unohdat salasanasi, voit nollata sen tiliisi liitetyn sähköpostiosoitteen avulla.
 
 Kiitoksia rekisteröitymisestä.
 

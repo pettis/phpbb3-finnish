@@ -215,7 +215,7 @@ $lang = array_merge($lang, array(
 	'MCP_WARN_USER'			=> 'Varoita käyttäjää',
 
 	'MERGE_POSTS_CONFIRM'	=> 'Haluatko varmasti siirtää valitut viestit?',
-	'MERGE_TOPIC_EXPLAIN'	=> 'Oheisella lomakkeella voit siirtää valitsemasi viestit toiseen viestiketjuun. Viestit jaetaan pois tästä viestiketjusta ja yhdistetään toiseen viestiketjuun. Viestien järjestystä ei muuteta, vaan ne näkyvät uudessa viestiketjussa ikään kuin käyttäjät olisivat lähettäneet ne sinne.<br />Anna kohteena olevan viestiketjun ID tai etsi viestiketju napsauttamalla “Valitse viestiketju”.',
+	'MERGE_TOPIC_EXPLAIN'	=> 'Oheisella lomakkeella voit siirtää valitsemasi viestit toiseen viestiketjuun. Viestit jaetaan pois tästä viestiketjusta ja yhdistetään toiseen viestiketjuun. Viestien järjestystä ei muuteta, vaan ne näkyvät uudessa viestiketjussa ikään kuin käyttäjät olisivat lähettäneet ne sinne.<br />Anna kohteena olevan viestiketjun ID tai etsi viestiketju napsauttamalla ”Valitse viestiketju”.',
 	'MERGE_TOPIC_ID'		=> 'Kohde-viestiketjun ID',
 	'MERGE_TOPICS'			=> 'Yhdistä viestiketjut',
 	'MERGE_TOPICS_CONFIRM'	=> 'Haluatko varmasti yhdistää valitut viestiketjut?',
@@ -253,7 +253,7 @@ $lang = array_merge($lang, array(
 	'NO_TOPICS_DELETED'				=> 'Ei poistettuja viestiketjuja.',
 	'NO_TOPICS_QUEUE'				=> 'Ei viestiketjuja odottamassa hyväksyntää.',
 
-	'ONLY_TOPIC'			=> 'Vain viestiketjussa “%s”',
+	'ONLY_TOPIC'			=> 'Vain viestiketjussa ”%s”',
 	'OTHER_USERS'			=> 'Muut käyttäjät, jotka kirjoittavat tästä IP-osoitteesta',
 
 	'QUICKMOD_ACTION_NOT_ALLOWED' => '%s ei sallittu quickmod',
@@ -336,7 +336,7 @@ $lang = array_merge($lang, array(
 	'SELECT_FORUM_GLOBAL_ANNOUNCEMENT'	=> 'Valitse alue, jolla haluat näyttää tämän yleistiedotteen.',
 	'SELECT_FORUM_GLOBAL_ANNOUNCEMENTS'	=> 'Yksi tai useampi valitsemistasi viestiketjuista on yleistiedote. Valitse alue, jolla haluat niiden näkyvän.',
 	'SELECT_MERGE'						=> 'Valitse yhdistämistä varten',
-	'SELECT_TOPICS_FROM'				=> 'Valitse viestiketjut alkaen',
+	'SELECT_TOPICS_FROM'				=> 'Valitse viestiketjut alueelta',
 	'SELECT_TOPIC'						=> 'Valitse viestiketju',
 	'SELECT_USER'						=> 'Valitse käyttäjä',
 	'SORT_ACTION'						=> 'Lokitapahtuma',

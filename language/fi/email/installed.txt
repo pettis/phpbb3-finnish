@@ -4,7 +4,7 @@ Onnea,
 
 Olet suorittanut phpBB3:n asennuksen onnistuneesti palvelimellesi.
 
-Tässä viestissä on tärkeää tietoa, joka täytyisi pitää tallessa. Salasanasi on salakirjoitettu tietokantaan ja sitä ei voi palauttaa sieltä jos unohdat sen. Voit tosin pyytää uutta salasanaa, mikäli unohdat salasanasi, käyttämällä käyttäjätunnukseesi liitettyä sähköpostiosoitetta.
+Tässä viestissä on tärkeää tietoa, joka täytyisi pitää tallessa. Salasanasi on tallennettu turvallisesti tietokantaamme, eikä sitä voi palauttaa. Jos unohdat salasanasi, voit nollata sen tiliisi liitetyn sähköpostiosoitteen avulla.
 
 ----------------------------
 Käyttäjätunnus: {USERNAME}

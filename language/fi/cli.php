@@ -35,13 +35,13 @@ $lang = array_merge($lang, array(
 	'CLI_APCU_CACHE_NOTICE'				=> 'APCu välimuisti täytyy tyhjentää ylläpidon hallintapaneelista.',
 
 	'CLI_CONFIG_CANNOT_CACHED'			=> 'Valitse tämä asetus jos konfigurointi muuttuu niin nopeasti ettei sitä ole cache muistissa.',
-	'CLI_CONFIG_CURRENT'				=> 'Nykyinen asetusarvo, käytä 0 tai 1 (boolean luku) sen tilalla',
+	'CLI_CONFIG_CURRENT'				=> 'Nykyinen asetusarvo; käytä totuusarvoille arvoja 0 ja 1',
 	'CLI_CONFIG_DELETE_SUCCESS'			=> 'Asetus poistettu onnistuneesti: %s.',
-	'CLI_CONFIG_NEW'					=> 'Uusi asetusarvo, käytä 0 tai 1 lukua',
+	'CLI_CONFIG_NEW'					=> 'Uusi asetusarvo; käytä totuusarvoille arvoja 0 ja 1',
 	'CLI_CONFIG_NOT_EXISTS'				=> 'Asetusarvoa %s ei ole määritelty',
 	'CLI_CONFIG_OPTION_NAME'			=> 'Asetuksen nimi',
 	'CLI_CONFIG_PRINT_WITHOUT_NEWLINE'	=> 'Valitse tämä asetus jos haluat tulostaa luvun ilman rivinsiirtoa.',
-	'CLI_CONFIG_INCREMENT_BY'			=> 'Luku jonka arvoa kasvatetaan',
+	'CLI_CONFIG_INCREMENT_BY'			=> 'Määrä, jolla arvoa kasvatetaan',
 	'CLI_CONFIG_INCREMENT_SUCCESS'		=> 'Asetusarvoa %s kasvatettiin',
 	'CLI_CONFIG_SET_FAILURE'			=> 'Asetusarvon %s muutos epäonnistui',
 	'CLI_CONFIG_SET_SUCCESS'			=> 'Asetusarvon %s muutos onnistui',
@@ -72,6 +72,7 @@ $lang = array_merge($lang, array(
 	'CLI_DESCRIPTION_REPARSER_REPARSE'					=> 'Käsittelee tallennetun tekstin uudelleen text_formatter -palveluilla.',
 	'CLI_DESCRIPTION_REPARSER_REPARSE_ARG_1'			=> 'Uudelleenkäsiteltävän tekstin tyyppi. Jätä tyhjäksi käsitelläksesi kaiken uudelleen.',
 	'CLI_DESCRIPTION_REPARSER_REPARSE_OPT_DRY_RUN'		=> 'Älä tallenna muutoksia; näytä vain mitä tapahtuisi',
+	'CLI_DESCRIPTION_REPARSER_REPARSE_OPT_FORCE_BBCODE'	=> 'Käsittele kaikki BBCodet uudelleen poikkeuksetta. Huomaa, että myös aiemmin käytöstä poistetut BBCodet käsitellään uudelleen, otetaan käyttöön ja näytetään kokonaan.',
 	'CLI_DESCRIPTION_REPARSER_REPARSE_OPT_RANGE_MIN'	=> 'Alin käsiteltävä tietueen ID',
 	'CLI_DESCRIPTION_REPARSER_REPARSE_OPT_RANGE_MAX'	=> 'Ylin käsiteltävä tietueen ID',
 	'CLI_DESCRIPTION_REPARSER_REPARSE_OPT_RANGE_SIZE'	=> 'Kerralla käsiteltävien tietueiden likimääräinen määrä',
@@ -91,10 +92,10 @@ $lang = array_merge($lang, array(
 
 	'CLI_DESCRIPTION_UPDATE_HASH_BCRYPT'		=> 'Päivittää vanhentuneet salasanatiivisteet käyttämään bcryptiä.',
 
-	'CLI_ERROR_INVALID_STABILITY' => '"%s" pitää olla "stable" tai "unstable".',
+	'CLI_ERROR_INVALID_STABILITY' => '”%s” pitää olla ”stable” tai ”unstable”.',
 
 	'CLI_DESCRIPTION_USER_ACTIVATE'				=> 'Aktivoi käyttäjätili (tai poista sen aktivointi).',
-	'CLI_DESCRIPTION_USER_ACTIVATE_USERNAME'	=> 'Aktivoitavan käyttäjän käyttäjätunnus.',
+	'CLI_DESCRIPTION_USER_ACTIVATE_USERNAME'	=> 'Aktivoitavan tilin käyttäjätunnus.',
 	'CLI_DESCRIPTION_USER_ACTIVATE_DEACTIVATE'	=> 'Poista käyttäjän tilin aktivointi',
 	'CLI_DESCRIPTION_USER_ACTIVATE_ACTIVE'		=> 'Käyttäjä on jo aktivoitu.',
 	'CLI_DESCRIPTION_USER_ACTIVATE_INACTIVE'	=> 'Käyttäjän aktivointi on jo poistettu.',
@@ -105,6 +106,8 @@ $lang = array_merge($lang, array(
 	'CLI_DESCRIPTION_USER_ADD_OPTION_NOTIFY'	=> 'Lähetä tilin aktivointisähköposti uudelle käyttäjälle (ei lähetetä automaattisesti)',
 	'CLI_DESCRIPTION_USER_DELETE'				=> 'Poista käyttäjätili.',
 	'CLI_DESCRIPTION_USER_DELETE_USERNAME'		=> 'Poistettavan käyttäjän käyttäjätunnus',
+	'CLI_DESCRIPTION_USER_DELETE_ID'			=> 'Poista käyttäjätilejä ID:n perusteella.',
+	'CLI_DESCRIPTION_USER_DELETE_ID_OPTION_ID'	=> 'Poistettavien käyttäjien ID:t',
 	'CLI_DESCRIPTION_USER_DELETE_OPTION_POSTS'	=> 'Poista kaikki käyttäjän viestit. Ilman tätä valintaa, käyttäjän viestit säilyvät.',
 	'CLI_DESCRIPTION_USER_RECLEAN'				=> 'Normalisoi käyttäjätunnukset uudelleen.',
 
@@ -153,7 +156,11 @@ $lang = array_merge($lang, array(
 	'CLI_THUMBNAIL_NOTHING_TO_DELETE'	=> 'Ei poistettavia pienoiskuvia.',
 
 	'CLI_USER_ADD_SUCCESS'			=> 'Onnistuneesti lisättiin käyttäjä %s.',
-	'CLI_USER_DELETE_CONFIRM'		=> 'Haluatko varmasti poistaa ‘%s’? [y/N]',
+	'CLI_USER_DELETE_CONFIRM'		=> 'Haluatko varmasti poistaa ’%s’? [y/N]',
+	'CLI_USER_DELETE_ID_CONFIRM'	=> 'Haluatko varmasti poistaa käyttäjät, joiden ID:t ovat ’%s’? [y/N]',
+	'CLI_USER_DELETE_ID_SUCCESS'	=> 'Käyttäjät poistettiin onnistuneesti ID:n perusteella.',
+	'CLI_USER_DELETE_ID_START'		=> 'Poistetaan käyttäjiä ID:n perusteella',
+	'CLI_USER_DELETE_NONE'			=> 'Yhtään käyttäjää ei poistettu ID:n perusteella.',
 	'CLI_USER_RECLEAN_START'		=> 'Normalisoidaan käyttäjätunnukset uudelleen',
 	'CLI_USER_RECLEAN_DONE'			=> [
 		0	=> 'Uudelleennormalisointi päättyi. Yhtään käyttäjätunnusta ei tarvinnut normalisoida.',

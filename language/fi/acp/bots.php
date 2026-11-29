@@ -36,7 +36,7 @@ if (empty($lang) || !is_array($lang))
 // Bot settings
 $lang = array_merge($lang, array(
 	'BOTS'				=> 'Bottien hallinta',
-	'BOTS_EXPLAIN'		=> '“Botit”, “spiderit” ja “ryömijät” ovat automaattisia ohjelmia, jotka vierailevat sivustollasi. Näitä käytetään yleensä hakukoneiden toimesta omien tietokantojensa päivittämiseen. Botit eivät välttämättä osaa käyttää istuntoja oikein, joten ne voivat vääristää käyttäjien määrää, kuormittaa palvelinta ja joissain tapauksissa jopa epäonnistua sivuston indeksoinnissa. Täällä voit asettaa erityisen käyttäjän näille korjataksesi aiheutuneita ongelmia.',
+	'BOTS_EXPLAIN'		=> '”Botit”, ”spiderit” ja ”ryömijät” ovat automaattisia ohjelmia, jotka vierailevat sivustollasi. Näitä käytetään yleensä hakukoneiden toimesta omien tietokantojensa päivittämiseen. Botit eivät välttämättä osaa käyttää istuntoja oikein, joten ne voivat vääristää käyttäjien määrää, kuormittaa palvelinta ja joissain tapauksissa jopa epäonnistua sivuston indeksoinnissa. Täällä voit asettaa erityisen käyttäjän näille korjataksesi aiheutuneita ongelmia.',
 	'BOT_ACTIVATE'		=> 'Ota käyttöön',
 	'BOT_ACTIVE'		=> 'Botti on käytössä',
 	'BOT_ADD'			=> 'Lisää botti',
@@ -46,7 +46,9 @@ $lang = array_merge($lang, array(
 	'BOT_DEACTIVATE'	=> 'Poista käytöstä',
 	'BOT_DELETED'		=> 'Botti on poistettu.',
 	'BOT_EDIT'			=> 'Muokkaa botteja',
-	'BOT_EDIT_EXPLAIN'	=> 'Täällä voit lisätä tai muokata olemassaolevan botin tietoja. Voit määrittää agentin merkkijonon ja/tai yhden tai useamman IP-osoitteen (tai osoitealueen) josta haetaan vastaavuutta. Ole varovainen, kun määrittelet agentin merkkijonoja tai osoitteita. Voit myös määrittää tyylin ja kielen, joilla botti näkee keskustelufoorumin. Voit mahdollisesti pienentää kaistasi käyttöä antamalla boteille jonkin yksinkertaisen tyylin. Muista myös asettaa asianmukaiset oikeudet erityisryhmälle “Botit”.',
+	'BOT_EDIT_EXPLAIN'	=> 'Täällä voit lisätä tai muokata olemassaolevan botin tietoja. Voit määrittää agentin merkkijonon ja/tai yhden tai useamman IP-osoitteen (tai osoitealueen) josta haetaan vastaavuutta. Ole varovainen, kun määrittelet agentin merkkijonoja tai osoitteita. Voit myös määrittää tyylin ja kielen, joilla botti näkee keskustelufoorumin. Voit mahdollisesti pienentää kaistasi käyttöä antamalla boteille jonkin yksinkertaisen tyylin. Muista myös asettaa asianmukaiset oikeudet erityisryhmälle ”Botit”.',
+	'BOT_GROUP'			=> 'Botin ryhmä',
+	'BOT_GROUP_EXPLAIN'	=> 'Valitse ryhmä, johon tämä botti kuuluu.',
 	'BOT_LANG'			=> 'Botin kieli',
 	'BOT_LANG_EXPLAIN'	=> 'Botille näytettävä kieli.',
 	'BOT_LAST_VISIT'	=> 'Vieraillut viimeksi',
@@ -63,6 +65,7 @@ $lang = array_merge($lang, array(
 	'ERR_BOT_AGENT_MATCHES_UA'	=> 'Antamasi botin agentti on samankaltainen, kuin jo käytössäsi oleva. Ole hyvä ja muokkaa tätä agenttia.',
 	'ERR_BOT_NO_IP'				=> 'Antamasi IP-osoite on epäkelpo tai isäntänimeä ei saatu selville.',
 	'ERR_BOT_NO_MATCHES'		=> 'Anna ainakin yksi IP tai merkkijono, josta botti voidaan tunnistaa.',
+	'ERR_BOT_NO_NAME'			=> 'Anna botille nimi.',
 
 	'NO_BOT'		=> 'Antamallasi tunnisteella ei löytynyt botteja.',
 	'NO_BOT_GROUP'	=> 'Bottien erityisryhmää ei löytynyt.',

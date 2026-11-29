@@ -1,7 +1,7 @@
 Subject: Raportti on poistettu - {POST_SUBJECT}
 
-Terve {USERNAME},
+Hei {USERNAME},
 
-Sait tämän viestin, koska viestistä "{POST_SUBJECT}" viestiketjussa "{TOPIC_TITLE}" sivustolla {SITENAME} tekemäsi raportti on poistettu valvojan tai ylläpitäjän toimesta.
+Sait tämän viestin, koska viestistä ”{POST_SUBJECT}” viestiketjussa ”{TOPIC_TITLE}” sivustolla {SITENAME} tekemäsi raportti on poistettu valvojan tai ylläpitäjän toimesta.
 
 {EMAIL_SIG}

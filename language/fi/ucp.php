@@ -35,40 +35,40 @@ if (empty($lang) || !is_array($lang))
 
 // Privacy policy and T&C
 $lang = array_merge($lang, array(
-	'TERMS_OF_USE_CONTENT'	=> 'Käyttämällä palvelua "%1$s" (jäljempänä "me", "meitä", "meidän", "%1$s", "%2$s") hyväksyt olevasi oikeudellisesti sidottu seuraaviin ehtoihin. Jos et hyväksy kaikkia seuraavia ehtoja, älä käytä palvelua "%1$s". Voimme muuttaa näitä ehtoja milloin tahansa ja pyrimme parhaamme mukaan tiedottamaan muutoksista sinulle. On kuitenkin sinun vastuullasi tarkistaa tämä asiakirja säännöllisesti, sillä palvelun "%1$s" käytön jatkaminen muutosten jälkeen tarkoittaa, että hyväksyt päivitetyt ja/tai muutetut ehdot oikeudellisesti sitovina.
+	'TERMS_OF_USE_CONTENT'	=> 'Käyttämällä palvelua ”%1$s” (jäljempänä ”me”, ”meitä”, ”meidän”, ”%1$s”, ”%2$s”) hyväksyt olevasi oikeudellisesti sidottu seuraaviin ehtoihin. Jos et hyväksy kaikkia seuraavia ehtoja, älä käytä palvelua ”%1$s”. Voimme muuttaa näitä ehtoja milloin tahansa ja pyrimme parhaamme mukaan tiedottamaan muutoksista sinulle. On kuitenkin sinun vastuullasi tarkistaa tämä asiakirja säännöllisesti, sillä palvelun ”%1$s” käytön jatkaminen muutosten jälkeen tarkoittaa, että hyväksyt päivitetyt ja/tai muutetut ehdot oikeudellisesti sitovina.
 	<br><br>
-	Keskustelualueemme toimivat phpBB:n voimin (jäljempänä "he", "heidät", "heidän", "phpBB-ohjelmisto", "www.phpbb.com", "phpBB Limited", "phpBB Teams"). phpBB on keskustelufoorumiohjelmisto, joka on julkaistu "<a href="https://opensource.org/license/gpl-2-0">GNU General Public License v2</a>" -lisenssillä (jäljempänä "GPL") ja jonka voi ladata osoitteesta <a href="https://www.phpbb.com/">www.phpbb.com</a>. phpBB-ohjelmisto vain mahdollistaa internetissä käytävät keskustelut. phpBB Limited ei vastaa tällä sivustolla sallitusta tai kielletystä sisällöstä eikä käytöksestä. Lisätietoja phpBB:stä saat osoitteesta <a href="https://www.phpbb.com/">https://www.phpbb.com/</a>.
+	Keskustelualueemme toimivat phpBB:n voimin (jäljempänä ”he”, ”heidät”, ”heidän”, ”phpBB-ohjelmisto”, ”www.phpbb.com”, ”phpBB Limited”, ”phpBB Teams”). phpBB on keskustelufoorumiohjelmisto, joka on julkaistu ”<a href="https://opensource.org/license/gpl-2-0">GNU General Public License v2</a>” -lisenssillä (jäljempänä ”GPL”) ja jonka voi ladata osoitteesta <a href="https://www.phpbb.com/">www.phpbb.com</a>. phpBB-ohjelmisto vain mahdollistaa internetissä käytävät keskustelut. phpBB Limited ei vastaa tällä sivustolla sallitusta tai kielletystä sisällöstä eikä käytöksestä. Lisätietoja phpBB:stä saat osoitteesta <a href="https://www.phpbb.com/">https://www.phpbb.com/</a>.
 	<br><br>
-	Sitoudut olemaan lähettämättä solvaavaa, säädytöntä, rivoa, herjaavaa, vihamielistä, uhkaavaa, seksuaalissävytteistä tai muutoin lainvastaista aineistoa riippumatta siitä, onko se lainvastaista maasi lakien, "%1$s"-palvelun sijaintimaan lakien vai kansainvälisen oikeuden mukaan. Sellaisen aineiston lähettäminen voi johtaa välittömään ja pysyvään porttikieltoon, ja jos katsomme sen tarpeelliseksi, asiasta ilmoitetaan internet-palveluntarjoajallesi. Kaikkien viestien IP-osoite tallennetaan näiden ehtojen noudattamisen valvonnan tueksi.
+	Sitoudut olemaan lähettämättä solvaavaa, säädytöntä, rivoa, herjaavaa, vihamielistä, uhkaavaa, seksuaalissävytteistä tai muutoin lainvastaista aineistoa riippumatta siitä, onko se lainvastaista maasi lakien, ”%1$s”-palvelun sijaintimaan lakien vai kansainvälisen oikeuden mukaan. Sellaisen aineiston lähettäminen voi johtaa välittömään ja pysyvään porttikieltoon, ja jos katsomme sen tarpeelliseksi, asiasta ilmoitetaan internet-palveluntarjoajallesi. Kaikkien viestien IP-osoite tallennetaan näiden ehtojen noudattamisen valvonnan tueksi.
 	<br><br>
-	Hyväksyt, että "%1$s" pidättää oikeuden poistaa, muokata, siirtää tai lukita minkä tahansa viestiketjun milloin tahansa yksinomaan oman harkintansa mukaan. Käyttäjänä hyväksyt, että kaikki antamasi tiedot voidaan tallentaa tietokantaan. Vaikka näitä tietoja ei luovuteta kolmannelle osapuolelle ilman suostumustasi, ei "%1$s" eikä phpBB vastaa tietomurtoyrityksistä, jotka voivat johtaa tietojen vaarantumiseen.
+	Hyväksyt, että ”%1$s” pidättää oikeuden poistaa, muokata, siirtää tai lukita minkä tahansa viestiketjun milloin tahansa yksinomaan oman harkintansa mukaan. Käyttäjänä hyväksyt, että kaikki antamasi tiedot voidaan tallentaa tietokantaan. Vaikka näitä tietoja ei luovuteta kolmannelle osapuolelle ilman suostumustasi, ei ”%1$s” eikä phpBB vastaa tietomurtoyrityksistä, jotka voivat johtaa tietojen vaarantumiseen.
 	',
 
-	'PRIVACY_POLICY'		=> 'Tämä käytäntö selittää yksityiskohtaisesti, miten "%1$s" ja siihen sidoksissa olevat yritykset (jäljempänä "me", "meitä", "meidän", "%1$s", "%2$s") sekä phpBB (jäljempänä "he", "heitä", "heidän", "phpBB-ohjelmisto", "www.phpbb.com", "phpBB Limited", "phpBB Teams") käyttävät tietoja, joita kerätään sivuston käytön aikana (jäljempänä "sinun tietosi").
+	'PRIVACY_POLICY'		=> 'Tämä käytäntö selittää yksityiskohtaisesti, miten ”%1$s” ja siihen sidoksissa olevat yritykset (jäljempänä ”me”, ”meitä”, ”meidän”, ”%1$s”, ”%2$s”) sekä phpBB (jäljempänä ”he”, ”heitä”, ”heidän”, ”phpBB-ohjelmisto”, ”www.phpbb.com”, ”phpBB Limited”, ”phpBB Teams”) käyttävät tietoja, joita kerätään sivuston käytön aikana (jäljempänä ”sinun tietosi”).
 	<br><br>
-	Tietojasi kerätään kahdella tavalla. Kun selaat sivustoa "%1$s", phpBB-ohjelmisto luo useita evästeitä. Evästeet ovat pieniä tekstitiedostoja, jotka tallennetaan verkkoselaimesi väliaikaisiin tiedostoihin. Kaksi ensimmäistä evästettä sisältävät käyttäjätunnisteen (jäljempänä "käyttäjän id") ja anonyymin istuntotunnisteen (jäljempänä "istunnon id"), jotka phpBB-ohjelmisto määrittää automaattisesti. Kolmas eväste luodaan, kun olet selannut viestiketjuja sivustolla "%1$s". Se tallentaa tiedon siitä, mitä viestiketjuja olet lukenut, ja parantaa näin käyttökokemustasi.
+	Tietojasi kerätään kahdella tavalla. Kun selaat sivustoa ”%1$s”, phpBB-ohjelmisto luo useita evästeitä. Evästeet ovat pieniä tekstitiedostoja, jotka tallennetaan verkkoselaimesi väliaikaisiin tiedostoihin. Kaksi ensimmäistä evästettä sisältävät käyttäjätunnisteen (jäljempänä ”käyttäjän id”) ja anonyymin istuntotunnisteen (jäljempänä ”istunnon id”), jotka phpBB-ohjelmisto määrittää automaattisesti. Kolmas eväste luodaan, kun olet selannut viestiketjuja sivustolla ”%1$s”. Se tallentaa tiedon siitä, mitä viestiketjuja olet lukenut, ja parantaa näin käyttökokemustasi.
 	<br><br>
-	Voimme myös luoda phpBB-ohjelmiston ulkopuolisia evästeitä, kun selaat sivustoa "%1$s". Ne eivät kuulu tämän asiakirjan piiriin, joka kattaa vain phpBB-ohjelmiston luomat evästeet.
+	Voimme myös luoda phpBB-ohjelmiston ulkopuolisia evästeitä, kun selaat sivustoa ”%1$s”. Ne eivät kuulu tämän asiakirjan piiriin, joka kattaa vain phpBB-ohjelmiston luomat evästeet.
 	<br><br>
-	Toinen tapa, jolla keräämme tietoa, on se, mitä lähetät meille. Tähän kuuluu muun muassa: viestien lähettäminen anonyyminä käyttäjänä (jäljempänä "anonyymit viestit"), rekisteröityminen sivustolle "%1$s" (jäljempänä "tilisi") sekä rekisteröitymisen jälkeen kirjautuneena lähettämäsi viestit (jäljempänä "viestisi").
+	Toinen tapa, jolla keräämme tietoa, on se, mitä lähetät meille. Tähän kuuluu muun muassa: viestien lähettäminen anonyyminä käyttäjänä (jäljempänä ”anonyymit viestit”), rekisteröityminen sivustolle ”%1$s” (jäljempänä ”tilisi”) sekä rekisteröitymisen jälkeen kirjautuneena lähettämäsi viestit (jäljempänä ”viestisi”).
 	<br><br>
-	Tilisi sisältää vähintään seuraavat tiedot: yksilöllisen käyttäjätunnuksen (jäljempänä "käyttäjätunnuksesi"), henkilökohtaisen salasanan, jolla kirjaudut sisään (jäljempänä "salasanasi"), ja voimassa olevan sähköpostiosoitteen (jäljempänä "sähköpostiosoitteesi"). Tilisi tiedot sivustolla "%1$s" on suojattu sen maan tietosuojalaeilla, jossa palvelin sijaitsee. Käyttäjätunnuksen, salasanan ja sähköpostiosoitteen lisäksi rekisteröitymisen yhteydessä pyydetyt tiedot voivat olla pakollisia tai vapaaehtoisia sivuston "%1$s" harkinnan mukaan. Kaikissa tapauksissa voit itse päättää, mitkä tilisi tiedot näkyvät julkisesti. Voit myös valita, haluatko vastaanottaa phpBB-ohjelmiston automaattisesti luomia sähköpostiviestejä.
+	Tilisi sisältää vähintään seuraavat tiedot: yksilöllisen käyttäjätunnuksen (jäljempänä ”käyttäjätunnuksesi”), henkilökohtaisen salasanan, jolla kirjaudut sisään (jäljempänä ”salasanasi”), ja voimassa olevan sähköpostiosoitteen (jäljempänä ”sähköpostiosoitteesi”). Tilisi tiedot sivustolla ”%1$s” on suojattu sen maan tietosuojalaeilla, jossa palvelin sijaitsee. Käyttäjätunnuksen, salasanan ja sähköpostiosoitteen lisäksi rekisteröitymisen yhteydessä pyydetyt tiedot voivat olla pakollisia tai vapaaehtoisia sivuston ”%1$s” harkinnan mukaan. Kaikissa tapauksissa voit itse päättää, mitkä tilisi tiedot näkyvät julkisesti. Voit myös valita, haluatko vastaanottaa phpBB-ohjelmiston automaattisesti luomia sähköpostiviestejä.
 	<br><br>
-	Salasanasi tallennetaan yksisuuntaisena tiivisteenä turvallisuuden varmistamiseksi. Suosittelemme kuitenkin, ettet käytä samaa salasanaa useilla verkkosivustoilla. Salasanasi on avain tiliisi sivustolla "%1$s", joten säilytä se huolellisesti. Missään tapauksessa kukaan sivustoon "%1$s", phpBB:hen tai kolmanteen osapuoleen liittyvä taho ei oikeutetusti pyydä sinulta salasanaasi. Jos unohdat salasanasi, voit käyttää phpBB-ohjelmiston "Unohdin salasanani" -toimintoa. Toiminto pyytää sinua antamaan käyttäjätunnuksesi ja sähköpostiosoitteesi, minkä jälkeen phpBB-ohjelmisto luo sinulle uuden salasanan, jolla pääset takaisin tilillesi.
+	Salasanasi tallennetaan yksisuuntaisena tiivisteenä turvallisuuden varmistamiseksi. Suosittelemme kuitenkin, ettet käytä samaa salasanaa useilla verkkosivustoilla. Salasanasi on avain tiliisi sivustolla ”%1$s”, joten säilytä se huolellisesti. Missään tapauksessa kukaan sivustoon ”%1$s”, phpBB:hen tai kolmanteen osapuoleen liittyvä taho ei oikeutetusti pyydä sinulta salasanaasi. Jos unohdat salasanasi, voit käyttää phpBB-ohjelmiston ”Unohdin salasanani” -toimintoa. Toiminto pyytää sinua antamaan käyttäjätunnuksesi ja sähköpostiosoitteesi, minkä jälkeen phpBB-ohjelmisto luo sinulle uuden salasanan, jolla pääset takaisin tilillesi.
 	',
 ));
 
 // Common language entries
 $lang = array_merge($lang, array(
-	'ACCOUNT_ACTIVE'				=> 'Käyttäjätunnuksesi on aktivoitu. Kiitoksia rekisteröitymisestä.',
-	'ACCOUNT_ACTIVE_ADMIN'			=> 'Käyttäjätunnus on aktivoitu.',
-	'ACCOUNT_ACTIVE_PROFILE'		=> 'Käyttäjätunnuksesi on aktivoitu uudelleen.',
-	'ACCOUNT_ADDED'					=> 'Kiitoksia rekisteröitymisestä. Käyttäjätunnuksesi on luotu.',
-	'ACCOUNT_COPPA'					=> 'Käyttäjätunnuksesi on luotu, mutta se pitää vielä hyväksyä. Katso lisätietoja sähköpostistasi.',
-	'ACCOUNT_EMAIL_CHANGED'			=> 'Käyttäjätunnuksesi on päivitetty. Tämä keskustelufoorumi vaatii kuitenkin käyttäjätunnusten uudelleenaktivoinnin sähköpostiosoitteen vaihdon yhteydessä. Aktivointiavain on lähetetty uuteen sähköpostiosoitteeseesi. Ole hyvä ja tarkista sähköpostistasi lisäohjeita.',
-	'ACCOUNT_EMAIL_CHANGED_ADMIN'	=> 'Käyttäjätunnuksesi on päivitetty. Tämä keskustelufoorumi vaatii kuitenkin käyttäjätunnusten uudelleenaktivoinnin ylläpidon taholta sähköpostiosoitteen vaihdon yhteydessä. Ylläpitäjille on lähetetty viesti ja saat tiedon, kun tunnuksesi on aktivoitu uudelleen.',
-	'ACCOUNT_INACTIVE'				=> 'Käyttäjätunnuksesi on luotu. Tämä keskustelufoorumi kuitenkin edellyttää tunnuksen aktivointia. Aktivointiavain on lähetetty antamaasi sähköpostiosoitteeseen. Lisätietoja saat sähköpostistasi. Tarkista myös roskapostikansiosi. Sähköpostin saapumisessa voi kestää hetki sähköpostipalvelustasi riippuen.',
-	'ACCOUNT_INACTIVE_ADMIN'		=> 'Käyttäjätunnuksesi on luotu. Tämä keskustelufoorumi kuitenkin edellyttää, että ylläpitäjäryhmä aktivoi tunnuksen. Ryhmälle on lähetetty sähköpostiviesti, ja saat tiedon, kun tunnuksesi on aktivoitu.',
+	'ACCOUNT_ACTIVE'				=> 'Tilisi on aktivoitu. Kiitoksia rekisteröitymisestä.',
+	'ACCOUNT_ACTIVE_ADMIN'			=> 'Tili on aktivoitu.',
+	'ACCOUNT_ACTIVE_PROFILE'		=> 'Tilisi on aktivoitu uudelleen.',
+	'ACCOUNT_ADDED'					=> 'Kiitoksia rekisteröitymisestä. Tilisi on luotu.',
+	'ACCOUNT_COPPA'					=> 'Tilisi on luotu, mutta se pitää vielä hyväksyä. Katso lisätietoja sähköpostistasi.',
+	'ACCOUNT_EMAIL_CHANGED'			=> 'Tilisi on päivitetty. Tämä keskustelufoorumi vaatii kuitenkin tilin uudelleenaktivoinnin sähköpostiosoitteen vaihdon yhteydessä. Aktivointiavain on lähetetty uuteen sähköpostiosoitteeseesi. Ole hyvä ja tarkista sähköpostistasi lisäohjeita.',
+	'ACCOUNT_EMAIL_CHANGED_ADMIN'	=> 'Tilisi on päivitetty. Tämä keskustelufoorumi vaatii kuitenkin tilin uudelleenaktivoinnin ylläpidon taholta sähköpostiosoitteen vaihdon yhteydessä. Ylläpitäjille on lähetetty viesti ja saat tiedon, kun tilisi on aktivoitu uudelleen.',
+	'ACCOUNT_INACTIVE'				=> 'Tilisi on luotu. Tämä keskustelufoorumi kuitenkin edellyttää tilin aktivointia. Aktivointiavain on lähetetty antamaasi sähköpostiosoitteeseen. Lisätietoja saat sähköpostistasi. Tarkista myös roskapostikansiosi. Sähköpostin saapumisessa voi kestää hetki sähköpostipalvelustasi riippuen.',
+	'ACCOUNT_INACTIVE_ADMIN'		=> 'Tilisi on luotu. Tämä keskustelufoorumi kuitenkin edellyttää, että ylläpitäjäryhmä aktivoi tilin. Ryhmälle on lähetetty sähköpostiviesti, ja saat tiedon, kun tilisi on aktivoitu.',
 	'ACTIVATION_EMAIL_SENT'			=> 'Aktivointisähköposti on lähetetty annettuun osoitteeseen, jos antamasi käyttäjätunnus ja sähköpostiosoite ovat oikein. Aktivointisähköposteja voi lähettää vain yhden 24 tunnin aikana. Jos tilin aktivoinnissa on edelleen ongelmia, ota yhteyttä keskustelufoorumin ylläpitäjään.',
 	'ACTIVATION_EMAIL_SENT_ADMIN'	=> 'Aktivointisähköposti on lähetetty ylläpitäjien sähköpostiosoitteisiin, jos antamasi käyttäjätunnus ja sähköpostiosoite ovat oikein. Aktivointisähköposteja voi lähettää vain yhden 24 tunnin aikana. Jos tilin aktivoinnissa on edelleen ongelmia, ota yhteyttä keskustelufoorumin ylläpitäjään.',
 	'ADD'							=> 'Lisää',
@@ -86,12 +86,12 @@ $lang = array_merge($lang, array(
 	'AGREE'							=> 'Hyväksyn ehdot',
 	'ALLOW_PM'						=> 'Salli muiden käyttäjien lähettää minulle yksityisviestejä',
 	'ALLOW_PM_EXPLAIN'				=> 'Huomaa, että ylläpitäjät ja valvojat voivat aina lähettää sinulle yksityisviestejä.',
-	'ALREADY_ACTIVATED'				=> 'Olet jo aktivoinut tunnuksesi.',
+	'ALREADY_ACTIVATED'				=> 'Olet jo aktivoinut tilisi.',
 	'ATTACHMENTS_EXPLAIN'			=> 'Tässä on luettelo liitetiedostoista, jotka olet lähettänyt viesteissäsi tällä keskustelufoorumilla.',
 	'ATTACHMENTS_DELETED'			=> 'Liitetiedostot poistettu.',
 	'ATTACHMENT_DELETED'			=> 'Liitetiedosto poistettu.',
 	'ATTACHMENT_LOCKED'				=> 'Tämä viestiketju on lukittu, et voi poistaa liitetiedostoa.',
-	'AUTOLOGIN_SESSION_KEYS_DELETED'=> 'Valitut "Muista minut" -kirjautumisavaimet poistettiin.',
+	'AUTOLOGIN_SESSION_KEYS_DELETED'=> 'Valitut ”Muista minut” -kirjautumisavaimet poistettiin.',
 	'AVATAR_CATEGORY'				=> 'Kategoria',
 	'AVATAR_DRIVER_GRAVATAR_TITLE'	=> 'Gravatar',
 	'AVATAR_DRIVER_GRAVATAR_EXPLAIN'=> 'Gravatarin avulla voit käyttää samaa avataria usealla web-sivustolla. Lisätietoja <a href="http://www.gravatar.com/">Gravatarista</a> .',
@@ -133,8 +133,8 @@ $lang = array_merge($lang, array(
 	'CANNOT_REMOVE_FOLDER'		=> 'Tätä kansiota ei voi poistaa.',
 	'CHANGE_DEFAULT_GROUP'		=> 'Vaihda oletusryhmää',
 	'CHANGE_PASSWORD'			=> 'Vaihda salasanaa',
-	'CLICK_GOTO_FOLDER'			=> '%1$sMene “%3$s” -kansioon%2$s',
-	'CLICK_RETURN_FOLDER'		=> '%1$sPalaa "%3$s" -kansioon%2$s',
+	'CLICK_GOTO_FOLDER'			=> '%1$sMene ”%3$s” -kansioon%2$s',
+	'CLICK_RETURN_FOLDER'		=> '%1$sPalaa ”%3$s” -kansioon%2$s',
 	'CONFIRMATION'				=> 'Rekisteröitymisen vahvistus',
 	'CONFIRM_CHANGES'			=> 'Vahvista muutokset',
 	'CONFIRM_EXPLAIN'			=> 'Automaattisten rekisteröitymisten estämiseksi keskustelufoorumi edellyttää vahvistuskoodin syöttämistä. Koodi näkyy alla olevassa kuvassa. Jos sinulla on näkövamma tai et muuten pysty lukemaan koodia, ota yhteyttä keskustelufoorumin %sylläpitäjään%s.',
@@ -145,7 +145,7 @@ $lang = array_merge($lang, array(
 	'CONFIRM_PASSWORD_EXPLAIN'	=> 'Salasana täytyy vahvistaa vain, jos vaihdoit sen yllä.',
 	'COPPA_BIRTHDAY'			=> 'Kerro meille koska olet syntynyt ennen kuin jatkat rekisteröitymistä.',
 	'COPPA_COMPLIANCE'			=> 'COPPA-vahvistus',
-	'COPPA_EXPLAIN'				=> 'Huomaa, että käyttäjätunnuksesi luodaan, kun lähetät tämän lomakkeen. Sitä ei kuitenkaan voi aktivoida ennen kuin vanhempasi tai huoltajasi hyväksyy rekisteröitymisesi. Saat sähköpostitse kopion tarvittavasta lomakkeesta sekä ohjeet siitä, minne se lähetetään.',
+	'COPPA_EXPLAIN'				=> 'Huomaa, että tilisi luodaan, kun lähetät tämän lomakkeen. Sitä ei kuitenkaan voi aktivoida ennen kuin vanhempasi tai huoltajasi hyväksyy rekisteröitymisesi. Saat sähköpostitse kopion tarvittavasta lomakkeesta sekä ohjeet siitä, minne se lähetetään.',
 	'CREATE_FOLDER'				=> 'Lisää kansio...',
 	'CURRENT_IMAGE'				=> 'Nykyinen kuva',
 	'CURRENT_PASSWORD'			=> 'Nykyinen salasana',
@@ -198,32 +198,32 @@ $lang = array_merge($lang, array(
 	'EXPORT_AS_MSG'				=> 'Vie MSG-tiedostoon',
 	'EXPORT_FOLDER'				=> 'Vie valitussa muodossa',
 
-	'FIELD_REQUIRED'					=> 'Kenttä “%s” täytyy täyttää.',
+	'FIELD_REQUIRED'					=> 'Kenttä ”%s” täytyy täyttää.',
 	'FIELD_TOO_SHORT'					=> array(
-		1	=> 'Kenttä “%2$s” on liian lyhyt, vähintään %1$d merkki vaaditaan.',
-		2	=> 'Kenttä “%2$s” on liian lyhyt, vähintään %1$d merkkiä vaaditaan.',
+		1	=> 'Kenttä ”%2$s” on liian lyhyt, vähintään %1$d merkki vaaditaan.',
+		2	=> 'Kenttä ”%2$s” on liian lyhyt, vähintään %1$d merkkiä vaaditaan.',
 	),
 	'FIELD_TOO_LONG'					=> array(
-		1	=> 'Kenttä “%2$s” on liian pitkä, enintään %1$d merkki sallitaan.',
-		2	=> 'Kenttä “%2$s” on liian pitkä, enintään %1$d merkkiä sallitaan.',
+		1	=> 'Kenttä ”%2$s” on liian pitkä, enintään %1$d merkki sallitaan.',
+		2	=> 'Kenttä ”%2$s” on liian pitkä, enintään %1$d merkkiä sallitaan.',
 	),
-	'FIELD_TOO_SMALL'					=> 'Kentän “%2$s” arvo on liian pieni. Vähimmäisarvo on %1$d.',
-	'FIELD_TOO_LARGE'					=> 'Kentän “%2$s” arvo on liian suuri. Enimmäisarvo on %1$d.',
-	'FIELD_INVALID_CHARS_INVALID'		=> 'Kentässä “%s” on epäkelpoja merkkejä.',
-	'FIELD_INVALID_CHARS_NUMBERS_ONLY'	=> 'Kentässä “%s” on epäkelpoja merkkejä. Vain numerot ovat sallittuja.',
-	'FIELD_INVALID_CHARS_ALPHA_DOTS'	=> 'Kentässä “%s” on epäkelpoja merkkejä. Vain kirjaimet ja numerot tai . merkit ovat sallittuja.',
-	'FIELD_INVALID_CHARS_ALPHA_ONLY'	=> 'Kentässä “%s” on epäkelpoja merkkejä. Vain kirjaimet ja numerot ovat sallittuja.',
-	'FIELD_INVALID_CHARS_ALPHA_PUNCTUATION'	=> 'Kentässä “%s” on epäkelpoja merkkejä, vain kirjaimet ja numerot tai _,-. merkit ovat sallittuja ja ensimmäisen merkin pitää olla kirjain.',
-	'FIELD_INVALID_CHARS_ALPHA_SPACERS'	=> 'Kentässä “%s” on epäkelpoja merkkejä, vain kirjaimet ja numerot, tyhjälyönti tai -+_[] merkit sallittuja.',
-	'FIELD_INVALID_CHARS_ALPHA_UNDERSCORE'	=> 'Kentässä “%s” on epäkelpoja merkkejä, vain kirjaimet ja numerot tai _ merkit sallittuja.',
-	'FIELD_INVALID_CHARS_LETTER_NUM_DOTS'	=> 'Kentässä “%s” on epäkelpoja merkkejä, vain kirjaimet, numerot tai . merkit sallittuja.',
-	'FIELD_INVALID_CHARS_LETTER_NUM_ONLY'	=> 'Kentässä “%s” on epäkelpoja merkkejä, vain kirjaimet ja numerot ovat sallittuja.',
-	'FIELD_INVALID_CHARS_LETTER_NUM_PUNCTUATION'	=> 'Kentässä “%s” on epäkelpoja merkkejä, vain kirjaimet, numerot tai _,-. merkit ovat sallittuja ja ensimmäisen merkin pitää olla kirjain.',
-	'FIELD_INVALID_CHARS_LETTER_NUM_SPACERS'		=> 'Kentässä “%s” on epäkelpoja merkkejä, vain kirjaimet, numerot, tyhjälyönti tai -+_[] merkit sallittuja.',
-	'FIELD_INVALID_CHARS_LETTER_NUM_UNDERSCORE'		=> 'Kentässä “%s” on epäkelpoja merkkejä, vain kirjaimet, numerot tai _-merkit sallittuja.',
-	'FIELD_INVALID_DATE'				=> 'Kentässä “%s” on epäkelpo päivämäärä.',
-	'FIELD_INVALID_URL'					=> 'Kentässä “%s” on epäkelpo url.',
-	'FIELD_INVALID_VALUE'				=> 'Kentässä “%s” on epäkelpo arvo.',
+	'FIELD_TOO_SMALL'					=> 'Kentän ”%2$s” arvo on liian pieni. Vähimmäisarvo on %1$d.',
+	'FIELD_TOO_LARGE'					=> 'Kentän ”%2$s” arvo on liian suuri. Enimmäisarvo on %1$d.',
+	'FIELD_INVALID_CHARS_INVALID'		=> 'Kentässä ”%s” on epäkelpoja merkkejä.',
+	'FIELD_INVALID_CHARS_NUMBERS_ONLY'	=> 'Kentässä ”%s” on epäkelpoja merkkejä. Vain numerot ovat sallittuja.',
+	'FIELD_INVALID_CHARS_ALPHA_DOTS'	=> 'Kentässä ”%s” on epäkelpoja merkkejä. Vain kirjaimet ja numerot tai . merkit ovat sallittuja.',
+	'FIELD_INVALID_CHARS_ALPHA_ONLY'	=> 'Kentässä ”%s” on epäkelpoja merkkejä. Vain kirjaimet ja numerot ovat sallittuja.',
+	'FIELD_INVALID_CHARS_ALPHA_PUNCTUATION'	=> 'Kentässä ”%s” on epäkelpoja merkkejä, vain kirjaimet ja numerot tai _,-. merkit ovat sallittuja ja ensimmäisen merkin pitää olla kirjain.',
+	'FIELD_INVALID_CHARS_ALPHA_SPACERS'	=> 'Kentässä ”%s” on epäkelpoja merkkejä, vain kirjaimet ja numerot, tyhjälyönti tai -+_[] merkit sallittuja.',
+	'FIELD_INVALID_CHARS_ALPHA_UNDERSCORE'	=> 'Kentässä ”%s” on epäkelpoja merkkejä, vain kirjaimet ja numerot tai _ merkit sallittuja.',
+	'FIELD_INVALID_CHARS_LETTER_NUM_DOTS'	=> 'Kentässä ”%s” on epäkelpoja merkkejä, vain kirjaimet, numerot tai . merkit sallittuja.',
+	'FIELD_INVALID_CHARS_LETTER_NUM_ONLY'	=> 'Kentässä ”%s” on epäkelpoja merkkejä, vain kirjaimet ja numerot ovat sallittuja.',
+	'FIELD_INVALID_CHARS_LETTER_NUM_PUNCTUATION'	=> 'Kentässä ”%s” on epäkelpoja merkkejä, vain kirjaimet, numerot tai _,-. merkit ovat sallittuja ja ensimmäisen merkin pitää olla kirjain.',
+	'FIELD_INVALID_CHARS_LETTER_NUM_SPACERS'		=> 'Kentässä ”%s” on epäkelpoja merkkejä, vain kirjaimet, numerot, tyhjälyönti tai -+_[] merkit sallittuja.',
+	'FIELD_INVALID_CHARS_LETTER_NUM_UNDERSCORE'		=> 'Kentässä ”%s” on epäkelpoja merkkejä, vain kirjaimet, numerot tai _-merkit sallittuja.',
+	'FIELD_INVALID_DATE'				=> 'Kentässä ”%s” on epäkelpo päivämäärä.',
+	'FIELD_INVALID_URL'					=> 'Kentässä ”%s” on epäkelpo url.',
+	'FIELD_INVALID_VALUE'				=> 'Kentässä ”%s” on epäkelpo arvo.',
 
 	'FOE_MESSAGE'				=> 'Vihamiehen lähettämä viesti',
 	'FOES_EXPLAIN'				=> 'Vihamiehet ovat käyttäjiä, jotka jätetään oletuksena huomiotta. Näiden käyttäjien viestit eivät näy kokonaan. Vihamiesten lähettämät yksityisviestit ovat silti sallittuja. Huomaa, että et voi jättää valvojia tai ylläpitäjiä huomiotta.',
@@ -313,8 +313,8 @@ $lang = array_merge($lang, array(
 	'MOVE_DOWN'						=> 'Siirrä alaspäin',
 	'MOVE_MARKED_TO_FOLDER'			=> 'Siirrä valitut %s',
 	'MOVE_PM_ERROR'					=> array(
-		1	=> 'Viestien siirrossa uuteen hakemistoon tapahtui virhe. Vain %2$d viesti yhteensä %1$s kappaleesta siirrettiin.',
-		2	=> 'Viestien siirrossa uuteen hakemistoon tapahtui virhe. Vain %2$d viestiä yhteensä %1$s kappaleesta siirrettiin.',
+		1	=> 'Viestien siirrossa uuteen kansioon tapahtui virhe. Vain %2$d / %1$s siirrettiin.',
+		2	=> 'Viestien siirrossa uuteen kansioon tapahtui virhe. Vain %2$d / %1$s siirrettiin.',
 	),
 	'MOVE_TO_FOLDER'				=> 'Siirrä kansioon',
 	'MOVE_UP'						=> 'Siirrä ylöspäin',
@@ -337,14 +337,19 @@ $lang = array_merge($lang, array(
 	'NOTIFICATION_TYPE'									=> 'Ilmoituksen tyyppi',
 	'NOTIFICATION_TYPE_BOOKMARK'						=> 'Joku vastaa viestiketjuun, jonka olet merkinnyt kirjanmerkillä',
 	'NOTIFICATION_TYPE_GROUP_REQUEST'					=> 'Joku pyytää päästä ryhmäsi jäseneksi',
+	'NOTIFICATION_TYPE_FORUM'							=> 'Joku vastaa viestiketjuun keskustelualueella, jota seuraat',
 	'NOTIFICATION_TYPE_IN_MODERATION_QUEUE'				=> 'Viesti tai viestiketju pitää hyväksyä',
 	'NOTIFICATION_TYPE_MODERATION_QUEUE'				=> 'Valvoja hyväksyy tai hylkää viestisi tai viestiketjusi',
 	'NOTIFICATION_TYPE_PM'								=> 'Joku lähettää sinulle yksityisviestin',
 	'NOTIFICATION_TYPE_POST'							=> 'Joku vastaa viestiketjuun, jota seuraat',
 	'NOTIFICATION_TYPE_QUOTE'							=> 'Joku lainaa sinua viestissä',
 	'NOTIFICATION_TYPE_REPORT'							=> 'Joku raportoi viestin',
+	'NOTIFICATION_TYPE_REPORT_CLOSED'					=> 'Valvoja sulkee viestistä tekemäsi raportin',
+	'NOTIFICATION_TYPE_REPORT_PM'						=> 'Joku raportoi yksityisviestin',
+	'NOTIFICATION_TYPE_REPORT_PM_CLOSED'				=> 'Valvoja sulkee yksityisviestistä tekemäsi raportin',
 	'NOTIFICATION_TYPE_TOPIC'							=> 'Joku aloittaa uuden viestiketjun keskustelualueella, jota seuraat',
 	'NOTIFICATION_TYPE_ADMIN_ACTIVATE_USER'				=> 'Käyttäjä odottaa aktivointia',
+	'NOTIFICATION_TYPE_UPDATE_MAINTENANCE'				=> 'phpBB:n päivitysilmoitukset',
 
 	'NOTIFY_METHOD'					=> 'Ilmoitustapa',
 	'NOTIFY_METHOD_BOTH'			=> 'Kummatkin',
@@ -362,7 +367,7 @@ $lang = array_merge($lang, array(
 	'NOT_ADDED_FOES_FRIENDS'		=> 'Et voi lisätä vihamieslistallesi käyttäjiä, jotka ovat kaverilistallasi.',
 	'NOT_ADDED_FOES_SELF'			=> 'Et voi lisätä itseäsi vihamieheksi.',
 	'NOT_AGREE'						=> 'En hyväksy',
-	'NOT_ENOUGH_SPACE_FOLDER'		=> 'Kansio “%s” on täynnä. Haluttua toimenpidettä ei voitu tehdä.',
+	'NOT_ENOUGH_SPACE_FOLDER'		=> 'Kansio ”%s” on täynnä. Haluttua toimenpidettä ei voitu tehdä.',
 	'NOT_MOVED_MESSAGES'			=> array(
 		1	=> 'Sinun %d yksityisviesti on pidossa koska kansio on täynnä.',
 		2	=> 'Sinun %d yksityisviestiä on pidossa koska kansio on täynnä.',
@@ -402,7 +407,7 @@ $lang = array_merge($lang, array(
 	'NO_OLDER_PM'				=> 'Ei vanhempia viestejä.',
 	'NO_PASSWORD_SUPPLIED'		=> 'Et voi kirjautua sisään ilman salasanaa.',
 	'NO_RECIPIENT'				=> 'Vastaanottajaa ei ole määritelty.',
-	'NO_RESET_TOKEN'			=> 'Et antanut salasanan palautustunnistetta.',
+	'NO_RESET_TOKEN'			=> 'Et antanut salasanan nollaustunnistetta.',
 	'NO_RULES_DEFINED'			=> 'Sääntöjä ei ole määritelty.',
 	'NO_SAVED_DRAFTS'			=> 'Ei tallennettuja luonnoksia.',
 	'NO_TO_RECIPIENT'			=> 'Ei',
@@ -410,14 +415,14 @@ $lang = array_merge($lang, array(
 	'NO_WATCHED_SELECTED'		=> 'Et ole valinnut yhtään seuraamaasi viestiketjua tai keskustelualuetta.',
 	'NO_WATCHED_TOPICS'			=> 'Et seuraa yhtäkään viestiketjua.',
 
-	'PASS_TYPE_ALPHA_EXPLAIN'	=> 'Salasanan pituus täytyy olla vähintään %1$s merkin pituinen. Siinä tulee olla ISOJA ja pieniä kirjaimia, sekä numeroita.',
-	'PASS_TYPE_ANY_EXPLAIN'		=> 'Pituuden täytyy olla vähintään %1$s merkkiä.',
-	'PASS_TYPE_CASE_EXPLAIN'	=> 'Salasanan pituus täytyy olla vähintään %1$s merkkiä. Siinä tulee sekoittaa ISOJA ja pieniä kirjaimia.',
-	'PASS_TYPE_SYMBOL_EXPLAIN'	=> 'Salasanan pituus täytyy olla vähintään %1$s merkkiä. Siinä tulee olla ISOJA ja pieniä kirjaimia, sekä numeroita ja symboleita.',
+	'PASS_TYPE_ALPHA_EXPLAIN'	=> 'Salasanassa täytyy olla vähintään %1$s. Siinä täytyy olla isoja ja pieniä kirjaimia sekä numeroita.',
+	'PASS_TYPE_ANY_EXPLAIN'		=> 'Pituuden täytyy olla vähintään %1$s.',
+	'PASS_TYPE_CASE_EXPLAIN'	=> 'Salasanassa täytyy olla vähintään %1$s. Siinä täytyy olla sekä isoja että pieniä kirjaimia.',
+	'PASS_TYPE_SYMBOL_EXPLAIN'	=> 'Salasanassa täytyy olla vähintään %1$s. Siinä täytyy olla isoja ja pieniä kirjaimia, numeroita ja symboleja.',
 	'PASSWORD'					=> 'Salasana',
 	'PASSWORD_ACTIVATED'		=> 'Uusi salasanasi on aktivoitu.',
-	'PASSWORD_RESET'			=> 'Salasanasi on palautettu onnistuneesti.',
-	'PASSWORD_RESET_LINK_SENT'	=> 'Jos tilisi on olemassa, salasanan palautuslinkki lähetettiin rekisteröidylle sähköpostiosoitteellesi. Jos et saa sähköpostia, se voi johtua siitä, että olet porttikiellossa, tiliäsi ei ole aktivoitu, olet pyytänyt useiden salasanojen palauttamista lyhyessä ajassa tai et voi vaihtaa salasanaasi. Ota yhteys ylläpitäjään, jos jokin näistä syistä pätee. Tarkista myös roskapostisuodattimesi.',
+	'PASSWORD_RESET'			=> 'Salasanasi on nollattu onnistuneesti.',
+	'PASSWORD_RESET_LINK_SENT'	=> 'Jos tilisi on olemassa, salasanan nollauslinkki lähetettiin rekisteröityyn sähköpostiosoitteeseesi. Jos et saa sähköpostia, se voi johtua siitä, että olet porttikiellossa, tiliäsi ei ole aktivoitu, olet pyytänyt salasanan nollausta useita kertoja lyhyessä ajassa tai et voi vaihtaa salasanaasi. Ota yhteys ylläpitäjään, jos jokin näistä syistä pätee. Tarkista myös roskapostisuodattimesi.',
 	'PERMISSIONS_RESTORED'		=> 'Alkuperäiset oikeudet palautettu.',
 	'PERMISSIONS_TRANSFERRED'	=> 'Oikeudet on siirretty käyttäjältä <strong>%s</strong> ja voit nyt selata keskustelufoorumia tämän käyttäjän oikeuksilla.<br />Huomaa, että ylläpitäjän oikeuksia ei ole siirretty. Voit vaihtaa omat oikeudet takaisin koska haluat.',
 	'PM_DISABLED'				=> 'Yksityisviestit on poistettu käytöstä tällä keskustelufoorumilla.',
@@ -446,8 +451,8 @@ $lang = array_merge($lang, array(
 	'PREFERENCES_UPDATED'		=> 'Asetuksesi on päivitetty.',
 	'PROFILE_INFO_NOTICE'		=> 'Huomaa, että nämä tiedot saattavat näkyä muille jäsenille. Ole varovainen antaessasi henkilökohtaisia tietoja. Tähdellä (*) merkityt kentät on täytettävä.',
 	'PROFILE_UPDATED'			=> 'Profiilisi on päivitetty.',
-	'PROFILE_AUTOLOGIN_KEYS'	=> '"Muista minut" -kirjautumisavaimet kirjaavat sinut automaattisesti sisään, kun vierailet keskustelufoorumilla. Jos kirjaudut ulos, "Muista minut" -kirjautumisavain poistetaan vain siltä tietokoneelta, jolla kirjaudut ulos. Tässä näet muilla käyttämilläsi tietokoneilla luodut "Muista minut" -kirjautumisavaimet.',
-	'PROFILE_NO_AUTOLOGIN_KEYS'	=> 'Tallennettuja "Muista minut" -kirjautumisavaimia ei ole.',
+	'PROFILE_AUTOLOGIN_KEYS'	=> '”Muista minut” -kirjautumisavaimet kirjaavat sinut automaattisesti sisään, kun vierailet keskustelufoorumilla. Jos kirjaudut ulos, ”Muista minut” -kirjautumisavain poistetaan vain siltä tietokoneelta, jolla kirjaudut ulos. Tässä näet muilla käyttämilläsi tietokoneilla luodut ”Muista minut” -kirjautumisavaimet.',
+	'PROFILE_NO_AUTOLOGIN_KEYS'	=> 'Tallennettuja ”Muista minut” -kirjautumisavaimia ei ole.',
 
 	'RECIPIENT'							=> 'Vastaanottaja',
 	'RECIPIENTS'						=> 'Vastaanottajat',
@@ -466,7 +471,7 @@ $lang = array_merge($lang, array(
 	'REPLY_TO_ALL'						=> 'Vastaa lähettäjälle ja kaikille vastaanottajille.',
 	'REPORT_PM'							=> 'Raportoi yksityisviesti',
 	'RESET_PASSWORD'					=> 'Nollaa salasana',
-	'RESET_TOKEN_EXPIRED_OR_INVALID'	=> 'Antamasi salasanan palautustunniste on virheellinen tai vanhentunut.',
+	'RESET_TOKEN_EXPIRED_OR_INVALID'	=> 'Antamasi salasanan nollaustunniste on virheellinen tai vanhentunut.',
 	'RESIGN_SELECTED'					=> 'Eroa valituista',
 	'RETURN_FOLDER'						=> '%1$sPalaa edelliseen kansioon%2$s',
 	'RETURN_UCP'						=> '%sPalaa käyttäjän hallintapaneeliin%s',
@@ -509,8 +514,8 @@ $lang = array_merge($lang, array(
 	'TOO_MANY_REGISTERS'		=> 'Olet yrittänyt rekisteröityä liian monta kertaa. Yritä myöhemmin uudestaan.',
 
 	'UCP'						=> 'Käyttäjän hallintapaneeli',
-	'UCP_ACTIVATE'				=> 'Aktivoi tunnukset',
-	'UCP_ADMIN_ACTIVATE'		=> 'Huomaa, että antamasi sähköpostiosoitteen tulee olla toimiva, jotta tunnuksesi voidaan aktivoida. Ylläpitäjä tarkistaa tietosi ja ilmoittaa hyväksymisestä sähköpostilla.',
+	'UCP_ACTIVATE'				=> 'Aktivoi tili',
+	'UCP_ADMIN_ACTIVATE'		=> 'Huomaa, että antamasi sähköpostiosoitteen tulee olla toimiva, jotta tilisi voidaan aktivoida. Ylläpitäjä tarkistaa tietosi ja ilmoittaa hyväksymisestä sähköpostilla.',
 	'UCP_ATTACHMENTS'			=> 'Liitetiedostot',
 	'UCP_AUTH_LINK'				=> 'Ulkoinen käyttäjätili',
 	'UCP_AUTH_LINK_ASK'			=> 'Sinulla ei ole tällä hetkellä tiliä, joka olisi yhdistetty tähän ulkoiseen palveluun. Napsauta alla olevaa painiketta linkittääksesi keskustelufoorumin tilisi tämän ulkoisen palvelun tiliin.',
@@ -522,7 +527,7 @@ $lang = array_merge($lang, array(
 	'UCP_AUTH_LINK_UNLINK'		=> 'Pura linkki',
 	'UCP_COPPA_BEFORE'			=> 'Ennen %s',
 	'UCP_COPPA_ON_AFTER'		=> 'Samaan aikaan, tai jälkeen %s',
-	'UCP_EMAIL_ACTIVATE'		=> 'Huomaa, että antamasi sähköpostiosoitteen tulee olla toimiva, jotta tunnuksesi voidaan aktivoida. Saat sähköpostin antamaasi osoitteeseen, jossa on mukana aktivointilinkki tunnuksellesi.',
+	'UCP_EMAIL_ACTIVATE'		=> 'Huomaa, että antamasi sähköpostiosoitteen tulee olla toimiva, jotta tilisi voidaan aktivoida. Antamaasi osoitteeseen lähetetään sähköposti, jossa on tilisi aktivointilinkki.',
 	'UCP_JABBER'				=> 'Jabber-osoite',
 	'UCP_LOGIN_LINK'			=> 'Aseta ulkoisen käyttäjätilin liitynnät',
 
@@ -557,14 +562,14 @@ $lang = array_merge($lang, array(
 	'UCP_PROFILE_PROFILE_INFO'	=> 'Profiilisi',
 	'UCP_PROFILE_REG_DETAILS'	=> 'Muokkaa tilin asetuksia',
 	'UCP_PROFILE_SIGNATURE'		=> 'Allekirjoitus',
-	'UCP_PROFILE_AUTOLOGIN_KEYS'=> 'Hallinnoi "Muista minut" -kirjautumisavaimia',
+	'UCP_PROFILE_AUTOLOGIN_KEYS'=> 'Hallinnoi ”Muista minut” -kirjautumisavaimia',
 
 	'UCP_USERGROUPS'			=> 'Ryhmät',
 	'UCP_USERGROUPS_MEMBER'		=> 'Jäsenyydet',
 	'UCP_USERGROUPS_MANAGE'		=> 'Hallitse ryhmiä',
 
-	'UCP_PASSWORD_RESET_DISABLED'	=> 'Salasanan palautustoiminto on poistettu käytöstä. Jos tarvitset apua tilillesi pääsemiseen, ota yhteyttä keskustelufoorumin %sylläpitäjään%s',
-	'UCP_REGISTER_DISABLE'			=> 'Uuden tunnuksen luominen ei ole tällä hetkellä mahdollista.',
+	'UCP_PASSWORD_RESET_DISABLED'	=> 'Salasanan nollaustoiminto on poistettu käytöstä. Jos tarvitset apua tilillesi pääsemiseen, ota yhteyttä keskustelufoorumin %sylläpitäjään%s',
+	'UCP_REGISTER_DISABLE'			=> 'Uuden tilin luominen ei ole tällä hetkellä mahdollista.',
 	'UCP_RESEND'					=> 'Lähetä aktivointiviesti',
 	'UCP_WELCOME'					=> 'Tervetuloa käyttäjän hallintapaneeliin. Täällä voit seurata, tarkastella ja päivittää profiiliasi, asetuksiasi sekä seuraamiasi keskustelualueita ja viestiketjuja. Voit myös lähettää yksityisviestejä muille käyttäjille, jos se on sallittu. Muista lukea mahdolliset tiedotteet, ennen kuin jatkat.',
 	'UCP_ZEBRA'						=> 'Kaverit &amp; vihamiehet',
@@ -576,12 +581,12 @@ $lang = array_merge($lang, array(
 	'UPLOAD_AVATAR_FILE'			=> 'Siirrä omalta koneeltasi',
 	'UPLOAD_AVATAR_URL'				=> 'Kopioi osoitteesta',
 	'UPLOAD_AVATAR_URL_EXPLAIN'		=> 'Anna avatar-kuvan osoite. Kuva kopioidaan tämän sivuston palvelimelle.',
-	'USERNAME_ALPHA_ONLY_EXPLAIN'	=> 'Käyttäjätunnuksessa täytyy olla vähintään %1$s merkkiä ja enintään %2$s merkkiä. Voit käyttää vain kirjaimia ja numeroita.',
-	'USERNAME_ALPHA_SPACERS_EXPLAIN'=> 'Käyttäjätunnuksen pituus täytyy olla %1$s ja %2$s merkin väliltä ja siinä tulee olla kirjaimia, numeroita ,välilyöntejä tai -+_[] merkkejä.',
-	'USERNAME_ASCII_EXPLAIN'		=> 'Käyttäjätunnuksen pituus täytyy olla %1$s ja %2$s merkin väliltä ja käyttää ainoastaan ASCII-merkkejä, eli ei symboleja.',
-	'USERNAME_LETTER_NUM_EXPLAIN'	=> 'Käyttäjätunnuksen pituus täytyy olla %1$s ja %2$s merkin väliltä ja käyttää ainoastaan kirjaimia ja numeroita.',
-	'USERNAME_LETTER_NUM_SPACERS_EXPLAIN'=> 'Käyttäjätunnuksen pituus täytyy olla %1$s ja %2$s merkin väliltä ja käyttää kirjaimia, numeroita, välilyöntiä tai -+_[] merkkejä.',
-	'USERNAME_CHARS_ANY_EXPLAIN'	=> 'Pituuden täytyy olla %1$s ja %2$s merkin väliltä.',
+	'USERNAME_ALPHA_ONLY_EXPLAIN'	=> 'Käyttäjätunnuksessa täytyy olla vähintään %1$s ja enintään %2$s. Voit käyttää vain kirjaimia a–z ja numeroita.',
+	'USERNAME_ALPHA_SPACERS_EXPLAIN'=> 'Käyttäjätunnuksessa täytyy olla vähintään %1$s ja enintään %2$s. Voit käyttää kirjaimia a–z, numeroita, välilyöntejä ja merkkejä -+_[].',
+	'USERNAME_ASCII_EXPLAIN'		=> 'Käyttäjätunnuksessa täytyy olla vähintään %1$s ja enintään %2$s. Voit käyttää vain ASCII-merkkejä, et siis erikoismerkkejä.',
+	'USERNAME_LETTER_NUM_EXPLAIN'	=> 'Käyttäjätunnuksessa täytyy olla vähintään %1$s ja enintään %2$s. Voit käyttää vain kirjaimia ja numeroita.',
+	'USERNAME_LETTER_NUM_SPACERS_EXPLAIN'=> 'Käyttäjätunnuksessa täytyy olla vähintään %1$s ja enintään %2$s. Voit käyttää kirjaimia, numeroita, välilyöntejä ja merkkejä -+_[].',
+	'USERNAME_CHARS_ANY_EXPLAIN'	=> 'Pituuden täytyy olla vähintään %1$s ja enintään %2$s.',
 	'USERNAME_TAKEN_USERNAME'		=> 'Valitsemasi käyttäjätunnus on jo olemassa. Ole hyvä ja valitse toinen.',
 	'USERNAME_DISALLOWED_USERNAME'	=> 'Antamasi käyttäjätunnus on kielletty tai sisältää kielletyn sanan. Valitse toinen käyttäjätunnus.',
 	'USER_NOT_FOUND_OR_INACTIVE'	=> 'Antamaasi käyttäjätunnusta ei löytynyt, tai ne kuuluvat vahvistamattomalle käyttäjälle.',
@@ -617,9 +622,9 @@ $lang = array_merge($lang, array(
 
 	'YOUR_DETAILS'				=> 'Oma aktiivisuus',
 	'YOUR_FOES'					=> 'Vihamiehesi',
-	'YOUR_FOES_EXPLAIN'			=> 'Valitse käyttäjätunnus ja klikkaa lähetä poistaaksesi sen.',
+	'YOUR_FOES_EXPLAIN'			=> 'Valitse käyttäjätunnus ja napsauta lähetä poistaaksesi sen.',
 	'YOUR_FRIENDS'				=> 'Kaverisi',
-	'YOUR_FRIENDS_EXPLAIN'		=> 'Valitse käyttäjätunnus ja klikkaa lähetä poistaaksesi sen.',
+	'YOUR_FRIENDS_EXPLAIN'		=> 'Valitse käyttäjätunnus ja napsauta lähetä poistaaksesi sen.',
 	'YOUR_WARNINGS'				=> 'Varoituksiesi taso',
 
 	'PM_ACTION' => array(

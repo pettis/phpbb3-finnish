@@ -1,8 +1,8 @@
 Subject: Uusi viestiketju - {FORUM_NAME}
 
-Terve {USERNAME},
+Hei {USERNAME},
 
-Keskustelualueella "{FORUM_NAME}" on uusi viestiketju "{TOPIC_TITLE}"<!-- IF AUTHOR_NAME != '' --> käyttäjältä {AUTHOR_NAME}<!-- ENDIF --> viimeisimmän vierailusi jälkeen sivustolla "{SITENAME}". Uusia ilmoituksia ei lähetetä ennen kuin vierailet keskustelualueella.
+Keskustelualueella ”{FORUM_NAME}” on uusi viestiketju ”{TOPIC_TITLE}”<!-- IF AUTHOR_NAME != '' --> käyttäjältä {AUTHOR_NAME}<!-- ENDIF --> viimeisimmän vierailusi jälkeen sivustolla ”{SITENAME}”. Uusia ilmoituksia ei lähetetä ennen kuin vierailet keskustelualueella.
 {U_FORUM}
 
 Jos et enää halua seurata tätä keskustelualuetta, napsauta seuraavaa linkkiä:

@@ -1,8 +1,8 @@
 Subject: Viesti on hylätty - {POST_SUBJECT}
 
-Terve {USERNAME},
+Hei {USERNAME},
 
-Viestisi "{POST_SUBJECT}" sivustolla {SITENAME} on hylätty valvojan tai ylläpitäjän toimesta.
+Viestisi ”{POST_SUBJECT}” sivustolla {SITENAME} on hylätty valvojan tai ylläpitäjän toimesta.
 
 Hylkäämiselle annettiin seuraava syy:
 

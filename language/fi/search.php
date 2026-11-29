@@ -64,7 +64,7 @@ $lang = array_merge($lang, array(
 		2	=> 'Annoit liian monta hakusanaa. Anna enintään %1$d sanaa.',
 	),
 
-	'NO_KEYWORDS'			=> 'Anna ainakin yksi sana haettavaksi. Jokainen sana täytyy olla vähintään %s merkkiä pitkä ja siinä ei saa olla enempää kuin %s merkkiä, poisluettuna jokerimerkit.',
+	'NO_KEYWORDS'			=> 'Anna vähintään yksi hakusana. Jokaisessa sanassa täytyy olla vähintään %s, eikä siinä saa olla enempää kuin %s jokerimerkkejä lukuun ottamatta.',
 	'NO_RECENT_SEARCHES'	=> 'Hakuja ei ole suoritettu viime aikoina.',
 	'NO_SEARCH'				=> 'Pahoittelut, mutta sinulla ei ole oikeuksia käyttää hakupalvelua.',
 	'NO_SEARCH_RESULTS'		=> 'Sopivia osumia ei löytynyt.',
@@ -96,7 +96,7 @@ $lang = array_merge($lang, array(
 	'SEARCH_AUTHOR_EXPLAIN'		=> 'Käytä *-merkkiä jokerimerkkinä osittaisiin hakuihin.',
 	'SEARCH_FIRST_POST'			=> 'Viestiketjujen ensimmäinen viesti',
 	'SEARCH_FORUMS'				=> 'Hae alueittain',
-	'SEARCH_FORUMS_EXPLAIN'		=> 'Valitse alue tai alueet, joista haluat etsiä. Sisäalueilta etsitään automaattisesti, ellet poista käytöstä alla olevaa asetusta “Etsi sisäalueilta”.',
+	'SEARCH_FORUMS_EXPLAIN'		=> 'Valitse alue tai alueet, joista haluat etsiä. Sisäalueilta etsitään automaattisesti, ellet poista käytöstä alla olevaa asetusta ”Etsi sisäalueilta”.',
 	'SEARCH_IN_RESULTS'			=> 'Etsi näistä tuloksista',
 	'SEARCH_KEYWORDS_EXPLAIN'	=> 'Aseta <strong>+</strong> merkki sanan eteen, jonka on löydyttävä ja <strong>-</strong> merkki sellaisen sanan eteen, jota ei saa löytyä. Laita haettavat sanat sulkuihin erotettuna <strong>|</strong>-merkillä, mikäli vain yhden sanan on löydyttävä. Käytä *-merkkiä jokerimerkkinä osittaisiin hakuihin.',
 	'SEARCH_MSG_ONLY'			=> 'Vain teksti',

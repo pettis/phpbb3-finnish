@@ -1,8 +1,8 @@
 Subject: Raportti on suljettu - {POST_SUBJECT}
 
-Terve {USERNAME},
+Hei {USERNAME},
 
-Raportin, jonka teit käyttäjän "{AUTHOR_NAME}" viestistä "{POST_SUBJECT}" viestiketjussa "{TOPIC_TITLE}" sivustolla "{SITENAME}", on käsitellyt valvoja tai ylläpitäjä. Raportti suljettiin käsittelyn jälkeen. Jos sinulla on lisäkysymyksiä, ota yhteyttä käyttäjään {CLOSER_NAME} yksityisviestillä.
+Raportin, jonka teit käyttäjän ”{AUTHOR_NAME}” viestistä ”{POST_SUBJECT}” viestiketjussa ”{TOPIC_TITLE}” sivustolla ”{SITENAME}”, on käsitellyt valvoja tai ylläpitäjä. Raportti suljettiin käsittelyn jälkeen. Jos sinulla on lisäkysymyksiä, ota yhteyttä käyttäjään {CLOSER_NAME} yksityisviestillä.
 
 Voit katsoa raportoimaasi viestiä napsauttamalla seuraavaa linkkiä:
 

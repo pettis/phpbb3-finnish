@@ -1,8 +1,8 @@
-Subject: Raportti suljettu - "{PM_SUBJECT}"
+Subject: Raportti suljettu - ”{PM_SUBJECT}”
 
-Terve {USERNAME},
+Hei {USERNAME},
 
-Yksityisviestistä "{PM_SUBJECT}" sivustolla "{SITENAME}" tekemäsi raportin on käsitellyt valvoja tai ylläpitäjä. Raportti on nyt suljettu.
+Yksityisviestistä ”{PM_SUBJECT}” sivustolla ”{SITENAME}” tekemäsi raportin on käsitellyt valvoja tai ylläpitäjä. Raportti on nyt suljettu.
 
 Jos sinulla on lisäkysymyksiä, ota yhteyttä käyttäjään {CLOSER_NAME} yksityisviestillä.
 

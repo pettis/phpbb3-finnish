@@ -1,7 +1,7 @@
-Subject: Käyttäjätunnuksesi uudelleenaktivointi "{SITENAME}"
+Subject: Aktivoi tilisi uudelleen sivustolla ”{SITENAME}”
 
-Keskustelufoorumin ylläpitäjä on pyytänyt, että käyttäjätunnuksesi aktivoidaan uudelleen. Tunnuksesi on tällä hetkellä aktivoimaton.
-Ole hyvä ja seuraa näitä ohjeita aktivoidaksesi tunnuksesi uudelleen.
+Keskustelufoorumin ylläpitäjä on pyytänyt, että tilisi aktivoidaan uudelleen. Tilisi on tällä hetkellä aktivoimaton.
+Ole hyvä ja seuraa näitä ohjeita aktivoidaksesi tilisi uudelleen.
 
 Ole hyvä ja pidä tämä viesti tallessa. Tilisi tiedot ovat seuraavat:
 
@@ -9,9 +9,9 @@ Ole hyvä ja pidä tämä viesti tallessa. Tilisi tiedot ovat seuraavat:
 Käyttäjätunnus: {USERNAME}
 ----------------------------
 
-Älä unohda salasanaasi, sillä se on salakirjoitettu tietokantaamme emmekä voi hakea sitä sieltä sinulle. Mikäli kuitenkin unohdat salasanasi, voit pyytää uutta käyttämällä tunnuksellesi rekisteröityä sähköpostiosoitetta.
+Salasanasi on tallennettu turvallisesti tietokantaamme, eikä sitä voi palauttaa. Jos unohdat salasanasi, voit nollata sen tiliisi liitetyn sähköpostiosoitteen avulla.
 
-Ole hyvä ja napsauta alapuolella olevaa linkkiä aktivoidaksesi tunnuksesi.
+Ole hyvä ja napsauta seuraavaa linkkiä aktivoidaksesi tilisi.
 
 {U_ACTIVATE}
 

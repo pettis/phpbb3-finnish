@@ -1,8 +1,8 @@
 Subject: Viestiketju on hylätty - {TOPIC_TITLE}
 
-Terve {USERNAME},
+Hei {USERNAME},
 
-Viestiketjusi "{TOPIC_TITLE}" sivustolla {SITENAME} on hylätty valvojan tai ylläpitäjän toimesta.
+Viestiketjusi ”{TOPIC_TITLE}” sivustolla {SITENAME} on hylätty valvojan tai ylläpitäjän toimesta.
 
 Hylkäykselle annettiin seuraava syy:
 

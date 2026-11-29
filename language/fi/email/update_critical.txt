@@ -1,0 +1,14 @@
+Subject: phpBB {NEW_VERSION} -päivitys saatavilla - kriittinen päivitys vaaditaan sivustolle ”{SITENAME}”
+
+Hei {USERNAME},
+
+Tämä on ilmoitus siitä, että phpBB-asennuksellesi on julkaistu kriittinen tietoturvapäivitys, joka tulee asentaa välittömästi.
+
+Nykyinen versiosi on {CURRENT_VERSION}, ja saatavilla on uusi versio, joka sisältää kriittisiä tietoturvakorjauksia. Suosittelemme päivittämään keskustelufoorumisi välittömästi uusimpaan saatavilla olevaan versioon {NEW_VERSION}, jotta asennuksesi pysyy turvallisena ja suojattuna.
+
+Voit katsoa julkaisun tiedot phpBB-asennuksesi ylläpidon hallintapaneelista.
+{U_BOARD}
+
+Jos tarvitset apua päivittämisessä, katso ohjeet dokumentaatiosta tai vieraile phpBB:n tukifoorumeilla.
+
+{EMAIL_SIG}

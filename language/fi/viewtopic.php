@@ -81,7 +81,7 @@ $lang = array_merge($lang, array(
 	'NO_NEWER_TOPICS'		=> 'Tällä alueella ei ole uudempia viestiketjuja.',
 	'NO_OLDER_TOPICS'		=> 'Tällä alueella ei ole vanhempia viestiketjuja.',
 	'NO_UNREAD_POSTS'		=> 'Tässä viestiketjussa ei ole uusia lukemattomia viestejä.',
-	'NO_VOTE_OPTION'		=> 'Anna äänestykselle vaihtoehto.',
+	'NO_VOTE_OPTION'		=> 'Valitse vaihtoehto, kun äänestät.',
 	'NO_VOTES'				=> 'Ei ääniä',
 	'NO_AUTH_PRINT_TOPIC'	=> 'Sinulla ei ole oikeutta tulostaa viestiketjuja.',
 
@@ -109,6 +109,7 @@ $lang = array_merge($lang, array(
 	'VIEW_INFO'				=> 'Viestin yksityiskohdat',
 	'VIEW_NEXT_TOPIC'		=> 'Seuraava viestiketju',
 	'VIEW_PREVIOUS_TOPIC'	=> 'Edellinen viestiketju',
+	'VIEW_QUOTED_POST'		=> 'Näytä lainattu viesti',
 	'VIEW_RESULTS'			=> 'Näytä tulokset',
 	'VIEW_TOPIC_POSTS'		=> array(
 		1	=> '%d viesti',

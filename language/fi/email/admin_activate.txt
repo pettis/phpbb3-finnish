@@ -1,13 +1,13 @@
-Subject: Aktivoi käyttäjätunnus
+Subject: Aktivoi käyttäjätili
 
-Terve,
+Hei,
 
-Käyttäjän "{USERNAME}" tunnus on poistettu aktivoinnista tai se on luotu äskettäin. Tarkista tarvittaessa käyttäjän tiedot ja käsittele tunnus asianmukaisesti.
+Käyttäjän ”{USERNAME}” tilin aktivointi on poistettu tai tili on luotu äskettäin. Tarkista tarvittaessa käyttäjän tiedot ja käsittele tili asianmukaisesti.
 
 Voit katsoa käyttäjän profiilin tästä linkistä:
 {U_USER_DETAILS}
 
-Voit aktivoida tunnuksen heti napsauttamalla tätä linkkiä:
+Voit aktivoida tilin heti napsauttamalla seuraavaa linkkiä:
 {U_ACTIVATE}
 
 {EMAIL_SIG}

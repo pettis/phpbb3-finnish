@@ -1,7 +1,7 @@
-Subject: Raportti poistettu - "{PM_SUBJECT}"
+Subject: Raportti poistettu - ”{PM_SUBJECT}”
 
-Terve {USERNAME},
+Hei {USERNAME},
 
-Yksityisviestistä "{PM_SUBJECT}" sivustolla "{SITENAME}" tekemäsi raportti on poistettu valvojan tai ylläpitäjän toimesta.
+Yksityisviestistä ”{PM_SUBJECT}” sivustolla ”{SITENAME}” tekemäsi raportti on poistettu valvojan tai ylläpitäjän toimesta.
 
 {EMAIL_SIG}
