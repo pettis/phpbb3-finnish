@@ -50,7 +50,7 @@ $lang = array_merge($lang, array(
 	'DELETE_BACKUP'		=> 'Poista varmuuskopio',
 	'DELETE_SELECTED_BACKUP'	=> 'Haluatko varmasti poistaa valitsemasi varmuuskopion?',
 	'DESELECT_ALL'		=> 'Poista valinta kaikista',
-	'DOWNLOAD_BACKUP'	=> 'Lataa varmuuskopio omalle koneellesi',
+	'DOWNLOAD_BACKUP'	=> 'Lataa varmuuskopio tietokoneellesi',
 
 	'FILE_TYPE'			=> 'Tiedoston tyyppi',
 	'FILE_WRITE_FAIL'	=> 'Paikalliseen tallennuskansioon kirjoittaminen epäonnistui.',

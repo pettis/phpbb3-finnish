@@ -107,7 +107,7 @@ $lang = array_merge($lang, array(
 	'IMAGE_LINK_SIZE'			=> 'Kuvalinkin koko',
 	'IMAGE_LINK_SIZE_EXPLAIN'	=> 'Näytä liitetiedostona oleva kuva tekstilinkkinä, jos kuva on tätä suurempi. Voit poistaa toiminnon käytöstä asettamalla arvoiksi 0px kertaa 0px.',
 	'IMAGE_QUALITY'				=> 'Ladattujen kuvaliitetiedostojen laatu (vain JPEG)',
-	'IMAGE_QUALITY_EXPLAIN'		=> 'Anna arvo väliltä 50% (pienempi kuvatiedoston koko) ja 90% (parempi laatu). Yli 90% laatu kasvattaa kuvatiedoston kokoa, eikä se ole käytössä. Asetus on käytössä vain, jos sallitun kuvakoon asetus on jokin muu kuin 0px leveä ja 0px korkea.',
+	'IMAGE_QUALITY_EXPLAIN'		=> 'Anna arvo väliltä 50 % (pienempi kuvatiedoston koko) ja 90 % (parempi laatu). Yli 90 %:n laatu kasvattaa kuvatiedoston kokoa, eikä se ole käytössä. Asetus on käytössä vain, jos sallitun kuvakoon asetus on jokin muu kuin 0px leveä ja 0px korkea.',
 	'IMAGE_STRIP_METADATA'		=> 'Poista kuvien metatiedot (vain JPEG)',
 	'IMAGE_STRIP_METADATA_EXPLAIN'	=> 'Poista Exif-metatiedot, kuten kuvaajan nimi, GPS-koordinaatit ja kameran tiedot. Asetus on käytössä vain, jos sallitun kuvakoon asetus on jokin muu kuin 0px leveä ja 0px korkea.',
 

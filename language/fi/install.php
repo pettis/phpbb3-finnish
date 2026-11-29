@@ -148,7 +148,7 @@ $lang = array_merge($lang, array(
 	'ADMIN_USERNAME_EXPLAIN'	=> 'Syötä käyttäjätunnus, jonka pituus on 3–20 merkkiä.',
 
 	// Errors
-	'INST_ERR_EMAIL_INVALID'		=> 'Antamasi sähköpostiosoite ei ole toimiva.',
+	'INST_ERR_EMAIL_INVALID'		=> 'Antamasi sähköpostiosoite on epäkelpo.',
 	'INST_ERR_PASSWORD_MISMATCH'	=> 'Antamasi salasanat eivät olleet samat.',
 	'INST_ERR_PASSWORD_TOO_LONG'	=> 'Antamasi salasana on liian pitkä. Siinä saa olla enintään 30 merkkiä.',
 	'INST_ERR_PASSWORD_TOO_SHORT'	=> 'Antamasi salasana on liian lyhyt. Siinä pitää olla vähintään 6 merkkiä.',
@@ -562,7 +562,7 @@ $lang = array_merge($lang, array(
 	'UPDATE_TOPICS_POSTED'		=> 'Luodaan tietoja viestiketjuista, joihin käyttäjät ovat kirjoittaneet',
 	'UPDATE_TOPICS_POSTED_ERR'	=> 'Tapahtui virhe luotaessa tietoja viestiketjuista, joihin käyttäjät ovat kirjoittaneet. Voit yrittää tätä vaihetta uudelleen ylläpidon hallintapaneelissa muunnoksen jälkeen.',
 	'CONTINUE_LAST'				=> 'Jatka viimeisiä lausekkeita',
-	'CLEAN_VERIFY'				=> 'Siivotaan ja varmistetaan lopullinen rakenne',
+	'CLEAN_VERIFY'				=> 'Siivotaan ja tarkistetaan lopullinen rakenne',
 	'NOT_UNDERSTAND'			=> 'Ei voitu ymmärtää %s #%d, taulu %s (”%s”)',
 	'NAMING_CONFLICT'			=> 'Nimeämisristiriita: %s ja %s ovat kumpikin aliaksia<br /><br />%s',
 

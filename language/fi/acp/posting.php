@@ -81,7 +81,7 @@ $lang = array_merge($lang, array(
 		'IDENTIFIER'	=> 'Latinalaisten aakkosten merkit (A-Z), numerot, yhdysmerkki ja alaviiva.',
 		'NUMBER'		=> 'Mikä tahansa numerosarja',
 		'EMAIL'			=> 'Kelvollinen sähköpostiosoite',
-		'URL'			=> 'Kelvollinen URL, joka käyttää mitä tahansa sallittua protokollaa (http, ftp, jne. ei voi käyttää JavaScript-haavoittuvuuksiin). Jos protokollaa ei anneta, merkkijonon alkuun lisätään ”http://”.',
+		'URL'			=> 'Kelvollinen URL, joka käyttää mitä tahansa sallittua protokollaa (http, ftp jne. ei voi käyttää JavaScript-haavoittuvuuksiin). Jos protokollaa ei anneta, merkkijonon alkuun lisätään ”http://”.',
 		'LOCAL_URL'		=> 'Paikallinen URL. URL:n tulee olla suhteessa viestiketjun sivuun, eikä siinä saa olla palvelimen nimeä tai protokollaa, koska linkkien alkuun lisätään ”%s”',
 		'RELATIVE_URL'	=> 'Suhteellinen URL. Tällä voit täsmätä URL-osoitteen osiin, mutta ole varovainen: täysi URL on myös kelvollinen suhteellinen URL. Jos haluat käyttää keskustelufoorumisi suhteellisia URL-osoitteita, käytä LOCAL_URL-merkkiä.',
 		'COLOR'			=> 'HTML-väri voi olla numeerisessa muodossa <samp>#FF1234</samp> tai <a href="http://www.w3.org/TR/CSS21/syndata.html#value-def-color">CSS-värin arvona</a>, kuten <samp>fuchsia</samp> tai <samp>InactiveBorder</samp>',
