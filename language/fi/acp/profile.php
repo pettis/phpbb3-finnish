@@ -113,7 +113,7 @@ $lang = array_merge($lang, array(
 	'INVALID_FIELD_IDENT_LEN'	=> 'Kentän tunniste saa olla enintään 17 merkin pituinen',
 	'ISO_LANGUAGE'				=> 'Kieli [%s]',
 
-	'LANG_SPECIFIC_OPTIONS'		=> 'Kielikohtaiset vaihtoehdot [<strong>%s</strong>]',
+	'LANG_SPECIFIC_OPTIONS'		=> 'Kielikohtaiset asetukset [<strong>%s</strong>]',
 
 	'LETTER_NUM_DOTS'			=> 'Mitkä tahansa kirjaimet, numerot ja pisteet',
 	'LETTER_NUM_ONLY'			=> 'Mitkä tahansa kirjaimet ja numerot',
@@ -133,10 +133,10 @@ $lang = array_merge($lang, array(
 	'NO_VALUE_OPTION_EXPLAIN'	=> 'Arvo, joka tarkoittaa, ettei valintaa ole tehty. Jos kenttä on pakollinen, käyttäjä saa virheilmoituksen valitessaan tässä valitun vaihtoehdon.',
 	'NUMBERS_ONLY'				=> 'Vain numerot (0-9)',
 
-	'PROFILE_BASIC_OPTIONS'		=> 'Perusvaihtoehdot',
+	'PROFILE_BASIC_OPTIONS'		=> 'Perusasetukset',
 	'PROFILE_FIELD_ACTIVATED'	=> 'Profiilikenttä on otettu käyttöön.',
 	'PROFILE_FIELD_DEACTIVATED'	=> 'Profiilikenttä on poistettu käytöstä.',
-	'PROFILE_LANG_OPTIONS'		=> 'Kielikohtaiset vaihtoehdot',
+	'PROFILE_LANG_OPTIONS'		=> 'Kielikohtaiset asetukset',
 	'PROFILE_TYPE_OPTIONS'		=> 'Kenttätyypin asetukset',
 
 	'RADIO_BUTTONS'				=> 'Valintanapit',

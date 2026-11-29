@@ -251,7 +251,7 @@ $lang = array_merge($lang, array(
 	'EXPORT_DOWNLOAD'		=> 'Lataa',
 	'EXPORT_STORE'			=> 'Tallenna',
 
-	'GENERAL_OPTIONS'		=> 'Yleiset vaihtoehdot',
+	'GENERAL_OPTIONS'		=> 'Yleiset asetukset',
 	'GENERAL_SETTINGS'		=> 'Yleiset asetukset',
 	'GLOBAL_MASK'			=> 'Yleinen oikeuksien maski',
 
@@ -425,7 +425,7 @@ $lang = array_merge($lang, array(
 	'STATISTIC'					=> 'Tilastot',
 	'STATISTIC_RESYNC_OPTIONS'	=> 'Synkronoi tai nollaa tilastot',
 
-	'TIMEZONE_INVALID'	=> 'Valitsemasi aikavyöhyke on epäkelpo.',
+	'TIMEZONE_INVALID'	=> 'Valitsemasi aikavyöhyke ei kelpaa.',
 	'TIMEZONE_SELECTED'	=> '(valittu aikavyöhyke)',
 	'TOPICS_PER_DAY'	=> 'Viestiketjuja päivässä',
 

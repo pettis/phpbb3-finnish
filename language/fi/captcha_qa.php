@@ -36,7 +36,7 @@ if (empty($lang) || !is_array($lang))
 $lang = array_merge($lang, array(
 	'CAPTCHA_QA'				=> 'Q&amp;A',
 	'CONFIRM_QUESTION_EXPLAIN'	=> 'Tämän kysymyksen avulla estetään roskapostibottien suorittama lomakkeiden automaattinen lähettäminen.',
-	'CONFIRM_QUESTION_WRONG'	=> 'Olet antanut epäkelvon vastauksen kysymykseen.',
+	'CONFIRM_QUESTION_WRONG'	=> 'Olet antanut virheellisen vastauksen kysymykseen.',
 	'CONFIRM_QUESTION_MISSING'	=> 'Roskapostieston kysymyksiä ei voitu hakea. Ota yhteyttä keskustelufoorumin ylläpitäjään.',
 
 	'QUESTION_ANSWERS'			=> 'Vastaukset',

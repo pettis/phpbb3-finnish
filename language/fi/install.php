@@ -148,7 +148,7 @@ $lang = array_merge($lang, array(
 	'ADMIN_USERNAME_EXPLAIN'	=> 'Syötä käyttäjätunnus, jonka pituus on 3–20 merkkiä.',
 
 	// Errors
-	'INST_ERR_EMAIL_INVALID'		=> 'Antamasi sähköpostiosoite on epäkelpo.',
+	'INST_ERR_EMAIL_INVALID'		=> 'Antamasi sähköpostiosoite ei kelpaa.',
 	'INST_ERR_PASSWORD_MISMATCH'	=> 'Antamasi salasanat eivät täsmää.',
 	'INST_ERR_PASSWORD_TOO_LONG'	=> 'Antamasi salasana on liian pitkä. Siinä saa olla enintään 30 merkkiä.',
 	'INST_ERR_PASSWORD_TOO_SHORT'	=> 'Antamasi salasana on liian lyhyt. Siinä pitää olla vähintään 6 merkkiä.',

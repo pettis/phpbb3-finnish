@@ -39,9 +39,9 @@ $lang = array_merge($lang, array(
 	'ACP_RESTORE_EXPLAIN'	=> 'Tämä palauttaa kaiken phpBB-tiedon varmuuskopion sisältävästä tiedostosta. Jos palvelin tukee sitä, voit käyttää gzip- tai bzip2-pakattua tekstitiedostoa ja se puretaan automaattisesti. <strong>VAROITUS</strong> Varmuuskopion palautus ylikirjoittaa kaikki olemassa olevat tiedot. Palautus saattaa kestää pitkän aikaa. Älä poistu tältä sivulta, ennen kuin varmuuskopio on palautettu kokonaan. Varmuuskopiot tallennetaan <samp>store/</samp>-kansioon, ja niiden oletetaan olevan phpBB:n oman varmuuskopiotoiminnon luomia. Muulla tavalla luodut varmuuskopiot eivät välttämättä toimi.',
 
 	'BACKUP_DELETE'			=> 'Varmuuskopion sisältävä tiedosto on poistettu.',
-	'BACKUP_INVALID'		=> 'Valitsemasi tiedosto varmuuskopiota varten on epäkelpo.',
+	'BACKUP_INVALID'		=> 'Valitsemasi varmuuskopiotiedosto ei kelpaa.',
 	'BACKUP_NOT_SUPPORTED'	=> 'Valittua varmuuskopiota ei tueta',
-	'BACKUP_OPTIONS'		=> 'Varmuuskopion vaihtoehdot',
+	'BACKUP_OPTIONS'		=> 'Varmuuskopion asetukset',
 	'BACKUP_SUCCESS'		=> 'Varmuuskopion sisältävä tiedosto on luotu.',
 	'BACKUP_TYPE'			=> 'Varmuuskopion tyyppi',
 
@@ -57,7 +57,7 @@ $lang = array_merge($lang, array(
 	'FULL_BACKUP'		=> 'Täysi',
 
 	'RESTORE_FAILURE'		=> 'Varmuuskopion sisältävä tiedosto saattaa olla vioittunut.',
-	'RESTORE_OPTIONS'		=> 'Palautuksen vaihtoehdot',
+	'RESTORE_OPTIONS'		=> 'Palautuksen asetukset',
 	'RESTORE_SELECTED_BACKUP'	=> 'Haluatko varmasti palauttaa valitsemasi varmuuskopion?',
 	'RESTORE_SUCCESS'		=> 'Tietokannan palautus onnistui.<br /><br />Keskustelufoorumisi on nyt palautettu siihen tilaan, jossa se oli ennen varmuuskopion luomista.',
 

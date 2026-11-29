@@ -88,7 +88,7 @@ $lang = array_merge($lang, array(
 	'DISAPPROVE_POSTS'			=> 'Hylkää viestit',
 	'DISAPPROVE_POSTS_CONFIRM'	=> 'Haluatko varmasti hylätä valitut viestit?',
 	'DISPLAY_LOG'				=> 'Näytä merkinnät ajalta',
-	'DISPLAY_OPTIONS'			=> 'Näytä vaihtoehdot',
+	'DISPLAY_OPTIONS'			=> 'Näyttöasetukset',
 
 	'EMPTY_REPORT'					=> 'Tämä syy vaatii tarkennuksen.',
 	'EMPTY_TOPICS_REMOVED_WARNING'	=> 'Huomaa, että yksi tai useampi viestiketju on poistettu tietokannasta, koska se oli tyhjä tai tyhjeni.',

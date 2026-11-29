@@ -52,7 +52,7 @@ $lang = array_merge($lang, array(
 	'BBCODE_HELPLINE_TOO_LONG'	=> 'Antamasi apurivi on liian pitkä.',
 
 	'BBCODE_INVALID_TAG_NAME'	=> 'Antamasi BBCode-tagin nimi on jo olemassa.',
-	'BBCODE_INVALID'			=> 'Käyttämäsi BBCode-muotoilu on rakenteeltaan epäkelpo.',
+	'BBCODE_INVALID'			=> 'Käyttämäsi BBCode-muotoilu on rakenteeltaan virheellinen.',
 	'BBCODE_INVALID_TEMPLATE'	=> 'Käyttämäsi BBCoden malline on virheellinen.',
 	'BBCODE_TAG'				=> 'Tagi',
 	'BBCODE_TAG_TOO_LONG'		=> 'Tagille antamasi nimi on liian pitkä.',

@@ -65,7 +65,7 @@ $lang = array_merge($lang, array(
 	'FOUNDER_EXPLAIN'				=> 'Perustajilla on kaikki ylläpidon oikeudet, eivätkä muut jäsenet kuin perustajat voi koskaan antaa heille porttikieltoa, poistaa heitä tai muokata heidän tietojaan.',
 
 	'GROUP_APPROVE'					=> 'Hyväksy',
-	'GROUP_DEFAULT'					=> 'Oletus',
+	'GROUP_DEFAULT'					=> 'Oletusryhmä',
 	'GROUP_DELETE'					=> 'Poista',
 	'GROUP_DEMOTE'					=> 'Alenna',
 	'GROUP_PROMOTE'					=> 'Ylennä',

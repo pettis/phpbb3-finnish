@@ -63,7 +63,7 @@ $lang = array_merge($lang, array(
 	'BOT_UPDATED'		=> 'Olemassa oleva botti on päivitetty.',
 
 	'ERR_BOT_AGENT_MATCHES_UA'	=> 'Antamasi botin agentti on samankaltainen kuin oman selaimesi agentti. Muokkaa tämän botin agenttia.',
-	'ERR_BOT_NO_IP'				=> 'Antamasi IP-osoite on epäkelpo tai isäntänimeä ei saatu selville.',
+	'ERR_BOT_NO_IP'				=> 'Antamasi IP-osoite ei kelpaa tai isäntänimeä ei saatu selville.',
 	'ERR_BOT_NO_MATCHES'		=> 'Anna ainakin yksi IP tai merkkijono, josta botti voidaan tunnistaa.',
 	'ERR_BOT_NO_NAME'			=> 'Anna botille nimi.',
 
