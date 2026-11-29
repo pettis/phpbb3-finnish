@@ -49,7 +49,7 @@ $lang = array_merge($lang, array(
 	'SEND_IMMEDIATELY'		=> 'Lähetä heti',
 	'SEND_TO_GROUP'			=> 'Lähetä ryhmälle',
 	'SEND_TO_USERS'			=> 'Lähetä käyttäjille',
-	'SEND_TO_USERS_EXPLAIN'	=> 'Tähän kirjoitetut nimet ohittavat yllä valitun ryhmän. Kirjoita kukin käyttäjätunnus omalle rivilleen.',
+	'SEND_TO_USERS_EXPLAIN'	=> 'Tähän kirjoitetut nimet ohittavat yllä valitun ryhmän. Kirjoita jokainen käyttäjätunnus omalle rivilleen.',
 
 	'MAIL_BANNED'			=> 'Lähetä viesti porttikiellossa oleville käyttäjille',
 	'MAIL_BANNED_EXPLAIN'	=> 'Kun lähetät joukkosähköpostin ryhmälle, voit valita tässä, saavatko myös porttikiellossa olevat käyttäjät sähköpostin.',

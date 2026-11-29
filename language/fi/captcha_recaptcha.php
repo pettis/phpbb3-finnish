@@ -70,6 +70,6 @@ $lang = array_merge($lang, [
 	'RECAPTCHA_V3_THRESHOLD_REGISTER'			=> 'Rekisteröitymisen raja-arvo',
 	'RECAPTCHA_V3_THRESHOLD_REPORT'				=> 'Raportin raja-arvo',
 	'RECAPTCHA_V3_THRESHOLDS'					=> 'Raja-arvot',
-	'RECAPTCHA_V3_THRESHOLDS_EXPLAIN'			=> 'reCAPTCHA v3 palauttaa pistemäärän (<samp>1.0</samp> on hyvin todennäköisesti aito käyttäjä, <samp>0.0</samp> hyvin todennäköisesti botti). Tässä voit asettaa kullekin toiminnolle vähimmäispistemäärän.',
+	'RECAPTCHA_V3_THRESHOLDS_EXPLAIN'			=> 'reCAPTCHA v3 palauttaa pistemäärän (<samp>1.0</samp> on hyvin todennäköisesti aito käyttäjä, <samp>0.0</samp> hyvin todennäköisesti botti). Tässä voit asettaa jokaiselle toiminnolle vähimmäispistemäärän.',
 	'EMPTY_RECAPTCHA_V3_REQUEST_METHOD'			=> 'reCAPTCHA v3 vaatii, että valitset käytettävissä olevan pyyntötavan, jota käytetään pyynnön tarkistamisessa.',
 ]);

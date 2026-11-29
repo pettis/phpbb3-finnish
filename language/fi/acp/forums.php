@@ -74,7 +74,7 @@ $lang = array_merge($lang, array(
 	'ENABLE_TOPIC_ICONS'			=> 'Ota viestiketjujen kuvakkeet käyttöön',
 
 	'FORUM_ADMIN'						=> 'Keskustelualueen ylläpito',
-	'FORUM_ADMIN_EXPLAIN'				=> 'phpBB3:ssa kaikki perustuu alueisiin. Kategoria on vain erityinen alueen tyyppi. Jokaisella alueella voi olla rajoittamaton määrä sisäalueita, ja voit määrittää, voiko kuhunkin lähettää viestejä (eli toimiiko se kuten vanha kategoria). Täällä voit lisätä, muokata, poistaa ja lukita yksittäisiä alueita, poistaa niiden lukituksen sekä asettaa joitakin lisäasetuksia. Jos alueen viestit ja viestiketjut ovat menneet epätahtiin, voit myös synkronoida alueen uudelleen. <strong>Uusille alueille täytyy kopioida tai asettaa asianmukaiset oikeudet, jotta ne tulevat näkyviin.</strong>',
+	'FORUM_ADMIN_EXPLAIN'				=> 'phpBB3:ssa kaikki perustuu alueisiin. Kategoria on vain erityinen alueen tyyppi. Jokaisella alueella voi olla rajoittamaton määrä sisäalueita, ja voit määrittää jokaiselle erikseen, voiko siihen lähettää viestejä (eli toimiiko se kuten vanha kategoria). Täällä voit lisätä, muokata, poistaa ja lukita yksittäisiä alueita, poistaa niiden lukituksen sekä asettaa joitakin lisäasetuksia. Jos alueen viestit ja viestiketjut ovat menneet epätahtiin, voit myös synkronoida alueen uudelleen. <strong>Uusille alueille täytyy kopioida tai asettaa asianmukaiset oikeudet, jotta ne tulevat näkyviin.</strong>',
 	'FORUM_AUTO_PRUNE'					=> 'Ota automaattinen siivous käyttöön',
 	'FORUM_AUTO_PRUNE_EXPLAIN'			=> 'Siivoaa alueelta viestiketjut. Aseta tiheyden ja iän parametrit alla.',
 	'FORUM_CREATED'						=> 'Keskustelualue on luotu.',

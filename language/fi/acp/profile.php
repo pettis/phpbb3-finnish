@@ -75,7 +75,7 @@ $lang = array_merge($lang, array(
 	'DISPLAY_ON_VT_EXPLAIN'			=> 'Jos tämä vaihtoehto on käytössä, kenttä näytetään viestiketjun sivulla pienessä profiilissa.',
 	'DISPLAY_PROFILE_FIELD'			=> 'Näytä kenttä julkisesti profiilissa',
 	'DISPLAY_PROFILE_FIELD_EXPLAIN'	=> 'Profiilikenttä näytetään kaikissa paikoissa, jotka kuormituksen asetukset sallivat. Jos tämä asetetaan arvoon ”Ei”, kenttä piilotetaan viestiketjun sivuilta, profiileista ja jäsenlistasta.',
-	'DROPDOWN_ENTRIES_EXPLAIN'		=> 'Syötä vaihtoehdot nyt, kukin omalle rivilleen.',
+	'DROPDOWN_ENTRIES_EXPLAIN'		=> 'Syötä vaihtoehdot nyt, jokainen omalle rivilleen.',
 
 	'EDIT_DROPDOWN_LANG_EXPLAIN'	=> 'Huomaa, että voit muuttaa vaihtoehtojen tekstejä ja lisätä uusia vaihtoehtoja loppuun. Ei ole suositeltavaa lisätä uusia vaihtoehtoja jo käytössä olevien vaihtoehtojen väliin. Tämä voi aiheuttaa väärien vaihtoehtojen asettamisen käyttäjälle. Tämä voi tapahtua myös, jos poistat välissä olevia vaihtoehtoja. Vaihtoehtojen poistaminen lopusta muuttaa tämän valinnan tehneiden käyttäjien valinnan takaisin oletusarvoksi.',
 	'EMPTY_FIELD_IDENT'				=> 'Anna kentän tunniste',

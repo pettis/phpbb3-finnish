@@ -40,7 +40,7 @@ $lang = array_merge($lang, array(
 	'CONFIRM_QUESTION_MISSING'	=> 'Roskapostieston kysymyksiä ei voitu hakea. Ota yhteyttä keskustelufoorumin ylläpitäjään.',
 
 	'QUESTION_ANSWERS'			=> 'Vastaukset',
-	'ANSWERS_EXPLAIN'			=> 'Kirjoita kysymyksen oikeat vastaukset, yksi kullekin riville.',
+	'ANSWERS_EXPLAIN'			=> 'Kirjoita kysymyksen oikeat vastaukset, yksi jokaiselle riville.',
 	'CONFIRM_QUESTION'			=> 'Kysymys',
 
 	'ANSWER'					=> 'Vastaus',

@@ -448,7 +448,7 @@ $lang = array_merge($lang, array(
 	'DOWNLOAD_CONFLICTS'				=> 'Lataa yhdistämisristiriitojen paketti',
 	'DOWNLOAD_CONFLICTS_EXPLAIN'		=> 'Etsi &lt;&lt;&lt; -kohtia huomataksesi ristiriidat',
 	'DOWNLOAD_UPDATE_METHOD'			=> 'Lataa muutettujen tiedostojen paketti',
-	'DOWNLOAD_UPDATE_METHOD_EXPLAIN'	=> 'Ladattuasi paketin pura se. Paketissa ovat muokatut tiedostot, jotka sinun tulee siirtää palvelimella phpBB:n juurihakemiston alle, kukin omaan sijaintiinsa. Kun olet siirtänyt kaikki tiedostot, voit jatkaa päivittämistä.',
+	'DOWNLOAD_UPDATE_METHOD_EXPLAIN'	=> 'Ladattuasi paketin pura se. Paketissa ovat muokatut tiedostot, jotka sinun tulee siirtää palvelimella phpBB:n juurihakemiston alle, jokainen omaan sijaintiinsa. Kun olet siirtänyt kaikki tiedostot, voit jatkaa päivittämistä.',
 
 	'FILE_ALREADY_UP_TO_DATE'		=> 'Tiedosto on jo ajan tasalla.',
 	'FILE_DIFF_NOT_ALLOWED'			=> 'Tiedostoa ei saa vertailla.',
@@ -572,7 +572,7 @@ $lang = array_merge($lang, array(
 
 	'COLLIDING_CLEAN_USERNAME'			=> '<strong>%s</strong> on normalisoitu käyttäjätunnus seuraaville:',
 	'COLLIDING_USER'					=> '» käyttäjän ID: <strong>%d</strong> käyttäjätunnus: <strong>%s</strong> (viestejä: %d)',
-	'COLLIDING_USERNAMES_FOUND'			=> 'Vanhalta keskustelufoorumiltasi löytyi päällekkäisiä käyttäjätunnuksia. Jotta muunnos voidaan viedä loppuun, poista tai nimeä uudelleen nämä käyttäjät niin, että kutakin normalisoitua käyttäjätunnusta vastaa vanhalla keskustelufoorumillasi vain yksi käyttäjä.',
+	'COLLIDING_USERNAMES_FOUND'			=> 'Vanhalta keskustelufoorumiltasi löytyi päällekkäisiä käyttäjätunnuksia. Jotta muunnos voidaan viedä loppuun, poista tai nimeä uudelleen nämä käyttäjät niin, että jokaista normalisoitua käyttäjätunnusta vastaa vanhalla keskustelufoorumillasi vain yksi käyttäjä.',
 	'CONV_ERR_FATAL'					=> 'Vakava muunnosvirhe',
 	'CONV_ERROR_ATTACH_FTP_DIR'			=> 'Liitetiedostojen FTP-lataus on käytössä vanhalla keskustelufoorumillasi. Poista FTP-lataus käytöstä ja varmista, että oikea latauskansio on määritetty. Kopioi sen jälkeen kaikki liitetiedostot tähän uuteen hakemistoon, johon pääsee verkon kautta. Kun olet tehnyt tämän, käynnistä muunnin uudelleen.',
 	'CONV_ERROR_CONFIG_EMPTY'			=> 'Asetustietoja ei ole saatavilla muunnosta varten.',

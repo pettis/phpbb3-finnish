@@ -22,7 +22,7 @@ if (empty($lang) || !is_array($lang))
 }
 
 $lang = array_merge($lang, array(
-	'HELP_FAQ_ATTACHMENTS_ALLOWED_ANSWER'	=> 'Kunkin keskustelufoorumin ylläpitäjä voi sallia tai kieltää tiettyjä liitetiedostotyyppejä. Jos et ole varma, mitä tiedostoja saa ladata, ota yhteyttä keskustelufoorumin ylläpitäjään saadaksesi apua.',
+	'HELP_FAQ_ATTACHMENTS_ALLOWED_ANSWER'	=> 'Jokaisen keskustelufoorumin ylläpitäjä voi sallia tai kieltää tiettyjä liitetiedostotyyppejä. Jos et ole varma, mitä tiedostoja saa ladata, ota yhteyttä keskustelufoorumin ylläpitäjään saadaksesi apua.',
 	'HELP_FAQ_ATTACHMENTS_ALLOWED_QUESTION'	=> 'Mitkä liitetiedostot ovat sallittuja tällä keskustelufoorumilla?',
 	'HELP_FAQ_ATTACHMENTS_OWN_ANSWER'	=> 'Nähdäksesi listan lataamistasi liitetiedostoista mene käyttäjän hallintapaneeliin ja seuraa linkkejä liitetiedostojen osioon.',
 	'HELP_FAQ_ATTACHMENTS_OWN_QUESTION'	=> 'Mistä löydän lähettämäni liitetiedostot?',

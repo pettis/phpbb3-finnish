@@ -74,7 +74,7 @@ $lang = array_merge($lang, array(
 	'UNTIL'						=> 'Kunnes',
 	'USER_BAN'					=> 'Anna porttikielto yhdelle tai useammalle käyttäjätunnukselle',
 	'USER_BAN_EXCLUDE_EXPLAIN'	=> 'Ota tämä käyttöön, jos haluat vapauttaa annetut käyttäjät kaikista voimassa olevista porttikielloista.',
-	'USER_BAN_EXPLAIN'			=> 'Voit asettaa usean käyttäjätunnuksen porttikieltoon kerralla kirjoittamalla kunkin tunnuksen omalle rivilleen. Käytä <span style="text-decoration: underline;">Etsi jäsen</span> -toimintoa etsiäksesi käyttäjiä ja lisätäksesi heidät automaattisesti listaan.',
+	'USER_BAN_EXPLAIN'			=> 'Voit asettaa usean käyttäjätunnuksen porttikieltoon kerralla kirjoittamalla jokaisen käyttäjätunnuksen omalle rivilleen. Käytä <span style="text-decoration: underline;">Etsi jäsen</span> -toimintoa etsiäksesi käyttäjiä ja lisätäksesi heidät automaattisesti listaan.',
 	'USER_NO_BANNED'			=> 'Ei porttikiellossa olevia käyttäjätunnuksia',
 	'USER_UNBAN'				=> 'Poista porttikielto tai ota käyttäjätunnukset huomioon',
 	'USER_UNBAN_EXPLAIN'		=> 'Voit poistaa porttikiellon (tai vapautuksen) usealta käyttäjältä kerralla käyttämällä tietokoneellesi ja selaimellesi sopivaa hiiren ja näppäimistön yhdistelmää. Porttikiellosta vapautetut käyttäjät on korostettu.',
