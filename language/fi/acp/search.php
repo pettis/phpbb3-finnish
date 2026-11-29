@@ -70,20 +70,20 @@ $lang = array_merge($lang, array(
 	'FULLTEXT_POSTGRES_MAX_WORD_LEN_EXPLAIN'			=> 'Sanat, joissa on enintään näin monta merkkiä, otetaan mukaan tietokantakyselyyn.',
 
 	'FULLTEXT_SPHINX_CONFIGURE'				=> 'Anna seuraavat tiedot Sphinx-asetustiedoston luomista varten',
-	'FULLTEXT_SPHINX_DATA_PATH'				=> 'Datahakemiston polku',
+	'FULLTEXT_SPHINX_DATA_PATH'				=> 'Tietohakemiston polku',
 	'FULLTEXT_SPHINX_DATA_PATH_EXPLAIN'		=> 'Hakemisto, johon hakuindeksit ja lokitiedostot tallennetaan. Luo tämä hakemisto verkosta käytettävien hakemistojen ulkopuolelle (hakemistopolun lopussa tulisi olla kauttaviiva).',
 	'FULLTEXT_SPHINX_DELTA_POSTS'			=> 'Viestien lukumäärä toistuvasti päivitettävässä delta-hakuindeksissä',
 	'FULLTEXT_SPHINX_HOST'					=> 'Sphinx-hakupalvelun isäntä',
 	'FULLTEXT_SPHINX_HOST_EXPLAIN'			=> 'Isäntä, jolla Sphinx-hakupalvelu (searchd) kuuntelee. Jätä tyhjäksi, jos haluat käyttää oletusta localhost',
 	'FULLTEXT_SPHINX_INDEXER_MEM_LIMIT'		=> 'Indeksoijan muistiraja',
-	'FULLTEXT_SPHINX_INDEXER_MEM_LIMIT_EXPLAIN'	=> 'Tämän luvun tulisi aina olla pienempi kuin koneellasi käytettävissä oleva RAM-muisti. Jos kohtaat ajoittaisia suorituskykyongelmia, syynä voi olla se, että indeksoija kuluttaa liikaa resursseja. Indeksoijalle käytettävissä olevan muistin määrän pienentäminen saattaa auttaa.',
+	'FULLTEXT_SPHINX_INDEXER_MEM_LIMIT_EXPLAIN'	=> 'Tämän luvun tulisi aina olla pienempi kuin palvelimellasi käytettävissä oleva RAM-muisti. Jos kohtaat ajoittaisia suorituskykyongelmia, syynä voi olla se, että indeksoija kuluttaa liikaa resursseja. Indeksoijalle käytettävissä olevan muistin määrän pienentäminen saattaa auttaa.',
 	'FULLTEXT_SPHINX_MAIN_POSTS'			=> 'Viestien lukumäärä päähakuindeksissä',
 	'FULLTEXT_SPHINX_PORT'					=> 'Sphinx-hakupalvelun portti',
 	'FULLTEXT_SPHINX_PORT_EXPLAIN'			=> 'Portti, jolla Sphinx-hakupalvelu (searchd) kuuntelee. Jätä tyhjäksi, jos haluat käyttää Sphinxin API:n oletusporttia 9312',
 	'FULLTEXT_SPHINX_WRONG_DATABASE'		=> 'phpBB:n Sphinx-haku tukee vain MySQL:ää ja PostgreSQL:ää.',
 	'FULLTEXT_SPHINX_CONFIG_FILE'			=> 'Sphinx-asetustiedosto',
 	'FULLTEXT_SPHINX_CONFIG_FILE_EXPLAIN'	=> 'Sphinx-asetustiedoston luotu sisältö. Tämä sisältö täytyy liittää sphinx.conf-tiedostoon, jota Sphinx-hakupalvelu käyttää. Korvaa paikkamerkit [dbuser] ja [dbpassword] tietokantasi käyttäjätunnuksella ja salasanalla.',
-	'FULLTEXT_SPHINX_NO_CONFIG_DATA'		=> 'Sphinxin datahakemiston polkua ei ole määritetty. Määritä polku ja lähetä lomake luodaksesi asetustiedoston.',
+	'FULLTEXT_SPHINX_NO_CONFIG_DATA'		=> 'Sphinxin tietohakemiston polkua ei ole määritetty. Määritä polku ja lähetä lomake luodaksesi asetustiedoston.',
 
 	'GENERAL_SEARCH_SETTINGS'				=> 'Yleiset hakuasetukset',
 	'GO_TO_SEARCH_INDEX'					=> 'Siirry hakuindeksin sivulle',
@@ -93,7 +93,7 @@ $lang = array_merge($lang, array(
 	'INDEXING_IN_PROGRESS_EXPLAIN'			=> 'Hakukone indeksoi parhaillaan kaikkia keskustelufoorumin viestejä. Tämä saattaa kestää muutamasta minuutista muutamaan tuntiin keskustelufoorumisi koosta riippuen.',
 
 	'LIMIT_SEARCH_LOAD'						=> 'Hakusivun kuormituksen rajoitus',
-	'LIMIT_SEARCH_LOAD_EXPLAIN'				=> 'Jos järjestelmän yhden minuutin kuormitus ylittää tämän arvon, hakusivu menee pois käytöstä. 1.0 vastaa noin 100 %:n käyttöä yhdellä suorittimella. Tämä toimii vain UNIX-pohjaisilla palvelimilla.',
+	'LIMIT_SEARCH_LOAD_EXPLAIN'				=> 'Jos järjestelmän yhden minuutin kuormitus ylittää tämän arvon, hakusivu menee pois käytöstä. 1.0 vastaa noin 100 %:n käyttöä yhdellä prosessorilla. Tämä toimii vain UNIX-pohjaisilla palvelimilla.',
 
 	'MAX_SEARCH_CHARS'						=> 'Hakuindeksiin lisättävien sanojen enimmäispituus',
 	'MAX_SEARCH_CHARS_EXPLAIN'				=> 'Sanat, joissa ei ole tätä enempää merkkejä, lisätään hakuindeksiin.',

@@ -104,18 +104,18 @@ $lang = array_merge($lang, array(
 	// Server requirements
 	'PHP_VERSION_REQD'					=> 'PHP-versio',
 	'PHP_VERSION_REQD_EXPLAIN'			=> 'phpBB tarvitsee PHP-version 7.2.0 tai uudemman.',
-	'PHP_GETIMAGESIZE_SUPPORT'			=> 'PHP:n getimagesize() -funktio tarvitaan',
+	'PHP_GETIMAGESIZE_SUPPORT'			=> 'PHP:n getimagesize()-funktio tarvitaan',
 	'PHP_GETIMAGESIZE_SUPPORT_EXPLAIN'	=> 'Jotta phpBB toimisi oikein, getimagesize-funktion tulee olla käytettävissä.',
 	'PCRE_UTF_SUPPORT'					=> 'PCRE UTF-8 -tuki',
 	'PCRE_UTF_SUPPORT_EXPLAIN'			=> 'phpBB ei toimi, jos PHP-asennustasi ei ole käännetty UTF-8-tuella PCRE-laajennuksessa.',
-	'PHP_JSON_SUPPORT'					=> 'PHP JSON-tuki',
+	'PHP_JSON_SUPPORT'					=> 'PHP:n JSON-tuki',
 	'PHP_JSON_SUPPORT_EXPLAIN'			=> 'Jotta phpBB toimisi oikein, PHP:n JSON-laajennuksen tulee olla käytettävissä.',
-	'PHP_MBSTRING_SUPPORT'				=> 'PHP mbstring-tuki',
+	'PHP_MBSTRING_SUPPORT'				=> 'PHP:n mbstring-tuki',
 	'PHP_MBSTRING_SUPPORT_EXPLAIN'		=> 'Jotta phpBB toimisi oikein, PHP:n mbstring-laajennuksen tulee olla käytettävissä.',
-	'PHP_XML_SUPPORT'					=> 'PHP XML/DOM-tuki',
+	'PHP_XML_SUPPORT'					=> 'PHP:n XML/DOM-tuki',
 	'PHP_XML_SUPPORT_EXPLAIN'			=> 'Jotta phpBB toimisi oikein, PHP:n XML/DOM-laajennuksen tulee olla käytettävissä.',
 	'PHP_SUPPORTED_DB'					=> 'Tuetut tietokannat',
-	'PHP_SUPPORTED_DB_EXPLAIN'			=> 'Sinulla tulee olla ainakin yksi PHP:ssä tuettu tietokanta. Jos tietokantamoduuleita ei ole käytettävissä, sinun tulee ottaa yhteyttä kotisivutilasi palveluntarjoajaan tai tarkastaa asiaan liittyvät PHP-asennuksen dokumentaatiot saadaksesi apua.',
+	'PHP_SUPPORTED_DB_EXPLAIN'			=> 'Sinulla tulee olla ainakin yksi PHP:ssä tuettu tietokanta. Jos tietokantamoduuleita ei ole käytettävissä, ota yhteyttä palveluntarjoajaasi tai katso ohjeita PHP:n asennusohjeista.',
 
 	'RETEST_REQUIREMENTS'	=> 'Testaa vaatimukset uudelleen',
 
@@ -140,12 +140,12 @@ $lang = array_merge($lang, array(
 	'STAGE_ADMINISTRATOR'	=> 'Ylläpitäjän tiedot',
 
 	// Form labels
-	'ADMIN_CONFIG'				=> 'Ylläpitäjän määrittely',
+	'ADMIN_CONFIG'				=> 'Ylläpitäjän määritykset',
 	'ADMIN_PASSWORD'			=> 'Ylläpitäjän salasana',
 	'ADMIN_PASSWORD_CONFIRM'	=> 'Vahvista ylläpitäjän salasana',
-	'ADMIN_PASSWORD_EXPLAIN'	=> 'Syötä salasana, jonka pituus on 6–30 merkkiä.',
+	'ADMIN_PASSWORD_EXPLAIN'	=> 'Anna salasana, jonka pituus on 6–30 merkkiä.',
 	'ADMIN_USERNAME'			=> 'Ylläpitäjän käyttäjätunnus',
-	'ADMIN_USERNAME_EXPLAIN'	=> 'Syötä käyttäjätunnus, jonka pituus on 3–20 merkkiä.',
+	'ADMIN_USERNAME_EXPLAIN'	=> 'Anna käyttäjätunnus, jonka pituus on 3–20 merkkiä.',
 
 	// Errors
 	'INST_ERR_EMAIL_INVALID'		=> 'Antamasi sähköpostiosoite ei kelpaa.',
@@ -170,12 +170,12 @@ $lang = array_merge($lang, array(
 	'STAGE_DATABASE'	=> 'Tietokannan asetukset',
 
 	// Form labels
-	'DB_CONFIG'				=> 'Tietokannan määrittely',
+	'DB_CONFIG'				=> 'Tietokannan määritykset',
 	'DBMS'					=> 'Tietokannan tyyppi',
-	'DB_HOST'				=> 'Tietokantapalvelimen osoite tai DSN',
-	'DB_HOST_EXPLAIN'		=> 'DSN on lyhenne sanoista Data Source Name ja on oleellinen ainoastaan ODBC-asennuksissa. PostgreSQL:ssä käytä osoitetta localhost, kun yhdistät paikalliseen palvelimeen UNIX domain -socketin kautta, ja osoitetta 127.0.0.1, kun yhdistät TCP:n kautta. Anna SQLitea käyttäessäsi tietokantatiedoston koko polku.',
+	'DB_HOST'				=> 'Tietokantapalvelimen isäntänimi tai DSN',
+	'DB_HOST_EXPLAIN'		=> 'DSN on lyhenne sanoista Data Source Name ja on oleellinen ainoastaan ODBC-asennuksissa. PostgreSQL:ssä käytä osoitetta localhost, kun yhdistät paikalliseen palvelimeen UNIX domain -socketin kautta, ja osoitetta 127.0.0.1, kun yhdistät TCP:n kautta. Anna SQLiteä käyttäessäsi tietokantatiedoston koko polku.',
 	'DB_PORT'				=> 'Tietokantapalvelimen portti',
-	'DB_PORT_EXPLAIN'		=> 'Yleensä voit jättää tämän tyhjäksi, paitsi jos olet varma, että palvelin toimii portissa, joka ei ole vakio.',
+	'DB_PORT_EXPLAIN'		=> 'Jätä tämä tyhjäksi, ellet tiedä palvelimen käyttävän muuta kuin vakioporttia.',
 	'DB_PASSWORD'			=> 'Tietokannan salasana',
 	'DB_NAME'				=> 'Tietokannan nimi',
 	'DB_USERNAME'			=> 'Tietokannan käyttäjätunnus',
@@ -195,13 +195,13 @@ $lang = array_merge($lang, array(
 	'INST_ERR_DB'					=> 'Tietokannan asennusvirhe',
 	'INST_ERR_NO_DB'				=> 'Valitun tietokannan PHP-moduulia ei voitu ladata.',
 	'INST_ERR_DB_INVALID_PREFIX'	=> 'Antamasi etuliite ei kelpaa. Sen täytyy alkaa kirjaimella, ja se saa sisältää ainoastaan kirjaimia, numeroita ja alaviivoja.',
-	'INST_ERR_PREFIX_TOO_LONG'		=> 'Antamasi taulun etuliite on liian pitkä. Se saa olla korkeintaan %d merkkiä.',
+	'INST_ERR_PREFIX_TOO_LONG'		=> 'Antamasi taulun etuliite on liian pitkä. Se saa olla enintään %d merkkiä.',
 	'INST_ERR_DB_NO_NAME'			=> 'Tietokannan nimeä ei ole määritelty.',
 	'INST_ERR_DB_FORUM_PATH'		=> 'Määrittelemäsi tietokantatiedosto sijaitsee keskustelufoorumisi hakemistopuussa. Sinun tulisi sijoittaa tämä tiedosto paikkaan, johon ei pääse verkon kautta.',
 	'INST_ERR_DB_CONNECT'			=> 'Tietokantaan yhdistäminen ei onnistunut. Tarkista virheilmoitus alta.',
 	'INST_ERR_DB_NO_WRITABLE'		=> 'Sekä tietokantaan että sen sisältävään hakemistoon tulee voida kirjoittaa.',
 	'INST_ERR_DB_NO_ERROR'			=> 'Virheilmoitusta ei annettu.',
-	'INST_ERR_PREFIX'				=> 'Tietokantataulut antamallasi etuliitteellä ovat jo olemassa. Anna joku toinen vaihtoehto.',
+	'INST_ERR_PREFIX'				=> 'Tietokantataulut antamallasi etuliitteellä ovat jo olemassa. Valitse toinen etuliite.',
 	'INST_ERR_DB_NO_MYSQLI'			=> 'Tällä koneella käytössä oleva MySQL-versio ei ole yhteensopiva valitsemasi ”MySQL MySQLi-laajennuksella” -vaihtoehdon kanssa. Kokeile ”MySQL”-vaihtoehtoa.',
 	'INST_ERR_DB_NO_SQLITE3'		=> 'Tällä koneella oleva SQLite-laajennus on liian vanha. Se tulee päivittää vähintään versioon 3.6.15.',
 	'INST_ERR_DB_NO_ORACLE'			=> 'Tällä koneella oleva Oracle-versio vaatii, että määrittelet <var>NLS_CHARACTERSET</var>-parametrin arvoksi <var>UTF8</var>. Voit joko päivittää asennuksesi versioon 9.2+ tai vaihtaa parametrin.',
@@ -219,13 +219,13 @@ $lang = array_merge($lang, array(
 	'UPDATE_INCOMPLETE_MORE'		=> 'Lue alla olevat tiedot, jotta voisit korjata tämän virheen.',
 	'UPDATE_INCOMPLETE_EXPLAIN'		=> '<h1>Päivitys kesken</h1>
 
-		<p>Huomasimme, että viimeisin phpBB-päivityksesi ei ole edennyt loppuun saakka. Tarkista <a href="%1$s" title="%1$s">tietokannan päivitystyökalusta</a>, että <em>Päivitä vain tietokanta</em> on valittuna ja napsauta <strong>Lähetä</strong>. Älä unohda poistaa ”install”-hakemistoa, kun olet päivittänyt tietokannan onnistuneesti.</p>',
+		<p>Huomasimme, että viimeisin phpBB-päivityksesi ei ole edennyt loppuun saakka. Siirry <a href="%1$s" title="%1$s">tietokannan päivitystyökaluun</a>, varmista, että <em>Päivitä vain tietokanta</em> on valittuna, ja napsauta <strong>Lähetä</strong>. Älä unohda poistaa ”install”-hakemistoa, kun olet päivittänyt tietokannan onnistuneesti.</p>',
 
 	//
 	// Server data
 	//
 	// Form labels
-	'UPGRADE_INSTRUCTIONS'			=> 'Uusi ominaisuuspäivitys <strong>%1$s</strong> on saatavilla. Lue <a href="%2$s" title="%2$s"><strong>julkaisutiedote</strong></a> nähdäksesi, mitä on muuttunut ja päivitysohjeita varten.',
+	'UPGRADE_INSTRUCTIONS'			=> 'Uusi ominaisuuspäivitys <strong>%1$s</strong> on saatavilla. Lue <a href="%2$s" title="%2$s"><strong>julkaisutiedote</strong></a> nähdäksesi, mitä se tarjoaa ja miten päivitys tehdään.',
 	'SERVER_CONFIG'				=> 'Palvelimen määritykset',
 	'SCRIPT_PATH'				=> 'Skriptin polku',
 	'SCRIPT_PATH_EXPLAIN'		=> 'Polku, jossa phpBB sijaitsee suhteessa verkkotunnukseen, esimerkiksi <samp>/phpBB3</samp>.',
@@ -247,7 +247,7 @@ $lang = array_merge($lang, array(
 	'REPORT_WAREZ'					=> 'Viestissä on linkkejä laittomiin ohjelmistoihin tai piraattiohjelmistoihin.',
 	'REPORT_SPAM'					=> 'Raportoidun viestin ainoa tarkoitus on mainostaa verkkosivustoa tai muuta tuotetta.',
 	'REPORT_OFF_TOPIC'				=> 'Raportoitu viesti on aiheen vierestä.',
-	'REPORT_OTHER'					=> 'Raportoitu viesti ei sovi mihinkään muuhun kategoriaan. Anna oma selite lisätietokenttään.',
+	'REPORT_OTHER'					=> 'Raportoitu viesti ei sovi mihinkään muuhun luokkaan. Kirjoita tarkempi kuvaus lisätietokenttään.',
 
 	'SMILIES_ARROW'					=> 'Nuoli',
 	'SMILIES_CONFUSED'				=> 'Hämmentynyt',
@@ -288,13 +288,13 @@ $lang = array_merge($lang, array(
 // Task names
 $lang = array_merge($lang, array(
 	// Install filesystem
-	'TASK_CREATE_CONFIG_FILE'	=> 'Asetustiedoston luonti',
+	'TASK_CREATE_CONFIG_FILE'	=> 'Luodaan asetustiedostoa',
 
 	// Install database
-	'TASK_ADD_CONFIG_SETTINGS'			=> 'Lisätään määriteltyjä asetuksia',
+	'TASK_ADD_CONFIG_SETTINGS'			=> 'Lisätään asetuksia',
 	'TASK_ADD_DEFAULT_DATA'				=> 'Lisätään oletusasetuksia tietokantaan',
 	'TASK_CREATE_DATABASE_SCHEMA_FILE'	=> 'Luodaan tietokannan skeematiedostoa',
-	'TASK_SETUP_DATABASE'				=> 'Määritellään tietokantaa',
+	'TASK_SETUP_DATABASE'				=> 'Määritetään tietokantaa',
 	'TASK_CREATE_TABLES'				=> 'Luodaan tauluja',
 
 	// Install data
@@ -325,7 +325,7 @@ $lang = array_merge($lang, array(
 	'SKIP_TASK'		=> 'Ohita tehtävä ”%s”',
 
 	'TASK_SERVICE_INSTALLER_MISSING'	=> 'Kaikkien asennusohjelman tehtäväpalvelujen nimien tulee alkaa sanalla ”installer”',
-	'TASK_CLASS_NOT_FOUND'				=> 'Asennuksen tehtäväpalvelun määrittely ei kelpaa. Annettu palvelun nimi on ”%1$s”, mutta odotettu luokan nimiavaruus sille on ”%2$s”. Saadaksesi lisätietoja vieraile dokumentaation osassa task_interface.',
+	'TASK_CLASS_NOT_FOUND'				=> 'Asennuksen tehtäväpalvelun määrittely ei kelpaa. Annettu palvelun nimi on ”%1$s”, mutta odotettu luokan nimiavaruus sille on ”%2$s”. Lisätietoja saat task_interface-rajapinnan dokumentaatiosta.',
 
 	'INSTALLER_CONFIG_NOT_WRITABLE'	=> 'Asennuksen asetustiedostoon ei voida kirjoittaa.',
 ));
@@ -346,7 +346,7 @@ $lang = array_merge($lang, array(
 // Common updater messages
 $lang = array_merge($lang, array(
 	'UPDATE_INSTALLATION'			=> 'Päivitä phpBB-asennus',
-	'UPDATE_INSTALLATION_EXPLAIN'	=> 'Tämän vaihtoehdon avulla voit päivittää phpBB-asennuksesi viimeisimpään versioon.<br />Prosessin aikana kaikkien tiedostojesi eheys tarkistetaan. Voit tarkistaa kaikki erot ja tiedostot ennen päivitystä.<br /><br />Tiedostojen päivittäminen itsessään voidaan tehdä kahdella tavalla.</p><h2>Päivitys käsin</h2><p>Tässä vaihtoehdossa lataat vain henkilökohtaisen kokoelman muuttuneista tiedostoista, jotta voit varmistua siitä, että et menetä mahdollisia tiedostojen muokkauksia. Ladattuasi tämän paketin sinun täytyy siirtää tiedostot oikeisiin sijainteihin phpBB:n juurihakemiston alla. Siirrettyäsi tiedostot voit ajaa tarkistuksen uudelleen varmistuaksesi siitä että ne ovat oikeissa paikoissa.</p><h2>Edistynyt päivitys FTP:llä</h2><p>Tämä vaihtoehto on samankaltainen ensimmäisen kanssa, mutta sinun ei tarvitse ladata muutoksia ja siirtää niitä itse paikoilleen. Nämä asiat tehdään sinulle valmiiksi. Käyttääksesi tätä tapaa sinun tulee tietää FTP-kirjautumistietosi, koska niitä tullaan kysymään sinulta. Kun tämä on tehty, sinut ohjataan tiedostojen tarkistukseen uudelleen päivityksen onnistumisen varmistamiseksi.<br /><br />',
+	'UPDATE_INSTALLATION_EXPLAIN'	=> 'Tämän vaihtoehdon avulla voit päivittää phpBB-asennuksesi viimeisimpään versioon.<br />Prosessin aikana kaikkien tiedostojesi eheys tarkistetaan. Voit tarkistaa kaikki erot ja tiedostot ennen päivitystä.<br /><br />Tiedostojen päivittäminen itsessään voidaan tehdä kahdella tavalla.</p><h2>Päivitys käsin</h2><p>Tässä vaihtoehdossa lataat vain henkilökohtaisen kokoelman muuttuneista tiedostoista, jotta voit varmistua siitä, että et menetä mahdollisia tiedostojen muokkauksia. Ladattuasi tämän paketin sinun täytyy siirtää tiedostot oikeisiin sijainteihin phpBB:n juurihakemiston alla. Siirrettyäsi tiedostot voit ajaa tarkistuksen uudelleen varmistuaksesi siitä, että ne ovat oikeissa paikoissa.</p><h2>Edistynyt päivitys FTP:llä</h2><p>Tämä vaihtoehto on samankaltainen ensimmäisen kanssa, mutta sinun ei tarvitse ladata muutoksia ja siirtää niitä itse paikoilleen. Nämä asiat tehdään sinulle valmiiksi. Käyttääksesi tätä tapaa sinun tulee tietää FTP-kirjautumistietosi, koska niitä tullaan kysymään sinulta. Kun tämä on tehty, sinut ohjataan tiedostojen tarkistukseen uudelleen päivityksen onnistumisen varmistamiseksi.<br /><br />',
 	'UPDATE_INSTRUCTIONS'			=> '
 
 		<h1>Julkaisutiedote</h1>
@@ -355,7 +355,7 @@ $lang = array_merge($lang, array(
 
 		<br />
 
-		<h1>Kuinka päivittää asennus täydellä paketilla</h1>
+		<h1>Asennuksen päivittäminen täydellä paketilla</h1>
 
 		<p>Suositeltu tapa asennuksen päivittämiseen on käyttää täyttä pakettia. Jos phpBB:n ydintiedostoja on muokattu, saatat haluta käyttää edistynyttä päivityspakettia, jotta et menettäisi näitä muutoksia. Voit päivittää asennuksesi myös muilla tavoilla, jotka on mainittu INSTALL.html-dokumentissa. Vaiheet phpBB3:n päivittämiseen täyttä pakettia käyttäen ovat:</p>
 
@@ -365,27 +365,27 @@ $lang = array_merge($lang, array(
 			<li>Pura pakattu tiedosto.</li>
 			<li>Poista <code class="inline">config.php</code>-tiedosto ja <code class="inline">/images</code>-, <code class="inline">/store</code>- ja <code class="inline">/files</code>-hakemistot <em>paketista</em> (ei sivustoltasi).</li>
 			<li>Siirry ylläpidon hallintapaneeliin, kohtaan Keskustelufoorumin asetukset, ja varmista, että prosilver on asetettu oletustyyliksi. Jos se ei ole, aseta oletustyyliksi prosilver.</li>
-			<li>Poista <code class="inline">/vendor</code> ja <code class="inline">/cache</code> -hakemistot foorumisi juurihakemistosta palvelimella.</li>
-			<li>Siirrä FTP- tai SSH-yhteyden avulla loput tiedostot ja hakemistot (siis phpBB3-hakemiston loput tiedostot) palvelimella olevan foorumisi juurihakemistoon ja korvaa olemassa olevat tiedostot. (Huomaa: varo, ettet poista yhtään laajennusta <code class="inline">/ext</code>-hakemistossasi, siirtäessäsi uutta phpBB3-sisältöä.)</li>
+			<li>Poista <code class="inline">/vendor</code>- ja <code class="inline">/cache</code>-hakemistot foorumisi juurihakemistosta palvelimella.</li>
+			<li>Siirrä FTP- tai SSH-yhteyden avulla loput tiedostot ja hakemistot (siis phpBB3-hakemiston loput tiedostot) palvelimella olevan foorumisi juurihakemistoon ja korvaa olemassa olevat tiedostot. (Huomaa: varo, ettet poista yhtään laajennusta <code class="inline">/ext</code>-hakemistossasi siirtäessäsi uutta phpBB3-sisältöä.)</li>
 			<li><strong><a href="%1$s" title="%1$s">Aloita sitten päivitysprosessi siirtymällä selaimellasi install-hakemistoon</a>.</strong></li>
 			<li>Seuraa tietokannan päivityksen vaiheita ja odota sen päättymistä.</li>
 			<li>Poista <code class="inline">/install</code>-hakemisto FTP- tai SSH-yhteyden avulla asennetun foorumisi juurihakemistosta.<br><br></li>
 		</ol>
 
-		<p>Sinulla on uusi päivitetty foorumi sisältäen kaikki käyttäjäsi ja viestisi. Vielä muutama asia:</p>
+		<p>Sinulla on nyt ajan tasalla oleva keskustelufoorumi, jossa ovat kaikki käyttäjäsi ja viestisi. Vielä muutama asia:</p>
 		<ul style="margin-left: 20px; font-size: 1.1em;">
 			<li>Päivitä kielipakettisi</li>
 			<li>Päivitä tyylisi<br><br></li>
 		</ul>
 
-		<h1>Kuinka voit päivittää asennuksesi edistyneellä päivityspaketilla</h1>
+		<h1>Asennuksen päivittäminen edistyneellä päivityspaketilla</h1>
 
 		<p>Edistynyttä päivityspakettia suositellaan vain kokeneille käyttäjille, jos phpBB:n ydintiedostoja on muokattu. Voit päivittää asennuksesi myös INSTALL.html-dokumentissa mainituilla tavoilla. Vaiheet phpBB3:n päivittämiseen edistyneellä päivityspaketilla ovat:</p>
 
 		<ol style="margin-left: 20px; font-size: 1.1em;">
 			<li>Siirry <a href="https://www.phpbb.com/downloads/" title="https://www.phpbb.com/downloads/">phpBB.com-lataussivulle</a> ja lataa ”Edistynyt päivityspaketti” -arkisto.</li>
 			<li>Pura paketti.</li>
-			<li>Siirrä puretut ”install” ja ”vendor” -hakemistot kokonaisuudessaan phpBB:n juurihakemistoon (sama hakemisto missä config.php-tiedosto sijaitsee).<br><br></li>
+			<li>Siirrä puretut ”install”- ja ”vendor”-hakemistot kokonaisuudessaan phpBB:n juurihakemistoon (sama hakemisto, jossa config.php-tiedosto sijaitsee).<br><br></li>
 		</ol>
 
 		<p>Kun olet siirtänyt tiedostot, keskustelufoorumi sulkeutuu normaaleilta käyttäjiltä, koska asennushakemisto on siirretty palvelimelle.<br /><br />
@@ -405,9 +405,9 @@ $lang = array_merge($lang, array(
 	'UPDATE_TYPE_DB_ONLY'	=> 'Päivitä vain tietokanta',
 
 	// File updater methods
-	'UPDATE_FILE_METHOD_TITLE'		=> 'Tiedoston päivityksen tavat',
+	'UPDATE_FILE_METHOD_TITLE'		=> 'Tiedostojen päivitystavat',
 
-	'UPDATE_FILE_METHOD'			=> 'Tiedoston päivityksen tapa',
+	'UPDATE_FILE_METHOD'			=> 'Tiedostojen päivitystapa',
 	'UPDATE_FILE_METHOD_DOWNLOAD'	=> 'Lataa muokatut tiedostot pakettina',
 	'UPDATE_FILE_METHOD_FTP'		=> 'Päivitä tiedostot FTP-yhteyden kautta (automaattinen)',
 	'UPDATE_FILE_METHOD_FILESYSTEM'	=> 'Päivitä tiedostot suoraan tiedostojärjestelmässä (automaattinen)',
@@ -457,12 +457,12 @@ $lang = array_merge($lang, array(
 	'FILES_CONFLICT_EXPLAIN'		=> 'Seuraavia tiedostoja on muokattu, eivätkä ne vastaa vanhan version alkuperäisiä tiedostoja. phpBB on havainnut, että näiden tiedostojen yhdistäminen aiheuttaa ristiriitoja. Tutki ristiriidat ja yritä ratkaista ne käsin, tai jatka päivitystä valitsemalla haluamasi yhdistämistapa. Jos ratkaiset ristiriidat käsin, tarkista tiedostot uudelleen muokattuasi niitä. Voit myös valita yhdistämistavan jokaiselle tiedostolle erikseen. Ensimmäisessä tavassa vanhan tiedostosi ristiriidan aiheuttavat rivit menetetään, toisessa uudemman tiedoston muutokset menetetään.',
 	'FILES_DELETED'					=> 'Poistetut tiedostot',
 	'FILES_DELETED_EXPLAIN'			=> 'Seuraavat tiedostot eivät ole enää olemassa uudessa versiossa. Nämä tiedostot tulee poistaa asennuksestasi.',
-	'FILES_MODIFIED'				=> 'Muuttuneet tiedostot',
+	'FILES_MODIFIED'				=> 'Muokatut tiedostot',
 	'FILES_MODIFIED_EXPLAIN'		=> 'Seuraavia tiedostoja on muokattu, eivätkä ne vastaa vanhan version alkuperäisiä tiedostoja. Päivitetty tiedosto on yhdistelmä muutoksistasi ja uudesta tiedostosta.',
 	'FILES_NEW'						=> 'Uudet tiedostot',
 	'FILES_NEW_EXPLAIN'				=> 'Seuraavat tiedostot eivät ole olemassa nykyisessä asennuksessasi. Nämä tiedostot lisätään asennukseesi.',
 	'FILES_NEW_CONFLICT'			=> 'Uudet ristiriitaiset tiedostot',
-	'FILES_NEW_CONFLICT_EXPLAIN'	=> 'Nämä tiedostot ovat uusia viimeisimmässä versiossa, mutta tiedosto samalla nimellä samassa sijainnissa löytyi. Tämä tiedosto korvataan uudella tiedostolla.',
+	'FILES_NEW_CONFLICT_EXPLAIN'	=> 'Nämä tiedostot ovat uusia viimeisimmässä versiossa, mutta samassa sijainnissa on jo samanniminen tiedosto. Se korvataan uudella tiedostolla.',
 	'FILES_NOT_MODIFIED'			=> 'Muokkaamattomat tiedostot',
 	'FILES_NOT_MODIFIED_EXPLAIN'	=> 'Seuraavat tiedostot ovat muokkaamattomia ja ovat alkuperäisiä phpBB-tiedostoja versiosta, josta olet päivittämässä.',
 	'FILES_UP_TO_DATE'				=> 'Jo päivitetyt tiedostot',
@@ -498,8 +498,8 @@ $lang = array_merge($lang, array(
 	'COULD_NOT_FIND_PATH'		=> 'Edellisen keskustelufoorumisi polkua ei löytynyt. Tarkista asetuksesi ja yritä uudelleen.<br />» %s oli määritetty lähdepoluksi.',
 	'CONFIG_PHPBB_EMPTY'		=> 'phpBB3-asetusten muuttujan ”%s” arvo on tyhjä.',
 
-	'MAKE_FOLDER_WRITABLE'		=> 'Varmista, että tämä hakemisto on olemassa palvelimella, ja että siihen voidaan kirjoittaa, yritä sen jälkeen uudelleen:<br />»<strong>%s</strong>.',
-	'MAKE_FOLDERS_WRITABLE'		=> 'Varmista, että nämä hakemistot ovat olemassa palvelimella, ja että niihin voidaan kirjoittaa, yritä sen jälkeen uudelleen:<br />»<strong>%s</strong>.',
+	'MAKE_FOLDER_WRITABLE'		=> 'Varmista, että tämä hakemisto on olemassa ja että verkkopalvelin voi kirjoittaa siihen, ja yritä sitten uudelleen:<br />»<strong>%s</strong>.',
+	'MAKE_FOLDERS_WRITABLE'		=> 'Varmista, että nämä hakemistot ovat olemassa ja että verkkopalvelin voi kirjoittaa niihin, ja yritä sitten uudelleen:<br />»<strong>%s</strong>.',
 
 	'INSTALL_TEST'				=> 'Testaa uudelleen',
 
@@ -534,7 +534,7 @@ $lang = array_merge($lang, array(
 	'FORUM_PATH'				=> 'Foorumin polku',
 	'FORUM_PATH_EXPLAIN'		=> 'Tämä on <strong>suhteellinen</strong> levypolku edelliseen foorumiisi suhteessa <strong>tämän phpBB3-asennuksen juureen</strong>.',
 	'REFRESH_PAGE'				=> 'Päivitä sivu jatkaaksesi muunnosta',
-	'REFRESH_PAGE_EXPLAIN'		=> 'Jos tämä on asetettu käyttöön, muunnin lataa sivun uudelleen jatkaakseen muunnosta aina yhden vaiheen suorittamisen jälkeen. Jos olet muuntamassa ensimmäistä kertaa ja haluat nähdä mahdolliset virheilmoitukset etukäteen, on suositeltavaa, että otat tämän toiminnon pois käytöstä.',
+	'REFRESH_PAGE_EXPLAIN'		=> 'Jos tämä on asetettu käyttöön, muunnin lataa sivun uudelleen jatkaakseen muunnosta aina yhden vaiheen suorittamisen jälkeen. Jos olet muuntamassa ensimmäistä kertaa ja haluat nähdä mahdolliset virheilmoitukset etukäteen, on suositeltavaa, että poistat tämän toiminnon käytöstä.',
 
 	// Conversion
 	'STAGE_IN_PROGRESS'			=> 'Muunnos käynnissä',
@@ -595,8 +595,8 @@ $lang = array_merge($lang, array(
 	'CONV_ERROR_NO_UPLOAD_DIR'			=> 'Muistutus kehittäjälle: sinun täytyy määritellä $convertor[\'upload_path\'] käyttääksesi %s.',
 	'CONV_ERROR_PERM_SETTING'			=> 'Oikeuksien määrittelyä ei voitu lisätä/päivittää.',
 	'CONV_ERROR_PM_COUNT'				=> 'Kansion yksityisviestien lukumäärää ei voitu valita.',
-	'CONV_ERROR_REPLACE_CATEGORY'		=> 'Ei voitu lisätä uutta aluetta korvaamalla vanhaa kategoriaa.',
-	'CONV_ERROR_REPLACE_FORUM'			=> 'Ei voitu lisätä uutta aluetta korvaamalla vanhaa aluetta.',
+	'CONV_ERROR_REPLACE_CATEGORY'		=> 'Vanhan kategorian korvaavaa uutta aluetta ei voitu lisätä.',
+	'CONV_ERROR_REPLACE_FORUM'			=> 'Vanhan alueen korvaavaa uutta aluetta ei voitu lisätä.',
 	'CONV_ERROR_USER_ACCESS'			=> 'Käyttäjän tunnistautumistietoja ei ollut saatavilla.',
 	'CONV_ERROR_WRONG_GROUP'			=> 'Väärä ryhmä ”%1$s” määritelty kohteessa %2$s.',
 	'CONV_OPTIONS_BODY'					=> 'Tällä sivulla kerätään tiedot, joita tarvitaan lähteenä käytettävään keskustelufoorumiin pääsemiseksi. Anna vanhan foorumisi tietokannan tiedot; muunnin ei muuta mitään alla annetussa tietokannassa. Lähdefoorumi tulisi poistaa käytöstä, jotta muunnos olisi yhdenmukainen.',

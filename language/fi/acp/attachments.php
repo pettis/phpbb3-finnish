@@ -98,7 +98,7 @@ $lang = array_merge($lang, array(
 	'EXT_GROUP_IMAGES'				=> 'Kuvat',
 	'EXT_GROUP_PLAIN_TEXT'			=> 'Pelkkä teksti',
 
-	'FILES_GONE'			=> 'Kaikkia poistettavia liitetiedostoja ei löydy, ne on saatettu jo poistaa. Löytyneet liitetiedostot poistettu.',
+	'FILES_GONE'			=> 'Osaa poistettaviksi valitsemistasi liitetiedostoista ei ole olemassa. Ne on saatettu jo poistaa. Olemassa olleet liitetiedostot poistettiin.',
 	'FILES_STATS_WRONG'		=> 'Tiedostotilastosi ovat todennäköisesti epätarkat, ja ne täytyy synkronoida uudelleen. Todelliset arvot: liitetiedostoja = %1$d, liitetiedostojen koko yhteensä = %2$s.<br />Synkronoi ne napsauttamalla %3$stästä%4$s.',
 
 	'GO_TO_EXTENSIONS'		=> 'Siirry tunnisteiden hallintaan',
@@ -134,7 +134,7 @@ $lang = array_merge($lang, array(
 	'NO_EXT_GROUP_SPECIFIED'	=> 'Tunnisteryhmää ei ole määritelty.',
 	'NO_FILE_CAT'				=> 'Ei mitään',
 	'NO_IMAGE'					=> 'Ei kuvaa',
-	'NO_UPLOAD_DIR'				=> 'Antamaasi hakemistoa liitetiedostoille ei löytynyt.',
+	'NO_UPLOAD_DIR'				=> 'Antamaasi liitetiedostojen hakemistoa ei ole olemassa.',
 	'NO_WRITE_UPLOAD'			=> 'Antamaasi liitetiedostojen hakemistoon ei voitu kirjoittaa. Muuta hakemiston oikeuksia salliaksesi palvelimen kirjoittamisen.',
 
 	'ONLY_ALLOWED_IN_PM'	=> 'Sallittu vain yksityisviesteissä',
@@ -145,14 +145,14 @@ $lang = array_merge($lang, array(
 	'REMOVE_DISALLOWED_IPS'			=> 'Poista <em>kiellettyjä</em> IP-osoitteita/isäntänimiä tai kumoa niiden poissulkeminen',
 	'RESYNC_FILES_STATS_CONFIRM'	=> 'Haluatko varmasti synkronoida tiedostotilastot?',
 
-	'SECURE_ALLOW_DENY'				=> 'Sallittu/kielletty lista',
+	'SECURE_ALLOW_DENY'				=> 'Sallittujen/kiellettyjen lista',
 	'SECURE_ALLOW_DENY_EXPLAIN'		=> 'Muuta sallittujen ja kiellettyjen osoitteiden listan oletustoiminta, kun turvalliset lataukset ovat käytössä, <strong>sallittujen listaksi</strong> (Salli) tai <strong>kiellettyjen listaksi</strong> (Kiellä).',
 	'SECURE_DOWNLOADS'				=> 'Ota turvalliset lataukset käyttöön',
 	'SECURE_DOWNLOADS_EXPLAIN'		=> 'Jos tämä on käytössä, lataukset on rajoitettu määrittämiisi IP-osoitteisiin ja isäntänimiin.',
 	'SECURE_DOWNLOAD_NOTICE'		=> 'Turvalliset lataukset eivät ole käytössä. Alla olevat asetukset tulevat voimaan, kun otat turvalliset lataukset käyttöön.',
 	'SECURE_DOWNLOAD_UPDATE_SUCCESS'=> 'IP-osoitteiden lista on päivitetty.',
 	'SECURE_EMPTY_REFERRER'			=> 'Salli tyhjä viittaaja',
-	'SECURE_EMPTY_REFERRER_EXPLAIN'	=> 'Turvalliset lataukset perustuvat viittaajiin. Haluatko sallia latauksen heille, jotka piilottavat viittauksensa?',
+	'SECURE_EMPTY_REFERRER_EXPLAIN'	=> 'Turvalliset lataukset perustuvat viittaajiin. Haluatko sallia latauksen niille, jotka eivät lähetä viittaajatietoa?',
 	'SETTINGS_CAT_IMAGES'			=> 'Kuvakategorian asetukset',
 	'SPECIAL_CATEGORY'				=> 'Erikoiskategoria',
 	'SPECIAL_CATEGORY_EXPLAIN'		=> 'Erikoiskategoriat eroavat muista siinä, kuinka ne esitetään viestien yhteydessä.',

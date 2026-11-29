@@ -39,7 +39,7 @@ $lang = array_merge($lang, array(
 	'30_MINS'		=> '30 minuuttia',
 	'6_HOURS'		=> '6 tuntia',
 
-	'ACP_BAN_EXPLAIN'	=> 'Täällä voit hallita käyttäjien porttikieltoja käyttäjätunnuksen, IP-osoitteen tai sähköpostiosoitteen perusteella. Nämä keinot estävät käyttäjää pääsemästä mihinkään keskustelufoorumin osaan. Voit halutessasi antaa lyhyen (enintään 3000 merkkiä) syyn porttikiellolle. Tämä näytetään ylläpidon lokissa. Myös porttikiellon kesto voidaan määrittää. Jos haluat porttikiellon päättyvän tiettynä päivänä etkä tietyn ajan kuluttua, valitse porttikiellon pituudeksi <span style="text-decoration: underline;">Kunnes -&gt;</span> ja anna päivämäärä <kbd>VVVV-KK-PP</kbd>-muodossa.',
+	'ACP_BAN_EXPLAIN'	=> 'Täällä voit hallita käyttäjien porttikieltoja käyttäjätunnuksen, IP-osoitteen tai sähköpostiosoitteen perusteella. Nämä keinot estävät käyttäjää pääsemästä mihinkään keskustelufoorumin osaan. Voit halutessasi antaa lyhyen (enintään 3000 merkkiä) syyn porttikiellolle. Tämä näytetään ylläpitäjien lokissa. Myös porttikiellon kesto voidaan määrittää. Jos haluat porttikiellon päättyvän tiettynä päivänä etkä tietyn ajan kuluttua, valitse porttikiellon pituudeksi <span style="text-decoration: underline;">Kunnes -&gt;</span> ja anna päivämäärä <kbd>VVVV-KK-PP</kbd>-muodossa.',
 
 	'BAN_EXCLUDE'			=> 'Vapauta porttikiellosta',
 	'BAN_LENGTH'			=> 'Porttikiellon pituus',

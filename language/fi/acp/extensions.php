@@ -39,7 +39,7 @@ $lang = array_merge($lang, array(
 	'EXTENSION_INVALID_LIST'	=> 'Laajennus ”%s” ei ole kelvollinen.<br />%s<br /><br />',
 	'EXTENSION_NOT_AVAILABLE'	=> 'Valittu laajennus ei ole käytettävissä tälle keskustelufoorumille. Tarkista, että phpBB- ja PHP-versiosi ovat sallittuja (katso laajennuksen tiedot).',
 	'EXTENSION_DIR_INVALID'		=> 'Valitun laajennuksen hakemistorakenne on virheellinen, eikä laajennusta voi ottaa käyttöön.',
-	'EXTENSION_NOT_ENABLEABLE'	=> 'Valittua laajennusta ei voi ottaa käyttöön, tarkista laajennuksen vaatimukset.',
+	'EXTENSION_NOT_ENABLEABLE'	=> 'Valittua laajennusta ei voi ottaa käyttöön. Tarkista laajennuksen vaatimukset.',
 	'EXTENSION_NOT_INSTALLED'	=> 'Laajennus %s ei ole saatavilla. Tarkista, että olet asentanut sen oikein.',
 
 	'DETAILS'				=> 'Tiedot',

@@ -109,8 +109,8 @@ $lang = array_merge($lang, array(
 	'ADD_SMILIES'			=> 'Lisää useita hymiöitä',
 	'ADD_SMILEY_CODE'		=> 'Lisää hymiökoodia',
 	'ADD_ICONS'				=> 'Lisää useita kuvakkeita',
-	'AFTER_ICONS'			=> 'Tämän jälkeen:%s',
-	'AFTER_SMILIES'			=> 'Tämän jälkeen:%s',
+	'AFTER_ICONS'			=> 'Tämän jälkeen: %s',
+	'AFTER_SMILIES'			=> 'Tämän jälkeen: %s',
 
 	'CODE'						=> 'Koodi',
 	'CURRENT_ICONS'				=> 'Nykyiset kuvakkeet',
@@ -118,17 +118,17 @@ $lang = array_merge($lang, array(
 	'CURRENT_SMILIES'			=> 'Nykyiset hymiöt',
 	'CURRENT_SMILIES_EXPLAIN'	=> 'Valitse, mitä haluat tehdä jo asennetuille hymiöille.',
 
-	'DISPLAY_ON_POSTING'		=> 'Näytä viestin lähetyssivulla',
-	'DISPLAY_POSTING'			=> 'Näytetään viestin lähetyssivulla',
-	'DISPLAY_POSTING_NO'		=> 'Ei näytetä viestin lähetyssivulla',
+	'DISPLAY_ON_POSTING'		=> 'Näytä viestin kirjoitussivulla',
+	'DISPLAY_POSTING'			=> 'Näytetään viestin kirjoitussivulla',
+	'DISPLAY_POSTING_NO'		=> 'Ei näytetä viestin kirjoitussivulla',
 
 	'EDIT_ICONS'				=> 'Muokkaa kuvakkeita',
 	'EDIT_SMILIES'				=> 'Muokkaa hymiöitä',
 	'EMOTION'					=> 'Tunnetila',
 	'EXPORT_ICONS'				=> 'Vie ja lataa icons.pak',
-	'EXPORT_ICONS_EXPLAIN'		=> '%sNapsauttamalla tätä linkkiä käyttämiesi kuvakkeiden tiedot pakataan <samp>icons.pak</samp>-tiedostoon, jonka avulla voit luoda latauksen jälkeen <samp>.zip</samp>- tai <samp>.tgz</samp>-tiedoston, jossa on kaikki kuvakkeesi ja tämä <samp>icons.pak</samp>-asetustiedosto%s.',
+	'EXPORT_ICONS_EXPLAIN'		=> '%sKun napsautat tätä linkkiä, asennettujen kuvakkeiden asetukset pakataan <samp>icons.pak</samp>-tiedostoon, jonka avulla voit luoda latauksen jälkeen <samp>.zip</samp>- tai <samp>.tgz</samp>-tiedoston, jossa on kaikki kuvakkeesi ja tämä <samp>icons.pak</samp>-asetustiedosto%s.',
 	'EXPORT_SMILIES'			=> 'Vie ja lataa smilies.pak',
-	'EXPORT_SMILIES_EXPLAIN'	=> '%sNapsauttamalla tätä linkkiä käyttämiesi hymiöiden tiedot pakataan <samp>smilies.pak</samp>-tiedostoon, jonka avulla voit luoda latauksen jälkeen <samp>.zip</samp>- tai <samp>.tgz</samp>-tiedoston, jossa on kaikki hymiösi ja tämä <samp>smilies.pak</samp>-asetustiedosto%s.',
+	'EXPORT_SMILIES_EXPLAIN'	=> '%sKun napsautat tätä linkkiä, asennettujen hymiöiden asetukset pakataan <samp>smilies.pak</samp>-tiedostoon, jonka avulla voit luoda latauksen jälkeen <samp>.zip</samp>- tai <samp>.tgz</samp>-tiedoston, jossa on kaikki hymiösi ja tämä <samp>smilies.pak</samp>-asetustiedosto%s.',
 
 	'FIRST'			=> 'Ensimmäinen',
 
@@ -241,17 +241,17 @@ $lang = array_merge($lang, array(
 	'MUST_SELECT_RANK'		=> 'Valitse arvonimi.',
 
 	'NO_ASSIGNED_RANK'		=> 'Erityistä arvonimeä ei ole annettu.',
-	'NO_RANK_TITLE'			=> 'Et ole antanut arvonimelle otsikkoa.',
+	'NO_RANK_TITLE'			=> 'Et ole antanut arvonimeä.',
 	'NO_UPDATE_RANKS'		=> 'Arvonimen poisto onnistui, mutta käyttäjiä, joilla tämä oli käytössä, ei ole päivitetty. Näiden käyttäjien arvonimi täytyy muuttaa manuaalisesti.',
 
 	'RANK_ADDED'			=> 'Arvonimi on lisätty.',
 	'RANK_IMAGE'			=> 'Arvonimen kuva',
 	'RANK_IMAGE_EXPLAIN'	=> 'Anna pieni kuvake arvonimelle. Kuvan polku on suhteessa phpBB:n juurihakemistoon.',
 	'RANK_IMAGE_IN_USE'		=> '(Käytössä)',
-	'RANK_MINIMUM'			=> 'Vähimmäismäärä viestejä',
+	'RANK_MINIMUM'			=> 'Viestien vähimmäismäärä',
 	'RANK_REMOVED'			=> 'Arvonimi on poistettu.',
 	'RANK_SPECIAL'			=> 'Aseta erityiseksi arvonimeksi',
-	'RANK_TITLE'			=> 'Arvonimen otsikko',
+	'RANK_TITLE'			=> 'Arvonimi',
 	'RANK_UPDATED'			=> 'Arvonimi on päivitetty.',
 ));
 
@@ -287,15 +287,15 @@ $lang = array_merge($lang, array(
 	'NO_REMOVE_DEFAULT_REASON'	=> 'Et voi poistaa oletussyytä ”Muu syy”.',
 
 	'REASON_ADD'				=> 'Lisää raportin/hylkäyksen syy',
-	'REASON_ADDED'				=> 'Raportin ja hylkäyksen syy on lisätty.',
+	'REASON_ADDED'				=> 'Raportin/hylkäyksen syy on lisätty.',
 	'REASON_ALREADY_EXIST'		=> 'Tämänniminen syy on jo olemassa. Anna syylle toinen otsikko.',
 	'REASON_DESCRIPTION'		=> 'Syyn kuvaus',
-	'REASON_DESC_TRANSLATED'	=> 'Näytettävän syyn kuvaus',
+	'REASON_DESC_TRANSLATED'	=> 'Näytettävä syyn kuvaus',
 	'REASON_EDIT'				=> 'Muokkaa raportin/hylkäyksen syytä',
 	'REASON_EDIT_EXPLAIN'		=> 'Täällä voit lisätä tai muokata syitä. Jos tästä syystä on olemassa lokalisoitu versio, sitä käytetään tämän tilalla.',
 	'REASON_REMOVED'			=> 'Raportin ja hylkäyksen syy on poistettu.',
 	'REASON_TITLE'				=> 'Syyn otsikko',
-	'REASON_TITLE_TRANSLATED'	=> 'Näkyvissä oleva otsikko syylle',
+	'REASON_TITLE_TRANSLATED'	=> 'Näytettävä syyn otsikko',
 	'REASON_UPDATED'			=> 'Raportin ja hylkäyksen syy on päivitetty.',
 
 	'USED_IN_REPORTS'		=> 'Käytetty raporteissa',

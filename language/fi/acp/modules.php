@@ -61,7 +61,7 @@ $lang = array_merge($lang, array(
 	'MODULE_DELETED'			=> 'Moduuli on poistettu.',
 	'MODULE_DISPLAYED'			=> 'Näytä moduuli',
 	'MODULE_DISPLAYED_EXPLAIN'	=> 'Jos et halua näyttää tätä moduulia, mutta haluat silti käyttää sitä, valitse tähän ”Ei”.',
-	'MODULE_EDITED'				=> 'Moduulin muokkaus onnistui.',
+	'MODULE_EDITED'				=> 'Moduulia on muokattu.',
 	'MODULE_ENABLED'			=> 'Moduuli on käytössä',
 	'MODULE_LANGNAME'			=> 'Moduulin kielinimi',
 	'MODULE_LANGNAME_EXPLAIN'	=> 'Anna moduulin näytettävä nimi. Käytä kielitiedoston vakiota, jos haluat käyttää kielitiedostossa olevaa nimeä.',
@@ -69,7 +69,7 @@ $lang = array_merge($lang, array(
 
 	'NO_CATEGORY_TO_MODULE'	=> 'Kategoriaa ei voi muuttaa moduuliksi. Poista tai siirrä kaikki sen alakohteet, ennen kuin yrität uudelleen.',
 	'NO_MODULE'				=> 'Moduulia ei löytynyt.',
-	'NO_MODULE_ID'			=> 'Moduulin tunnistetta ei ole määritelty.',
+	'NO_MODULE_ID'			=> 'Moduulin ID:tä ei ole määritelty.',
 	'NO_MODULE_LANGNAME'	=> 'Moduulin kielinimeä ei ole määritetty.',
 	'NO_PARENT'				=> 'Ei isäntämoduulia',
 

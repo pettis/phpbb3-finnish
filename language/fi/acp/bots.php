@@ -36,7 +36,7 @@ if (empty($lang) || !is_array($lang))
 // Bot settings
 $lang = array_merge($lang, array(
 	'BOTS'				=> 'Hallitse botteja',
-	'BOTS_EXPLAIN'		=> '”Botit”, ”spiderit” ja ”ryömijät” ovat automaattisia ohjelmia, jotka vierailevat sivustollasi. Hakukoneet käyttävät niitä yleensä omien tietokantojensa päivittämiseen. Botit eivät välttämättä osaa käyttää istuntoja oikein, joten ne voivat vääristää käyttäjien määrää, kuormittaa palvelinta ja joissain tapauksissa jopa epäonnistua sivuston indeksoinnissa. Täällä voit määrittää niille erityisen käyttäjätyypin näiden ongelmien ratkaisemiseksi.',
+	'BOTS_EXPLAIN'		=> '”Botit”, ”hakurobotit” ja ”indeksointirobotit” ovat automaattisia ohjelmia, joita hakukoneet yleensä käyttävät tietokantojensa päivittämiseen. Botit eivät välttämättä osaa käyttää istuntoja oikein, joten ne voivat vääristää käyttäjien määrää, kuormittaa palvelinta ja joissain tapauksissa jopa epäonnistua sivuston indeksoinnissa. Täällä voit määrittää niille erityisen käyttäjätyypin näiden ongelmien ratkaisemiseksi.',
 	'BOT_ACTIVATE'		=> 'Ota käyttöön',
 	'BOT_ACTIVE'		=> 'Botti on käytössä',
 	'BOT_ADD'			=> 'Lisää botti',
@@ -67,6 +67,6 @@ $lang = array_merge($lang, array(
 	'ERR_BOT_NO_MATCHES'		=> 'Anna ainakin yksi IP tai merkkijono, josta botti voidaan tunnistaa.',
 	'ERR_BOT_NO_NAME'			=> 'Anna botille nimi.',
 
-	'NO_BOT'		=> 'Antamallasi tunnisteella ei löytynyt botteja.',
+	'NO_BOT'		=> 'Antamallasi ID:llä ei löytynyt bottia.',
 	'NO_BOT_GROUP'	=> 'Bottien erityisryhmää ei löytynyt.',
 ));

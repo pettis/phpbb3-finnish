@@ -52,7 +52,7 @@ $lang = array_merge($lang, array(
 	'CANNOT_REMOVE_ANONYMOUS'		=> 'Et voi poistaa vierailijatiliä.',
 	'CANNOT_REMOVE_FOUNDER'			=> 'Et voi poistaa perustajien tilejä.',
 	'CANNOT_REMOVE_YOURSELF'		=> 'Et voi poistaa omaa tiliäsi.',
-	'CANNOT_SET_FOUNDER_IGNORED'	=> 'Et voi korottaa huomioimattomia käyttäjiä perustajiksi.',
+	'CANNOT_SET_FOUNDER_IGNORED'	=> 'Et voi korottaa ohitettavia käyttäjiä perustajiksi.',
 	'CANNOT_SET_FOUNDER_INACTIVE'	=> 'Käyttäjä täytyy aktivoida, ennen kuin hänet voidaan korottaa perustajaksi. Vain aktivoidut käyttäjät voidaan korottaa perustajaksi.',
 	'CONFIRM_EMAIL_EXPLAIN'			=> 'Tätä tarvitaan vain, jos vaihdat käyttäjän sähköpostiosoitetta.',
 
@@ -76,7 +76,7 @@ $lang = array_merge($lang, array(
 
 	'MOVE_POSTS_EXPLAIN'	=> 'Valitse keskustelualue, johon haluat siirtää kaikki käyttäjän lähettämät viestit.',
 
-	'NO_SPECIAL_RANK'		=> 'Ei arvonimeä määriteltynä',
+	'NO_SPECIAL_RANK'		=> 'Erityistä arvonimeä ei ole annettu',
 	'NO_WARNINGS'			=> 'Ei varoituksia.',
 	'NOT_MANAGE_FOUNDER'	=> 'Yritit hallita käyttäjää, jolla on perustajan asema. Vain perustajat voivat hallita toisia perustajia.',
 

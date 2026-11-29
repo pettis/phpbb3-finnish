@@ -38,7 +38,7 @@ $lang = array_merge($lang, array(
 	'ACP_MASS_EMAIL_EXPLAIN'		=> 'Täältä voit lähettää sähköpostiviestin joko kaikille käyttäjille tai kaikille tietyn ryhmän käyttäjille, <strong>joilla on joukkosähköpostien vastaanotto otettu käyttöön</strong>. Viesti lähetetään annettuun ylläpidon sähköpostiosoitteeseen, ja kaikki vastaanottajat saavat siitä piilokopion (BCC). Oletuksena yhteen sähköpostiin sisällytetään vain 20 vastaanottajaa, ja jos vastaanottajia on enemmän, lähetetään useampi sähköposti. Jos lähetät viestin suurelle joukolle, odota rauhassa lähetyksen jälkeen äläkä keskeytä sivun latautumista. Joukkosähköpostin lähettäminen kestää normaalisti pitkään, ja saat ilmoituksen, kun toiminto on valmis.',
 	'ALL_USERS'						=> 'Kaikki käyttäjät',
 
-	'COMPOSE'				=> 'Luo uusi',
+	'COMPOSE'				=> 'Kirjoita',
 
 	'EMAIL_SEND_ERROR'		=> 'Sähköpostin lähetyksessä tapahtui yksi tai useampi virhe. Tarkista tarkemmat virheilmoitukset %svirheiden lokista%s.',
 	'EMAIL_SENT'			=> 'Viestisi on lähetetty.',

@@ -36,7 +36,7 @@ if (empty($lang) || !is_array($lang))
 // Database Backup/Restore
 $lang = array_merge($lang, array(
 	'ACP_BACKUP_EXPLAIN'	=> 'Täällä voit varmuuskopioida kaikki phpBB:hen liittyvät tiedot. Varmuuskopio tallennetaan palvelimelle <samp>store/</samp>-hakemistoon. Palvelimen asetuksista riippuen voit ehkä pakata tiedoston usealla eri tavalla.',
-	'ACP_RESTORE_EXPLAIN'	=> 'Tämä palauttaa kaikki phpBB:n taulut varmuuskopion sisältävästä tiedostosta. Jos palvelin tukee sitä, voit käyttää gzip- tai bzip2-pakattua tekstitiedostoa ja se puretaan automaattisesti. <strong>VAROITUS</strong> Varmuuskopion palautus korvaa kaikki olemassa olevat tiedot. Palautus saattaa kestää pitkän aikaa. Älä poistu tältä sivulta, ennen kuin varmuuskopio on palautettu kokonaan. Varmuuskopiot tallennetaan <samp>store/</samp>-kansioon, ja niiden oletetaan olevan phpBB:n oman varmuuskopiotoiminnon luomia. Muulla tavalla luodut varmuuskopiot eivät välttämättä toimi.',
+	'ACP_RESTORE_EXPLAIN'	=> 'Tämä palauttaa kaikki phpBB:n taulut varmuuskopion sisältävästä tiedostosta. Jos palvelin tukee sitä, voit käyttää gzip- tai bzip2-pakattua tekstitiedostoa ja se puretaan automaattisesti. <strong>VAROITUS</strong> Varmuuskopion palautus korvaa kaikki olemassa olevat tiedot. Palautus saattaa kestää pitkän aikaa. Älä poistu tältä sivulta, ennen kuin varmuuskopio on palautettu kokonaan. Varmuuskopiot tallennetaan <samp>store/</samp>-hakemistoon, ja niiden oletetaan olevan phpBB:n oman varmuuskopiotoiminnon luomia. Muulla tavalla luodut varmuuskopiot eivät välttämättä toimi.',
 
 	'BACKUP_DELETE'			=> 'Varmuuskopion sisältävä tiedosto on poistettu.',
 	'BACKUP_INVALID'		=> 'Valitsemasi varmuuskopiotiedosto ei kelpaa.',
@@ -53,7 +53,7 @@ $lang = array_merge($lang, array(
 	'DOWNLOAD_BACKUP'	=> 'Lataa varmuuskopio tietokoneellesi',
 
 	'FILE_TYPE'			=> 'Tiedoston tyyppi',
-	'FILE_WRITE_FAIL'	=> 'Paikalliseen tallennuskansioon kirjoittaminen epäonnistui.',
+	'FILE_WRITE_FAIL'	=> 'Tiedoston kirjoittaminen tallennushakemistoon epäonnistui.',
 	'FULL_BACKUP'		=> 'Täysi',
 
 	'RESTORE_FAILURE'		=> 'Varmuuskopion sisältävä tiedosto saattaa olla vioittunut.',
@@ -63,7 +63,7 @@ $lang = array_merge($lang, array(
 
 	'SELECT_ALL'			=> 'Valitse kaikki',
 	'SELECT_FILE'			=> 'Valitse tiedosto',
-	'START_BACKUP'			=> 'Aloita varmuuskopio',
+	'START_BACKUP'			=> 'Aloita varmuuskopiointi',
 	'START_RESTORE'			=> 'Aloita palautus',
 	'STORE_AND_DOWNLOAD'	=> 'Tallenna ja lataa',
 	'STORE_LOCAL'			=> 'Tallenna tiedosto palvelimelle',

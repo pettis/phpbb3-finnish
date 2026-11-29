@@ -68,7 +68,7 @@ $lang = array_merge($lang, array(
 
 	'MAKE_ANNOUNCE'				=> 'Muuta tiedotteeksi',
 	'MAKE_GLOBAL'				=> 'Muuta yleistiedotteeksi',
-	'MAKE_NORMAL'				=> 'Muuta normaaliksi viestiketjuksi',
+	'MAKE_NORMAL'				=> 'Muuta tavalliseksi viestiketjuksi',
 	'MAKE_STICKY'				=> 'Muuta kiinnitetyksi',
 	'MAX_OPTIONS_SELECT'		=> array(
 		1	=> 'Voit valita <strong>%d</strong> vaihtoehdon',

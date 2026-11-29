@@ -150,7 +150,7 @@ $lang = array_merge($lang, array(
 	'CLI_THUMBNAIL_GENERATED'	=> '%1$s (%2$s) luotu.',
 	'CLI_THUMBNAIL_GENERATING'	=> 'Luodaan pienoiskuvia',
 	'CLI_THUMBNAIL_GENERATING_DONE'	=> 'Kaikki pienoiskuvat luotu.',
-	'CLI_THUMBNAIL_DELETING_DONE'	=> 'Kaikki pienoiskuvat poistettu.',
+	'CLI_THUMBNAIL_DELETING_DONE'	=> 'Kaikki pienoiskuvat on poistettu.',
 
 	'CLI_THUMBNAIL_NOTHING_TO_GENERATE'	=> 'Ei luotavia pienoiskuvia.',
 	'CLI_THUMBNAIL_NOTHING_TO_DELETE'	=> 'Ei poistettavia pienoiskuvia.',

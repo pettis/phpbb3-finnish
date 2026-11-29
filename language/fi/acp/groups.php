@@ -126,7 +126,7 @@ $lang = array_merge($lang, array(
 	'NO_PERMISSIONS'			=> 'Älä kopioi oikeuksia',
 	'NO_USERS'					=> 'Et antanut yhtään käyttäjää.',
 	'NO_USERS_ADDED'			=> 'Yhtään käyttäjää ei lisätty ryhmään.',
-	'NO_VALID_USERS'			=> 'Et ole antanut yhtään soveliasta käyttäjää tälle toiminnolle.',
+	'NO_VALID_USERS'			=> 'Et ole antanut yhtään käyttäjää, jolle toiminnon voi tehdä.',
 
 	'PENDING_MEMBERS'			=> 'Odottaa',
 

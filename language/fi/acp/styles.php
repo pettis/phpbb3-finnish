@@ -55,7 +55,7 @@ $lang = array_merge($lang, [
 	'NO_MATCHING_STYLES_FOUND'					=> 'Hakuasi vastaavia tyylejä ei löytynyt.',
 	'NO_UNINSTALLED_STYLE'						=> 'Asentamattomia tyylejä ei löytynyt.',
 
-	'PURGED_CACHE'								=> 'Välimuisti tyhjennetty.',
+	'PURGED_CACHE'								=> 'Välimuisti on tyhjennetty.',
 
 	'REQUIRES_STYLE'							=> 'Tämä tyyli edellyttää, että tyyli ”%s” on asennettu.',
 

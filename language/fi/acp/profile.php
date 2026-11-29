@@ -43,7 +43,7 @@ $lang = array_merge($lang, array(
 	'ALPHA_PUNCTUATION'		=> 'Kirjaimet a–z, numerot, pilkut, pisteet, alaviivat ja yhdysmerkit; ensimmäisenä kirjain',
 	'ALWAYS_TODAY'			=> 'Aina nykyinen päivämäärä',
 
-	'BOOL_ENTRIES_EXPLAIN'	=> 'Lisää vaihtoehdot nyt',
+	'BOOL_ENTRIES_EXPLAIN'	=> 'Anna vaihtoehdot nyt',
 	'BOOL_TYPE_EXPLAIN'		=> 'Määrittele tyyppi, joko valintaruutu tai valintanapit. Valintaruutu näytetään vain, jos se on valittu kyseisen käyttäjän kohdalla. Siinä tapauksessa <strong>toista</strong> kielivalintaa käytetään. Valintanapit näkyvät arvostaan riippumatta.',
 
 	'CHANGED_PROFILE_FIELD'		=> 'Profiilikenttä on muutettu.',
@@ -70,18 +70,18 @@ $lang = array_merge($lang, array(
 	'DISPLAY_ON_MEMBERLIST'			=> 'Näytä jäsenlistassa',
 	'DISPLAY_ON_MEMBERLIST_EXPLAIN'	=> 'Jos tämä vaihtoehto on käytössä, kenttä näytetään käyttäjien riveillä jäsenlistassa.',
 	'DISPLAY_ON_PM'					=> 'Näytä yksityisviesteissä',
-	'DISPLAY_ON_PM_EXPLAIN'			=> 'Jos tämä vaihtoehto on käytössä, kenttä näytetään yksityisviestinäkymän pienessä profiilissa.',
+	'DISPLAY_ON_PM_EXPLAIN'			=> 'Jos tämä vaihtoehto on käytössä, kenttä näytetään yksityisviestinäkymän miniprofiilissa.',
 	'DISPLAY_ON_VT'					=> 'Näytä viestiketjun sivulla',
-	'DISPLAY_ON_VT_EXPLAIN'			=> 'Jos tämä vaihtoehto on käytössä, kenttä näytetään viestiketjun sivulla pienessä profiilissa.',
+	'DISPLAY_ON_VT_EXPLAIN'			=> 'Jos tämä vaihtoehto on käytössä, kenttä näytetään viestiketjun sivulla miniprofiilissa.',
 	'DISPLAY_PROFILE_FIELD'			=> 'Näytä kenttä julkisesti profiilissa',
 	'DISPLAY_PROFILE_FIELD_EXPLAIN'	=> 'Profiilikenttä näytetään kaikissa paikoissa, jotka kuormituksen asetukset sallivat. Jos tämä asetetaan arvoon ”Ei”, kenttä piilotetaan viestiketjun sivuilta, profiileista ja jäsenlistasta.',
-	'DROPDOWN_ENTRIES_EXPLAIN'		=> 'Syötä vaihtoehdot nyt, jokainen omalle rivilleen.',
+	'DROPDOWN_ENTRIES_EXPLAIN'		=> 'Anna vaihtoehdot nyt, jokainen omalle rivilleen.',
 
 	'EDIT_DROPDOWN_LANG_EXPLAIN'	=> 'Huomaa, että voit muuttaa vaihtoehtojen tekstejä ja lisätä uusia vaihtoehtoja loppuun. Ei ole suositeltavaa lisätä uusia vaihtoehtoja jo käytössä olevien vaihtoehtojen väliin. Tämä voi aiheuttaa väärien vaihtoehtojen asettamisen käyttäjälle. Tämä voi tapahtua myös, jos poistat välissä olevia vaihtoehtoja. Vaihtoehtojen poistaminen lopusta muuttaa tämän valinnan tehneiden käyttäjien valinnan takaisin oletusarvoksi.',
 	'EMPTY_FIELD_IDENT'				=> 'Anna kentän tunniste',
 	'EMPTY_USER_FIELD_NAME'			=> 'Anna kentän nimi/otsikko',
 	'ENTRIES'						=> 'Vaihtoehdot',
-	'EVERYTHING_OK'					=> 'Kaikki OK',
+	'EVERYTHING_OK'					=> 'Kaikki kunnossa',
 
 	'FIELD_BOOL'				=> 'Totuusarvo (Kyllä/Ei)',
 	'FIELD_CONTACT_DESC'		=> 'Yhteyden kuvaus',
@@ -159,8 +159,8 @@ $lang = array_merge($lang, array(
 	'STEP_2_TITLE_EDIT'				=> 'Kenttätyypin asetukset',
 	'STEP_3_EXPLAIN_CREATE'			=> 'Koska keskustelufoorumillesi on asennettu useampi kuin yksi kielipaketti, sinun tulee täyttää myös muiden kielten versiot. Jos et täytä niitä, tälle mukautetulle profiilikentälle käytetään oletuskielen asetusta. Voit täyttää loput kielet myös myöhemmin.',
 	'STEP_3_EXPLAIN_EDIT'			=> 'Koska keskustelufoorumillesi on asennettu useampi kuin yksi kielipaketti, voit nyt muuttaa tai lisätä myös muiden kielten versiot. Jos et lisää niitä, tälle mukautetulle profiilikentälle käytetään oletuskielen asetusta.',
-	'STEP_3_TITLE_CREATE'			=> 'Jäljellä olevat kielet',
-	'STEP_3_TITLE_EDIT'				=> 'Kielen määritelmät',
+	'STEP_3_TITLE_CREATE'			=> 'Jäljellä olevat kielimääritykset',
+	'STEP_3_TITLE_EDIT'				=> 'Kielimääritykset',
 	'STRING_DEFAULT_VALUE_EXPLAIN'	=> 'Anna oletusfraasi, joka näytetään käyttäjälle, tai jätä kenttä tyhjäksi, jos haluat sen olevan aluksi tyhjä.',
 
 	'TEXT_DEFAULT_VALUE_EXPLAIN'	=> 'Anna oletusteksti, joka näytetään käyttäjälle, tai jätä kenttä tyhjäksi, jos haluat sen olevan aluksi tyhjä.',
