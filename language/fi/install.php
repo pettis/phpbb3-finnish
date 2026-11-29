@@ -94,14 +94,14 @@ $lang = array_merge($lang, array(
 	'FILE_NOT_WRITABLE_EXPLAIN_OPTIONAL'	=> 'On suositeltavaa, että tiedostoon %1$s voi kirjoittaa, jotta keskustelufoorumin käyttökokemus olisi parempi.',
 
 	'DIRECTORY_NOT_EXISTS'						=> 'Hakemistoa ei löydy',
-	'DIRECTORY_NOT_EXISTS_EXPLAIN'				=> 'Asentaaksesi phpBB:n, hakemisto %1$s tulee olla olemassa',
+	'DIRECTORY_NOT_EXISTS_EXPLAIN'				=> 'Asentaaksesi phpBB:n, hakemisto %1$s tulee olla olemassa.',
 	'DIRECTORY_NOT_EXISTS_EXPLAIN_OPTIONAL'		=> 'On suositeltavaa, että hakemisto %1$s on olemassa, jotta keskustelufoorumin käyttökokemus olisi parempi.',
 	'DIRECTORY_NOT_WRITABLE'					=> 'Hakemistoon ei voida kirjoittaa',
 	'DIRECTORY_NOT_WRITABLE_EXPLAIN'			=> 'Jotta phpBB voidaan asentaa, hakemistoon %1$s tulee voida kirjoittaa.',
 	'DIRECTORY_NOT_WRITABLE_EXPLAIN_OPTIONAL'	=> 'On suositeltavaa, että hakemistoon %1$s voi kirjoittaa, jotta keskustelufoorumin käyttökokemus olisi parempi.',
 
 	// Server requirements
-	'PHP_VERSION_REQD'					=> 'PHP versio',
+	'PHP_VERSION_REQD'					=> 'PHP-versio',
 	'PHP_VERSION_REQD_EXPLAIN'			=> 'phpBB tarvitsee PHP-version 7.2.0 tai uudempi.',
 	'PHP_GETIMAGESIZE_SUPPORT'			=> 'PHP:n getimagesize() -funktio tarvitaan',
 	'PHP_GETIMAGESIZE_SUPPORT_EXPLAIN'	=> 'Jotta phpBB toimisi oikein, getimagesize funktion tulee olla käytettävissä.',
@@ -315,7 +315,7 @@ $lang = array_merge($lang, array(
 	'MODULE_NOT_FOUND_DESCRIPTION'	=> 'Moduulia ei löytynyt, koska palvelua %s ei ole määritetty.',
 
 	'TASK_NOT_FOUND'				=> 'Tehtävää ei löytynyt',
-	'TASK_NOT_FOUND_DESCRIPTION'	=> 'Tehtävää ei löytynyt, koska palvelu  %s on määrittelemätön.',
+	'TASK_NOT_FOUND_DESCRIPTION'	=> 'Tehtävää ei löytynyt, koska palvelu %s on määrittelemätön.',
 
 	'SKIP_MODULE'	=> 'Ohita moduuli “%s”',
 	'SKIP_TASK'		=> 'Ohita tehtävä “%s”',
@@ -490,7 +490,7 @@ $lang = array_merge($lang, array(
 	// Common converter messages
 	'CONVERT_NOT_EXIST'			=> 'Valitsemaasi muuntajaa ei ole.',
 	'DEV_NO_TEST_FILE'			=> 'Muuntajassa ei ole määritelty arvoa test_file-muuttujalle. Mikäli olet tämän muuntajan käyttäjä, sinun ei pitäisi nähdä tätä ilmoitusta. Ole hyvä ja raportoi tämä virhe muuntajan kehittäjälle. Mikäli olet kehittänyt tämän muuntajan, sinun tulee antaa lähdefoorumin tiedoston nimi, jotta voimme tarkistaa hakemiston polun.',
-	'COULD_NOT_FIND_PATH'		=> 'Edellisen keskustelufoorumisi polkua ei löytynyt. Tarkista asetuksesi ja yritä uudelleen.<br />» Määrittelemäsi polku oli %s',
+	'COULD_NOT_FIND_PATH'		=> 'Edellisen keskustelufoorumisi polkua ei löytynyt. Tarkista asetuksesi ja yritä uudelleen.<br />» %s oli määritetty lähdepoluksi.',
 	'CONFIG_PHPBB_EMPTY'		=> 'phpBB3-asetusten muuttujan “%s” arvo on tyhjä.',
 
 	'MAKE_FOLDER_WRITABLE'		=> 'Varmista, että tämä hakemisto on olemassa palvelimella, ja että siihen voidaan kirjoittaa, yritä sen jälkeen uudelleen:<br />»<strong>%s</strong>.',

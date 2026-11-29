@@ -66,7 +66,7 @@ $lang = array_merge($lang, array(
 
 	'LENGTH_BAN_INVALID'		=> 'Päivämäärän tulee olla <kbd>VVVV-KK-PP</kbd>-muodossa.',
 
-	'OPTIONS_BANNED'			=> 'porttikiellossa',
+	'OPTIONS_BANNED'			=> 'Porttikiellossa',
 	'OPTIONS_EXCLUDED'			=> 'Jätetty huomiotta',
 
 	'PERMANENT'		=> 'Pysyvä',

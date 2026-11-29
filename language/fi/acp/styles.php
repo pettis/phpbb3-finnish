@@ -53,7 +53,7 @@ $lang = array_merge($lang, [
 	'INVALID_STYLE_ID'							=> 'Tyyli ID ei kelpaa.',
 
 	'NO_MATCHING_STYLES_FOUND'					=> 'Ei löydy etsimääsi tyyliä.',
-	'NO_UNINSTALLED_STYLE'						=> 'En löytänyt asentamattomia tyylejä',
+	'NO_UNINSTALLED_STYLE'						=> 'En löytänyt asentamattomia tyylejä.',
 
 	'PURGED_CACHE'								=> 'Välimuisti tyhjennetty.',
 
@@ -65,8 +65,8 @@ $lang = array_merge($lang, [
 	'STYLE_DEFAULT'								=> 'Aseta oletustyyliksi',
 	'STYLE_DEFAULT_CHANGE_INACTIVE'				=> 'Tyyli täytyy ensin ottaa käyttöön, ennen kuin sen voi asettaa oletustyyliksi.',
 	'STYLE_ERR_INVALID_PARENT'					=> 'Päätyyli ei kelpaa.',
-	'STYLE_ERR_NAME_EXIST'						=> 'Tämän niminen tyyli on jo olemassa',
-	'STYLE_ERR_STYLE_NAME'						=> 'Sinun täytyy antaa nimi tälle tyylille',
+	'STYLE_ERR_NAME_EXIST'						=> 'Tämän niminen tyyli on jo olemassa.',
+	'STYLE_ERR_STYLE_NAME'						=> 'Sinun täytyy antaa nimi tälle tyylille.',
 	'STYLE_INSTALLED'							=> 'Tyyli "%s" on asennettu.',
 	'STYLE_INSTALLED_RETURN_INSTALLED_STYLES'	=> 'Palaa asennettujen tyylien listaan',
 	'STYLE_INSTALLED_RETURN_UNINSTALLED_STYLES'	=> 'Asenna lisää tyylejä',

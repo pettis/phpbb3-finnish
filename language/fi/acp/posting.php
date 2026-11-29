@@ -42,12 +42,12 @@ $lang = array_merge($lang, array(
 	'BBCODE_DANGER'				=> 'BBCode, jota yrität lisätä, vaikuttaa turvattomalta. Jos BBCode käyttää {TEXT}-merkkiä arkaluonteisessa yhteydessä, kokeile rajoittavampaa tyyppiä. Jatka vain, jos ymmärrät riskit.',
 	'BBCODE_DANGER_PROCEED'		=> 'Jatka', //'I understand the risk',
 
-	'BBCODE_ADDED'				=> 'Uusi BBCode-tagi on lisätty',
-	'BBCODE_EDITED'				=> 'BBCode-tagia on muokattu',
+	'BBCODE_ADDED'				=> 'Uusi BBCode-tagi on lisätty.',
+	'BBCODE_EDITED'				=> 'BBCode-tagia on muokattu.',
 	'BBCODE_DELETED'			=> 'BBCode-tagia on poistettu.',
-	'BBCODE_NOT_EXIST'			=> 'Antamasi BBCode-tagia ei ole olemassa',
+	'BBCODE_NOT_EXIST'			=> 'Antamasi BBCode-tagia ei ole olemassa.',
 	'BBCODE_HELPLINE'			=> 'Apurivi',
-	'BBCODE_HELPLINE_EXPLAIN'	=> 'Tässä kentässä on selitys, kun hiiri on BBCode-tagin päällä',
+	'BBCODE_HELPLINE_EXPLAIN'	=> 'Tässä kentässä on selitys, kun hiiri on BBCode-tagin päällä.',
 	'BBCODE_HELPLINE_TEXT'		=> 'Apurivin teksti',
 	'BBCODE_HELPLINE_TOO_LONG'	=> 'Antamasi apurivi on liian pitkä.',
 
@@ -59,7 +59,7 @@ $lang = array_merge($lang, array(
 	'BBCODE_TAG_DEF_TOO_LONG'	=> 'Tagille antamasi kuvaus on liian pitkä. Ole hyvä ja lyhennä sitä.',
 	'BBCODE_USAGE'				=> 'BBCoden käyttö',
 	'BBCODE_USAGE_EXAMPLE'		=> '[highlight={COLOR}]{TEXT}[/highlight]<br /><br />[font={SIMPLETEXT1}]{SIMPLETEXT2}[/font]',
-	'BBCODE_USAGE_EXPLAIN'		=> 'Tässä määrittelet, kuinka BBCode otetaan käyttöön viesteissä. Vaihda jokainen muuttuja asiaankuuluvalla merkillä (%sKatso alhaalta%s)',
+	'BBCODE_USAGE_EXPLAIN'		=> 'Tässä määrittelet, kuinka BBCode otetaan käyttöön viesteissä. Vaihda jokainen muuttuja asiaankuuluvalla merkillä (%sKatso alhaalta%s).',
 
 	'EXAMPLE'						=> 'Esimerkki:',
 	'EXAMPLES'						=> 'Esimerkit:',
@@ -72,7 +72,7 @@ $lang = array_merge($lang, array(
 	'TOKENS'				=> 'Merkit',
 	'TOKENS_EXPLAIN'		=> 'Merkit ovat paikkamerkkejä käyttäjän syötteelle. Syöte hyväksytään vain, jos se vastaa vastaavaa määrittelyä. Voit tarvittaessa numeroida ne lisäämällä numeron viimeiseksi merkiksi aaltosulkeiden sisään, esim. {TEXT1}, {TEXT2}.<br /><br />HTML-korvauksessa voit käyttää myös mitä tahansa language/-hakemiston kielitiedostoissa olevaa merkkijonoa tähän tapaan: {L_<em>&lt;STRINGNAME&gt;</em>}, missä <em>&lt;STRINGNAME&gt;</em> on sen käännetyn merkkijonon nimi, jonka haluat lisätä. Esimerkiksi {L_WROTE} näytetään muodossa ”kirjoitti” tai käyttäjän kielen mukaisena käännöksenä.<br /><br /><strong>Huomaa, että mukautetun BBCoden kanssa voi käyttää vain alapuolella lueteltuja merkkejä.</strong>',
 	'TOKEN_DEFINITION'		=> 'Mikähän se voisi olla?',
-	'TOO_MANY_BBCODES'		=> 'Et voi lisätä uutta BBCodea. Ole hyvä ja poista yksi tai useampi BBCode ja yritä uudelleen',
+	'TOO_MANY_BBCODES'		=> 'Et voi lisätä uutta BBCodea. Ole hyvä ja poista yksi tai useampi BBCode ja yritä uudelleen.',
 
 	'tokens'	=>	array(
 		'TEXT'			=> 'Mikä tahansa teksti, mukaan lukien vieraat kirjoitusmerkit, numerot jne.',
@@ -81,7 +81,7 @@ $lang = array_merge($lang, array(
 		'IDENTIFIER'	=> 'Latinalaisten aakkosten merkit (A-Z), numerot, tavuviiva ja alaviiva.',
 		'NUMBER'		=> 'Mikä tahansa numerosarja',
 		'EMAIL'			=> 'Kelvollinen sähköpostiosoite',
-		'URL'			=> 'Kelvollinen URL, joka käyttää mitä tahansa protokollaa (http, ftp, jne. ei voi käyttää JavaScript-haavoittuvuuksiin). Mikäli muuta ei ole annettu, "http://" on oletuksena',
+		'URL'			=> 'Kelvollinen URL, joka käyttää mitä tahansa protokollaa (http, ftp, jne. ei voi käyttää JavaScript-haavoittuvuuksiin). Mikäli muuta ei ole annettu, "http://" on oletuksena.',
 		'LOCAL_URL'		=> 'Paikallinen URL. URL tulee olla suhteessa viestiketjun sijaintiin ja siinä ei saa olla palvelimen nimeä tai protokollaa, koska linkkeihin lisätään automaattisesti “%s”',
 		'RELATIVE_URL'	=> 'Suhteellinen URL. Voit käyttää tätä täsmätäksesi osia URL:sta, mutta ole varovainen: Täysi URL on toimiva suhteellinen URL. Jos haluat käyttää suhteellisia URL:eja keskustelufoorumillasi, voit käyttää LOCAL_URL-muuttujaa.',
 		'COLOR'			=> 'HTML-väri voi olla numeerisessa muodossa <samp>#FF1234</samp> tai <a href="http://www.w3.org/TR/CSS21/syndata.html#value-def-color">CSS-värin arvona</a>, kuten <samp>fuchsia</samp> tai <samp>InactiveBorder</samp>',
@@ -114,9 +114,9 @@ $lang = array_merge($lang, array(
 
 	'CODE'						=> 'Koodi',
 	'CURRENT_ICONS'				=> 'Olemassaolevat kuvakkeet',
-	'CURRENT_ICONS_EXPLAIN'		=> 'Valitse mitä haluat tehdä jo asennettuna oleville kuvakkeille',
+	'CURRENT_ICONS_EXPLAIN'		=> 'Valitse mitä haluat tehdä jo asennettuna oleville kuvakkeille.',
 	'CURRENT_SMILIES'			=> 'Olemassaolevat hymiöt',
-	'CURRENT_SMILIES_EXPLAIN'	=> 'Valitse mitä haluat tehdä jo olemassaoleville hymiöille',
+	'CURRENT_SMILIES_EXPLAIN'	=> 'Valitse mitä haluat tehdä jo olemassaoleville hymiöille.',
 
 	'DISPLAY_ON_POSTING'		=> 'Näytä viestin lähetys sivulla',
 	'DISPLAY_POSTING'			=> 'Näytetään viestin lähetyssivulla',
@@ -128,7 +128,7 @@ $lang = array_merge($lang, array(
 	'EXPORT_ICONS'				=> 'Luo kuvakepaketti',
 	'EXPORT_ICONS_EXPLAIN'		=> '%sNapsauttamalla tätä linkkiä, käyttämiesi kuvakkeiden tiedot pakataan <samp>icons.pak</samp>-tiedostoon, jonka avulla voit luoda latauksen jälkeen <samp>.zip</samp>- tai <samp>.tgz</samp>-tiedoston, jossa on kaikki kuvakkeesi ja tämä <samp>icons.pak</samp>-konfigurointitiedosto%s.',
 	'EXPORT_SMILIES'			=> 'Luo hymiöpaketti',
-	'EXPORT_SMILIES_EXPLAIN'	=> '%sNapsauttamalla tätä linkkiä, käyttämiesi hymiöiden tiedot pakataan <samp>smilies.pak</samp>-tiedostoon, jonka avulla voit luoda latauksen jälkeen <samp>.zip</samp>- tai <samp>.tgz</samp>-tiedoston, jossa on kaikki hymiösi ja tämä <samp>smilies.pak</samp>-konfigurointitiedosto%s',
+	'EXPORT_SMILIES_EXPLAIN'	=> '%sNapsauttamalla tätä linkkiä, käyttämiesi hymiöiden tiedot pakataan <samp>smilies.pak</samp>-tiedostoon, jonka avulla voit luoda latauksen jälkeen <samp>.zip</samp>- tai <samp>.tgz</samp>-tiedoston, jossa on kaikki hymiösi ja tämä <samp>smilies.pak</samp>-konfigurointitiedosto%s.',
 
 	'FIRST'			=> 'Ensimmäinen',
 
@@ -149,7 +149,7 @@ $lang = array_merge($lang, array(
 	'ICONS_HEIGHT'			=> 'Kuvakkeen korkeus',
 	'ICONS_IMAGE'			=> 'Kuvakkeen kuva',
 	'ICONS_IMPORTED'		=> 'Kuvakepaketti on asennettu.',
-	'ICONS_IMPORT_SUCCESS'	=> 'Kuvakepaketin tuonti onnistui',
+	'ICONS_IMPORT_SUCCESS'	=> 'Kuvakepaketin tuonti onnistui.',
 	'ICONS_LOCATION'		=> 'Kuvakkeen sijainti',
 	'ICONS_NOT_DISPLAYED'	=> 'Näitä kuvakkeita ei näytetä viestin kirjoitussivulla',
 	'ICONS_ORDER'			=> 'Kuvakkeiden järjestys',
@@ -171,7 +171,7 @@ $lang = array_merge($lang, array(
 	'NO_SMILIES_EXPORT'	=> 'Sinulla ei ole hymiöitä, joista voisi luoda paketin.',
 	'NO_SMILIES_PAK'	=> 'Hymiöpaketteja ei löytynyt.',
 
-	'PAK_FILE_NOT_READABLE'		=> '<samp>.pak</samp>-tiedoston lukeminen epäonnistui',
+	'PAK_FILE_NOT_READABLE'		=> '<samp>.pak</samp>-tiedoston lukeminen epäonnistui.',
 
 	'REPLACE_MATCHES'	=> 'Korvaa vastaavuudet',
 
@@ -198,7 +198,7 @@ $lang = array_merge($lang, array(
 	'SMILIES_HEIGHT'			=> 'Hymiön korkeus',
 	'SMILIES_IMAGE'				=> 'Hymiön kuva',
 	'SMILIES_IMPORTED'			=> 'Hymiöpaketti on asennettu.',
-	'SMILIES_IMPORT_SUCCESS'	=> 'Hymiöpaketti on tuotu',
+	'SMILIES_IMPORT_SUCCESS'	=> 'Hymiöpaketti on tuotu.',
 	'SMILIES_LOCATION'			=> 'Hymiön sijainti',
 	'SMILIES_NOT_DISPLAYED'		=> 'Näitä hymiöitä ei näytetä viestin kirjoitussivulla',
 	'SMILIES_ORDER'				=> 'Hymiöiden järjestys',
@@ -219,18 +219,18 @@ $lang = array_merge($lang, array(
 	'ADD_WORD'				=> 'Lisää uusi sana',
 
 	'EDIT_WORD'		=> 'Muokkaa sanasensuuria',
-	'ENTER_WORD'	=> 'Sinun täytyy antaa sana ja sen korvaava sana',
+	'ENTER_WORD'	=> 'Sinun täytyy antaa sana ja sen korvaava sana.',
 
-	'NO_WORD'	=> 'Et ole valinnut sanaa muokattavaksi',
+	'NO_WORD'	=> 'Et ole valinnut sanaa muokattavaksi.',
 
 	'REPLACEMENT'	=> 'Korvaus',
 
 	'UPDATE_WORD'	=> 'Päivitä sanasensuuri',
 
 	'WORD'				=> 'Sana',
-	'WORD_ADDED'		=> 'Sanasensuuri on lisätty',
-	'WORD_REMOVED'		=> 'Valitsemasi sanasensuuri on poistettu',
-	'WORD_UPDATED'		=> 'Valitsemasi sanasensuuri on päivitetty',
+	'WORD_ADDED'		=> 'Sanasensuuri on lisätty.',
+	'WORD_REMOVED'		=> 'Valitsemasi sanasensuuri on poistettu.',
+	'WORD_UPDATED'		=> 'Valitsemasi sanasensuuri on päivitetty.',
 ));
 
 // Ranks
@@ -264,8 +264,8 @@ $lang = array_merge($lang, array(
 	'DELETE_DISALLOW_EXPLAIN'	=> 'Voit poistaa kielletyn käyttäjätunnuksen valitsemalla sen tästä listasta ja napsauttamalla Lähetä-painiketta.',
 	'DELETE_DISALLOW_TITLE'		=> 'Poista kielletty käyttäjätunnus',
 	'DISALLOWED_ALREADY'		=> 'Antamasi nimi on jo kielletty.',
-	'DISALLOWED_DELETED'		=> 'Kielletty käyttäjätunnus on poistettu',
-	'DISALLOW_SUCCESSFUL'		=> 'Kielletty käyttäjätunnus on lisätty',
+	'DISALLOWED_DELETED'		=> 'Kielletty käyttäjätunnus on poistettu.',
+	'DISALLOW_SUCCESSFUL'		=> 'Kielletty käyttäjätunnus on lisätty.',
 
 	'NO_DISALLOWED'				=> 'Ei kiellettyjä käyttäjätunnuksia',
 	'NO_USERNAME_SPECIFIED'		=> 'Et ole antanut käyttäjätunnusta muokattavaksi.',
@@ -277,26 +277,26 @@ $lang = array_merge($lang, array(
 	'ADD_NEW_REASON'		=> 'Lisää uusi syy',
 	'AVAILABLE_TITLES'		=> 'Saatavilla olevat lokalisoidut syiden otsikot',
 
-	'IS_NOT_TRANSLATED'			=> 'Tätä syytä <strong>ei</strong> ole lokalisoitu',
+	'IS_NOT_TRANSLATED'			=> 'Tätä syytä <strong>ei</strong> ole lokalisoitu.',
 	'IS_NOT_TRANSLATED_EXPLAIN'	=> 'Tätä syytä <strong>ei</strong> ole lokalisoitu. Jos haluat antaa lokalisoidun muodon, määritä oikea avain kielitiedostojen raporttien syiden osiosta.',
-	'IS_TRANSLATED'				=> 'Tämä syy on lokalisoitu',
+	'IS_TRANSLATED'				=> 'Tämä syy on lokalisoitu.',
 	'IS_TRANSLATED_EXPLAIN'		=> 'Tämä syy on lokalisoitu. Jos tässä antamasi otsikko on määritelty kielitiedostojen raporttien syiden osiossa, käytetään otsikon ja kuvauksen lokalisoitua muotoa.',
 
-	'NO_REASON'					=> 'Syytä ei löytynyt',
+	'NO_REASON'					=> 'Syytä ei löytynyt.',
 	'NO_REASON_INFO'			=> 'Sinun täytyy antaa otsikko ja kuvaus tälle syylle.',
 	'NO_REMOVE_DEFAULT_REASON'	=> 'Et voi poistaa tätä oletus syytä "Muu".',
 
 	'REASON_ADD'				=> 'Lisää raportin/hylkäyksen syy',
-	'REASON_ADDED'				=> 'Raportin ja hylkäyksen syy on lisätty',
+	'REASON_ADDED'				=> 'Raportin ja hylkäyksen syy on lisätty.',
 	'REASON_ALREADY_EXIST'		=> 'Tämänniminen syy on jo olemassa. Anna syylle toinen otsikko.',
 	'REASON_DESCRIPTION'		=> 'Syyn kuvaus',
 	'REASON_DESC_TRANSLATED'	=> 'Näytettävän syyn kuvaus',
 	'REASON_EDIT'				=> 'Muokkaa raportin/hylkäyksen syytä',
 	'REASON_EDIT_EXPLAIN'		=> 'Täällä voit lisätä tai muokata syitä. Mikäli tästä syystä on olemassa lokalisoitu versio, sitä käytetään tämän tilalla.',
-	'REASON_REMOVED'			=> 'Raportin ja hylkäyksen syy on poistettu',
+	'REASON_REMOVED'			=> 'Raportin ja hylkäyksen syy on poistettu.',
 	'REASON_TITLE'				=> 'Syyn otsikko',
 	'REASON_TITLE_TRANSLATED'	=> 'Näkyvissä oleva otsikko syylle',
-	'REASON_UPDATED'			=> 'Raportin ja hylkäyksen syy on päivitetty',
+	'REASON_UPDATED'			=> 'Raportin ja hylkäyksen syy on päivitetty.',
 
 	'USED_IN_REPORTS'		=> 'Käytetty raporteissa',
 ));

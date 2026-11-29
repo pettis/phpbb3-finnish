@@ -41,7 +41,7 @@ $lang = array_merge($lang, array(
 
 	'INSTALLED_LANGUAGE_PACKS'		=> 'Asennetut kielipaketit',
 
-	'LANGUAGE_DETAILS_UPDATED'			=> 'Kielen asetukset on päivitetty',
+	'LANGUAGE_DETAILS_UPDATED'			=> 'Kielen asetukset on päivitetty.',
 	'LANGUAGE_PACK_ALREADY_INSTALLED'	=> 'Tämä kielipaketti on jo asennettu.',
 	'LANGUAGE_PACK_DELETED'				=> 'Kielipaketti “%s” on poistettu. Tätä pakettia käyttäneet käyttäjät on asetettu käyttämään keskustelufoorumin oletuskieltä.',
 	'LANGUAGE_PACK_DETAILS'				=> 'Kielipaketin tiedot',
@@ -62,7 +62,7 @@ $lang = array_merge($lang, array(
 	'MISSING_LANG_VARIABLES'	=> 'Puuttuvat muuttujat',
 
 	'NO_FILE_SELECTED'				=> 'Et ole määritellyt kielitiedostoa.',
-	'NO_LANG_ID'					=> 'Et ole määritellyt kielipakettia',
+	'NO_LANG_ID'					=> 'Et ole määritellyt kielipakettia.',
 	'NO_REMOVE_DEFAULT_LANG'		=> 'Et voi poistaa oletuskielipakettia.<br />Jos haluat poistaa tämän kielipaketin, vaihda ensin keskustelufoorumisi oletuskieli.',
 	'NO_UNINSTALLED_LANGUAGE_PACKS'	=> 'Ei asentamattomia kielipaketteja',
 

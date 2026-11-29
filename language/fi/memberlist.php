@@ -45,11 +45,11 @@ $lang = array_merge($lang, array(
 
 	'BEFORE'				=> 'Ennen',
 
-	'CC_SENDER'				=> 'Lähetä kopio tästä sähköpostista itselleni',
+	'CC_SENDER'				=> 'Lähetä kopio tästä sähköpostista itselleni.',
 	'CONTACT_ADMIN'			=> 'Ota yhteyttä keskustelufoorumin ylläpitäjään',
 
 	'DEST_LANG'				=> 'Kieli',
-	'DEST_LANG_EXPLAIN'		=> 'Valitse vastaanottajan kieli. (Jos saatavilla)',
+	'DEST_LANG_EXPLAIN'		=> 'Valitse vastaanottajan kieli. (Jos saatavilla.)',
 
 	'EDIT_PROFILE'			=> 'Muokkaa profiilia',
 
@@ -76,7 +76,7 @@ $lang = array_merge($lang, array(
 	'IM_ADD_CONTACT'		=> 'Lisää yhteystieto',
 	'IM_DOWNLOAD_APP'		=> 'Lataa sovellus',
 	'IM_JABBER'				=> 'Huomaa, että käyttäjät voivat estää kutsumattomat yhteydenotot pikaviestimillä.',
-	'IM_JABBER_SUBJECT'		=> 'Tämä on automaattinen viesti. Älä vastaa! Viesti käyttäjältä %1$s missä %2$s',
+	'IM_JABBER_SUBJECT'		=> 'Tämä on automaattinen viesti. Älä vastaa! Viesti käyttäjältä %1$s missä %2$s.',
 	'IM_MESSAGE'			=> 'Viestisi',
 	'IM_NAME'				=> 'Nimesi',
 	'IM_NO_DATA'			=> 'Tälle käyttäjälle ei ole sopivia yhteystietoja.',

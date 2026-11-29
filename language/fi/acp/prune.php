@@ -58,7 +58,7 @@ $lang = array_merge($lang, array(
 
 	'SELECT_USERS_EXPLAIN'		=> 'Anna tähän tietyt käyttäjätunnukset. Niitä käytetään ensisijaisesti yllä olevien kriteerien sijaan. Perustajia ei voi siivota.',
 
-	'USER_DEACTIVATE_SUCCESS'	=> 'Valittujen käyttäjätunnusten aktivointi on poistettu',
+	'USER_DEACTIVATE_SUCCESS'	=> 'Valittujen käyttäjätunnusten aktivointi on poistettu.',
 	'USER_DELETE_SUCCESS'		=> 'Valitut käyttäjät on poistettu.',
 	'USER_PRUNE_FAILURE'		=> 'Antamillasi asetuksilla ei löytynyt käyttäjiä.',
 
@@ -71,7 +71,7 @@ $lang = array_merge($lang, array(
 
 	'FORUM_PRUNE'		=> 'Keskustelualueen siivous',
 
-	'NO_PRUNE'			=> 'Yhtäkään aluetta ei ole siivottu',
+	'NO_PRUNE'			=> 'Yhtäkään aluetta ei ole siivottu.',
 
 	'SELECTED_FORUM'	=> 'Valittu alue',
 	'SELECTED_FORUMS'	=> 'Valitut alueet',
@@ -86,7 +86,7 @@ $lang = array_merge($lang, array(
 	'PRUNE_OLD_POLLS'				=> 'Siivoa vanhat äänestykset',
 	'PRUNE_OLD_POLLS_EXPLAIN'		=> 'Poistaa viestiketjut, joiden äänestyksiin ei ole annettu ääniä asettamasi viestin iän (päivinä) aikana.',
 	'PRUNE_STICKY'					=> 'Siivoa kiinnitetyt viestiketjut',
-	'PRUNE_SUCCESS'					=> 'Keskustelualueiden siivous on suoritettu',
+	'PRUNE_SUCCESS'					=> 'Keskustelualueiden siivous on suoritettu.',
 
 	'TOPICS_PRUNED'		=> 'Siivotut viestiketjut',
 ));

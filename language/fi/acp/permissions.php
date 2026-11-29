@@ -195,7 +195,7 @@ $lang = array_merge($lang, array(
 	'ROLE_DESCRIPTION_FORUM_READONLY'		=> 'Voi lukea aluetta, mutta ei voi luoda uusia viestiketjuja eikä vastata viesteihin.',
 	'ROLE_DESCRIPTION_FORUM_STANDARD'		=> 'Voi käyttää suurinta osaa alueen toiminnoista liitetiedostot ja omien viestiketjujen poistaminen mukaan lukien, mutta ei voi lukita omia viestiketjujaan eikä luoda äänestyksiä.',
 	'ROLE_DESCRIPTION_FORUM_NEW_MEMBER'		=> 'Rooli vasta rekisteröityneiden käyttäjien erityisryhmän jäsenille. Sisältää <strong>EI KOSKAAN</strong>-oikeuksia, joilla tiettyjen toimintojen käyttö estetään uusilta käyttäjiltä.',
-	'ROLE_DESCRIPTION_MOD_FULL'				=> 'Voi käyttää kaikkia valvojien toimintoja, mukaan lukien porttikieltoja',
+	'ROLE_DESCRIPTION_MOD_FULL'				=> 'Voi käyttää kaikkia valvojien toimintoja, mukaan lukien porttikieltoja.',
 	'ROLE_DESCRIPTION_MOD_QUEUE'			=> 'Voi käyttää valvontajonoa hyväksyäkseen ja muokatakseen viestejä, mutta ei muuta.',
 	'ROLE_DESCRIPTION_MOD_SIMPLE'			=> 'Voi käyttää vain viestiketjun perustoimintoja. Ei voi lähettää varoituksia tai käyttää valvontajonoa.',
 	'ROLE_DESCRIPTION_MOD_STANDARD'			=> 'Voi käyttää useimpia valvojien työkaluja, mutta ei voi antaa käyttäjille porttikieltoa tai vaihtaa viestin kirjoittajaa.',
@@ -214,10 +214,10 @@ $lang = array_merge($lang, array(
 	'ROLE_NAME_ALREADY_EXIST'		=> 'Rooli nimeltä <strong>%s</strong> on jo olemassa tämän tyyppiselle oikeudelle.',
 	'ROLE_NOT_ASSIGNED'				=> 'Roolia ei ole vielä annettu.',
 
-	'SELECTED_FORUM_NOT_EXIST'		=> 'Valitsemaasi aluetta/alueita ei ole olemassa',
-	'SELECTED_GROUP_NOT_EXIST'		=> 'Valitsemaasi ryhmää/ryhmiä ei ole olemassa',
-	'SELECTED_USER_NOT_EXIST'		=> 'Valitsemaasi käyttäjää/käyttäjiä ei ole olemassa',
-	'SELECT_FORUM_SUBFORUM_EXPLAIN'	=> 'Valitsemastasi alueesta otetaan myös sisäalueet mukaan',
+	'SELECTED_FORUM_NOT_EXIST'		=> 'Valitsemaasi aluetta/alueita ei ole olemassa.',
+	'SELECTED_GROUP_NOT_EXIST'		=> 'Valitsemaasi ryhmää/ryhmiä ei ole olemassa.',
+	'SELECTED_USER_NOT_EXIST'		=> 'Valitsemaasi käyttäjää/käyttäjiä ei ole olemassa.',
+	'SELECT_FORUM_SUBFORUM_EXPLAIN'	=> 'Valitsemastasi alueesta otetaan myös sisäalueet mukaan.',
 	'SELECT_ROLE'					=> 'Valitse rooli...',
 	'SELECT_TYPE'					=> 'Valitse tyyppi',
 	'SET_PERMISSIONS'				=> 'Aseta oikeudet',
@@ -279,6 +279,6 @@ $lang = array_merge($lang, array(
 	'VIEW_GLOBAL_PERMS'		=> 'Yleiset oikeudet',
 	'VIEW_PERMISSIONS'		=> 'Näytä oikeudet',
 
-	'WRONG_PERMISSION_TYPE'				=> 'Väärä oikeuksien tyyppi valittu',
+	'WRONG_PERMISSION_TYPE'				=> 'Väärä oikeuksien tyyppi valittu.',
 	'WRONG_PERMISSION_SETTING_FORMAT'	=> 'Oikeuden asetukset ovat väärässä muodossa. phpBB ei pysty suorittamaan niitä oikein.',
 ));

@@ -34,13 +34,13 @@ if (empty($lang) || !is_array($lang))
 // in a url you again do not need to specify an order e.g., 'Click %sHERE%s' is fine
 
 $lang = array_merge($lang, array(
-	'ALREADY_DEFAULT_GROUP'		=> 'Valitsemasi ryhmä on jo oletusryhmäsi',
-	'ALREADY_IN_GROUP'			=> 'Olet jo tämän ryhmän jäsen',
+	'ALREADY_DEFAULT_GROUP'		=> 'Valitsemasi ryhmä on jo oletusryhmäsi.',
+	'ALREADY_IN_GROUP'			=> 'Olet jo tämän ryhmän jäsen.',
 	'ALREADY_IN_GROUP_PENDING'	=> 'Olet jo pyytänyt jäsenyyttä tässä ryhmässä.',
 
 	'CANNOT_JOIN_GROUP'			=> 'Et voi liittyä tähän ryhmään. Voit liittyä vain avoimiin ja vapaisiin ryhmiin.',
 	'CANNOT_RESIGN_GROUP'		=> 'Et voi erota tästä ryhmästä. Voit erota vain avoimista ja vapaista ryhmistä.',
-	'CHANGED_DEFAULT_GROUP'		=> 'Oletusryhmä on muutettu',
+	'CHANGED_DEFAULT_GROUP'		=> 'Oletusryhmä on muutettu.',
 
 	'GROUP_AVATAR'						=> 'Ryhmän avatar',
 	'GROUP_CHANGE_DEFAULT'				=> 'Haluatko varmasti vaihtaa oletusryhmäksesi ryhmän “%s”?',
@@ -57,7 +57,7 @@ $lang = array_merge($lang, array(
 	'GROUP_JOIN_CONFIRM'				=> 'Haluatko varmasti liittyä valitsemaasi ryhmään?',
 	'GROUP_JOIN_PENDING'				=> 'Pyyntö liittyä ryhmään',
 	'GROUP_JOIN_PENDING_CONFIRM'		=> 'Haluatko varmasti pyytää jäsenyyttä valitsemassasi ryhmässä?',
-	'GROUP_JOINED'						=> 'Ryhmään liittyminen onnistui',
+	'GROUP_JOINED'						=> 'Ryhmään liittyminen onnistui.',
 	'GROUP_JOINED_PENDING'				=> 'Jäsenyyden pyytäminen onnistui. Ole hyvä ja odota, kunnes ryhmän johtaja hyväksyy jäsenyytesi.',
 	'GROUP_LIST'						=> 'Hallitse käyttäjiä',
 	'GROUP_MEMBERS'						=> 'Ryhmän jäsenet',
@@ -68,13 +68,13 @@ $lang = array_merge($lang, array(
 	'GROUP_RESIGN_MEMBERSHIP_CONFIRM'	=> 'Haluatko varmasti erota valitsemastasi ryhmästä?',
 	'GROUP_RESIGN_PENDING'				=> 'Peru ryhmän jäsenhakemus',
 	'GROUP_RESIGN_PENDING_CONFIRM'		=> 'Haluatko varmasti peruuttaa jäsenhakemuksesi valitusta ryhmästä?',
-	'GROUP_RESIGNED_MEMBERSHIP'			=> 'Sinut on poistettu valitsemastasi ryhmästä',
-	'GROUP_RESIGNED_PENDING'			=> 'Jäsenhakemuksesi on poistettu valitsemastasi ryhmästä',
+	'GROUP_RESIGNED_MEMBERSHIP'			=> 'Sinut on poistettu valitsemastasi ryhmästä.',
+	'GROUP_RESIGNED_PENDING'			=> 'Jäsenhakemuksesi on poistettu valitsemastasi ryhmästä.',
 	'GROUP_TYPE'						=> 'Ryhmän tyyppi',
 	'GROUP_UNDISCLOSED'					=> 'Piilotettu ryhmä',
 	'FORUM_UNDISCLOSED'					=> 'Valvoo piilotettuja alueita',
 
-	'LOGIN_EXPLAIN_GROUP'	=> 'Kirjaudu sisään nähdäksesi ryhmän tiedot',
+	'LOGIN_EXPLAIN_GROUP'	=> 'Kirjaudu sisään nähdäksesi ryhmän tiedot.',
 
 	'NO_LEADERS'					=> 'Et ole yhdenkään ryhmän johtaja.',
 	'NOT_LEADER_OF_GROUP'			=> 'Pyytämääsi toimintoa ei voitu suorittaa, koska et ole tämän ryhmän johtaja.',

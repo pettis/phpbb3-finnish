@@ -120,8 +120,8 @@ $lang = array_merge($lang, array(
 	'SEARCH_INDEX_DELETE_REDIRECT_RATE'		=> array(
 		2	=> 'Tämän hetkinen poistotahti on noin %1$.1f viestiä sekunnissa.',
 	),
-	'SEARCH_INDEX_CREATED'					=> 'Kaikki keskustelufoorumin tietokannan viestit indeksoitiin onnistuneesti',
-	'SEARCH_INDEX_REMOVED'					=> 'Tämän hakukoneen hakuindeksi on poistettu',
+	'SEARCH_INDEX_CREATED'					=> 'Kaikki keskustelufoorumin tietokannan viestit indeksoitiin onnistuneesti.',
+	'SEARCH_INDEX_REMOVED'					=> 'Tämän hakukoneen hakuindeksi on poistettu.',
 	'SEARCH_INTERVAL'						=> 'Hakutoiminnon rajoitus rekisteröityneeltä käyttäjältä',
 	'SEARCH_INTERVAL_EXPLAIN'				=> 'Kuinka monta sekuntia käyttäjän on odotettava hakujensa välillä. Tämä raja on käyttäjäkohtainen.',
 	'SEARCH_STORE_RESULTS'					=> 'Hakutulosten pitäminen välimuistissa',

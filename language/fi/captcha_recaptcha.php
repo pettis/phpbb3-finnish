@@ -43,7 +43,7 @@ $lang = array_merge($lang, [
 
 	'RECAPTCHA_INCORRECT'				=> 'Antamasi ratkaisu oli väärin',
 	'RECAPTCHA_NOSCRIPT'				=> 'Ota JavaScript käyttöön selaimessasi, jotta varmistushaaste voidaan näyttää.',
-	'RECAPTCHA_NOT_AVAILABLE'			=> 'reCaptchan käyttöä varten tarvitset käyttäjätilin. Voit rekisteröidä tilin osoitteessa <a href="https://www.google.com/recaptcha">www.google.com/recaptcha</a>.',
+	'RECAPTCHA_NOT_AVAILABLE'			=> 'Jotta voit käyttää reCaptchaa, sinun täytyy luoda tili osoitteessa <a href="https://www.google.com/recaptcha">www.google.com/recaptcha</a>.',
 	'RECAPTCHA_INVISIBLE'				=> 'Tämä CAPTCHA on itse asiassa näkymätön. Voit varmistaa sen toimivuuden siitä, että sivun oikeaan alakulmaan ilmestyy pieni kuvake.',
 	'RECAPTCHA_V3_LOGIN_ERROR_ATTEMPTS'	=> 'Olet yrittänyt kirjautua sisään liian monta kertaa antamalla virheellisen käyttäjätunnuksen tai salasanan.<br>Seuraaviin yrityksiin käytetään myös näkymätöntä reCAPTCHA v3 varmistushaastetta käyttäjätunnuksen ja salasanan lisäksi.',
 

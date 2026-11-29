@@ -48,7 +48,7 @@ $lang = array_merge($lang, array(
 	'ACP_BAN'					=> 'Porttikielto',
 	'ACP_BAN_EMAILS'			=> 'Porttikielto sähköpostin mukaan',
 	'ACP_BAN_IPS'				=> 'Porttikielto IP:n mukaan',
-	'ACP_BAN_USERNAMES'			=> 'Porttikielto käyttäjätunnusten mukaan ',
+	'ACP_BAN_USERNAMES'			=> 'Porttikielto käyttäjätunnusten mukaan',
 	'ACP_BBCODES'				=> 'BBCode',
 	'ACP_BOARD_CONFIGURATION'	=> 'Keskustelufoorumin asetukset',
 	'ACP_BOARD_FEATURES'		=> 'Keskustelufoorumin toiminnot',
@@ -227,11 +227,11 @@ $lang = array_merge($lang, array(
 	'EXCEPTION' => 'Poikkeus',
 
 	'COLOUR_SWATCH'			=> 'Web-turvalliset värit',
-	'CONFIG_UPDATED'		=> 'Asetukset on päivitetty',
-	'CRON_LOCK_ERROR'		=> 'cron lukitus virhe.',
-	'CRON_NO_SUCH_TASK'		=> 'Ei löydy cron tehtävää “%s”.',
-	'CRON_NO_TASK'			=> 'Ei cron tehtäviä tällä hetkellä.',
-	'CRON_NO_TASKS'			=> 'Ei löydy cron tehtäviä.',
+	'CONFIG_UPDATED'		=> 'Asetukset on päivitetty.',
+	'CRON_LOCK_ERROR'		=> 'Cron-lukitusta ei saatu.',
+	'CRON_NO_SUCH_TASK'		=> 'Cron-tehtävää “%s” ei löytynyt.',
+	'CRON_NO_TASK'			=> 'Yhtään cron-tehtävää ei tarvitse suorittaa juuri nyt.',
+	'CRON_NO_TASKS'			=> 'Cron-tehtäviä ei löytynyt.',
 	'CSV_INVALID'			=> 'Annettu pilkuilla erotettu asetus “%1$s” on virheellinen. Arvot tulee olla eroteltu ainoastaan pilkoilla ja eivät saa sisältää yhtään ylimääräisiä välimerkkejä alussa tai lopussa.',
 	'CURRENT_VERSION'		=> 'Nykyinen versio',
 
@@ -267,7 +267,7 @@ $lang = array_merge($lang, array(
 	'LOGIN_ADMIN_CONFIRM'	=> 'Kirjaudu sisään uudelleen hallinnoidaksesi keskustelufoorumia.',
 	'LOGIN_ADMIN_SUCCESS'	=> 'Tunnistautuminen onnistui, ja sinut ohjataan hetken kuluttua ylläpidon hallintapaneeliin.',
 	'LOOK_UP_FORUM'			=> 'Valitse keskustelualue',
-	'LOOK_UP_FORUMS_EXPLAIN'=> 'Voit valita useamman kuin yhden alueen',
+	'LOOK_UP_FORUMS_EXPLAIN'=> 'Voit valita useamman kuin yhden alueen.',
 
 	'MANAGE'				=> 'Hallitse',
 	'MENU_TOGGLE'			=> 'Näytä tai piilota sivupaneeli',
@@ -278,7 +278,7 @@ $lang = array_merge($lang, array(
 
 	'NOTIFY'				=> 'Ilmoitus',
 	'NO_ADMIN'				=> 'Oikeutesi eivät riitä muokkaamaan tämän keskustelufoorumin asetuksia.',
-	'NO_EMAILS_DEFINED'		=> 'Sopivaa sähköpostiosoitetta ei löytynyt',
+	'NO_EMAILS_DEFINED'		=> 'Sopivaa sähköpostiosoitetta ei löytynyt.',
 	'NO_FILES_TO_DELETE'	=> 'Poistettaviksi valitsemiasi liitetiedostoja ei ole olemassa.',
 	'NO_PASSWORD_SUPPLIED'	=> 'Anna salasanasi päästäksesi ylläpidon hallintapaneeliin.',
 
@@ -297,7 +297,7 @@ $lang = array_merge($lang, array(
 	'REPARSE_LOCK_ERROR'				=> 'Uudelleenparsinta on jo käynnissä toisen prosessin toimesta.',
 	'RESYNC'							=> 'Synkronoi',
 
-	'RUNNING_TASK'			=> 'Tehtävä %s. käynnissä',
+	'RUNNING_TASK'			=> 'Tehtävä %s käynnissä.',
 	'SELECT_ANONYMOUS'		=> 'Valitse vierailijan tunnus',
 	'SELECT_OPTION'			=> 'Valitse vaihtoehto',
 
@@ -310,12 +310,12 @@ $lang = array_merge($lang, array(
 
 	'TASKS_NOT_READY'			=> 'Tehtävä kesken:',
 	'TASKS_READY'			=> 'Tehtävä valmis:',
-	'TOTAL_SIZE'			=> 'koko yhteensä',
+	'TOTAL_SIZE'			=> 'Koko yhteensä',
 
 	'UCP'					=> 'Käyttäjän hallintapaneeli',
 	'URL_INVALID'			=> 'Syötetty osoite asetukselle “%1$s” on virheellinen.',
 	'URL_SCHEME_INVALID'	=> 'Annettu URL-rakenne “%2$s” pilkuilla erotellussa asetuksessa “%1$s” on virheellinen. URL-rakenne tulee alkaa latinalaisella merkillä ja sen jälkeen tulee tulla kirjaimia ja numeroita, välimerkkejä tai pisteitä.',
-	'USERNAMES_EXPLAIN'		=> 'Laita jokainen käyttäjätunnus omalle rivillensä',
+	'USERNAMES_EXPLAIN'		=> 'Laita jokainen käyttäjätunnus omalle rivillensä.',
 	'USER_CONTROL_PANEL'	=> 'Käyttäjän hallintapaneeli',
 
 	'UPDATE_NEEDED'			=> 'Keskustelufoorumi ei ole ajan tasalla.',
@@ -394,7 +394,7 @@ $lang = array_merge($lang, array(
 
 	'PURGE_CACHE'			=> 'Tyhjennä välimuisti',
 	'PURGE_CACHE_CONFIRM'	=> 'Haluatko varmasti tyhjentää välimuistin?',
-	'PURGE_CACHE_EXPLAIN'	=> 'Tyhjennä kaikki välimuistiin liittyvät asiat. Tähän kuuluu mallineet ja suoritetut kyselyt',
+	'PURGE_CACHE_EXPLAIN'	=> 'Tyhjennä kaikki välimuistiin liittyvät asiat. Tähän kuuluu mallineet ja suoritetut kyselyt.',
 	'PURGE_CACHE_SUCCESS'	=> 'Välimuistin nollaus onnistui.',
 
 	'PURGE_SESSIONS'			=> 'Tyhjennä istunnot',
@@ -534,7 +534,7 @@ $lang = array_merge($lang, array(
 	'LOG_BAN_EXCLUDE_USER'	=> '<strong>Vapautti käyttäjän porttikiellosta</strong> syy "<em>%1$s</em>"<br />» %2$s',
 	'LOG_BAN_EXCLUDE_IP'	=> '<strong>Vapautti IP-osoitteen porttikiellosta</strong> syy "<em>%1$s</em>"<br />» %2$s',
 	'LOG_BAN_EXCLUDE_EMAIL' => '<strong>Vapautti sähköpostiosoitteen porttikiellosta</strong> syy "<em>%1$s</em>"<br />» %2$s',
-	'LOG_BAN_USER'			=> '<strong>Antoi porttikiellon käyttäjälle</strong> syy "<em>%1$s</em>"<br />» %2$s ',
+	'LOG_BAN_USER'			=> '<strong>Antoi porttikiellon käyttäjälle</strong> syy "<em>%1$s</em>"<br />» %2$s',
 	'LOG_BAN_IP'			=> '<strong>Antoi porttikiellon IP-osoitteelle</strong> syy "<em>%1$s</em>"<br />» %2$s',
 	'LOG_BAN_EMAIL'			=> '<strong>Antoi porttikiellon sähköpostiosoitteelle</strong> syy "<em>%1$s</em>"<br />» %2$s',
 	'LOG_UNBAN_USER'		=> '<strong>Poisti porttikiellon käyttäjältä</strong><br />» %s',
@@ -734,7 +734,7 @@ $lang = array_merge($lang, array(
 
 	'LOG_SEARCH_INDEX_CREATED'	=> '<strong>Loi hakuindeksin kohteelle</strong><br />» %s',
 	'LOG_SEARCH_INDEX_REMOVED'	=> '<strong>Poisti hakuindeksin kohteelta</strong><br />» %s',
-	'LOG_SPHINX_ERROR'			=> '<strong>Sphinx Error</strong><br />» %s',
+	'LOG_SPHINX_ERROR'			=> '<strong>Sphinx-virhe</strong><br />» %s',
 
 
 	'LOG_STYLE_ADD'				=> '<strong>Lisäsi uuden tyylin</strong><br />» %s',

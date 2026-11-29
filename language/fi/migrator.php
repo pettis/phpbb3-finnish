@@ -63,7 +63,7 @@ $lang = array_merge($lang, array(
 	'MIGRATION_INVALID_DATA_CUSTOM_NOT_CALLABLE'	=> 'Migraatio on virheellinen. Mukautettua kutsuttavaa funktiota ei pystytty kutsumaan.',
 	'MIGRATION_INVALID_DATA_UNKNOWN_TYPE'			=> 'Migraatio on virheellinen. Kohdattiin tuntematon migraatiotyökalun tyyppi.',
 	'MIGRATION_INVALID_DATA_UNDEFINED_TOOL'			=> 'Migraatio on virheellinen. Kohdattiin tuntematon migraatiotyökalu.',
-	'MIGRATION_INVALID_DATA_UNDEFINED_METHOD'		=> 'Migraatio on virheellinen. Kohdattiin tuntematon migraatiotyökalun metodi',
+	'MIGRATION_INVALID_DATA_UNDEFINED_METHOD'		=> 'Migraatio on virheellinen. Kohdattiin tuntematon migraatiotyökalun metodi.',
 
 	'MODULE_ERROR'						=> 'Moduulin luonnissa tapahtui virhe: %s',
 	'MODULE_EXISTS'						=> 'Moduuli on jo olemassa: %s',

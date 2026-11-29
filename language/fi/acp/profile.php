@@ -35,7 +35,7 @@ if (empty($lang) || !is_array($lang))
 
 // Custom profile fields
 $lang = array_merge($lang, array(
-	'ADDED_PROFILE_FIELD'	=> 'Mukautettu profiilikenttä on lisätty',
+	'ADDED_PROFILE_FIELD'	=> 'Mukautettu profiilikenttä on lisätty.',
 	'ALPHA_DOTS'			=> 'Kirjaimet, numerot ja ", ."',
 	'ALPHA_ONLY'			=> 'Kirjaimet ja numerot',
 	'ALPHA_SPACERS'			=> 'Kirjaimet, numerot ja " "',
@@ -46,17 +46,17 @@ $lang = array_merge($lang, array(
 	'BOOL_ENTRIES_EXPLAIN'	=> 'Lisää vaihtoehdot nyt',
 	'BOOL_TYPE_EXPLAIN'		=> 'Määrittele tyyppi, joko valintaruutu tai valintanapit. Valintaruutu näytetään vain, jos se on valittu kyseisen käyttäjän kohdalla. Siinä tapauksessa <strong>toista</strong> kielivalintaa käytetään. Valintanapit näkyvät niiden arvosta huolimatta.',
 
-	'CHANGED_PROFILE_FIELD'		=> 'Profiilikenttä on muutettu',
+	'CHANGED_PROFILE_FIELD'		=> 'Profiilikenttä on muutettu.',
 	'CHARS_ANY'					=> 'Mikä tahansa merkki',
 	'CHECKBOX'					=> 'Valintaruutu',
 	'COLUMNS'					=> 'Sarakkeet',
 	'CP_LANG_DEFAULT_VALUE'		=> 'Oletusarvo',
 	'CP_LANG_EXPLAIN'			=> 'Kentän kuvaus',
-	'CP_LANG_EXPLAIN_EXPLAIN'	=> 'Tämän kentän käyttäjälle näkyvä selite',
+	'CP_LANG_EXPLAIN_EXPLAIN'	=> 'Tämän kentän käyttäjälle näkyvä selite.',
 	'CP_LANG_NAME'				=> 'Kentän nimi/otsikko, joka näytetään käyttäjälle',
 	'CP_LANG_OPTIONS'			=> 'Vaihtoehdot',
 	'CREATE_NEW_FIELD'			=> 'Luo uusi kenttä',
-	'CUSTOM_FIELDS_NOT_TRANSLATED'	=> 'Ainakin yksi mukautetuista profiilikentistä on kääntämättä. Ole hyvä ja syötä puuttuva tieto painamalla &quot;Käännä&quot;-linkkiä.',
+	'CUSTOM_FIELDS_NOT_TRANSLATED'	=> 'Ainakin yksi mukautetuista profiilikentistä on kääntämättä. Ole hyvä ja syötä puuttuva tieto painamalla “Käännä”-linkkiä.',
 
 	'DEFAULT_ISO_LANGUAGE'			=> 'Oletuskieli [%s]',
 	'DEFAULT_LANGUAGE_NOT_FILLED'	=> 'Oletuskielen käyttämää kielitiedostoa ei ole päivitetty tälle profiilikentälle.',
@@ -75,7 +75,7 @@ $lang = array_merge($lang, array(
 	'DISPLAY_ON_VT_EXPLAIN'			=> 'Jos tämä vaihtoehto on käytössä, kenttä näytetään viestiketjun sivulla pienessä profiilissa.',
 	'DISPLAY_PROFILE_FIELD'			=> 'Näytä kenttä julkisesti profiilissa',
 	'DISPLAY_PROFILE_FIELD_EXPLAIN'	=> 'Profiilikenttä näytetään kaikissa paikoissa, jotka kuormituksen asetukset sallivat. Jos tämä asetetaan arvoon “Ei”, kenttä piilotetaan viestiketjun sivuilta, profiileista ja jäsenlistasta.',
-	'DROPDOWN_ENTRIES_EXPLAIN'		=> 'Laita vaihtoehdot nyt. Jokainen vaihtoehto omalle rivillensä',
+	'DROPDOWN_ENTRIES_EXPLAIN'		=> 'Laita vaihtoehdot nyt. Jokainen vaihtoehto omalle rivillensä.',
 
 	'EDIT_DROPDOWN_LANG_EXPLAIN'	=> 'Huomaa, vaikka voit muuttaa vaihtoehtojen tekstiä ja voit lisätä vaihtoehtoja loppuun. Ei ole suositeltavaa lisätä uusia vaihtoehtoja jo käytössäolevien vaihtoehtojen väliin. Tämä voi aiheuttaa väärien vaihtoehtojen asettamisen käyttäjälle. Tämä voi tapahtua myös, jos poistat välissä olevia vaihtoehtoja. Vaihtoehtojen poistaminen lopusta muuttaa tämän valinnan tehneiden käyttäjien valinnan takaisin oletusarvoksi.',
 	'EMPTY_FIELD_IDENT'				=> 'Tyhjän kentän tunnistus',
@@ -88,7 +88,7 @@ $lang = array_merge($lang, array(
 	'FIELD_CONTACT_URL'			=> 'Yhteyslinkki',
 	'FIELD_DATE'				=> 'Päivämäärä',
 	'FIELD_DESCRIPTION'			=> 'Kentän kuvaus',
-	'FIELD_DESCRIPTION_EXPLAIN'	=> 'Käyttäjälle näytettävä selite kentästä',
+	'FIELD_DESCRIPTION_EXPLAIN'	=> 'Käyttäjälle näytettävä selite kentästä.',
 	'FIELD_DROPDOWN'			=> 'Alasveto-laatikko',
 	'FIELD_IDENT'				=> 'Kentän tunniste',
 	'FIELD_IDENT_ALREADY_EXIST'	=> 'Tälle kentälle on jo olemassa tämän niminen tunniste. Ole hyvä ja valitse toinen nimi.',
@@ -97,7 +97,7 @@ $lang = array_merge($lang, array(
 	'FIELD_IS_CONTACT'			=> 'Näytä kenttä yhteyskenttänä',
 	'FIELD_IS_CONTACT_EXPLAIN'	=> 'Yhteys kentät näytetään käyttäjäprofiilin yhteysosassa, mini profiilissa ja yksityisviesteissä. Käytä <samp>%s</samp> korvaamaan käyttäjän antama tieto.',
 	'FIELD_LENGTH'				=> 'Kirjoituslaatikon pituus',
-	'FIELD_NOT_FOUND'			=> 'Profiilikenttää ei löytynyt',
+	'FIELD_NOT_FOUND'			=> 'Profiilikenttää ei löytynyt.',
 	'FIELD_STRING'				=> 'Pelkkä tekstikenttä',
 	'FIELD_TEXT'				=> 'Tekstialue',
 	'FIELD_TYPE'				=> 'Kentän tyyppi',
@@ -127,15 +127,15 @@ $lang = array_merge($lang, array(
 	'MIN_FIELD_NUMBER'		=> 'Pienin sallittu numero',
 
 	'NO_FIELD_ENTRIES'			=> 'Merkintöjä ei ole määritelty',
-	'NO_FIELD_ID'				=> 'Kentän tunnistetta ei ole määritelty',
-	'NO_FIELD_TYPE'				=> 'Kentän tyyppiä ei ole määritelty',
+	'NO_FIELD_ID'				=> 'Kentän tunnistetta ei ole määritelty.',
+	'NO_FIELD_TYPE'				=> 'Kentän tyyppiä ei ole määritelty.',
 	'NO_VALUE_OPTION'			=> 'Annettu vaihtoehto on sama kuin tyhjä kenttä',
-	'NO_VALUE_OPTION_EXPLAIN'	=> 'Tyhjän kentän arvo. Käyttäjä saa virheilmoituksen täyttäessään kentän väärin, mikäli tämä on asetettu pakolliseksi',
+	'NO_VALUE_OPTION_EXPLAIN'	=> 'Tyhjän kentän arvo. Käyttäjä saa virheilmoituksen täyttäessään kentän väärin, mikäli tämä on asetettu pakolliseksi.',
 	'NUMBERS_ONLY'				=> 'Vain numerot (0-9)',
 
 	'PROFILE_BASIC_OPTIONS'		=> 'Perusvaihtoehdot',
-	'PROFILE_FIELD_ACTIVATED'	=> 'Profiilikenttä on otettu käyttöön',
-	'PROFILE_FIELD_DEACTIVATED'	=> 'Profiilikenttä on poistettu käytöstä',
+	'PROFILE_FIELD_ACTIVATED'	=> 'Profiilikenttä on otettu käyttöön.',
+	'PROFILE_FIELD_DEACTIVATED'	=> 'Profiilikenttä on poistettu käytöstä.',
 	'PROFILE_LANG_OPTIONS'		=> 'Kielikohtaiset vaihtoehdot',
 	'PROFILE_TYPE_OPTIONS'		=> 'Profiilin tyyppiin sidotut asetukset',
 

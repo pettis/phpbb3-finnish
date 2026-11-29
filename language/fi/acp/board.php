@@ -64,18 +64,18 @@ $lang = array_merge($lang, array(
 	'SYSTEM_TIMEZONE'				=> 'Vierailijan aikavyöhyke',
 	'SYSTEM_TIMEZONE_EXPLAIN'			=> 'Aikavyöhyke, jota käytetään aikojen näyttämiseen käyttäjille, jotka eivät ole kirjautuneet sisään (vierailijat, botit). Sisäänkirjautuneet käyttäjät asettavat aikavyöhykkeensä rekisteröityessään ja voivat vaihtaa sen käyttäjän hallintapaneelissa.',
 	'WARNINGS_EXPIRE'				=> 'Varoitusten kesto',
-	'WARNINGS_EXPIRE_EXPLAIN'		=> 'Kuinka monta päivää annettu varoitus pysyy voimassa ennen kuin se poistetaan käyttäjän tiedoista. Aseta tähän 0 pitääksesi varoitukset pysyvinä',
+	'WARNINGS_EXPIRE_EXPLAIN'		=> 'Kuinka monta päivää annettu varoitus pysyy voimassa ennen kuin se poistetaan käyttäjän tiedoista. Aseta tähän 0 pitääksesi varoitukset pysyvinä.',
 ));
 
 // Board Features
 $lang = array_merge($lang, array(
-	'ACP_BOARD_FEATURES_EXPLAIN'	=> 'Täällä voit ottaa käyttöön ja poistaa käytöstä useita keskustelufoorumin ominaisuuksista',
+	'ACP_BOARD_FEATURES_EXPLAIN'	=> 'Täällä voit ottaa käyttöön ja poistaa käytöstä useita keskustelufoorumin ominaisuuksia.',
 
 	'ALLOW_ATTACHMENTS'			=> 'Salli liitetiedostot',
 	'ALLOW_BIRTHDAYS'			=> 'Salli syntymäpäivät',
 	'ALLOW_BIRTHDAYS_EXPLAIN'	=> 'Sallii syntymäajan syöttämisen ja iän näyttämisen profiilissa. Huomaa, että keskustelufoorumin etusivulla olevaa syntymäpäivälistaa hallitaan erikseen kuormituksen asetuksilla.',
 	'ALLOW_BOOKMARKS'			=> 'Salli viestiketjujen lisääminen kirjanmerkkeihin',
-	'ALLOW_BOOKMARKS_EXPLAIN'	=> 'Käyttäjä voi lisätä henkilökohtaisia kirjanmerkkejä',
+	'ALLOW_BOOKMARKS_EXPLAIN'	=> 'Käyttäjä voi lisätä henkilökohtaisia kirjanmerkkejä.',
 	'ALLOW_BBCODE'				=> 'Salli BBCode',
 	'ALLOW_FORUM_NOTIFY'		=> 'Salli alueen seuraaminen',
 	'ALLOW_NAME_CHANGE'			=> 'Salli käyttäjätunnuksen vaihtaminen',
@@ -119,11 +119,11 @@ $lang = array_merge($lang, array(
 	'AVATAR_STORAGE_PATH'			=> 'Avatarin tallennuspolku',
 	'AVATAR_STORAGE_PATH_EXPLAIN'	=> 'Polku keskustelufoorumin pääjuuresta, esim. <samp>images/avatars/upload</samp>.<br>Avatarien lataus <strong>ei ole käytettävissä</strong> jos tähän polkuun ei voi kirjoittaa.<br>Tuplapisteet, kuten <samp>../</samp> poistetaan polusta tietoturvasyistä.',
 	'MAX_AVATAR_SIZE'				=> 'Avatarin enimmäiskoko',
-	'MAX_AVATAR_SIZE_EXPLAIN'		=> 'Leveys x korkeus kuvapisteinä',
+	'MAX_AVATAR_SIZE_EXPLAIN'		=> 'Leveys x korkeus kuvapisteinä.',
 	'MAX_FILESIZE'					=> 'Avatar-tiedoston enimmäiskoko',
 	'MAX_FILESIZE_EXPLAIN'			=> 'Palvelimelle siirrettyjä avatar-tiedostoja varten. Nolla tarkoittaa rajoittamatonta kokoa tässä ohjelmassa, mutta palvelimen PHP-asetukset asettavat silti omat rajoituksensa tiedoston koolle.',
 	'MIN_AVATAR_SIZE'				=> 'Avatar-tiedoston vähimmäiskoko',
-	'MIN_AVATAR_SIZE_EXPLAIN'		=> 'Leveys x korkeus kuvapisteinä',
+	'MIN_AVATAR_SIZE_EXPLAIN'		=> 'Leveys x korkeus kuvapisteinä.',
 ));
 
 // Message Settings
@@ -157,7 +157,7 @@ $lang = array_merge($lang, array(
 
 // Post Settings
 $lang = array_merge($lang, array(
-	'ACP_POST_SETTINGS_EXPLAIN'			=> 'Täällä voit muuttaa viestien lähetyksen oletusasetuksia',
+	'ACP_POST_SETTINGS_EXPLAIN'			=> 'Täällä voit muuttaa viestien lähetyksen oletusasetuksia.',
 	'ALLOW_POST_LINKS'					=> 'Salli linkkien käyttö viesteissä ja yksityisviesteissä',
 	'ALLOW_POST_LINKS_EXPLAIN'			=> 'Jos tämä ei ole sallittu, <code>[URL]</code>-BBCode-tagi ja automaattiset URLit poistetaan käytöstä.',
 	'ALLOWED_SCHEMES_LINKS'				=> 'Linkeissä sallitut protokollat',
@@ -172,9 +172,9 @@ $lang = array_merge($lang, array(
 	'DELETE_TIME'					=> 'Rajoita poistoaikaa',
 	'DELETE_TIME_EXPLAIN'			=> 'Rajoittaa aikaa, jonka jälkeen kirjoittaja ei voi poistaa lähettämäänsä viestiä. Nolla poistaa asetuksen käytöstä.',
 	'DISPLAY_LAST_EDITED'			=> 'Näytä viimeksi muokattu informaatio',
-	'DISPLAY_LAST_EDITED_EXPLAIN'	=> 'Valitse, näytetäänkö muokkausinformaatio viestin yhteydessä',
+	'DISPLAY_LAST_EDITED_EXPLAIN'	=> 'Valitse, näytetäänkö muokkausinformaatio viestin yhteydessä.',
 	'EDIT_TIME'						=> 'Muokkauksen aikaraja',
-	'EDIT_TIME_EXPLAIN'				=> 'Kuinka kauan viesti on lähettäjän muokattavissa lähetyksen jälkeen. Nolla poistaa rajoituksen',
+	'EDIT_TIME_EXPLAIN'				=> 'Kuinka kauan viesti on lähettäjän muokattavissa lähetyksen jälkeen. Nolla poistaa rajoituksen.',
 	'FLOOD_INTERVAL'				=> 'Viestin lähetyksen rajoittaminen',
 	'FLOOD_INTERVAL_EXPLAIN'		=> 'Kuinka monta sekuntia käyttäjän on odotettava uusien viestien lähettämisen välillä. Jos haluat, että käyttäjät voivat ohittaa tämän rajan, muokkaa heidän oikeuksiaan.',
 	'HOT_THRESHOLD'					=> 'Suositun viestiketjun raja',
@@ -202,7 +202,7 @@ $lang = array_merge($lang, array(
 
 // Signature Settings
 $lang = array_merge($lang, array(
-	'ACP_SIGNATURE_SETTINGS_EXPLAIN'	=> 'Täällä voit muuttaa allekirjoitusten oletusasetuksia',
+	'ACP_SIGNATURE_SETTINGS_EXPLAIN'	=> 'Täällä voit muuttaa allekirjoitusten oletusasetuksia.',
 
 	'MAX_SIG_FONT_SIZE'				=> 'Allekirjoituksen fontin enimmäiskoko',
 	'MAX_SIG_FONT_SIZE_EXPLAIN'		=> 'Allekirjoituksessa käytettävän fontin enimmäiskoko. Aseta nolla poistaaksesi rajoituksen käytöstä.',
@@ -240,7 +240,7 @@ $lang = array_merge($lang, array(
 	'COPPA'						=> 'COPPA',
 	'COPPA_FAX'					=> 'COPPA-faksinumero',
 	'COPPA_MAIL'				=> 'COPPA-postitusosoite',
-	'COPPA_MAIL_EXPLAIN'		=> 'Vanhemmat lähettävät COPPA-rekisteröitymislomakkeen tähän osoitteeseen',
+	'COPPA_MAIL_EXPLAIN'		=> 'Vanhemmat lähettävät COPPA-rekisteröitymislomakkeen tähän osoitteeseen.',
 	'ENABLE_COPPA'				=> 'Ota COPPA käyttöön',
 	'ENABLE_COPPA_EXPLAIN'		=> 'Tämä vaatii käyttäjiä ilmoittamaan, ovatko he vähintään 13-vuotiaita, Yhdysvaltain COPPA-lain noudattamiseksi. Mikäli tämä on poissa käytöstä, COPPA-ryhmiä ei enää näytetä.',
 	'MAX_CHARS'					=> 'Max',
@@ -257,7 +257,7 @@ $lang = array_merge($lang, array(
 	'USERNAME_LETTER_NUM_SPACERS'	=> 'Mikä tahansa kirjain, numero tai välimerkki',
 	'USERNAME_CHARS'			=> 'Rajoita käyttäjätunnusten pituus',
 	'USERNAME_CHARS_ANY'		=> 'Mikä tahansa merkki',
-	'USERNAME_CHARS_EXPLAIN'	=> 'Rajoita millaisia merkkejä käyttäjä voi sisällyttää käyttäjätunnuksiinsa. Välimerkkejä ovat: välilyönti, -, +, _, [ ja ]',
+	'USERNAME_CHARS_EXPLAIN'	=> 'Rajoita millaisia merkkejä käyttäjä voi sisällyttää käyttäjätunnuksiinsa. Välimerkkejä ovat: välilyönti, -, +, _, [ ja ].',
 	'USERNAME_LENGTH'			=> 'Käyttäjätunnuksen pituus',
 	'USERNAME_LENGTH_EXPLAIN'	=> 'Käyttäjätunnuksessa olevien merkkien vähimmäis- ja enimmäismäärät.',
 ));
@@ -311,7 +311,7 @@ $lang = array_merge($lang, array(
 	'CAPTCHA_GD'							=> 'GD-kuva',
 	'CAPTCHA_GD_3D'							=> 'Kolmiulotteinen GD-kuva',
 	'CAPTCHA_GD_FOREGROUND_NOISE'			=> 'Etualan meteli',
-	'CAPTCHA_GD_EXPLAIN'					=> 'Käytä GD:tä tehdäksesi vaikeampi kuva',
+	'CAPTCHA_GD_EXPLAIN'					=> 'Käytä GD:tä tehdäksesi vaikeampi kuva.',
 	'CAPTCHA_GD_FOREGROUND_NOISE_EXPLAIN'	=> 'Käytä etualan meteliä tehdäksesi kuvasta vaikeammin luettavan.',
 	'CAPTCHA_GD_X_GRID'						=> 'Taustan meteli x-akselilla',
 	'CAPTCHA_GD_X_GRID_EXPLAIN'				=> 'Käytä pienempää asetusta tehdäksesi kuvasta vaikeammin luettavan. 0 poistaa x-akselilta taustametelin.',
@@ -430,7 +430,7 @@ $lang = array_merge($lang, array(
 
 	'AUTH_METHOD'				=> 'Valitse tunnistautumismenetelmä',
 
-	'AUTH_PROVIDER_OAUTH_ERROR_ELEMENT_MISSING'	=> 'Sekä avain että koodi  OAuth palveluun pitää olla käytössä. Vain toinen näistä on  annettu OAuth palveluun.',
+	'AUTH_PROVIDER_OAUTH_ERROR_ELEMENT_MISSING'	=> 'Jokaiselle käytössä olevalle OAuth-palveluntarjoajalle täytyy antaa sekä avain että koodi. Yhdelle OAuth-palveluntarjoajalle on annettu vain toinen.',
 	'AUTH_PROVIDER_OAUTH_EXPLAIN'				=> 'Jokainen OAuth-palvelu vaatii yksilöllisen koodin ja avaimen tunnistautuakseen ulkoiseen palvelimeen. OAuth-palvelun pitäisi toimittaa ne, kun rekisteröit sivustosi sen käyttöön, ja ne tulee syöttää täsmälleen siinä muodossa kuin ne sinulle annettiin.<br>Palvelua, jolle ei ole syötetty sekä avainta että koodia, ei ole keskustelufoorumin käyttäjien käytettävissä. Huomaa myös, että käyttäjät voivat edelleen rekisteröityä ja kirjautua sisään DB-tunnistautumisliitännäisellä.',
 	'AUTH_PROVIDER_OAUTH_KEY'					=> 'Avain',
 	'AUTH_PROVIDER_OAUTH_TITLE'					=> 'OAuth',
@@ -440,19 +440,19 @@ $lang = array_merge($lang, array(
 
 	'LDAP'							=> 'LDAP',
 	'LDAP_DN'						=> 'LDAP base <var>dn</var>',
-	'LDAP_DN_EXPLAIN'				=> 'Tämä on se erottuva nimi, joka paikallistaa käyttäjän tiedot, esim. <samp>o=My Company,c=US</samp>',
+	'LDAP_DN_EXPLAIN'				=> 'Tämä on se erottuva nimi, joka paikallistaa käyttäjän tiedot, esim. <samp>o=My Company,c=US</samp>.',
 	'LDAP_EMAIL'					=> 'LDAP-sähköpostin attribuutti',
-	'LDAP_EMAIL_EXPLAIN'			=> 'aseta tähän käyttäjän sähköpostiosoite (jos on olemassa) asettaaksesi sähköpostiosoitteen automaattisesti uusille käyttäjille. Jos tämä jätetään tyhjäksi. Ensimmäistä kertaa kirjautuvien käyttäjien sähköpostiosoite jätetään tyhjäksi.',
+	'LDAP_EMAIL_EXPLAIN'			=> 'Aseta tähän käyttäjämerkinnän sähköpostiattribuutin nimi (jos sellainen on), niin uusien käyttäjien sähköpostiosoite asetetaan automaattisesti. Jos tämä jätetään tyhjäksi, ensimmäistä kertaa kirjautuvien käyttäjien sähköpostiosoite jää tyhjäksi.',
 	'LDAP_INCORRECT_USER_PASSWORD'	=> 'LDAP-palvelimen sitominen epäonnistui antamallasi käyttäjätunnuksella/salasanalla.',
 	'LDAP_NO_EMAIL'					=> 'Määrittämääsi sähköpostia ei ole olemassa.',
-	'LDAP_NO_IDENTITY'				=> 'En löytänyt kirjautumisidentiteettiä %s',
+	'LDAP_NO_IDENTITY'				=> 'En löytänyt kirjautumisidentiteettiä %s.',
 	'LDAP_PASSWORD'					=> 'LDAP-salasana',
 	'LDAP_PASSWORD_EXPLAIN'			=> 'Jätä tyhjäksi käyttääksesi anonyymiä sidontaa, muussa tapauksessa anna yllä olevan käyttäjän salasana. Pakollinen Active Directory -palvelimille.<br><em><strong>Varoitus:</strong> Tämä salasana tallennetaan tietokantaan tavallisena tekstinä, ja sen näkevät kaikki, joilla on pääsy tietokantaasi tai jotka voivat katsoa tätä asetussivua.</em>',
 	'LDAP_PORT'						=> 'LDAP-palvelimen portti',
 	'LDAP_PORT_EXPLAIN'				=> 'Vaihtoehtoisesti voit määrittää toisen portin, mikäli palvelin ei käytä oletusporttia 389.',
 	'LDAP_SERVER'					=> 'LDAP-palvelimen nimi',
 	'LDAP_SERVER_EXPLAIN'			=> 'Mikäli LDAP-todennus on käytössä, tämä on LDAP-palvelimen isäntänimi tai IP-osoite. Vaihtoehtoisesti voit määrittää osoitteen muodossa ldap://hostname:port/',
-	'LDAP_UID'						=> 'LDAP uid',
+	'LDAP_UID'						=> 'LDAP-<var>uid</var>',
 	'LDAP_UID_EXPLAIN'				=> 'Tällä avaimella etsitään annettua kirjautumisidentiteettiä, esim. <var>uid</var>, <var>sn</var> jne.',
 	'LDAP_USER'						=> 'LDAP-käyttäjän <var>dn</var>',
 	'LDAP_USER_EXPLAIN'				=> 'Jätä tyhjäksi käyttääksesi anonyymiä sidontaa. Jos tämä on täytetty, phpBB käyttää annettua erottuvaa nimeä kirjautumisyrityksissä oikean käyttäjän löytämiseen, esim. <samp>uid=Username,ou=MyUnit,o=MyCompany,c=US</samp>. Pakollinen Active Directory -palvelimille.',
@@ -467,36 +467,36 @@ $lang = array_merge($lang, array(
 	'ENABLE_GZIP'				=> 'Ota GZip-pakkaus käyttöön',
 	'ENABLE_GZIP_EXPLAIN'		=> 'Luotu sisältö pakataan ennen sen lähettämistä käyttäjälle. Tämä voi vähentää verkkoliikennettä, mutta kuormittaa myös suoritinta sekä palvelimella että käyttäjän päässä. Vaatii, että PHP:n zlib-laajennus on ladattu.',
 	'FORCE_SERVER_VARS'			=> 'Pakota URL-asetukset',
-	'FORCE_SERVER_VARS_EXPLAIN'	=> 'Mikäli asetus on käytössä nämä tiedot korvaavat automaattisesti tunnistetut asetukset',
+	'FORCE_SERVER_VARS_EXPLAIN'	=> 'Mikäli asetus on käytössä nämä tiedot korvaavat automaattisesti tunnistetut asetukset.',
 	'ICONS_PATH'				=> 'Viestien kuvakkeiden tallennuspolku',
-	'ICONS_PATH_EXPLAIN'		=> 'Polku phpBB:n pääjuuren alla, esim. <samp>images/icons</samp>',
+	'ICONS_PATH_EXPLAIN'		=> 'Polku phpBB:n pääjuuren alla, esim. <samp>images/icons</samp>.',
 	'MOD_REWRITE_ENABLE'		=> 'Ota URL-uudelleenkirjoitus käyttöön',
 	'MOD_REWRITE_ENABLE_EXPLAIN' => 'Kun tämä on käytössä, ’app.php’ sisältävät URL-osoitteet kirjoitetaan uudelleen niin, että tiedostonimi poistuu (esim. app.php/foo muuttuu muotoon /foo). <strong>Toiminto vaatii Apache-palvelimen mod_rewrite-moduulin; jos tämä asetus on käytössä ilman mod_rewrite-tukea, keskustelufoorumisi URL-osoitteet voivat lakata toimimasta.</strong>',
 	'MOD_REWRITE_DISABLED'		=> '<strong>mod_rewrite</strong>-moduuli on poistettu käytöstä Apache-verkkopalvelimellasi. Ota moduuli käyttöön tai ota yhteyttä verkkopalveluntarjoajaasi, jos haluat ottaa tämän ominaisuuden käyttöön.',
 	'MOD_REWRITE_INFORMATION_UNAVAILABLE' => 'Sitä, tukeeko tämä palvelin URL-osoitteiden uudelleenkirjoitusta, ei voitu selvittää. Tämän asetuksen voi ottaa käyttöön, mutta jos URL-osoitteiden uudelleenkirjoitus ei ole käytettävissä, tämän keskustelufoorumin tuottamat polut (esimerkiksi linkeissä käytettävät) saattavat olla rikki. Ota yhteyttä verkkopalveluntarjoajaasi, jos et ole varma, voitko ottaa tämän ominaisuuden turvallisesti käyttöön.',
 	'PATH_SETTINGS'				=> 'Polun asetukset',
 	'RANKS_PATH'				=> 'Arvonimen kuvakkeen tallennuspolku',
-	'RANKS_PATH_EXPLAIN'		=> 'Polku phpBB:n pääjuuren alla, esim. <samp>images/ranks</samp>',
+	'RANKS_PATH_EXPLAIN'		=> 'Polku phpBB:n pääjuuren alla, esim. <samp>images/ranks</samp>.',
 	'SCRIPT_PATH'				=> 'Ohjelman polku',
-	'SCRIPT_PATH_EXPLAIN'		=> 'Polku, jossa phpBB-ohjelma sijaitsee suhteessa verkko-osoitteeseen esimerkiksi, <samp>/phpBB3</samp>',
+	'SCRIPT_PATH_EXPLAIN'		=> 'Polku, jossa phpBB-ohjelma sijaitsee suhteessa verkko-osoitteeseen esimerkiksi, <samp>/phpBB3</samp>.',
 	'SERVER_NAME'				=> 'Toimialueen nimi',
-	'SERVER_NAME_EXPLAIN'		=> 'Tämän keskustelufoorumin toimialueen nimi (esimerkiksi: <samp>example.com</samp>)',
+	'SERVER_NAME_EXPLAIN'		=> 'Tämän keskustelufoorumin toimialueen nimi (esimerkiksi: <samp>example.com</samp>).',
 	'SERVER_PORT'				=> 'Palvelimen portti',
-	'SERVER_PORT_EXPLAIN'		=> 'Palvelimen käyttämä portti, yleensä 80. Vaihda tätä vain, jos se ei ole oikein',
+	'SERVER_PORT_EXPLAIN'		=> 'Palvelimen käyttämä portti, yleensä 80. Vaihda tätä vain, jos se ei ole oikein.',
 	'SERVER_PROTOCOL'			=> 'Palvelimen protokolla',
-	'SERVER_PROTOCOL_EXPLAIN'	=> 'Tätä protokollaa käytetään, mikäli asetus on pakotettu. Mikäli tämä on tyhjä tai protokollaa ei ole pakotettu, tämä määritellään suojatun evästeen asetuksilla (<samp>http://</samp> tai <samp>https://</samp>)',
+	'SERVER_PROTOCOL_EXPLAIN'	=> 'Tätä protokollaa käytetään, mikäli asetus on pakotettu. Mikäli tämä on tyhjä tai protokollaa ei ole pakotettu, tämä määritellään suojatun evästeen asetuksilla (<samp>http://</samp> tai <samp>https://</samp>).',
 	'SERVER_URL_SETTINGS'		=> 'Palvelimen URL-asetukset',
 	'SMILIES_PATH'				=> 'Hymiöiden tallennuspolku',
-	'SMILIES_PATH_EXPLAIN'		=> 'Polku phpBB:n pääjuuren alla, esim. <samp>images/smilies</samp>',
+	'SMILIES_PATH_EXPLAIN'		=> 'Polku phpBB:n pääjuuren alla, esim. <samp>images/smilies</samp>.',
 	'UPLOAD_ICONS_PATH'			=> 'Tunnisteryhmien kuvakkeiden tallennuspolku',
-	'UPLOAD_ICONS_PATH_EXPLAIN'	=> 'Polku phpBB:n pääjuuren alla, esim. <samp>images/upload_icons</samp>',
+	'UPLOAD_ICONS_PATH_EXPLAIN'	=> 'Polku phpBB:n pääjuuren alla, esim. <samp>images/upload_icons</samp>.',
 	'USE_SYSTEM_CRON'			=> 'Käytä palvelimen cron jaksoitettuihin tehtäviin',
 	'USE_SYSTEM_CRON_EXPLAIN'	=> 'Kun asetus on poissa käytöstä, phpBB huolehtii jaksoitettujen tehtävien suorittamisesta automaattisesti. Kun asetus on käytössä, phpBB ei ajasta jaksoitettuja tehtäviä itse, vaan järjestelmän ylläpitäjän on huolehdittava siitä, että käyttöjärjestelmän cron suorittaa komennon <code>bin/phpbbcli.php cron:run</code> säännöllisin väliajoin (esim. 5 minuutin välein).',
 ));
 
 // Security Settings
 $lang = array_merge($lang, array(
-	'ACP_SECURITY_SETTINGS_EXPLAIN'		=> 'Täällä voit määritellä kirjautumiseen ja istuntoon liittyviä asetuksia',
+	'ACP_SECURITY_SETTINGS_EXPLAIN'		=> 'Täällä voit määritellä kirjautumiseen ja istuntoon liittyviä asetuksia.',
 
 	'ALL'							=> 'Kaikki',
 	'ALLOW_AUTOLOGIN'				=> 'Salli "Muista minut" -kirjautumiset',
@@ -610,7 +610,7 @@ $lang = array_merge($lang, array(
 	'JAB_ALLOW_SELF_SIGNED'			=> 'Salli itse allekirjoitetut SSL-sertifikaatit',
 	'JAB_ALLOW_SELF_SIGNED_EXPLAIN'	=> 'Sallii yhteyden Jabber-palvelimelle, jossa on itse allekirjoitettu sertifikaatti. <br><em><strong>Varoitus:</strong> Itse allekirjoitettujen SSL-sertifikaattien salliminen voi vaarantaa tietoturvan.</em>',
 	'JAB_ENABLE'					=> 'Ota Jabber käyttöön',
-	'JAB_ENABLE_EXPLAIN'			=> 'Ottaa Jabber-viestinnän ja ilmoitukset käyttöön',
+	'JAB_ENABLE_EXPLAIN'			=> 'Ottaa Jabber-viestinnän ja ilmoitukset käyttöön.',
 	'JAB_GTALK_NOTE'				=> 'Huomaa, että GTalk ei toimi, koska <samp>dns_get_record</samp>-funktiota ei löytynyt. Tätä funktiota ei ole saatavilla PHP4-ympäristössä ja sitä ei ole Windows-alustalla. Tällä hetkellä se ei myöskään toimi BSD-järjestelmissä, joihin myös Mac OS kuuluu.',
 	'JAB_PACKAGE_SIZE'				=> 'Jabber-paketin koko',
 	'JAB_PACKAGE_SIZE_EXPLAIN'		=> 'Jabber lähettää näin monta viestiä yhdessä paketissa. Mikäli asetuksena on 0. Viestit lähetetään välittömästi eikä niitä aseteta jonoon myöhempää lähetystä varten.',

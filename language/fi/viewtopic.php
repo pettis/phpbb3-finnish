@@ -43,7 +43,7 @@ $lang = array_merge($lang, array(
 	'BOOKMARK_REMOVED'		=> 'Viestiketju on poistettu kirjanmerkeistä.',
 	'BOOKMARK_TOPIC'		=> 'Lisää viestiketju kirjanmerkkeihin',
 	'BOOKMARK_TOPIC_REMOVE'	=> 'Poista kirjanmerkeistä',
-	'BUMPED_BY'				=> '%1$s on tönäissyt viestiketjua viimeksi klo %2$s',
+	'BUMPED_BY'				=> '%1$s on tönäissyt viestiketjua viimeksi klo %2$s.',
 	'BUMP_TOPIC'			=> 'Tönäise viestiketjua',
 
 	'DELETE_TOPIC'			=> 'Poista viestiketju',
@@ -56,7 +56,7 @@ $lang = array_merge($lang, array(
 		2	=> 'Viimeksi muokannut %2$s, %3$s. Yhteensä muokattu %1$d kertaa.',
 	),
 	'EMAIL_TOPIC'			=> 'Lähetä viestiketju sähköpostitse',
-	'ERROR_NO_ATTACHMENT'	=> 'Valitsemaasi liitetiedostoa ei ole olemassa',
+	'ERROR_NO_ATTACHMENT'	=> 'Valitsemaasi liitetiedostoa ei ole olemassa.',
 
 	'FILE_NOT_FOUND_404'	=> 'Tiedostoa <strong>%s</strong> ei ole.',
 	'FORK_TOPIC'			=> 'Kopioi viestiketju',
