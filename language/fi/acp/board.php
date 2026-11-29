@@ -103,7 +103,7 @@ $lang = array_merge($lang, array(
 
 // Avatar Settings
 $lang = array_merge($lang, array(
-	'ACP_AVATAR_SETTINGS_EXPLAIN'	=> 'Avatarit ovat yleensä pieniä, yksilöllisiä kuvia, jotka käyttäjä voi liittää itseensä. Tyylistä riippuen ne näytetään yleensä käyttäjätunnuksen alla viestiketjuja luettaessa. Täällä voit määrittää, miten käyttäjät voivat valita avatarinsa. Huomaa, että avatarien lataamiseksi sinun on luotava jäljempänä annettu hakemisto ja varmistettava, että verkkopalvelin voi kirjoittaa siihen. Huomaa myös, että tiedostokoon rajoitukset koskevat vain ladattuja avatareja, eivät toiselta sivustolta linkitettyjä kuvia.',
+	'ACP_AVATAR_SETTINGS_EXPLAIN'	=> 'Avatarit ovat yleensä pieniä, yksilöllisiä kuvia, jotka käyttäjä voi liittää itseensä. Tyylistä riippuen ne näytetään yleensä käyttäjätunnuksen alla viestiketjuja luettaessa. Täällä voit määrittää, miten käyttäjät voivat valita avatarinsa. Huomaa, että avatarien lähettämiseksi sinun on luotava jäljempänä annettu hakemisto ja varmistettava, että verkkopalvelin voi kirjoittaa siihen. Huomaa myös, että tiedostokoon rajoitukset koskevat vain lähetettyjä avatareja, eivät toiselta sivustolta linkitettyjä kuvia.',
 
 	'ALLOW_AVATARS'					=> 'Ota avatarit käyttöön',
 	'ALLOW_AVATARS_EXPLAIN'			=> 'Salli avatarien yleinen käyttö;<br>Jos poistat avatarit käytöstä kokonaan tai tietyntyyppiset avatarit, käytöstä poistettuja avatareja ei enää näytetä keskustelufoorumilla, mutta käyttäjät voivat edelleen ladata omat avatarinsa käyttäjän hallintapaneelissa.',
@@ -111,17 +111,17 @@ $lang = array_merge($lang, array(
 	'ALLOW_LOCAL'					=> 'Ota avatar-galleria käyttöön',
 	'ALLOW_REMOTE'					=> 'Ota linkitetyt avatarit käyttöön',
 	'ALLOW_REMOTE_EXPLAIN'			=> 'Toiselta sivustolta linkitetyt avatarit<br><em><strong class="error">Varoitus:</strong> Jos otat tämän toiminnon käyttöön, käyttäjät saattavat pystyä tarkistamaan sellaisten tiedostojen ja palveluiden olemassaolon, jotka ovat käytettävissä vain lähiverkossa.</em>',
-	'ALLOW_REMOTE_UPLOAD'			=> 'Ota avatarin lataus linkistä käyttöön',
-	'ALLOW_REMOTE_UPLOAD_EXPLAIN'	=> 'Salli avatarien lataaminen toiselta sivustolta.<br><em><strong class="error">Varoitus:</strong> Jos otat tämän toiminnon käyttöön, käyttäjät saattavat pystyä tarkistamaan sellaisten tiedostojen ja palveluiden olemassaolon, jotka ovat käytettävissä vain lähiverkossa.</em>',
-	'ALLOW_UPLOAD'					=> 'Ota avatarien lataus palvelimelle käyttöön',
+	'ALLOW_REMOTE_UPLOAD'			=> 'Ota avatarin haku linkistä käyttöön',
+	'ALLOW_REMOTE_UPLOAD_EXPLAIN'	=> 'Salli avatarien hakeminen toiselta sivustolta.<br><em><strong class="error">Varoitus:</strong> Jos otat tämän toiminnon käyttöön, käyttäjät saattavat pystyä tarkistamaan sellaisten tiedostojen ja palveluiden olemassaolon, jotka ovat käytettävissä vain lähiverkossa.</em>',
+	'ALLOW_UPLOAD'					=> 'Ota avatarien lähetys käyttöön',
 	'AVATAR_GALLERY_PATH'			=> 'Avatar-gallerian polku',
 	'AVATAR_GALLERY_PATH_EXPLAIN'	=> 'Esiasennettujen kuvien hakemistopolku keskustelufoorumin pääjuuresta, esim. <samp>images/avatars/gallery</samp>.<br>Kaksi peräkkäistä pistettä, kuten <samp>../</samp>, poistetaan polusta tietoturvasyistä.',
 	'AVATAR_STORAGE_PATH'			=> 'Avatarin tallennuspolku',
-	'AVATAR_STORAGE_PATH_EXPLAIN'	=> 'Polku keskustelufoorumin pääjuuresta, esim. <samp>images/avatars/upload</samp>.<br>Avatarien lataus <strong>ei ole käytettävissä</strong>, jos tähän polkuun ei voi kirjoittaa.<br>Kaksi peräkkäistä pistettä, kuten <samp>../</samp>, poistetaan polusta tietoturvasyistä.',
+	'AVATAR_STORAGE_PATH_EXPLAIN'	=> 'Polku keskustelufoorumin pääjuuresta, esim. <samp>images/avatars/upload</samp>.<br>Avatarien lähetys <strong>ei ole käytettävissä</strong>, jos tähän polkuun ei voi kirjoittaa.<br>Kaksi peräkkäistä pistettä, kuten <samp>../</samp>, poistetaan polusta tietoturvasyistä.',
 	'MAX_AVATAR_SIZE'				=> 'Avatarin enimmäismitat',
 	'MAX_AVATAR_SIZE_EXPLAIN'		=> 'Leveys x korkeus kuvapisteinä.',
 	'MAX_FILESIZE'					=> 'Avatar-tiedoston enimmäiskoko',
-	'MAX_FILESIZE_EXPLAIN'			=> 'Palvelimelle siirrettyjä avatar-tiedostoja varten. Nolla tarkoittaa rajoittamatonta kokoa tässä ohjelmassa, mutta palvelimen PHP-asetukset asettavat silti omat rajoituksensa tiedoston koolle.',
+	'MAX_FILESIZE_EXPLAIN'			=> 'Lähetettyjä avatartiedostoja varten. Nolla tarkoittaa rajoittamatonta kokoa tässä ohjelmassa, mutta palvelimen PHP-asetukset asettavat silti omat rajoituksensa tiedoston koolle.',
 	'MIN_AVATAR_SIZE'				=> 'Avatarin vähimmäismitat',
 	'MIN_AVATAR_SIZE_EXPLAIN'		=> 'Leveys x korkeus kuvapisteinä.',
 ));
@@ -551,8 +551,8 @@ $lang = array_merge($lang, array(
 	'REFERRER_VALID_EXPLAIN'		=> 'Jos tämä on käytössä, POST-pyynnön viittaaja tarkistetaan isännän ja skriptin polun mukaan. Tämä saattaa aiheuttaa ongelmia, jos keskustelufoorumi käyttää useaa osoitetta tai ulkopuolisia kirjautumisia.',
 	'TPL_ALLOW_PHP'					=> 'Salli PHP:n käyttö mallineissa',
 	'TPL_ALLOW_PHP_EXPLAIN'			=> 'Jos tämä vaihtoehto on käytössä, <code>PHP</code>- ja <code>INCLUDEPHP</code> -käskyt tunnistetaan mallineissa ja suoritetaan.',
-	'UPLOAD_CERT_VALID'				=> 'Tarkista latauksen varmenne',
-	'UPLOAD_CERT_VALID_EXPLAIN'		=> 'Jos tämä on käytössä, etälatausten varmenteet tarkistetaan. Tämä vaatii, että CA-nippu on määritetty php.ini-tiedostosi asetuksessa <samp>openssl.cafile</samp> tai <samp>curl.cainfo</samp>.',
+	'UPLOAD_CERT_VALID'				=> 'Tarkista haettavan tiedoston varmenne',
+	'UPLOAD_CERT_VALID_EXPLAIN'		=> 'Jos tämä on käytössä, toiselta sivustolta haettavien tiedostojen varmenteet tarkistetaan. Tämä vaatii, että CA-nippu on määritetty php.ini-tiedostosi asetuksessa <samp>openssl.cafile</samp> tai <samp>curl.cainfo</samp>.',
 ));
 
 // Email Settings

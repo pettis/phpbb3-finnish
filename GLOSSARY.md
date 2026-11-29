@@ -130,6 +130,7 @@ in the pull request description.
 | Topic                | Viestiketju              | aihe, keskusteluketju    |                                        |
 | Unlock               | Poista lukitus           | avaa                     | Status "Unlocked": lukitsematon.       |
 | Unread               | Lukematon                |                          |                                        |
+| Upload               | Lähetä                   | lataa, siirrä            | Noun: lähetys. Name what is sent (tiedosto, avatar). From a URL: hae. Files moved by FTP: siirrä palvelimelle. Lataa is Download, siirrä is Move. |
 | User                 | Käyttäjä                 |                          |                                        |
 | Usergroup            | Ryhmä                    | käyttäjäryhmä            |                                        |
 | Username             | Käyttäjätunnus           | käyttäjänimi             |                                        |

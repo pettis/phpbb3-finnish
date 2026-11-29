@@ -35,9 +35,9 @@ if (empty($lang) || !is_array($lang))
 
 $lang = array_merge($lang, array(
 	'ACP_ATTACHMENT_SETTINGS_EXPLAIN'	=> 'Täällä voit määrittää liitetiedostojen pääasetukset ja niihin liittyvien erikoiskategorioiden asetukset.',
-	'ACP_EXTENSION_GROUPS_EXPLAIN'		=> 'Täällä voit lisätä, poistaa, muokata tai poistaa käytöstä tunnisteryhmiä. Muita vaihtoehtoja ovat erikoiskategorian liittäminen ryhmään, latausmekanismin muuttaminen sekä latauskuvakkeen määrittäminen, joka näytetään ryhmään kuuluvan liitetiedoston edessä.',
+	'ACP_EXTENSION_GROUPS_EXPLAIN'		=> 'Täällä voit lisätä, poistaa, muokata tai poistaa käytöstä tunnisteryhmiä. Muita vaihtoehtoja ovat erikoiskategorian liittäminen ryhmään, latausmekanismin muuttaminen sekä liitetiedoston kuvakkeen määrittäminen, joka näytetään ryhmään kuuluvan liitetiedoston edessä.',
 	'ACP_MANAGE_EXTENSIONS_EXPLAIN'		=> 'Täällä voit hallita sallimiasi tiedoston tunnisteita. Ota tunnisteet käyttöön tunnisteryhmien hallinnassa. Suosittelemme painokkaasti, että et salli skriptien tunnisteita (kuten <code>php</code>, <code>php3</code>, <code>php4</code>, <code>phtml</code>, <code>pl</code>, <code>cgi</code>, <code>py</code>, <code>rb</code>, <code>asp</code>, <code>aspx</code> ja niin edelleen…).',
-	'ACP_ORPHAN_ATTACHMENTS_EXPLAIN'	=> 'Täällä näet orvot tiedostot. Niitä syntyy useimmiten silloin, kun käyttäjä liittää tiedostoja mutta ei lähetä viestiä. Voit poistaa tiedostot tai liittää ne olemassa oleviin viesteihin. Viestiin liittäminen vaatii kelvollisen viestin ID:n, joka sinun täytyy selvittää itse. Toiminto liittää jo palvelimelle siirretyn liitetiedoston antamaasi viestiin.',
+	'ACP_ORPHAN_ATTACHMENTS_EXPLAIN'	=> 'Täällä näet orvot tiedostot. Niitä syntyy useimmiten silloin, kun käyttäjä liittää tiedostoja mutta ei lähetä viestiä. Voit poistaa tiedostot tai liittää ne olemassa oleviin viesteihin. Viestiin liittäminen vaatii kelvollisen viestin ID:n, joka sinun täytyy selvittää itse. Toiminto liittää jo lähetetyn liitetiedoston antamaasi viestiin.',
 	'ADD_EXTENSION'						=> 'Lisää tunniste',
 	'ADD_EXTENSION_GROUP'				=> 'Lisää tunnisteryhmä',
 	'ADMIN_UPLOAD_ERROR'				=> 'Liitetiedostoa lisättäessä tapahtuneet virheet: ”%s”.',
@@ -67,7 +67,7 @@ $lang = array_merge($lang, array(
 
 	'CAT_IMAGES'				=> 'Kuvat',
 	'CHECK_CONTENT'				=> 'Tarkista liitetiedosto',
-	'CHECK_CONTENT_EXPLAIN'		=> 'Joitakin selaimia voi huijata olettamaan ladatuille tiedostoille väärän MIME-tyypin. Tämä vaihtoehto varmistaa, että tällaiset tiedostot hylätään.',
+	'CHECK_CONTENT_EXPLAIN'		=> 'Joitakin selaimia voi huijata olettamaan lähetetyille tiedostoille väärän MIME-tyypin. Tämä vaihtoehto varmistaa, että tällaiset tiedostot hylätään.',
 	'CREATE_GROUP'				=> 'Luo uusi ryhmä',
 	'CREATE_THUMBNAIL'			=> 'Luo pienoiskuva',
 	'CREATE_THUMBNAIL_EXPLAIN'	=> 'Luo pienoiskuva aina, kun se on mahdollista.',
@@ -106,7 +106,7 @@ $lang = array_merge($lang, array(
 
 	'IMAGE_LINK_SIZE'			=> 'Kuvalinkin koko',
 	'IMAGE_LINK_SIZE_EXPLAIN'	=> 'Näytä liitetiedostona oleva kuva tekstilinkkinä, jos kuva on tätä suurempi. Voit poistaa toiminnon käytöstä asettamalla arvoiksi 0px kertaa 0px.',
-	'IMAGE_QUALITY'				=> 'Ladattujen kuvaliitetiedostojen laatu (vain JPEG)',
+	'IMAGE_QUALITY'				=> 'Lähetettyjen kuvaliitetiedostojen laatu (vain JPEG)',
 	'IMAGE_QUALITY_EXPLAIN'		=> 'Anna arvo väliltä 50 % (pienempi kuvatiedoston koko) ja 90 % (parempi laatu). Yli 90 %:n laatu kasvattaa kuvatiedoston kokoa, eikä se ole käytössä. Asetus on käytössä vain, jos sallitun kuvakoon asetus on jokin muu kuin 0px leveä ja 0px korkea.',
 	'IMAGE_STRIP_METADATA'		=> 'Poista kuvien metatiedot (vain JPEG)',
 	'IMAGE_STRIP_METADATA_EXPLAIN'	=> 'Poista Exif-metatiedot, kuten kuvaajan nimi, GPS-koordinaatit ja kameran tiedot. Asetus on käytössä vain, jos sallitun kuvakoon asetus on jokin muu kuin 0px leveä ja 0px korkea.',
@@ -156,16 +156,16 @@ $lang = array_merge($lang, array(
 	'SETTINGS_CAT_IMAGES'			=> 'Kuvakategorian asetukset',
 	'SPECIAL_CATEGORY'				=> 'Erikoiskategoria',
 	'SPECIAL_CATEGORY_EXPLAIN'		=> 'Erikoiskategoriat eroavat muista siinä, kuinka ne esitetään viestien yhteydessä.',
-	'SUCCESSFULLY_UPLOADED'			=> 'Siirto onnistui.',
+	'SUCCESSFULLY_UPLOADED'			=> 'Liittäminen onnistui.',
 	'SUCCESS_EXTENSION_GROUP_ADD'	=> 'Tunnisteryhmä on lisätty.',
 	'SUCCESS_EXTENSION_GROUP_EDIT'	=> 'Tunnisteryhmä on päivitetty.',
 
-	'UPLOADING_FILES'				=> 'Siirretään tiedostoja palvelimelle',
-	'UPLOADING_FILE_TO'				=> 'Siirretään tiedostoa ”%1$s” viestiin numero %2$d…',
+	'UPLOADING_FILES'				=> 'Liitetään tiedostoja viesteihin',
+	'UPLOADING_FILE_TO'				=> 'Liitetään tiedostoa ”%1$s” viestiin numero %2$d…',
 	'UPLOAD_DENIED_FORUM'			=> 'Sinulla ei ole oikeutta lisätä liitetiedostoja alueelle ”%s”.',
 	'UPLOAD_DIR'					=> 'Liitetiedostojen hakemisto',
-	'UPLOAD_DIR_EXPLAIN'			=> 'Tallennuspolku liitetiedostoille. Huomaa, että jos vaihdat hakemistoa, kun liitetiedostoja on jo siirretty palvelimelle, tiedostot täytyy kopioida käsin uuteen sijaintiin.',
+	'UPLOAD_DIR_EXPLAIN'			=> 'Tallennuspolku liitetiedostoille. Huomaa, että jos vaihdat hakemistoa, kun liitetiedostoja on jo lähetetty, tiedostot täytyy kopioida käsin uuteen sijaintiin.',
 	'UPLOAD_ICON'					=> 'Liitetiedoston kuvake',
 	'UPLOAD_NOT_DIR'				=> 'Määrittämäsi liitetiedostojen hakemisto ei näytä olevan hakemisto.',
-	'UPLOAD_POST_NOT_EXIST'			=> 'Tiedostoa ”%1$s” ei voi siirtää viestiin numero %2$d, koska viestiä ei ole olemassa.',
+	'UPLOAD_POST_NOT_EXIST'			=> 'Tiedostoa ”%1$s” ei voi liittää viestiin numero %2$d, koska viestiä ei ole olemassa.',
 ));

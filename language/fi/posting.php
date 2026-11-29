@@ -108,7 +108,7 @@ $lang = array_merge($lang, array(
 	'DISABLE_BBCODE'			=> 'Poista BBCode käytöstä',
 	'DISABLE_MAGIC_URL'			=> 'Älä käsittele linkkejä automaattisesti',
 	'DISABLE_SMILIES'			=> 'Poista hymiöt käytöstä',
-	'DISALLOWED_CONTENT'		=> 'Siirto hylättiin, koska siirretty tiedosto tunnistettiin mahdolliseksi hyökkäysvektoriksi.',
+	'DISALLOWED_CONTENT'		=> 'Tiedoston lähetys hylättiin, koska lähetetty tiedosto tunnistettiin mahdolliseksi hyökkäysvektoriksi.',
 	'DISALLOWED_EXTENSION'		=> 'Tiedoston tunniste %s ei ole sallittu.',
 	'DRAFT_LOADED'				=> 'Luonnos ladattu kirjoituskenttään. Voit viimeistellä viestisi.<br />Luonnoksesi poistetaan, kun viesti on lähetetty.',
 	'DRAFT_LOADED_PM'			=> 'Luonnos on ladattu viestikenttään. Haluat ehkä viimeistellä yksityisviestisi.<br />Luonnoksesi poistetaan, kun olet lähettänyt viestin.',
@@ -116,9 +116,9 @@ $lang = array_merge($lang, array(
 	'DRAFT_TITLE'				=> 'Luonnoksen otsikko',
 
 	'EDIT_REASON'				=> 'Viestin muokkauksen syy',
-	'EMPTY_FILEUPLOAD'			=> 'Siirretty tiedosto on tyhjä.',
+	'EMPTY_FILEUPLOAD'			=> 'Lähetetty tiedosto on tyhjä.',
 	'EMPTY_MESSAGE'				=> 'Kirjoita viesti.',
-	'EMPTY_REMOTE_DATA'			=> 'Tiedostoa ei voi siirtää, yritä siirtää tiedosto käsin.',
+	'EMPTY_REMOTE_DATA'			=> 'Tiedostoa ei voitu hakea, yritä lähettää tiedosto käsin.',
 
 	'FLASH_IS_OFF'				=> '[flash] on <em>poissa käytöstä</em>',
 	'FLASH_IS_ON'				=> '[flash] on <em>käytössä</em>',
@@ -132,7 +132,7 @@ $lang = array_merge($lang, array(
 	'FONT_SMALL'				=> 'Pieni',
 	'FONT_TINY'					=> 'Erittäin pieni',
 
-	'GENERAL_UPLOAD_ERROR'		=> 'Liitetiedostoa ei voitu siirtää kohteeseen %s.',
+	'GENERAL_UPLOAD_ERROR'		=> 'Liitetiedostoa ei voitu lähettää kohteeseen %s.',
 
 	'IMAGES_ARE_OFF'			=> '[img] on <em>poissa käytöstä</em>',
 	'IMAGES_ARE_ON'				=> '[img] on <em>käytössä</em>',
@@ -176,7 +176,7 @@ $lang = array_merge($lang, array(
 	'MORE_SMILIES'				=> 'Katso lisää hymiöitä',
 
 	'NOTIFY_REPLY'				=> 'Ilmoita minulle, kun viestiketjuun vastataan',
-	'NOT_UPLOADED'				=> 'Tiedoston siirto epäonnistui.',
+	'NOT_UPLOADED'				=> 'Tiedoston lähetys epäonnistui.',
 	'NO_DELETE_POLL_OPTIONS'	=> 'Et voi poistaa olemassa olevia äänestysvaihtoehtoja.',
 	'NO_PM_ICON'				=> 'Ei yksityisviestin kuvaketta',
 	'NO_POLL_TITLE'				=> 'Anna äänestykselle otsikko.',
@@ -184,10 +184,10 @@ $lang = array_merge($lang, array(
 	'NO_POST_MODE'				=> 'Viestin muotoa ei ole määritelty.',
 	'NO_TEMP_DIR'				=> 'Väliaikaishakemistoa ei löytynyt tai sinne ei voi kirjoittaa.',
 
-	'PARTIAL_UPLOAD'			=> 'Tiedosto siirrettiin vain osittain.',
-	'PHP_UPLOAD_STOPPED'		=> 'PHP-laajennus keskeytti tiedoston siirron.',
+	'PARTIAL_UPLOAD'			=> 'Tiedosto lähetettiin vain osittain.',
+	'PHP_UPLOAD_STOPPED'		=> 'PHP-laajennus keskeytti tiedoston lähetyksen.',
 	'PHP_SIZE_NA'				=> 'Liian suuri liitetiedosto.<br />PHP:n php.ini-tiedostossa määrittämää enimmäiskokoa ei voitu selvittää.',
-	'PHP_SIZE_OVERRUN'			=> 'Liian suuri liitetiedosto. Suurin sallittu siirrettävän tiedoston koko on %1$d %2$s.<br />Huomaa, että tämä asetetaan php.ini-tiedostossa ja sitä ei voi ohittaa.',
+	'PHP_SIZE_OVERRUN'			=> 'Liian suuri liitetiedosto. Lähetettävän tiedoston enimmäiskoko on %1$d %2$s.<br />Huomaa, että tämä asetetaan php.ini-tiedostossa ja sitä ei voi ohittaa.',
 	'PLACE_INLINE'				=> 'Näytä viestin yhteydessä',
 	'POLL_DELETE'				=> 'Poista äänestys',
 	'POLL_FOR'					=> 'Äänestys on voimassa',
@@ -233,7 +233,7 @@ $lang = array_merge($lang, array(
 	),
 	'QUOTE_NO_NESTING'			=> 'Et voi tehdä sisäkkäisiä lainauksia.',
 
-	'REMOTE_UPLOAD_TIMEOUT'		=> 'Määritettyä tiedostoa ei voitu siirtää, koska pyyntö aikakatkaistiin.',
+	'REMOTE_UPLOAD_TIMEOUT'		=> 'Määritettyä tiedostoa ei voitu hakea, koska pyyntö aikakatkaistiin.',
 	'SAVE'						=> 'Tallenna',
 	'SAVE_DATE'					=> 'Tallennuspäivä',
 	'SAVE_DRAFT'				=> 'Tallenna luonnos',

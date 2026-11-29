@@ -22,9 +22,9 @@ if (empty($lang) || !is_array($lang))
 }
 
 $lang = array_merge($lang, array(
-	'HELP_FAQ_ATTACHMENTS_ALLOWED_ANSWER'	=> 'Jokaisen keskustelufoorumin ylläpitäjä voi sallia tai kieltää tiettyjä liitetiedostotyyppejä. Jos et ole varma, mitä tiedostoja saa ladata, ota yhteyttä keskustelufoorumin ylläpitäjään saadaksesi apua.',
+	'HELP_FAQ_ATTACHMENTS_ALLOWED_ANSWER'	=> 'Jokaisen keskustelufoorumin ylläpitäjä voi sallia tai kieltää tiettyjä liitetiedostotyyppejä. Jos et ole varma, mitä tiedostoja saa lähettää, ota yhteyttä keskustelufoorumin ylläpitäjään saadaksesi apua.',
 	'HELP_FAQ_ATTACHMENTS_ALLOWED_QUESTION'	=> 'Mitkä liitetiedostot ovat sallittuja tällä keskustelufoorumilla?',
-	'HELP_FAQ_ATTACHMENTS_OWN_ANSWER'	=> 'Nähdäksesi listan lataamistasi liitetiedostoista mene käyttäjän hallintapaneeliin ja seuraa linkkejä liitetiedostojen osioon.',
+	'HELP_FAQ_ATTACHMENTS_OWN_ANSWER'	=> 'Nähdäksesi listan lähettämistäsi liitetiedostoista mene käyttäjän hallintapaneeliin ja seuraa linkkejä liitetiedostojen osioon.',
 	'HELP_FAQ_ATTACHMENTS_OWN_QUESTION'	=> 'Mistä löydän lähettämäni liitetiedostot?',
 
 	'HELP_FAQ_BLOCK_ATTACHMENTS'	=> 'Liitetiedostot',
@@ -58,7 +58,7 @@ $lang = array_merge($lang, array(
 	'HELP_FAQ_FORMATTING_HTML_QUESTION'	=> 'Onko HTML sallittu?',
 	'HELP_FAQ_FORMATTING_ICONS_ANSWER'	=> 'Viestiketjujen kuvakkeet ovat kirjoittajan valitsemia kuvia, jotka liitetään viesteihin kuvaamaan niiden sisältöä. Viestiketjujen kuvakkeiden käyttömahdollisuus riippuu keskustelufoorumin ylläpitäjän määrittelemistä oikeuksista.',
 	'HELP_FAQ_FORMATTING_ICONS_QUESTION'	=> 'Mitä ovat viestiketjujen kuvakkeet?',
-	'HELP_FAQ_FORMATTING_IMAGES_ANSWER'	=> 'Kyllä, kuvia voidaan käyttää viesteissäsi. Jos ylläpitäjä on sallinut liitetiedostot, voit mahdollisesti ladata kuvan keskustelufoorumille. Muutoin sinun täytyy antaa osoite julkisesti saatavilla olevaan kuvaan, esim. http://www.example.com/my-picture.gif. Et voi antaa osoitetta omalla koneellasi oleviin kuviin (ellei se ole yleinen palvelin) tai kuviin, jotka ovat käyttäjätunnistuksen takana, esim. Hotmail- tai Yahoo-sähköpostilaatikot, salasanasuojatut sivustot jne. Näyttääksesi kuvan käytä BBCoden [img]-tagia.',
+	'HELP_FAQ_FORMATTING_IMAGES_ANSWER'	=> 'Kyllä, kuvia voidaan käyttää viesteissäsi. Jos ylläpitäjä on sallinut liitetiedostot, voit mahdollisesti lähettää kuvan keskustelufoorumille. Muutoin sinun täytyy antaa osoite julkisesti saatavilla olevaan kuvaan, esim. http://www.example.com/my-picture.gif. Et voi antaa osoitetta omalla koneellasi oleviin kuviin (ellei se ole yleinen palvelin) tai kuviin, jotka ovat käyttäjätunnistuksen takana, esim. Hotmail- tai Yahoo-sähköpostilaatikot, salasanasuojatut sivustot jne. Näyttääksesi kuvan käytä BBCoden [img]-tagia.',
 	'HELP_FAQ_FORMATTING_IMAGES_QUESTION'	=> 'Voinko lähettää kuvia?',
 	'HELP_FAQ_FORMATTING_LOCKED_ANSWER'	=> 'Lukitut viestiketjut ovat viestiketjuja, joihin ei voi enää lähettää vastauksia ja joissa mahdolliset äänestykset ovat päättyneet automaattisesti. Viestiketjuja voidaan lukita useista syistä, ja lukituksen on tehnyt joko keskustelualueen valvoja tai keskustelufoorumin ylläpitäjä. Saatat myös pystyä lukitsemaan omia viestiketjujasi riippuen keskustelufoorumin ylläpitäjältä saamistasi oikeuksista.',
 	'HELP_FAQ_FORMATTING_LOCKED_QUESTION'	=> 'Mitä ovat lukitut viestiketjut?',
@@ -163,7 +163,7 @@ $lang = array_merge($lang, array(
 	'HELP_FAQ_SEARCH_OWN_QUESTION'	=> 'Miten löydän omat viestini ja viestiketjuni?',
 
 	'HELP_FAQ_USERSETTINGS_AVATAR_ANSWER'	=> 'Viestejä katsottaessa käyttäjätunnuksen vieressä saattaa näkyä kaksi kuvaa. Yksi niistä voi olla arvonimeesi liitetty kuva esimerkiksi tähtien, laatikoiden tai pisteiden muodossa viestimäärästäsi tai asemastasi keskustelufoorumilla riippuen. Toinen, yleensä isompi kuva on avatar, joka on tavallisesti yksilöllinen tai henkilökohtainen jokaiselle käyttäjälle.',
-	'HELP_FAQ_USERSETTINGS_AVATAR_DISPLAY_ANSWER'	=> 'Käyttäjän hallintapaneelissa, ”Profiili”-kohdan alla, voit lisätä avatarin jollakin neljästä tavasta: Gravatarin kautta, galleriasta, käyttämällä kuvaa toisesta osoitteesta tai lataamalla kuvan. Keskustelufoorumin ylläpitäjä päättää, otetaanko avatarit käyttöön, ja valitsee, mitkä avatarien käyttöönottotavat sallitaan. Jos et voi käyttää avatareja, ota yhteyttä keskustelufoorumin ylläpitäjään.',
+	'HELP_FAQ_USERSETTINGS_AVATAR_DISPLAY_ANSWER'	=> 'Käyttäjän hallintapaneelissa, ”Profiili”-kohdan alla, voit lisätä avatarin jollakin neljästä tavasta: Gravatarin kautta, galleriasta, käyttämällä kuvaa toisesta osoitteesta tai lähettämällä kuvan. Keskustelufoorumin ylläpitäjä päättää, otetaanko avatarit käyttöön, ja valitsee, mitkä avatarien käyttöönottotavat sallitaan. Jos et voi käyttää avatareja, ota yhteyttä keskustelufoorumin ylläpitäjään.',
 	'HELP_FAQ_USERSETTINGS_AVATAR_DISPLAY_QUESTION'	=> 'Miten asetan avatarin?',
 	'HELP_FAQ_USERSETTINGS_AVATAR_QUESTION'	=> 'Mitä kuvia on käyttäjätunnukseni vieressä?',
 	'HELP_FAQ_USERSETTINGS_CHANGE_SETTINGS_ANSWER'	=> 'Jos olet rekisteröitynyt käyttäjä, kaikki asetuksesi tallennetaan keskustelufoorumin tietokantaan. Muokataksesi niitä vieraile käyttäjän hallintapaneelissa, johon vievä linkki löytyy yleensä napsauttamalla käyttäjätunnustasi keskustelufoorumin sivujen ylälaidassa. Tätä kautta voit muokata asetuksiasi ja valintojasi.',
