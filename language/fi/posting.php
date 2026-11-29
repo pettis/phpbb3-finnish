@@ -196,12 +196,12 @@ $lang = array_merge($lang, array(
 	'POLL_MAX_OPTIONS_EXPLAIN'	=> 'Tämä on vaihtoehtojen määrä, jonka kukin käyttäjä voi valita äänestäessään.',
 	'POLL_OPTIONS'				=> 'Äänestyksen vaihtoehdot',
 	'POLL_OPTIONS_EXPLAIN'		=> array(
-		1	=> 'Laita jokainen vaihtoehto omalle riville. Voit antaa <strong>%d</strong> vaihtoehdon.',
-		2	=> 'Laita jokainen vaihtoehto omalle riville. Voit antaa enintään <strong>%d</strong> vaihtoehtoa.',
+		1	=> 'Kirjoita jokainen vaihtoehto omalle rivilleen. Voit antaa <strong>%d</strong> vaihtoehdon.',
+		2	=> 'Kirjoita jokainen vaihtoehto omalle rivilleen. Voit antaa enintään <strong>%d</strong> vaihtoehtoa.',
 	),
 	'POLL_OPTIONS_EDIT_EXPLAIN'		=> array(
-		1	=> 'Laita jokainen vaihtoehto omalle riville. Voit antaa <strong>%d</strong> vaihtoehdon. Jos poistat tai lisäät vaihtoehtoja, kaikki aikaisemmat äänet nollautuvat.',
-		2	=> 'Laita jokainen vaihtoehto omalle riville. Voit antaa enintään <strong>%d</strong> vaihtoehtoa. Jos poistat tai lisäät vaihtoehtoja, kaikki aikaisemmat äänet nollautuvat.',
+		1	=> 'Kirjoita jokainen vaihtoehto omalle rivilleen. Voit antaa <strong>%d</strong> vaihtoehdon. Jos poistat tai lisäät vaihtoehtoja, kaikki aikaisemmat äänet nollautuvat.',
+		2	=> 'Kirjoita jokainen vaihtoehto omalle rivilleen. Voit antaa enintään <strong>%d</strong> vaihtoehtoa. Jos poistat tai lisäät vaihtoehtoja, kaikki aikaisemmat äänet nollautuvat.',
 	),
 	'POLL_QUESTION'				=> 'Äänestyksen kysymys',
 	'POLL_TITLE_TOO_LONG'		=> 'Äänestyksen otsikossa tulee olla alle 100 merkkiä.',
@@ -244,7 +244,7 @@ $lang = array_merge($lang, array(
 	'STICKY_ANNOUNCE_TIME_LIMIT'=> 'Kiinnitetyn viestiketjun/tiedotteen/yleistiedotteen voimassaoloaika',
 	'STICK_TOPIC_FOR'			=> 'Kiinnityksen kesto',
 	'STICK_TOPIC_FOR_EXPLAIN'	=> 'Anna 0, jos haluat kiinnityksen, tiedotteen tai yleistiedotteen olevan voimassa toistaiseksi. Huomaa, että tämä luku on suhteessa viestin päiväykseen.',
-	'STYLES_TIP'				=> 'Vinkki: Muotoilun voi asettaa nopeasti valitsemalla halutun pätkän tekstistä.',
+	'STYLES_TIP'				=> 'Vinkki: Muotoilun voi asettaa nopeasti valitsemalla halutun tekstin.',
 
 	'TOO_FEW_CHARS'				=> 'Viestissäsi on liian vähän merkkejä.',
 	'TOO_FEW_CHARS_LIMIT'		=> array(

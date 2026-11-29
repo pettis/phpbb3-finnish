@@ -5,7 +5,7 @@ Seuraavan viestin on lähettänyt sivuston ”{SITENAME}” käyttäjä {FROM_US
 
 {BOARD_CONTACT}
 
-Liitä mukaan koko tämä viesti (myös otsaketiedot). Huomaa, että tämän sähköpostin vastausosoitteeksi on laitettu lähettäjän {FROM_USERNAME} osoite.
+Liitä mukaan koko tämä viesti (myös otsaketiedot). Huomaa, että tämän sähköpostin vastausosoitteeksi on asetettu lähettäjän {FROM_USERNAME} osoite.
 
 Sinulle lähetetty viesti
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~

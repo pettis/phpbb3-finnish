@@ -66,7 +66,7 @@ $lang = array_merge($lang, array(
 
 	'HTML_REPLACEMENT'				=> 'HTML:n korvaus',
 	'HTML_REPLACEMENT_EXAMPLE'		=> '&lt;span style="background-color: {COLOR};"&gt;{TEXT}&lt;/span&gt;<br /><br />&lt;span style="font-family: {SIMPLETEXT1};"&gt;{SIMPLETEXT2}&lt;/span&gt;',
-	'HTML_REPLACEMENT_EXPLAIN'		=> 'Täällä määrität oletusarvoisen HTML-korvauksen. Älä unohda laittaa yläpuolella käytettyjä merkkejä takaisin!',
+	'HTML_REPLACEMENT_EXPLAIN'		=> 'Täällä määrität oletusarvoisen HTML-korvauksen. Älä unohda lisätä yläpuolella käytettyjä merkkejä takaisin!',
 
 	'TOKEN'					=> 'Merkki',
 	'TOKENS'				=> 'Merkit',
