@@ -40,7 +40,7 @@ $lang = array_merge($lang, array(
 	'ADD_USERS_EXPLAIN'				=> 'Täällä voit lisätä uusia käyttäjiä ryhmään. Voit valita, tuleeko tämä ryhmä valittujen käyttäjien uudeksi oletusryhmäksi. Lisäksi voit määrittää heidät ryhmän johtajiksi. Kirjoita jokainen käyttäjätunnus omalle rivilleen.',
 
 	'COPY_PERMISSIONS'				=> 'Kopioi oikeudet',
-	'COPY_PERMISSIONS_EXPLAIN'		=> 'Kun ryhmä on luotu. Sillä on samat oikeudet kuin valitsemallasi ryhmällä.',
+	'COPY_PERMISSIONS_EXPLAIN'		=> 'Kun ryhmä on luotu, sillä on samat oikeudet kuin täällä valitsemallasi ryhmällä.',
 	'CREATE_GROUP'					=> 'Luo uusi ryhmä',
 
 	'GROUPS_NO_MEMBERS'				=> 'Tässä ryhmässä ei ole jäseniä',
@@ -62,7 +62,7 @@ $lang = array_merge($lang, array(
 	'GROUP_DEFAULT'					=> 'Oletus',
 	'GROUP_DEFS_UPDATED'			=> 'Oletusryhmä on asetettu kaikille valituille jäsenille',
 	'GROUP_DELETE'					=> 'Poista',
-	'GROUP_DELETED'					=> 'Ryhmä on poistettu ja oletusryhmät ovat asetettu',
+	'GROUP_DELETED'					=> 'Ryhmä on poistettu ja käyttäjien oletusryhmät on asetettu.',
 	'GROUP_DEMOTE'					=> 'Alenna',
 	'GROUP_DESC'					=> 'Ryhmän kuvaus',
 	'GROUP_DETAILS'					=> 'Ryhmän tiedot',
@@ -97,7 +97,7 @@ $lang = array_merge($lang, array(
 	'GROUP_RECEIVE_PM_EXPLAIN'		=> 'Huomaa, että piilotetuille ryhmille ei voi lähettää viestejä, vaikka tämä asetus sen sallisikin.',
 	'GROUP_REQUEST'					=> 'Pyydä',
 	'GROUP_SETTINGS_SAVE'			=> 'Ryhmänlaajuiset asetukset',
-	'GROUP_SKIP_AUTH'				=> 'Poista ryhmän johtajan oikeudet',
+	'GROUP_SKIP_AUTH'				=> 'Vapauta ryhmän johtaja oikeuksista',
 	'GROUP_SKIP_AUTH_EXPLAIN'		=> 'Jos tämä on otettu käyttöön, ryhmän johtaja ei enää peri oikeuksia ryhmältä.',
 	'GROUP_SPECIAL'					=> 'Esi-asetettu',
 	'GROUP_TEAMPAGE'				=> 'Näytä ryhmä tiimisivulla',
@@ -105,7 +105,7 @@ $lang = array_merge($lang, array(
 	'GROUP_TYPE_EXPLAIN'			=> 'Tämä määrittelee, mitkä käyttäjät voivat nähdä ja liittyä tähän ryhmään.',
 	'GROUP_UPDATED'					=> 'Ryhmän asetukset on päivitetty.',
 
-	'GROUP_USERS_ADDED'				=> 'Uudet käyttäjät ovat lisätty.',
+	'GROUP_USERS_ADDED'				=> 'Uudet käyttäjät on lisätty ryhmään.',
 	'GROUP_USERS_EXIST'				=> 'Valitut käyttäjät ovat jo jäseniä.',
 	'GROUP_USERS_REMOVE'			=> 'Käyttäjät ovat poistettu ryhmästä ja oletukset on asetettu',
 	'GROUP_USERS_INVALID'			=> 'Yhtään käyttäjää ei lisätty ryhmään, koska seuraavia käyttäjätunnuksia ei ole olemassa: %s',
@@ -135,9 +135,9 @@ $lang = array_merge($lang, array(
 	'SPECIAL_GROUPS_EXPLAIN'	=> 'Alustavasti määritellyt ryhmät ovat erityisiä ryhmiä, joita ei voi poistaa eikä muokata suoraan. Voit kuitenkin lisätä käyttäjiä ja muuttaa perusasetuksia.',
 
 	'TEAMPAGE'					=> 'Tiimisivu',
-	'TEAMPAGE_DISP_ALL'			=> 'Kaikki jäsenet',
+	'TEAMPAGE_DISP_ALL'			=> 'Kaikki jäsenyydet',
 	'TEAMPAGE_DISP_DEFAULT'		=> 'Käyttäjän oletus ryhmä',
-	'TEAMPAGE_DISP_FIRST'		=> 'Näytä ensimmäinen jäsen',
+	'TEAMPAGE_DISP_FIRST'		=> 'Vain ensimmäinen jäsenyys',
 	'TEAMPAGE_EXPLAIN'			=> 'Nämä ryhmät näytetään tiimisivulla:',
 	'TEAMPAGE_FORUMS'			=> 'Näytä valvotut keskustelualueet',
 	'TEAMPAGE_FORUMS_EXPLAIN'	=> 'Mikäli tämä on otettu käyttöön, valvojien riville näytetään lista kaikista keskustelualueista, joilla heillä on valvojan oikeudet. Isoilla keskustelufoorumeilla tämä voi kuormittaa tietokantaa paljon.',

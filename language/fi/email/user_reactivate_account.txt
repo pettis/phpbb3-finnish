@@ -1,6 +1,6 @@
 Subject: Käyttäjätunnuksesi uudelleenaktivointi "{SITENAME}"
 
-Keskustelufoorumin ylläpitäjä on pakottanut käyttäjätunnuksesi uudelleenaktivoitavaksi. Tunnuksesi on tällä hetkellä aktivoimaton.
+Keskustelufoorumin ylläpitäjä on pyytänyt, että käyttäjätunnuksesi aktivoidaan uudelleen. Tunnuksesi on tällä hetkellä aktivoimaton.
 Ole hyvä ja seuraa näitä ohjeita aktivoidaksesi tunnuksesi uudelleen.
 
 Ole hyvä ja pidä tämä viesti tallessa. Käyttäjätunnuksesi on:

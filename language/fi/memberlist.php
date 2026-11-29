@@ -79,7 +79,7 @@ $lang = array_merge($lang, array(
 	'IM_JABBER_SUBJECT'		=> 'Tämä on automaattinen viesti. Älä vastaa! Viesti käyttäjältä %1$s missä %2$s',
 	'IM_MESSAGE'			=> 'Viestisi',
 	'IM_NAME'				=> 'Nimesi',
-	'IM_NO_DATA'			=> 'Tälle käyttäjälle ei ole kontakti-informaatiota.',
+	'IM_NO_DATA'			=> 'Tälle käyttäjälle ei ole sopivia yhteystietoja.',
 	'IM_NO_JABBER'			=> 'Pahoittelut, mutta suora viestintä Jabber-käyttäjien kanssa ei ole tuettu tällä keskustelufoorumilla. Sinulla täytyy olla Jabber-ohjelma asennettuna ottaaksesi yhteyttä yläpuolella olevaan henkilöön.',
 	'IM_RECIPIENT'			=> 'Vastaanottaja',
 	'IM_SEND'				=> 'Lähetä viesti',
@@ -118,7 +118,7 @@ $lang = array_merge($lang, array(
 
 	'SELECT_MARKED'			=> 'Valitse merkityt',
 	'SELECT_SORT_METHOD'	=> 'Lajittele:',
-	'SENDER_EMAIL_ADDRESS'	=> 'Anna lähettäjän sähköpostiosoite',
+	'SENDER_EMAIL_ADDRESS'	=> 'Sähköpostiosoitteesi',
 	'SENDER_NAME'			=> 'Anna lähettäjän nimi',
 	'SEND_ICQ_MESSAGE'		=> 'Lähetä ICQ-viesti',
 	'SEND_IM'				=> 'Pikaviestintä',

@@ -37,7 +37,7 @@ $lang = array_merge($lang, array(
 	'ALL_AVAILABLE'			=> 'Kaikki saatavilla olevat',
 	'ALL_RESULTS'			=> 'Kaikki tulokset',
 
-	'DISPLAY_RESULTS'		=> 'Näytä tulokset',
+	'DISPLAY_RESULTS'		=> 'Näytä tulokset muodossa',
 
 	'FOUND_SEARCH_MATCHES'		=> array(
 		1	=> 'Haku löysi %d tuloksen',
@@ -51,7 +51,7 @@ $lang = array_merge($lang, array(
 	'GLOBAL'				=> 'Yleistiedote',
 
 	'IGNORED_TERMS'			=> 'Pois jätetyt',
-	'IGNORED_TERMS_EXPLAIN'	=> 'Hausta jätettiin pois seuraavat sanat: <strong>%s</strong>.',
+	'IGNORED_TERMS_EXPLAIN'	=> 'Hausta jätettiin pois seuraavat sanat, koska ne ovat liian yleisiä: <strong>%s</strong>.',
 
 	'JUMP_TO_POST'			=> 'Hyppää viestiin',
 
@@ -60,14 +60,14 @@ $lang = array_merge($lang, array(
 	'LOGIN_EXPLAIN_NEWPOSTS'	=> 'Keskustelufoorumi edellyttää, että olet rekisteröitynyt ja kirjautunut sisään nähdäksesi viestit, jotka ovat tulleet edellisen käyntisi jälkeen.',
 
 	'MAX_NUM_SEARCH_KEYWORDS_REFINE'	=> array(
-		1	=> 'Annoit liian monta hakusanaa. Anna enintään %1$d sanaa.',
+		1	=> 'Annoit liian monta hakusanaa. Anna enintään %1$d sana.',
 		2	=> 'Annoit liian monta hakusanaa. Anna enintään %1$d sanaa.',
 	),
 
 	'NO_KEYWORDS'			=> 'Anna ainakin yksi sana haettavaksi. Jokainen sana täytyy olla vähintään %s merkkiä pitkä ja siinä ei saa olla enempää kuin %s merkkiä, poisluettuna jokerimerkit.',
-	'NO_RECENT_SEARCHES'	=> 'Hakuja ei ole suoritettu.',
+	'NO_RECENT_SEARCHES'	=> 'Hakuja ei ole suoritettu viime aikoina.',
 	'NO_SEARCH'				=> 'Pahoittelut, mutta sinulla ei ole oikeuksia käyttää hakupalvelua.',
-	'NO_SEARCH_RESULTS'		=> 'Ei löytynyt.',
+	'NO_SEARCH_RESULTS'		=> 'Sopivia osumia ei löytynyt.',
 	'NO_SEARCH_LOAD'		=> 'Et voi suorittaa hakua juuri nyt, serverin ylikuorma. Yritä hetken kuluttua uudestaan.',
 	'NO_SEARCH_TIME'		=> array(
 		1	=> 'Haku ei ole nyt mahdollinen, yritä uudestaan %d sekunnin kuluttua.',
@@ -81,7 +81,7 @@ $lang = array_merge($lang, array(
 	'PHRASE_SEARCH_DISABLED'	=> 'Tämä keskustelufoorumi ei tue hakua tarkalla lauseella.',
 
 	'RECENT_SEARCHES'		=> 'Viimeisimmät haut',
-	'RESULT_DAYS'			=> 'Rajaa tulokset',
+	'RESULT_DAYS'			=> 'Rajaa tulokset ajalle',
 	'RESULT_SORT'			=> 'Lajittele tulokset',
 	'RETURN_FIRST'			=> 'Palauta ensimmäiset',
 	'RETURN_FIRST_EXPLAIN'	=> 'Valinta 0 näyttää koko viestin.',
@@ -91,7 +91,7 @@ $lang = array_merge($lang, array(
 	'SEARCHED_TOPIC'			=> 'Haetut viestiketjut',
 	'SEARCHED_QUERY'			=> 'Etsitty kysely',
 	'SEARCH_ALL_TERMS'			=> 'Hae kaikilla sanoilla tai käytä kirjoitettua hakua',
-	'SEARCH_ANY_TERMS'			=> 'Hae kaikilla vaihtoehdoilla',
+	'SEARCH_ANY_TERMS'			=> 'Hae millä tahansa sanalla',
 	'SEARCH_AUTHOR'				=> 'Hae käyttäjätunnuksella',
 	'SEARCH_AUTHOR_EXPLAIN'		=> 'Käytä *-merkkiä jokerimerkkinä osittaisiin hakuihin.',
 	'SEARCH_FIRST_POST'			=> 'Viestiketjujen ensimmäinen viesti',

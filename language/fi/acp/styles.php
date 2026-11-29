@@ -49,7 +49,7 @@ $lang = array_merge($lang, [
 	'INHERITING_FROM'							=> 'Lainaa komponentteja tyylistä',
 	'INSTALL_STYLE'								=> 'Asenna tyyli',
 	'INSTALL_STYLES'							=> 'Asenna tyylejä',
-	'INSTALL_STYLES_EXPLAIN'					=> 'Täällä voit asentaa uuden tyylin ja mahdollisesti siihen liittyviä elementtejä. Mikäli jotkin elementit ovat jo asennettu. Nitä ei ylikirjoiteta. Jotkut tyylit vaativat tiettyjen elementtien olevan asennettu. Mikäli näitä tyylin vaatimia elementtejä ei ole asennettu. Siitä ilmoitetaan.',
+	'INSTALL_STYLES_EXPLAIN'					=> 'Täällä voit asentaa uusia tyylejä.<br>Jos et löydä tiettyä tyyliä alla olevasta listasta, tarkista, onko se jo asennettu. Jos sitä ei ole asennettu, tarkista, että se on siirretty palvelimelle oikein.',
 	'INVALID_STYLE_ID'							=> 'Tyyli ID ei kelpaa.',
 
 	'NO_MATCHING_STYLES_FOUND'					=> 'Ei löydy etsimääsi tyyliä.',
@@ -71,7 +71,7 @@ $lang = array_merge($lang, [
 	'STYLE_INSTALLED_RETURN_INSTALLED_STYLES'	=> 'Palaa asennettujen tyylien listaan',
 	'STYLE_INSTALLED_RETURN_UNINSTALLED_STYLES'	=> 'Asenna lisää tyylejä',
 	'STYLE_NAME'								=> 'Tyylin nimi',
-	'STYLE_NAME_RESERVED'						=> 'Tyyliä "%s" ei voi asentaa, koska tiedostonimi on jo käytössä.',
+	'STYLE_NAME_RESERVED'						=> 'Tyyliä "%s" ei voi asentaa, koska nimi on varattu.',
 	'STYLE_NOT_INSTALLED'						=> 'Tyyli "%s" ei asennettu.',
 	'STYLE_PATH'								=> 'Tyylin polku',
 	'STYLE_UNINSTALL'							=> 'Poista',
@@ -82,7 +82,7 @@ $lang = array_merge($lang, [
 	'STYLE_VERSION'								=> 'Tyylin versio',
 
 	'UNINSTALL_PROSILVER'						=> 'Et voi poistaa tyyliä "prosilver".',
-	'UNINSTALL_DEFAULT'							=> 'Et voi poistaa oletus tyyliä.',
+	'UNINSTALL_DEFAULT'							=> 'Et voi poistaa oletustyyliä.',
 
 	'BROWSE_STYLES_DATABASE'					=> 'Selaa tyylien tietokantaa',
 ]);

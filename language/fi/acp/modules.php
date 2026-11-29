@@ -36,7 +36,7 @@ if (empty($lang) || !is_array($lang))
 $lang = array_merge($lang, array(
 	'ACP_MODULE_MANAGEMENT_EXPLAIN'	=> 'Täällä voit hallita kaikenlaisia moduuleita. Huomaa, että ylläpidon hallintapaneelissa on kolmitasoinen valikkorakenne (kategoria -> kategoria -> moduuli), kun taas muissa hallintapaneeleissa on kaksitasoinen valikkorakenne (kategoria -> moduuli), joka täytyy säilyttää. Huomaa myös, että voit lukita itsesi ulos, jos poistat käytöstä tai poistat moduulit, jotka vastaavat moduulien hallinnasta.',
 	'ADD_MODULE'					=> 'Lisää moduuli',
-	'ADD_MODULE_CONFIRM'			=> 'Haluatko varmasti lisätä valitun moduulin valittuun moodiin??',
+	'ADD_MODULE_CONFIRM'			=> 'Haluatko varmasti lisätä valitun moduulin valitulla tilalla?',
 	'ADD_MODULE_TITLE'				=> 'Lisää moduuli',
 
 	'CANNOT_REMOVE_MODULE'	=> 'Moduulin poisto epäonnistui, koska sille on annettu jälkeläisiä. Ole hyvä ja poista tai siirrä kaikki jälkeläiset poistaaksesi tämän moduulin',
@@ -70,7 +70,7 @@ $lang = array_merge($lang, array(
 	'NO_CATEGORY_TO_MODULE'	=> 'En voi luoda kategoriasta moduulia. Ole hyvä ja poista tai siirrä kaikki jälkeläiset ennen kuin yrität uudelleen.',
 	'NO_MODULE'				=> 'Moduulia ei löytynyt',
 	'NO_MODULE_ID'			=> 'Moduulin tunnistetta ei ole määritelty',
-	'NO_MODULE_LANGNAME'	=> 'Moduulin kielipaketista haettavaa nimeä ei löytynyt',
+	'NO_MODULE_LANGNAME'	=> 'Moduulin kielinimeä ei ole määritetty.',
 	'NO_PARENT'				=> 'Ei isäntämoduulia',
 
 	'PARENT'				=> 'Isäntämoduuli',

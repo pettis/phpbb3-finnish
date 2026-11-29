@@ -87,14 +87,14 @@ $lang = array_merge($lang, array(
 	'DELETE_OWN_POSTS'			=> 'Voit poistaa vain omat viestisi.',
 	'DELETE_PERMANENTLY'		=> 'Poista pysyvästi',
 	'DELETE_POST_CONFIRM'		=> 'Haluatko varmasti poistaa tämän viestin?',
-	'DELETE_POST_PERMANENTLY_CONFIRM'	=> 'Haluatko varmasti <strong>poistaa</strong> tämän viestin?',
+	'DELETE_POST_PERMANENTLY_CONFIRM'	=> 'Haluatko varmasti <strong>poistaa pysyvästi</strong> tämän viestin?',
 	'DELETE_POST_PERMANENTLY'	=> array(
 		1	=> 'Poista tämä viesti pysyvästi, jotta sitä ei voida palauttaa',
 		2	=> 'Poista %1$d viestiä pysyvästi, jotta niitä ei voida palauttaa',
 	),
 	'DELETE_POSTS_CONFIRM'		=> 'Haluatko varmasti poistaa nämä viestit?',
-	'DELETE_POSTS_PERMANENTLY_CONFIRM'	=> 'Haluatko varmasti <strong>poistaa</strong> nämä viestit?',
-	'DELETE_REASON'				=> 'Syy viesti poistamiseen',
+	'DELETE_POSTS_PERMANENTLY_CONFIRM'	=> 'Haluatko varmasti <strong>poistaa pysyvästi</strong> nämä viestit?',
+	'DELETE_REASON'				=> 'Poistamisen syy',
 	'DELETE_REASON_EXPLAIN'		=> 'Annettu poiston syy näkyy valvojille.',
 	'DELETE_POST_WARN'			=> 'Poista tämä viesti',
 	'DELETE_TOPIC_CONFIRM'		=> 'Haluatko varmasti poistaa tämän viestiketjun?',
@@ -150,20 +150,20 @@ $lang = array_merge($lang, array(
 
 	'MAX_FONT_SIZE_EXCEEDED'	=> 'Fontin enimmäiskoko on %d.',
 	'MAX_FLASH_HEIGHT_EXCEEDED'	=> array(
-		1	=> 'Flash tiedosto voi olla max. %d pikselin korkuisia.',
-		2	=> 'Flash tiedostot voivat olla max. %d pikseliä korkeita.',
+		1	=> 'Flash-tiedosto voi olla enintään %d pikselin korkuinen.',
+		2	=> 'Flash-tiedostot voivat olla enintään %d pikseliä korkeita.',
 	),
 	'MAX_FLASH_WIDTH_EXCEEDED'	=> array(
-		1	=> 'Flash tiedosto voi olla max. %d pikselin levyinen.',
-		2	=> 'Flash tiedostot voivat olla max. %d pikseliä leveitä.',
+		1	=> 'Flash-tiedosto voi olla enintään %d pikselin levyinen.',
+		2	=> 'Flash-tiedostot voivat olla enintään %d pikseliä leveitä.',
 	),
 	'MAX_IMG_HEIGHT_EXCEEDED'	=> array(
-		1	=> 'Kuva tiedosto voi olla max. %1$d pikselin korkuinen.',
-		2	=> 'Kuva tiedostot voivat olla max. $1%d pikseliä korkeita.',
+		1	=> 'Kuvatiedosto voi olla enintään %1$d pikselin korkuinen.',
+		2	=> 'Kuvatiedostot voivat olla enintään %1$d pikseliä korkeita.',
 	),
 	'MAX_IMG_WIDTH_EXCEEDED'	=> array(
-		1	=> 'Kuva tiedosto voi olla max. %d pikselin levyinen.',
-		2	=> 'Kuva tiedostot voivat olla max. %d pikseliä leveitä.',
+		1	=> 'Kuvatiedosto voi olla enintään %d pikselin levyinen.',
+		2	=> 'Kuvatiedostot voivat olla enintään %d pikseliä leveitä.',
 	),
 
 	'MESSAGE_BODY_EXPLAIN'		=> array(
@@ -199,8 +199,8 @@ $lang = array_merge($lang, array(
 		2	=> 'Laita jokainen vaihtoehto omalle riville. Voit antaa enintään <strong>%d</strong> vaihtoehtoa.',
 	),
 	'POLL_OPTIONS_EDIT_EXPLAIN'		=> array(
-		1	=> 'Laita jokainen vaihtoehto omalle riville. Voit antaa <strong>%d</strong> vaihtoehdon. Jos muutat vastausta, aikaisemmat äänet nollautuvat.',
-		2	=> 'Laita jokainen vaihtoehto omalle riville. Voit antaa enintään <strong>%d</strong> vaihtoehtoa. Jos muutat vastausta, aikaisemmat äänet nollautuvat.',
+		1	=> 'Laita jokainen vaihtoehto omalle riville. Voit antaa <strong>%d</strong> vaihtoehdon. Jos poistat tai lisäät vaihtoehtoja, kaikki aikaisemmat äänet nollautuvat.',
+		2	=> 'Laita jokainen vaihtoehto omalle riville. Voit antaa enintään <strong>%d</strong> vaihtoehtoa. Jos poistat tai lisäät vaihtoehtoja, kaikki aikaisemmat äänet nollautuvat.',
 	),
 	'POLL_QUESTION'				=> 'Äänestyksen kysymys',
 	'POLL_TITLE_TOO_LONG'		=> 'Äänestyksen otsikossa tulee olla alle 100 merkkiä',
@@ -209,7 +209,7 @@ $lang = array_merge($lang, array(
 	'POLL_VOTE_CHANGE_EXPLAIN'	=> 'Jos otettu käyttöön, käyttäjät voivat vaihtaa ääntään.',
 	'POSTED_ATTACHMENTS'		=> 'Lähetetyt liitetiedostot',
 	'POST_APPROVAL_NOTIFY'		=> 'Saat ilmoituksen, kun viestisi on hyväksytty.',
-	'POST_CONFIRMATION'			=> 'Viestin varmistus',
+	'POST_CONFIRMATION'			=> 'Viestin vahvistus',
 	'POST_CONFIRM_EXPLAIN'		=> 'Automaattisten viestien lähettämisen estämiseksi keskustelufoorumi edellyttää vahvistuskoodin syöttämistä. Koodi näkyy alla olevassa kuvassa. Jos sinulla on näkövamma tai et muuten pysty lukemaan koodia, ota yhteyttä keskustelufoorumin %sylläpitäjään%s.',
 	'POST_DELETED'				=> 'Viesti on poistettu onnistuneesti',
 	'POST_EDITED'				=> 'Viestiä on muokattu onnistuneesti',
@@ -217,8 +217,8 @@ $lang = array_merge($lang, array(
 	'POST_GLOBAL'				=> 'Yleistiedote',
 	'POST_ICON'					=> 'Viestin kuvake',
 	'POST_NORMAL'				=> 'Normaali',
-	'POST_REVIEW'				=> 'Viestin yhteenveto',
-	'POST_REVIEW_EDIT'			=> 'Viestin esikatselu',
+	'POST_REVIEW'				=> 'Viestin tarkistus',
+	'POST_REVIEW_EDIT'			=> 'Viestin tarkistus',
 	'POST_REVIEW_EDIT_EXPLAIN'	=> 'Toinen käyttäjä on muokannut tätä viestiä sillä aikaa, kun itse muokkasit sitä. Voit halutessasi tarkistaa viestin nykyisen version ja muuttaa omia muokkauksiasi.',
 	'POST_REVIEW_EXPLAIN'		=> 'Tähän viestiketjuun on tullut ainakin yksi vastaus. Saatat haluta tarkistaa viestiäsi tämän varjolla.',
 	'POST_STORED'				=> 'Viestisi on lähetetty',
@@ -263,7 +263,7 @@ $lang = array_merge($lang, array(
 	'TOPIC_BUMPED'				=> 'Viestiketju on tönäisty päällimmäiseksi',
 
 	'UNAUTHORISED_BBCODE'		=> 'Et voi käyttää kaikkia BBCode-tageja: %s.',
-	'UNSUPPORTED_CHARACTERS_MESSAGE'	=> 'Viestissäsi on kiellettyjä merkkejä:<br />%s',
+	'UNSUPPORTED_CHARACTERS_MESSAGE'	=> 'Viestissäsi on seuraavia merkkejä, joita ei tueta:<br />%s',
 	'UNSUPPORTED_CHARACTERS_SUBJECT'	=> 'Otsikossasi on merkkejä, joita ei tueta:<br />%s',
 	'UPDATE_COMMENT'			=> 'Päivitä kommentti',
 	'URL_INVALID'				=> 'Antamasi linkki ei ole toimiva.',
@@ -280,5 +280,5 @@ $lang = array_merge($lang, array(
 	'VIEW_PRIVATE_MESSAGE'		=> '%sNäytä lähettämäsi yksityisviesti%s',
 
 	'WRONG_FILESIZE'			=> 'Liian suuri tiedosto. Enimmäiskoko on %1$d %2$s',
-	'WRONG_SIZE'				=> 'Kuvan täytyy olla vähintään %1$s leveä, %2$s korkea ja enintään %3$s %4$s korkea. Lähettämäsi kuva on %5$s leveä ja %6$s korkea.',
+	'WRONG_SIZE'				=> 'Kuvan täytyy olla vähintään %1$s leveä, %2$s korkea ja enintään %3$s leveä ja %4$s korkea. Lähettämäsi kuva on %5$s leveä ja %6$s korkea.',
 ));

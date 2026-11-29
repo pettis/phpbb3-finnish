@@ -45,7 +45,7 @@ $lang = array_merge($lang, array(
 	'BAN_LENGTH'			=> 'Porttikiellon pituus',
 	'BAN_REASON'			=> 'Porttikiellon syy',
 	'BAN_GIVE_REASON'		=> 'Porttikiellossa olevalle näytettävä syy',
-	'BAN_UPDATE_SUCCESSFUL'	=> 'Porttikieltolistat ovat päivitetty',
+	'BAN_UPDATE_SUCCESSFUL'	=> 'Porttikieltolista on päivitetty.',
 	'BANNED_UNTIL_DATE'		=> '%s asti', // Example: "until Mon 13.Jul.2009, 14:44"
 	'BANNED_UNTIL_DURATION'	=> '%1$s (%2$s asti)', // Example: "7 days (until Tue 14.Jul.2009, 14:44)"
 

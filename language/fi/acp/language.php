@@ -64,12 +64,12 @@ $lang = array_merge($lang, array(
 	'NO_FILE_SELECTED'				=> 'Et ole määritellyt kielitiedostoa.',
 	'NO_LANG_ID'					=> 'Et ole määritellyt kielipakettia',
 	'NO_REMOVE_DEFAULT_LANG'		=> 'Et voi poistaa oletuskielipakettia.<br />Jos haluat poistaa tämän kielipaketin, vaihda ensin keskustelufoorumisi oletuskieli.',
-	'NO_UNINSTALLED_LANGUAGE_PACKS'	=> 'Ei poistettuja kielipaketteja',
+	'NO_UNINSTALLED_LANGUAGE_PACKS'	=> 'Ei asentamattomia kielipaketteja',
 
 	'THOSE_MISSING_LANG_FILES'			=> 'Nämä kielipaketin tarvitsemat tiedostot puuttuvat kielen “%s” hakemistosta',
 	'THOSE_MISSING_LANG_VARIABLES'		=> 'Nämä kielitiedoston muuttujat puuttuvat “%s” kielipaketista',
 
-	'UNINSTALLED_LANGUAGE_PACKS'	=> 'Poistetut kielipaketit',
+	'UNINSTALLED_LANGUAGE_PACKS'	=> 'Asentamattomat kielipaketit',
 
 	'BROWSE_LANGUAGE_PACKS_DATABASE'	=> 'Selaa kielipakettien tietokantaa',
 ));

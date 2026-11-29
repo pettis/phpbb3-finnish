@@ -36,11 +36,11 @@ if (empty($lang) || !is_array($lang))
 // BBCodes
 // Note to translators: you can translate everything but what's between { and }
 $lang = array_merge($lang, array(
-	'ACP_BBCODES_EXPLAIN'		=> 'BBCode on HTML-kielestä johdettu ja se tarjoaa paremman tavan muokata näytettäviä asioita. Tällä sivulla voit muokata ja poistaa omia BBCode-tageja.',
-	'ADD_BBCODE'				=> 'Lisää uusi BBCode tagi',
+	'ACP_BBCODES_EXPLAIN'		=> 'BBCode on erityinen HTML:n toteutus, joka antaa paremman hallinnan siihen, mitä ja miten näytetään. Tällä sivulla voit lisätä, muokata ja poistaa mukautettuja BBCodeja.',
+	'ADD_BBCODE'				=> 'Lisää uusi BBCode',
 
-	'BBCODE_DANGER'				=> 'Olet lisäämässä BBCodea, joka sisältää {TEXT}-arvon HTML:n sisällä. Tämä voi johtaa XSS-haavoittuvuuteen sivustollasi ja on suositeltavaa käyttää rajoitettuja {SIMPLETEXT}- tai {INTTEXT}-arvoja. Jatka eteenpäin vain jos hyväksyt riskin ja {TEXT}-arvon korvaaminen toisella ei ole mahdollista.',
-	'BBCODE_DANGER_PROCEED'		=> 'Ymmärrän riskin ja haluan jatkaa', //'I understand the risk',
+	'BBCODE_DANGER'				=> 'BBCode, jota yrität lisätä, vaikuttaa turvattomalta. Jos BBCode käyttää {TEXT}-merkkiä arkaluonteisessa yhteydessä, kokeile rajoittavampaa tyyppiä. Jatka vain, jos ymmärrät riskit.',
+	'BBCODE_DANGER_PROCEED'		=> 'Jatka', //'I understand the risk',
 
 	'BBCODE_ADDED'				=> 'Uusi BBCode-tagi on lisätty',
 	'BBCODE_EDITED'				=> 'BBCode-tagia on muokattu',
@@ -66,20 +66,20 @@ $lang = array_merge($lang, array(
 
 	'HTML_REPLACEMENT'				=> 'HTML:n korvaus',
 	'HTML_REPLACEMENT_EXAMPLE'		=> '&lt;span style="background-color: {COLOR};"&gt;{TEXT}&lt;/span&gt;<br /><br />&lt;span style="font-family: {SIMPLETEXT1};"&gt;{SIMPLETEXT2}&lt;/span&gt;',
-	'HTML_REPLACEMENT_EXPLAIN'		=> 'Täällä voit määritellä oletuksen HTML:n korvaamiselle (Jokaisella mallineella voi olla oma HTML-korvaus). Älä unohda laittaa yläpuolella käytettyjä merkkejä takaisin!',
+	'HTML_REPLACEMENT_EXPLAIN'		=> 'Täällä määrität oletusarvoisen HTML-korvauksen. Älä unohda laittaa yläpuolella käytettyjä merkkejä takaisin!',
 
 	'TOKEN'					=> 'Merkki',
 	'TOKENS'				=> 'Merkit',
-	'TOKENS_EXPLAIN'		=> 'Merkit ottavat vastaan käyttäjän suorittaman toiminnon. Toiminto hyväksytään vain mikäli se vastaa määrittelyä. Jos haluat, voit numeroida ne lisäämällä arvon sulkuihin, esim. {TEXT1}, {TEXT2}.<br /><br />Voit myös käyttää asennettujen kielitiedostojen muuttujia language/-hakemistosta. Esimerkillä: {L_<em>&lt;STRINGNAME&gt;</em>} missä <em>&lt;STRINGNAME&gt;</em> on käännetyn tekstin merkkijono. Esimerkiksi, {L_WROTE} näytetään "Kirjoitti" tai sillä kielellä, joka käyttäjän profiilissa<br /><br /><strong>Huomaa, että mukautetun BBCoden kanssa voi käyttää vain alapuolella lueteltuja merkkejä.</strong>',
+	'TOKENS_EXPLAIN'		=> 'Merkit ovat paikkamerkkejä käyttäjän syötteelle. Syöte hyväksytään vain, jos se vastaa vastaavaa määrittelyä. Jos haluat, voit numeroida ne lisäämällä arvon sulkuihin, esim. {TEXT1}, {TEXT2}.<br /><br />Voit myös käyttää asennettujen kielitiedostojen muuttujia language/-hakemistosta. Esimerkillä: {L_<em>&lt;STRINGNAME&gt;</em>} missä <em>&lt;STRINGNAME&gt;</em> on käännetyn tekstin merkkijono. Esimerkiksi, {L_WROTE} näytetään "Kirjoitti" tai sillä kielellä, joka käyttäjän profiilissa<br /><br /><strong>Huomaa, että mukautetun BBCoden kanssa voi käyttää vain alapuolella lueteltuja merkkejä.</strong>',
 	'TOKEN_DEFINITION'		=> 'Mikähän se voisi olla?',
 	'TOO_MANY_BBCODES'		=> 'Et voi lisätä uutta BBCodea. Ole hyvä ja poista yksi tai useampi BBCode ja yritä uudelleen',
 
 	'tokens'	=>	array(
-		'TEXT'			=> 'Mikä tahansa teksti, ulkomaalaiset kirjoitusmerkit, numerot, jne. mukaan luettuna. Huomaa, että tämän käyttö HTML-tagien sisällä ei ole suositeltavaa ja se saattaa johtaa tietoturvaongelmiin. Käytä {IDENTIFIER}- tai {SIMPLETEXT} -muotoja siellä missä {TEXT}-muotoa ei välttämättä tarvita.',
+		'TEXT'			=> 'Mikä tahansa teksti, mukaan lukien vieraat kirjoitusmerkit, numerot jne.',
 		'SIMPLETEXT'	=> 'Kirjoitusmerkit latinalaisesta aakkosjärjestyksestä (A-Z), numerot, välilyönnit, pilkut, pisteet, miinus, plus, tavuviiva ja alaviiva',
-		'INTTEXT'		=> 'Unicode-merkistö, numerot, välilyönnit, pilkut, pisteet, miinus, plus, heittomerkki, alaviiva ja välisteet.',
+		'INTTEXT'		=> 'Unicode-merkistö, numerot, välilyönnit, pilkut, pisteet, miinus, plus, yhdysmerkki, alaviiva ja välisteet.',
 		'IDENTIFIER'	=> 'Kirjoitusmerkit latinalaisesta aakkosjärjestyksestä (A-Z), numerot, tavuviiva ja alaviiva.',
-		'NUMBER'		=> 'Mikä tahansa merkkijono',
+		'NUMBER'		=> 'Mikä tahansa numerosarja',
 		'EMAIL'			=> 'Kelvollinen sähköpostiosoite',
 		'URL'			=> 'Kelvollinen URL, joka käyttää mitä tahansa protokollaa (http, ftp, jne. ei voi käyttää JavaScript-haavoittuvuuksiin). Mikäli muuta ei ole annettu, "http://" on oletuksena',
 		'LOCAL_URL'		=> 'Paikallinen URL. URL tulee olla suhteessa viestiketjun sijaintiin ja siinä ei saa olla palvelimen nimeä tai protokollaa, koska linkkeihin lisätään automaattisesti “%s”',
@@ -274,7 +274,7 @@ $lang = array_merge($lang, array(
 
 	'REASON_ADD'				=> 'Lisää raportin/hylkäyksen syy',
 	'REASON_ADDED'				=> 'Raportin ja hylkäyksen syy on lisätty',
-	'REASON_ALREADY_EXIST'		=> 'Tällä otsikollaoleva syy on jo olemassa. Ole hyvä ja anna uusi otsikko.',
+	'REASON_ALREADY_EXIST'		=> 'Tämänniminen syy on jo olemassa. Anna syylle toinen otsikko.',
 	'REASON_DESCRIPTION'		=> 'Syyn kuvaus',
 	'REASON_DESC_TRANSLATED'	=> 'Näytettävän syyn kuvaus',
 	'REASON_EDIT'				=> 'Muokkaa raportin/hylkäyksen syytä',

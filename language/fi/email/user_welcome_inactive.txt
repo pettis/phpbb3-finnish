@@ -1,4 +1,4 @@
-Subject: Tervetuloa "{SITENAME}" - {U_BOARD}
+Subject: Tervetuloa {SITENAME} -keskustelufoorumille
 
 {WELCOME_MSG}
 
@@ -10,7 +10,7 @@ Käyttäjätunnus: {USERNAME}
 Keskustelufoorumin osoite: {U_BOARD}
 ----------------------------
 
-Käyttäjätunnuksesi on tällä hetkellä aktivoimaton. Et voi käyttää sitä ennen kuin aktivoit sen vierailemalla alapuolella olevassa linkissä:
+Aktivoi käyttäjätunnuksesi avaamalla seuraava linkki:
 
 {U_ACTIVATE}
 

@@ -70,7 +70,7 @@ $lang = array_merge($lang, array(
 	'GROUP_DEMOTE'					=> 'Alenna',
 	'GROUP_PROMOTE'					=> 'Ylennä',
 
-	'IP_WHOIS_FOR'			=> 'IP-osoitteen whois-tiedot käyttäjästä %s',
+	'IP_WHOIS_FOR'			=> 'IP-osoitteen %s whois-tiedot',
 
 	'LAST_ACTIVE'			=> 'Viimeksi ollut aktiivinen',
 
@@ -95,7 +95,7 @@ $lang = array_merge($lang, array(
 	'USER_ADMIN_AVATAR_REMOVED'		=> 'Käyttäjän avatar on poistettu',
 	'USER_ADMIN_BAN_EMAIL'			=> 'Porttikielto sähköpostiosoitteen mukaan',
 	'USER_ADMIN_BAN_EMAIL_REASON'	=> 'Sähköpostiosoite on asetettu käyttäjien hallinnasta porttikieltoon',
-	'USER_ADMIN_BAN_IP'				=> 'Porttikielto IP-osoitten mukaan',
+	'USER_ADMIN_BAN_IP'				=> 'Porttikielto IP-osoitteen mukaan',
 	'USER_ADMIN_BAN_IP_REASON'		=> 'IP-osoite on asetettu käyttäjien hallinnasta porttikieltoon',
 	'USER_ADMIN_BAN_NAME_REASON'	=> 'Käyttäjätunnus on asetettu käyttäjien hallinnasta porttikieltoon',
 	'USER_ADMIN_BAN_USER'			=> 'Porttikielto käyttäjätunnuksen mukaan',
@@ -106,7 +106,7 @@ $lang = array_merge($lang, array(
 	'USER_ADMIN_DEL_OUTBOX'			=> 'Tyhjennä lähtevien yksityisviestien kansio',
 	'USER_ADMIN_DEL_POSTS'			=> 'Poista kaikki viestit',
 	'USER_ADMIN_DEL_SIG'			=> 'Poista allekirjoitus',
-	'USER_ADMIN_EXPLAIN'			=> 'Täällä voit muokata käyttäjän asetuksia ja tietoja. Käytä ryhmän ja käyttäjän oikeuksien hallintaa, mikäli haluat muokata käyttäjän oikeuksia.',
+	'USER_ADMIN_EXPLAIN'			=> 'Täällä voit muuttaa käyttäjien tietoja ja joitakin erityisasetuksia.',
 	'USER_ADMIN_FORCE'				=> 'Pakota käyttäjätunnusten uudelleen aktivointi',
 	'USER_ADMIN_LEAVE_NR'			=> 'Poista uusista käyttäjistä',
 	'USER_ADMIN_MOVE_POSTS'			=> 'Siirrä kaikki viestit',
@@ -118,7 +118,7 @@ $lang = array_merge($lang, array(
 	'USER_CUSTOM_PROFILE_FIELDS'	=> 'Mukautetut profiilikentät',
 	'USER_DELETED'					=> 'Käyttäjä on poistettu',
 	'USER_GROUP_ADD'				=> 'Lisää käyttäjä ryhmään',
-	'USER_GROUP_NORMAL'				=> 'Normaalit ryhmät, joissa käyttäjä on jäsenenä',
+	'USER_GROUP_NORMAL'				=> 'Käyttäjien määrittelemät ryhmät, joissa käyttäjä on jäsenenä',
 	'USER_GROUP_PENDING'			=> 'Käyttäjä odottaa hyväksymistä näihin ryhmiin',
 	'USER_GROUP_SPECIAL'			=> 'Käyttäjä on näiden erityisryhmien jäsen',
 	'USER_LIFTED_NR'				=> 'Uuden käyttäjän statuksen poisto onnistui.',

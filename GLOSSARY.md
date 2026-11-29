@@ -27,6 +27,7 @@ in the pull request description.
 | Bot                  | Botti                    |                          |                                        |
 | Category             | Kategoria                |                          |                                        |
 | Clean username       | Normalisoitu käyttäjätunnus | siivottu, puhdistettu | Verb: normalisoi. Siivoa is Prune.     |
+| Confirm              | Vahvista                 | varmista, hyväksy        | Confirmation code: vahvistuskoodi. Hyväksy is Approve. |
 | Control panel        | Hallintapaneeli          | asetukset                | ACP: Ylläpidon hallintapaneeli. UCP: Käyttäjän hallintapaneeli. |
 | Custom profile field | Mukautettu profiilikenttä |                         |                                        |
 | Database             | Tietokanta               |                          |                                        |
@@ -59,6 +60,7 @@ in the pull request description.
 | Mass email           | Joukkosähköposti         | massasähköposti, joukkopostitus |                                 |
 | Member               | Jäsen                    |                          |                                        |
 | Merge                | Yhdistä                  |                          |                                        |
+| Migration            | Migraatio                | muunnos, asennus         | Database migrations. Muunnos is conversion (the converter). Migration data: tiedot. |
 | Moderation queue     | Valvontajono             | viestijono               | Short form: jono.                      |
 | Moderator            | Valvoja                  | moderaattori             |                                        |
 | Module               | Moduuli                  |                          |                                        |
@@ -87,6 +89,7 @@ in the pull request description.
 | Reply                | Vastaus                  |                          | Verb: vastaa.                          |
 | Report               | Raportti                 | ilmoitus                 | Verb: raportoi. Ilmoitus is Notification. |
 | Role                 | Rooli                    |                          |                                        |
+| Schema               | Skeema                   | malli                    | Database schema.                       |
 | Search               | Haku                     |                          | Verb: etsi.                            |
 | Secret key (reCAPTCHA) | Salainen avain         | yksityinen avain         | English was "Private key" before 3.3.  |
 | Search index         | Hakuindeksi              | sisällysluettelo, hakutoiminto | Short form: indeksi. Indexing in progress: indeksoidaan. |
@@ -105,7 +108,9 @@ in the pull request description.
 | Team                 | Tiimi                    | ryhmät                   | The team link. Team page: tiimisivu.   |
 | Template             | Malline                  |                          |                                        |
 | Theme                | Teema                    |                          |                                        |
+| Thumbnail            | Pienoiskuva              | esikatselukuva, pikkukuva | Esikatselu is Preview.                |
 | Timezone             | Aikavyöhyke              |                          |                                        |
+| Token (authentication) | Tunniste               | tapahtuma                | OAuth, password reset and form tokens. BBCode token: merkki. |
 | Topic                | Viestiketju              | aihe, keskusteluketju    |                                        |
 | Unlock               | Poista lukitus           | avaa                     | Status "Unlocked": lukitsematon.       |
 | Unread               | Lukematon                |                          |                                        |

@@ -58,7 +58,7 @@ $lang = array_merge($lang, array(
 
 	'ACP_CAPTCHA'				=> 'CAPTCHA',
 
-	'ACP_CAT_CUSTOMISE'			=> 'Asetuksia',
+	'ACP_CAT_CUSTOMISE'			=> 'Mukauta',
 	'ACP_CAT_DATABASE'			=> 'Tietokanta',
 	'ACP_CAT_DOT_MODS'			=> 'Laajennukset',
 	'ACP_CAT_FORUMS'			=> 'Alueet',
@@ -103,7 +103,7 @@ $lang = array_merge($lang, array(
 	'ACP_GROUPS_MANAGE'				=> 'Hallitse ryhmiä',
 	'ACP_GROUPS_MANAGEMENT'			=> 'Ryhmän hallinta',
 	'ACP_GROUPS_PERMISSIONS'		=> 'Ryhmän oikeudet',
-	'ACP_GROUPS_POSITION'			=> 'Hallitse ryhmän asetuksia',
+	'ACP_GROUPS_POSITION'			=> 'Hallitse ryhmien sijainteja',
 
 	'ACP_HELP_PHPBB'			=> 'Auta tukemaan phpBB:tä',
 
@@ -318,8 +318,8 @@ $lang = array_merge($lang, array(
 	'USERNAMES_EXPLAIN'		=> 'Laita jokainen käyttäjätunnus omalle rivillensä',
 	'USER_CONTROL_PANEL'	=> 'Käyttäjän hallintapaneeli',
 
-	'UPDATE_NEEDED'			=> 'Keskustelufoorumi ei ole ajantasalla.',
-	'UPDATE_NOT_NEEDED'		=> 'Keskustelufoorumi on ajantasalla.',
+	'UPDATE_NEEDED'			=> 'Keskustelufoorumi ei ole ajan tasalla.',
+	'UPDATE_NOT_NEEDED'		=> 'Keskustelufoorumi on ajan tasalla.',
 	'UPDATES_AVAILABLE'		=> 'Päivityksiä saatavilla:',
 
 	'WARNING'				=> 'Varoitus',
@@ -419,13 +419,13 @@ $lang = array_merge($lang, array(
 	'RESYNC_STATS'					=> 'Synkronoi tilastot',
 	'RESYNC_STATS_CONFIRM'			=> 'Haluatko varmasti synkronoida tilastot?',
 	'RESYNC_STATS_EXPLAIN'			=> 'Laskee viestit, viestiketjut, käyttäjät ja tiedostot uudelleen.',
-	'RESYNC_STATS_SUCCESS'			=> 'Synkronoinnin tilatietoja',
+	'RESYNC_STATS_SUCCESS'			=> 'Tilastot synkronoitu',
 	'RUN'							=> 'Suorita',
 
 	'STATISTIC'					=> 'Tilastot',
 	'STATISTIC_RESYNC_OPTIONS'	=> 'Synkronoi tai nollaa tilastot',
 
-	'TIMEZONE_INVALID'	=> 'Haluttu aikavyöhyke ei mahdollinen.',
+	'TIMEZONE_INVALID'	=> 'Valitsemasi aikavyöhyke ei ole kelvollinen.',
 	'TIMEZONE_SELECTED'	=> '(valittu aikavyöhyke)',
 	'TOPICS_PER_DAY'	=> 'Viestiketjuja päivässä',
 
@@ -436,13 +436,13 @@ $lang = array_merge($lang, array(
 	'VERSIONCHECK_FAIL'				=> 'Versio-informaation haku epäonnistui.',
 	'VERSIONCHECK_FORCE_UPDATE'		=> 'Tarkista versio uudelleen',
 	'VERSION_CHECK'					=> 'Versiotarkistus',
-	'VERSION_CHECK_EXPLAIN'			=> 'Tarkistaa onko phpBB-asennuksesi ajantasalla.',
-	'VERSIONCHECK_INVALID_ENTRY'	=> 'Viimeisimmän version tiedot sisältää kohteen jota ei tueta.',
+	'VERSION_CHECK_EXPLAIN'			=> 'Tarkistaa onko phpBB-asennuksesi ajan tasalla.',
+	'VERSIONCHECK_INVALID_ENTRY'	=> 'Viimeisimmän version tiedot sisältävät kohteen, jota ei tueta.',
 	'VERSIONCHECK_INVALID_URL'		=> 'Viimeisimmän version tiedot sisältävät virheellisen URLin.',
-	'VERSIONCHECK_INVALID_VERSION'	=> 'Viimeisimmän version tiedot sisältävät virhellisen version.',
-	'VERSION_NOT_UP_TO_DATE_ACP'	=> 'phpBB-asennuksesi ei ole ajantasalla.<br />Alla on linkki julkaisutiedotteeseen, joka sisältää lisätietoja päivityksestä ja päivitysohjeet.',
-	'VERSION_NOT_UP_TO_DATE_TITLE'	=> 'phpBB-asennuksesi ei ole ajantasalla.',
-	'VERSION_UP_TO_DATE_ACP'		=> 'phpBB-asennuksesi on ajantasalla. Päivityksiä ei ole tällä hetkellä saatavilla.',
+	'VERSIONCHECK_INVALID_VERSION'	=> 'Viimeisimmän version tiedot sisältävät virheellisen version.',
+	'VERSION_NOT_UP_TO_DATE_ACP'	=> 'phpBB-asennuksesi ei ole ajan tasalla.<br />Alla on linkki julkaisutiedotteeseen, joka sisältää lisätietoja päivityksestä ja päivitysohjeet.',
+	'VERSION_NOT_UP_TO_DATE_TITLE'	=> 'phpBB-asennuksesi ei ole ajan tasalla.',
+	'VERSION_UP_TO_DATE_ACP'		=> 'phpBB-asennuksesi on ajan tasalla. Päivityksiä ei ole tällä hetkellä saatavilla.',
 	'VIEW_ADMIN_LOG'				=> 'Katso ylläpitäjien lokia',
 	'VIEW_INACTIVE_USERS'			=> 'Näytä aktivoimattomat käyttäjät',
 
@@ -522,7 +522,7 @@ $lang = array_merge($lang, array(
 
 	'LOG_ATTACHMENTS_DELETED'	=> '<strong>Poisti liitetiedostot käyttäjältä</strong><br />» %s',
 
-	'LOG_ATTACH_EXT_ADD'		=> '<strong>Lisäsi tai muokkasi Liitetiedostojen tunnisteita</strong><br />» %s',
+	'LOG_ATTACH_EXT_ADD'		=> '<strong>Lisäsi tai muokkasi liitetiedoston tunnistetta</strong><br />» %s',
 	'LOG_ATTACH_EXT_DEL'		=> '<strong>Poisti liitetiedoston tunnisteen</strong><br />» %s',
 	'LOG_ATTACH_EXT_UPDATE'		=> '<strong>Päivitti liitetiedoston tunnisteen</strong><br />» %s',
 	'LOG_ATTACH_EXTGROUP_ADD'	=> '<strong>Lisäsi tunnisteryhmän</strong><br />» %s',
@@ -531,11 +531,11 @@ $lang = array_merge($lang, array(
 	'LOG_ATTACH_FILEUPLOAD'		=> '<strong>Orpo tiedosto liitetty viestiin</strong><br />» ID %1$d - %2$s',
 	'LOG_ATTACH_ORPHAN_DEL'		=> '<strong>Orvot tiedostot poistettu</strong><br />» %s',
 
-	'LOG_BAN_EXCLUDE_USER'	=> '<strong>Jätti huomioimatta porttikiellon käyttäjältä</strong> syy "<em>%1$s</em>"<br />» %2$s ',
-	'LOG_BAN_EXCLUDE_IP'	=> '<strong>Jätti huomioimatta IP-osoitteen porttikiellosta</strong> syy "<em>%1$s</em>"<br />» %2$s ',
-	'LOG_BAN_EXCLUDE_EMAIL' => '<strong>Jätti huomioimatta sähköpostiosoitteen porttikiellosta</strong> syy "<em>%1$s</em>"<br />» %2$s ',
+	'LOG_BAN_EXCLUDE_USER'	=> '<strong>Vapautti käyttäjän porttikiellosta</strong> syy "<em>%1$s</em>"<br />» %2$s',
+	'LOG_BAN_EXCLUDE_IP'	=> '<strong>Vapautti IP-osoitteen porttikiellosta</strong> syy "<em>%1$s</em>"<br />» %2$s',
+	'LOG_BAN_EXCLUDE_EMAIL' => '<strong>Vapautti sähköpostiosoitteen porttikiellosta</strong> syy "<em>%1$s</em>"<br />» %2$s',
 	'LOG_BAN_USER'			=> '<strong>Antoi porttikiellon käyttäjälle</strong> syy "<em>%1$s</em>"<br />» %2$s ',
-	'LOG_BAN_IP'			=> '<strong>Antoi porttikiellon IP-osoitteella</strong> syy "<em>%1$s</em>"<br />» %2$s',
+	'LOG_BAN_IP'			=> '<strong>Antoi porttikiellon IP-osoitteelle</strong> syy "<em>%1$s</em>"<br />» %2$s',
 	'LOG_BAN_EMAIL'			=> '<strong>Antoi porttikiellon sähköpostiosoitteelle</strong> syy "<em>%1$s</em>"<br />» %2$s',
 	'LOG_UNBAN_USER'		=> '<strong>Poisti porttikiellon käyttäjältä</strong><br />» %s',
 	'LOG_UNBAN_IP'			=> '<strong>Poisti porttikiellon IP-osoitteelta</strong><br />» %s',
@@ -553,7 +553,7 @@ $lang = array_merge($lang, array(
 	'LOG_CLEAR_ADMIN'		=> '<strong>Tyhjensi ylläpidon lokin</strong>',
 	'LOG_CLEAR_CRITICAL'	=> '<strong>Tyhjensi virhelokin</strong>',
 	'LOG_CLEAR_MOD'			=> '<strong>Tyhjensi valvojien lokin</strong>',
-	'LOG_CLEAR_USER'		=> '<strong>Tyhjensi käyttäjä lokin</strong><br />» %s',
+	'LOG_CLEAR_USER'		=> '<strong>Tyhjensi käyttäjälokin</strong><br />» %s',
 	'LOG_CLEAR_USERS'		=> '<strong>Tyhjensi käyttäjien lokin</strong>',
 
 	'LOG_CONFIG_ATTACH'			=> '<strong>Muutti liitetiedostojen asetuksia</strong>',
@@ -589,7 +589,7 @@ $lang = array_merge($lang, array(
 	'LOG_PM_REPORT_DELETED'		=> '<strong>Poisti yksityisviestin raportin</strong><br />» %s',
 	'LOG_POST_APPROVED'			=> '<strong>Hyväksyi viestin</strong><br />» %s',
 	'LOG_POST_DISAPPROVED'		=> '<strong>Hylkäsi viestin “%1$s”, jonka oli kirjoittanut “%3$s”, seuraavasta syystä</strong><br />» %2$s',
-	'LOG_POST_EDITED'			=> '<strong>Muokkasi viestiä “%1$s”, jonka oli kirjoittanut “%2$s” ja antoi syyn </strong><br />» %3$s',
+	'LOG_POST_EDITED'			=> '<strong>Muokkasi viestiä “%1$s”, jonka on kirjoittanut “%2$s”, seuraavasta syystä</strong><br />» %3$s',
 	'LOG_POST_RESTORED'			=> '<strong>Palautettu viesti</strong><br />» %s',
 	'LOG_REPORT_CLOSED'			=> '<strong>Sulki raportin</strong><br />» %s',
 	'LOG_REPORT_DELETED'		=> '<strong>Poisti raportin</strong><br />» %s',
@@ -625,7 +625,7 @@ $lang = array_merge($lang, array(
 	'LOG_FORUM_ADD'							=> '<strong>Loi uuden alueen</strong><br />» %s',
 	'LOG_FORUM_COPIED_PERMISSIONS'			=> '<strong>Kopioi alueen oikeudet</strong> alueelta %1$s<br />» %2$s',
 	'LOG_FORUM_DEL_FORUM'					=> '<strong>Poisti alueen</strong><br />» %s',
-	'LOG_FORUM_DEL_FORUMS'					=> '<strong>Poisti alueen ja sisäalueen</strong><br />» %s',
+	'LOG_FORUM_DEL_FORUMS'					=> '<strong>Poisti alueen ja sen sisäalueet</strong><br />» %s',
 	'LOG_FORUM_DEL_MOVE_FORUMS'				=> '<strong>Poisti alueen ja siirsi sisäalueet</strong> alueelle %1$s<br />» %2$s',
 	'LOG_FORUM_DEL_MOVE_POSTS'				=> '<strong>Poisti alueen ja siirsi viestit </strong> alueelle %1$s<br />» %2$s',
 	'LOG_FORUM_DEL_MOVE_POSTS_FORUMS'		=> '<strong>Poisti alueen ja sen sisäalueet, viestit siirretty</strong> alueelle %1$s<br />» %2$s',

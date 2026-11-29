@@ -73,7 +73,7 @@ $lang = array_merge($lang, array(
 	'FULLTEXT_SPHINX_DATA_PATH'				=> 'Polku data kirjastoon',
 	'FULLTEXT_SPHINX_DATA_PATH_EXPLAIN'		=> 'Hakemisto, johon hakuindeksit ja lokitiedostot tallennetaan. Luo tämä hakemisto verkosta käytettävien hakemistojen ulkopuolelle (hakemistopolun lopussa tulisi olla kauttaviiva).',
 	'FULLTEXT_SPHINX_DELTA_POSTS'			=> 'Viestien lukumäärä toistuvasti päivitettävässä delta-hakuindeksissä',
-	'FULLTEXT_SPHINX_HOST'					=> 'Sphinx haku palvelu',
+	'FULLTEXT_SPHINX_HOST'					=> 'Sphinx-hakupalvelun isäntä',
 	'FULLTEXT_SPHINX_HOST_EXPLAIN'			=> 'Isäntä, jolla Sphinx-hakupalvelu (searchd) kuuntelee. Jätä tyhjäksi, jos haluat käyttää oletusta localhost',
 	'FULLTEXT_SPHINX_INDEXER_MEM_LIMIT'		=> 'Indeksoijan muistiraja',
 	'FULLTEXT_SPHINX_INDEXER_MEM_LIMIT_EXPLAIN'	=> 'Tämän luvun tulisi aina olla pienempi kuin koneellasi käytettävissä oleva RAM-muisti. Jos kohtaat ajoittaisia suorituskykyongelmia, syynä voi olla se, että indeksoija kuluttaa liikaa resursseja. Indeksoijalle käytettävissä olevan muistin määrän pienentäminen saattaa auttaa.',
@@ -85,7 +85,7 @@ $lang = array_merge($lang, array(
 	'FULLTEXT_SPHINX_CONFIG_FILE_EXPLAIN'	=> 'Sphinx-asetustiedoston luotu sisältö. Tämä data täytyy liittää sphinx.conf-tiedostoon, jota Sphinx-hakupalvelu käyttää. Korvaa paikkamerkit [dbuser] ja [dbpassword] tietokantasi tunnuksilla.',
 	'FULLTEXT_SPHINX_NO_CONFIG_DATA'		=> 'Sphinxin datahakemiston polkua ei ole määritetty. Määritä polku ja lähetä lomake luodaksesi asetustiedoston.',
 
-	'GENERAL_SEARCH_SETTINGS'				=> 'Yleiset haku asetukset',
+	'GENERAL_SEARCH_SETTINGS'				=> 'Yleiset hakuasetukset',
 	'GO_TO_SEARCH_INDEX'					=> 'Siirry hakuindeksin sivulle',
 
 	'INDEX_STATS'							=> 'Hakuindeksin tilastot',
@@ -127,7 +127,7 @@ $lang = array_merge($lang, array(
 	'SEARCH_STORE_RESULTS'					=> 'Hakutulosten pitäminen välimuistissa',
 	'SEARCH_STORE_RESULTS_EXPLAIN'			=> 'Välimuistissa olevat hakutulokset vanhenevat tämän ajan jälkeen (sekunteina). Aseta nolla, jos haluat poistaa haun välimuistin käytöstä.',
 	'SEARCH_TYPE'							=> 'Hakukone',
-	'SEARCH_TYPE_EXPLAIN'					=> 'phpBB sallii käytettävän hakukoneen vaihtamisen, jonka avulla voit etsiä tuloksia keskustelufoorumin viesteistä. Oletuksena käytetään phpBB:n omaa fulltext hakua.',
+	'SEARCH_TYPE_EXPLAIN'					=> 'phpBB:ssä voit valita hakukoneen, jolla viestien sisällöstä etsitään tekstiä. Oletuksena käytetään phpBB:n omaa fulltext-hakua.',
 	'SWITCHED_SEARCH_BACKEND'				=> 'Olet vaihtanut hakukonetta. Jotta voit käyttää uutta hakukonetta, varmista, että valitsemallesi hakukoneelle on luotu hakuindeksi.',
 
 	'TOTAL_WORDS'							=> 'Hakuindeksissä olevien sanojen määrä',

@@ -50,7 +50,7 @@ $lang = array_merge($lang, array(
 	'LAST_ACTIVE_EXPLAIN'		=> 'Anna päivämäärä <kbd>VVVV-KK-PP</kbd>-muodossa. Anna <kbd>0000-00-00</kbd> siivotaksesi käyttäjät, jotka eivät ole koskaan kirjautuneet sisään. Silloin valintoja <em>Ennen</em> ja <em>Jälkeen</em> ei oteta huomioon.',
 
 	'POSTS_ON_QUEUE'			=> 'Viestejä odottaa hyväksyntää',
-	'PRUNE_USERS_GROUP_EXPLAIN'	=> 'Valitun ryhmän käyttäjien lukumäärän raja.',
+	'PRUNE_USERS_GROUP_EXPLAIN'	=> 'Rajaa valitun ryhmän käyttäjiin.',
 	'PRUNE_USERS_GROUP_NONE'	=> 'Kaikki ryhmät',
 	'PRUNE_USERS_LIST'				=> 'Siivottavat käyttäjät',
 	'PRUNE_USERS_LIST_DELETE'		=> 'Valitsemiesi siivouskriteerien mukaisesti nämä käyttäjätunnukset poistetaan. Voit poistaa listasta yksittäisiä käyttäjiä poistamalla valinnan käyttäjätunnuksen vierestä.',
@@ -59,7 +59,7 @@ $lang = array_merge($lang, array(
 	'SELECT_USERS_EXPLAIN'		=> 'Anna tähän tietyt käyttäjätunnukset. Niitä käytetään ensisijaisesti yllä olevien kriteerien sijaan. Perustajia ei voi siivota.',
 
 	'USER_DEACTIVATE_SUCCESS'	=> 'Valittujen käyttäjätunnusten aktivointi on poistettu',
-	'USER_DELETE_SUCCESS'		=> 'valitut käyttäjätunnukset on poistettu',
+	'USER_DELETE_SUCCESS'		=> 'Valitut käyttäjät on poistettu.',
 	'USER_PRUNE_FAILURE'		=> 'Antamillasi asetuksilla ei löytynyt käyttäjiä.',
 
 	'WRONG_ACTIVE_JOINED_DATE'	=> 'Antamasi päivämäärä on väärin, sen täytyy olla <kbd>VVVV-KK-PP</kbd>-muodossa.',

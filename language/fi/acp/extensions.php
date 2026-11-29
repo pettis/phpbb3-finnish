@@ -36,7 +36,7 @@ $lang = array_merge($lang, array(
 	'EXTENSIONS'				=> 'Laajennukset',
 	'EXTENSIONS_ADMIN'			=> 'Laajennusten hallinta',
 	'EXTENSIONS_EXPLAIN'		=> 'Laajennusten hallinta on phpBB-keskustelufoorumisi työkalu, jonka avulla voit hallita kaikkien laajennustesi tiloja ja katsoa niitä koskevia tietoja.',
-	'EXTENSION_INVALID_LIST'	=> 'Haluttu “%s” laajennus ei löydy.<br />%s<br /><br />',
+	'EXTENSION_INVALID_LIST'	=> 'Laajennus “%s” ei ole kelvollinen.<br />%s<br /><br />',
 	'EXTENSION_NOT_AVAILABLE'	=> 'Valittu laajennus ei ole käytettävissä tälle keskustelufoorumille. Tarkista, että phpBB- ja PHP-versiosi ovat sallittuja (katso yksityiskohtien sivu).',
 	'EXTENSION_DIR_INVALID'		=> 'Valitun laajennuksen hakemistorakenne on virheellinen, eikä laajennusta voi ottaa käyttöön.',
 	'EXTENSION_NOT_ENABLEABLE'	=> 'Valittua laajennusta ei voi ottaa käyttöön, tarkista laajennuksen vaatimukset.',
@@ -47,19 +47,19 @@ $lang = array_merge($lang, array(
 	'EXTENSIONS_DISABLED'		=> 'Käytöstä poistetut laajennukset',
 	'EXTENSIONS_ENABLED'		=> 'Käytössä olevat laajennukset',
 
-	'EXTENSION_DELETE_DATA'	=> 'Nollaa tieto',
+	'EXTENSION_DELETE_DATA'	=> 'Poista tiedot',
 	'EXTENSION_DISABLE'		=> 'Poista käytöstä',
 	'EXTENSION_ENABLE'		=> 'Ota käyttöön',
 
-	'EXTENSION_DELETE_DATA_EXPLAIN'	=> 'Laajennuksen tietojen nollaus poistaa sen datan ja asetukset. Laajennuksen tiedostot säilyvät, joten se voidaan ottaa uudelleen käyttöön.',
+	'EXTENSION_DELETE_DATA_EXPLAIN'	=> 'Laajennuksen tietojen poistaminen poistaa kaikki sen tiedot ja asetukset. Laajennuksen tiedostot säilyvät, joten se voidaan ottaa uudelleen käyttöön.',
 	'EXTENSION_DISABLE_EXPLAIN'		=> 'Laajennuksen poistaminen käytöstä säilyttää sen tiedostot, datan ja asetukset mutta poistaa kaiken laajennuksen lisäämän toiminnallisuuden.',
 	'EXTENSION_ENABLE_EXPLAIN'		=> 'Kun laajennus otetaan käyttöön, voit käyttää sitä keskustelufoorumillasi.',
 
-	'EXTENSION_DELETE_DATA_IN_PROGRESS'	=> 'Laajennuksen datan nollaus kesken. Älä vaihda sivua tai virkistä sitä enenkuin tehtävä on valmis.',
+	'EXTENSION_DELETE_DATA_IN_PROGRESS'	=> 'Laajennuksen tietoja poistetaan parhaillaan. Älä poistu sivulta tai päivitä sitä ennen kuin toiminto on valmis.',
 	'EXTENSION_DISABLE_IN_PROGRESS'	=> 'Laajennusta poistetaan parhaillaan käytöstä. Älä vaihda sivua tai virkistä sitä ennen kuin tehtävä on valmis.',
 	'EXTENSION_ENABLE_IN_PROGRESS'	=> 'Laajennusta otetaan parhaillaan käyttöön. Älä vaihda sivua tai virkistä sitä ennen kuin tehtävä on valmis.',
 
-	'EXTENSION_DELETE_DATA_SUCCESS'	=> 'Laajennuksen data nollattu onnistuneesti',
+	'EXTENSION_DELETE_DATA_SUCCESS'	=> 'Laajennuksen tiedot poistettiin onnistuneesti',
 	'EXTENSION_DISABLE_SUCCESS'		=> 'Laajennus poistettiin käytöstä onnistuneesti',
 	'EXTENSION_ENABLE_SUCCESS'		=> 'Laajennus otettiin käyttöön onnistuneesti',
 
@@ -82,11 +82,11 @@ $lang = array_merge($lang, array(
 	'EXTENSION_REMOVE_HEADLINE'	=> 'Laajennuksen täydellinen poisto keskustelufoorumilta',
 	'EXTENSION_REMOVE_EXPLAIN'	=> '<ol>
 			<li>Poista laajennus käytöstä</li>
-			<li>Nollaa laajennuksen data</li>
+			<li>Poista laajennuksen tiedot</li>
 			<li>Poista laajennuksen tiedostot tiedostojärjestelmästä</li>
 		</ol>',
 
-	'EXTENSION_DELETE_DATA_CONFIRM'	=> 'Haluatko varmasti nollata datan joka liittyy “%s”?<br /><br />Tämä poistaa kaikki laajennuksen datan ja asetukset eikä niitä voi palauttaa!',
+	'EXTENSION_DELETE_DATA_CONFIRM'	=> 'Haluatko varmasti poistaa laajennukseen “%s” liittyvät tiedot?<br /><br />Tämä poistaa kaikki sen tiedot ja asetukset, eikä toimintoa voi perua!',
 	'EXTENSION_DISABLE_CONFIRM'		=> 'Haluatko varmasti poistaa käytöstä laajennuksen “%s”?',
 	'EXTENSION_ENABLE_CONFIRM'		=> 'Haluatko varmasti ottaa käyttöön laajennuksen “%s”?',
 	'EXTENSION_FORCE_UNSTABLE_CONFIRM'	=> 'Haluatko varmasti ottaa epävakaan version käyttöön?',
@@ -94,27 +94,27 @@ $lang = array_merge($lang, array(
 	'RETURN_TO_EXTENSION_LIST'	=> 'Paluu laajennusten luetteloon',
 
 	'EXT_DETAILS'			=> 'Laajennuksen yksityiskohtia',
-	'DISPLAY_NAME'			=> 'Näytä Nimi',
+	'DISPLAY_NAME'			=> 'Näyttönimi',
 	'CLEAN_NAME'			=> 'Normalisoitu nimi',
 	'TYPE'					=> 'Tyyppi',
 	'DESCRIPTION'			=> 'Kuvaus',
 	'VERSION'				=> 'Versio',
 	'HOMEPAGE'				=> 'Kotisivu',
 	'PATH'					=> 'Polku',
-	'TIME'					=> 'Julkaisu Aika',
+	'TIME'					=> 'Julkaisuaika',
 	'LICENSE'				=> 'Lisenssi',
 
 	'REQUIREMENTS'			=> 'Vaatimukset',
 	'PHPBB_VERSION'			=> 'phpBB Versio',
 	'PHP_VERSION'			=> 'PHP Versio',
-	'AUTHOR_INFORMATION'	=> 'Julkaisijan Tiedot',
+	'AUTHOR_INFORMATION'	=> 'Tekijän tiedot',
 	'AUTHOR_NAME'			=> 'Nimi',
 	'AUTHOR_EMAIL'			=> 'Sähköposti',
 	'AUTHOR_HOMEPAGE'		=> 'Kotisivu',
 	'AUTHOR_ROLE'			=> 'Rooli',
 
-	'NOT_UP_TO_DATE'		=> '%s ei ole ajantasalla',
-	'UP_TO_DATE'			=> '%s on ajantasalla',
+	'NOT_UP_TO_DATE'		=> '%s ei ole ajan tasalla',
+	'UP_TO_DATE'			=> '%s on ajan tasalla',
 	'ANNOUNCEMENT_TOPIC'	=> 'Julkaisutiedote',
 	'DOWNLOAD_LATEST'		=> 'Ladattava versio',
 	'NO_VERSIONCHECK'		=> 'Ei version tarkistus tietoa.',
@@ -126,5 +126,5 @@ $lang = array_merge($lang, array(
 	'BROWSE_EXTENSIONS_DATABASE'		=> 'Selaa laajennustietokantaa',
 
 	'META_FIELD_NOT_SET'	=> 'Vaadittavaa meta kenttää %s ei ole asetettu.',
-	'META_FIELD_INVALID'	=> 'Meta kenttä %s ei käytössä.',
+	'META_FIELD_INVALID'	=> 'Metakenttä %s on virheellinen.',
 ));

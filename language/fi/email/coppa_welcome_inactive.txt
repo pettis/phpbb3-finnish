@@ -1,4 +1,4 @@
-Subject: Tervetuloa {SITENAME} Keskustelufoorumeille
+Subject: Tervetuloa {SITENAME} -keskustelufoorumille
 
 {WELCOME_MSG}
 

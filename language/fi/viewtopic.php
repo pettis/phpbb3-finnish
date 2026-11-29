@@ -52,7 +52,7 @@ $lang = array_merge($lang, array(
 	'DOWNLOAD_NOTICE'		=> 'Sinulla ei ole tarvittavia oikeuksia nähdäksesi tämän viestin liitetiedostoja.',
 
 	'EDITED_TIMES_TOTAL'	=> array(
-		1	=> 'Viimeksi muokannut %2$s, %3$s. Yhteensä muokattu %1$d kertaa.',
+		1	=> 'Viimeksi muokannut %2$s, %3$s. Yhteensä muokattu %1$d kerran.',
 		2	=> 'Viimeksi muokannut %2$s, %3$s. Yhteensä muokattu %1$d kertaa.',
 	),
 	'EMAIL_TOPIC'			=> 'Lähetä viestiketju sähköpostitse',
@@ -116,6 +116,6 @@ $lang = array_merge($lang, array(
 	),
 	'VIEW_UNREAD_POST'		=> 'Ensimmäinen lukematon viesti',
 	'VOTE_SUBMITTED'		=> 'Äänestyksesi on kirjattu.',
-	'VOTE_CONVERTED'		=> 'Äänestysvaihtoehdon vaihtaminen ei ole sallittua muunnetussa äänestyksessä.',
+	'VOTE_CONVERTED'		=> 'Äänen vaihtamista ei tueta muunnetuissa äänestyksissä.',
 
 ));

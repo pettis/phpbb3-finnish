@@ -1,4 +1,4 @@
-Subject: Käyttäjätunnukset on aktivoitu
+Subject: Käyttäjätunnus on aktivoitu
 
 Terve {USERNAME},
 

@@ -48,13 +48,13 @@ $lang = array_merge($lang, array(
 	'ACL_CAT_ACTIONS'		=> 'Toimenpiteet',
 	'ACL_CAT_CONTENT'		=> 'Sisältö',
 	'ACL_CAT_FORUMS'		=> 'Keskustelualueet',
-	'ACL_CAT_MISC'			=> 'Sekal',
+	'ACL_CAT_MISC'			=> 'Sekalaiset',
 	'ACL_CAT_PERMISSIONS'	=> 'Oikeudet',
 	'ACL_CAT_PM'			=> 'Yksityisviestit',
 	'ACL_CAT_POLLS'			=> 'Äänestys',
 	'ACL_CAT_POST'			=> 'Viestit',
 	'ACL_CAT_POST_ACTIONS'	=> 'Viestitoimenpiteet',
-	'ACL_CAT_POSTING'		=> 'Viestien läheys',
+	'ACL_CAT_POSTING'		=> 'Viestien lähetys',
 	'ACL_CAT_PROFILE'		=> 'Profiili',
 	'ACL_CAT_SETTINGS'		=> 'Asetukset',
 	'ACL_CAT_TOPIC_ACTIONS'	=> 'Viestiketjun toimenpiteet',
@@ -69,7 +69,7 @@ $lang = array_merge($lang, array(
 	'ACL_U_CHGEMAIL'	=> 'Voi vaihtaa sähköpostiosoitetta',
 	'ACL_U_CHGAVATAR'	=> 'Voi vaihtaa avataria',
 	'ACL_U_CHGGRP'		=> 'Voi vaihtaa oletusryhmäänsä',
-	'ACL_U_CHGPROFILEINFO'	=> 'Voi vaihtaa profiilin tietoja',
+	'ACL_U_CHGPROFILEINFO'	=> 'Voi vaihtaa profiilikenttien tietoja',
 
 	'ACL_U_ATTACH'		=> 'Voi lisätä liitetiedoston',
 	'ACL_U_DOWNLOAD'	=> 'Voi ladata tiedostoja',
@@ -104,10 +104,10 @@ $lang = array_merge($lang, array(
 
 // Forum Permissions
 $lang = array_merge($lang, array(
-	'ACL_F_LIST'		=> 'Näkee alueen',
+	'ACL_F_LIST'		=> 'Voi nähdä alueen',
 	'ACL_F_LIST_TOPICS' => 'Voi katsella viestiketjuja',
 	'ACL_F_READ'		=> 'Voi lukea alueen',
-	'ACL_F_SEARCH'		=> 'Voi etsiä keskustelualueita',
+	'ACL_F_SEARCH'		=> 'Voi etsiä alueelta',
 	'ACL_F_SUBSCRIBE'	=> 'Voi seurata aluetta',
 	'ACL_F_PRINT'		=> 'Voi tulostaa viestiketjuja',
 	'ACL_F_EMAIL'		=> 'Voi lähettää viestiketjun sähköpostilla',
@@ -122,7 +122,7 @@ $lang = array_merge($lang, array(
 	'ACL_F_ANNOUNCE_GLOBAL'	=> 'Voi kirjoittaa yleistiedotteen',
 	'ACL_F_REPLY'		=> 'Voi vastata viestiketjuihin',
 	'ACL_F_EDIT'		=> 'Voi muokata viestejään',
-	'ACL_F_DELETE'		=> 'Voi poistaa omia viestejään',
+	'ACL_F_DELETE'		=> 'Voi poistaa omia viestejään pysyvästi',
 	'ACL_F_SOFTDELETE'	=> 'Voi piilottaa omia viestejään<br /><em>Valvojat, joilla on oikeus hyväksyä viestejä, voivat palauttaa piilotetut viestit.</em>',
 	'ACL_F_IGNOREFLOOD' => 'Voi ohittaa aikarajat',
 	'ACL_F_POSTCOUNT'	=> 'Nosta viestilaskurin lukemaa<br /><em>Huomioi, että tämä asetus vaikuttaa vain uusiin viesteihin.</em>',
@@ -144,9 +144,9 @@ $lang = array_merge($lang, array(
 // Moderator Permissions
 $lang = array_merge($lang, array(
 	'ACL_M_EDIT'		=> 'Voi muokata viestejä',
-	'ACL_M_DELETE'		=> 'Voi poistaa viestejä',
+	'ACL_M_DELETE'		=> 'Voi poistaa viestejä pysyvästi',
 	'ACL_M_SOFTDELETE'	=> 'Voi piilottaa viestejä<br /><em>Valvojat, joilla on oikeus hyväksyä viestejä, voivat palauttaa piilotetut viestit.</em>',
-	'ACL_M_APPROVE'		=> 'Voi hyväksyä viestejä',
+	'ACL_M_APPROVE'		=> 'Voi hyväksyä ja palauttaa viestejä',
 	'ACL_M_REPORT'		=> 'Voi sulkea ja poistaa raportteja',
 	'ACL_M_CHGPOSTER'	=> 'Voi muuttaa viestin kirjoittajaa',
 
@@ -163,7 +163,7 @@ $lang = array_merge($lang, array(
 
 // Admin Permissions
 $lang = array_merge($lang, array(
-	'ACL_A_BOARD'		=> 'Voi muuttaa keskustelufoorumin asetuksia',
+	'ACL_A_BOARD'		=> 'Voi muuttaa keskustelufoorumin asetuksia ja tarkistaa päivitykset',
 	'ACL_A_SERVER'		=> 'Voi muuttaa palvelimen/kommunikoinnin asetuksia',
 	'ACL_A_JABBER'		=> 'Voi muuttaa Jabber-asetuksia',
 	'ACL_A_PHPINFO'		=> 'Voi katsoa PHP-asetuksia',

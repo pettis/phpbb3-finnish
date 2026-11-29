@@ -112,7 +112,7 @@ $lang = array_merge($lang, array(
 	'PHP_XML_SUPPORT'					=> 'PHP XML/DOM-tuki',
 	'PHP_XML_SUPPORT_EXPLAIN'			=> 'Jotta phpBB toimisi oikein, PHP:n XML/DOM-laajennuksen tulee olla käytettävissä.',
 	'PHP_SUPPORTED_DB'					=> 'Tuetut tietokannat',
-	'PHP_SUPPORTED_DB_EXPLAIN'			=> 'Sinulla tulee olla ainakin yksi PHP:ssä tuettu tietokanta. Jos tietokantamoduuleita ei ole käytettävissä, sinun tulee otta yhteyttä kotisivutilasi palveluntarjoajaan tai tarkastaa asiaan liittyvät PHP-asennuksen dokumentaatiot saadaksesi apua.',
+	'PHP_SUPPORTED_DB_EXPLAIN'			=> 'Sinulla tulee olla ainakin yksi PHP:ssä tuettu tietokanta. Jos tietokantamoduuleita ei ole käytettävissä, sinun tulee ottaa yhteyttä kotisivutilasi palveluntarjoajaan tai tarkastaa asiaan liittyvät PHP-asennuksen dokumentaatiot saadaksesi apua.',
 
 	'RETEST_REQUIREMENTS'	=> 'Testaa vaatimukset uudelleen',
 
@@ -203,7 +203,7 @@ $lang = array_merge($lang, array(
 	'INST_ERR_DB_NO_SQLITE3'		=> 'Tällä koneella oleva SQLite-laajennus on liian vanha. Se tulee päivittää vähintään versioon 3.6.15.',
 	'INST_ERR_DB_NO_ORACLE'			=> 'Tällä koneella oleva Oracle-versio vaatii että määrittelet <var>NLS_CHARACTERSET</var>-parametrin arvoksi <var>UTF8</var>. Voit joko päivittää asennuksesi versioksi 9.2+ tai vaihtaa parametrin.',
 	'INST_ERR_DB_NO_POSTGRES'		=> 'Valitsemasi tietokanta ei ole luotu käyttäen <var>UNICODE</var> tai <var>UTF8</var> merkistökoodausta. Kokeile asentamista tietokannalla, jossa on <var>UNICODE</var> tai <var>UTF8</var> merkistökoodaus.',
-	'INST_SCHEMA_FILE_NOT_WRITABLE'	=> 'Tietokannan tauluun ei voida kirjoittaa',
+	'INST_SCHEMA_FILE_NOT_WRITABLE'	=> 'Skeematiedostoon ei voida kirjoittaa',
 
 	//
 	// Email data
@@ -241,7 +241,7 @@ $lang = array_merge($lang, array(
 	'FORUMS_TEST_FORUM_TITLE'		=> 'Ensimmäinen keskustelualueesi',
 
 	'RANKS_SITE_ADMIN_TITLE'		=> 'Ylläpitäjä',
-	'REPORT_WAREZ'					=> 'Viestissä on linkkejä laittomuuksiin- tai piraattituotteisiin.',
+	'REPORT_WAREZ'					=> 'Viestissä on linkkejä laittomiin ohjelmistoihin tai piraattiohjelmistoihin.',
 	'REPORT_SPAM'					=> 'Raportoidun viestin ainoa tarkoitus on mainostaa verkkosivustoa tai muuta tuotetta.',
 	'REPORT_OFF_TOPIC'				=> 'Raportoitu viesti on aiheen vierestä.',
 	'REPORT_OTHER'					=> 'Raportoitu viesti ei sovi mihinkään muuhun kategoriaan. Anna oma selite lisätietokenttään.',
@@ -290,7 +290,7 @@ $lang = array_merge($lang, array(
 	// Install database
 	'TASK_ADD_CONFIG_SETTINGS'			=> 'Lisätään määriteltyjä asetuksia',
 	'TASK_ADD_DEFAULT_DATA'				=> 'Lisätään oletusasetuksia tietokantaan',
-	'TASK_CREATE_DATABASE_SCHEMA_FILE'	=> 'Luodaan tietokantaskeemaa',
+	'TASK_CREATE_DATABASE_SCHEMA_FILE'	=> 'Luodaan tietokannan skeematiedostoa',
 	'TASK_SETUP_DATABASE'				=> 'Määritellään tietokantaa',
 	'TASK_CREATE_TABLES'				=> 'Luodaan tauluja',
 
@@ -303,7 +303,7 @@ $lang = array_merge($lang, array(
 	// Install finish tasks
 	'TASK_INSTALL_EXTENSIONS'	=> 'Asennetaan mukana toimitetut laajennukset',
 	'TASK_NOTIFY_USER'			=> 'Lähetetään ilmoitussähköposti',
-	'TASK_POPULATE_MIGRATIONS'	=> 'Täytetään muutoksia',
+	'TASK_POPULATE_MIGRATIONS'	=> 'Täytetään migraatioita',
 
 	// Installer general progress messages
 	'INSTALLER_FINISHED'	=> 'Asennus on päättynyt onnistuneesti',
@@ -419,7 +419,7 @@ $lang = array_merge($lang, array(
 $lang = array_merge($lang, array(
 	'UPDATE_FILES_NOT_FOUND'	=> 'Toimivaa päivityshakemistoa ei löytynyt. Tarkista että siirsit palvelimelle kaikki oleelliset tiedostot.',
 
-	'NO_UPDATE_FILES_UP_TO_DATE'	=> 'Versiosi on ajantasalla. Päivitystyökalun ajamiselle ei ole tarvetta. Jos haluat tarkistaa asennuksen eheyden, tarkista että olet siirtänyt palvelimelle oikeat asetustiedostot.',
+	'NO_UPDATE_FILES_UP_TO_DATE'	=> 'Versiosi on ajan tasalla. Päivitystyökalun ajamiselle ei ole tarvetta. Jos haluat tarkistaa asennuksen eheyden, tarkista että olet siirtänyt palvelimelle oikeat asetustiedostot.',
 	'OLD_UPDATE_FILES'				=> 'Päivitystiedostot ovat liian vanhoja. Nämä päivitystiedostot ovat tarkoitettu phpBB %1$s päivittämiseen versioon phpBB %2$s, mutta viimeisin phpBB-versio on %3$s.',
 	'INCOMPATIBLE_UPDATE_FILES'		=> 'Päivitystiedostot eivät ole yhteensopivia asentamasi version kanssa. Asentamasi versio on %1$s ja päivitystiedosto on phpBB-päivitys versiosta %2$s versioon %3$s.',
 ));
@@ -444,11 +444,11 @@ $lang = array_merge($lang, array(
 	'DOWNLOAD_CONFLICTS'				=> 'Lataa yhdistämisristiriitojen paketti',
 	'DOWNLOAD_CONFLICTS_EXPLAIN'		=> 'Etsi &lt;&lt;&lt; -kohtia huomataksesi ristiriidat',
 	'DOWNLOAD_UPDATE_METHOD'			=> 'Lataa muutettujen tiedostojen paketti',
-	'DOWNLOAD_UPDATE_METHOD_EXPLAIN'	=> 'Ladattuasi paketin, sinun tulisi purkaa se. Löydät paketista muokatut tiedostot, jotka sinun tulisi siirtää phpBB:n juurihakemistoon palvelimella. Sen jälkeen siirrä tiedostot oikeisiin sijainteihin. Kun olet siirtänyt tiedostot palvelimelle, voit jaktaa päivittämistä.',
+	'DOWNLOAD_UPDATE_METHOD_EXPLAIN'	=> 'Ladattuasi paketin, sinun tulisi purkaa se. Löydät paketista muokatut tiedostot, jotka sinun tulisi siirtää phpBB:n juurihakemistoon palvelimella. Sen jälkeen siirrä tiedostot oikeisiin sijainteihin. Kun olet siirtänyt tiedostot palvelimelle, voit jatkaa päivittämistä.',
 
 	'FILE_ALREADY_UP_TO_DATE'		=> 'Tiedosto on jo ajan tasalla.',
-	'FILE_DIFF_NOT_ALLOWED'			=> 'Tiedosto ei saa olla erilainen.',
-	'FILE_USED'						=> 'Käytetään tiedostoa',			// Single file
+	'FILE_DIFF_NOT_ALLOWED'			=> 'Tiedostoa ei saa vertailla.',
+	'FILE_USED'						=> 'Tiedot otettu kohteesta',			// Single file
 	'FILES_CONFLICT'				=> 'Ristiriitaiset tiedostot',
 	'FILES_CONFLICT_EXPLAIN'		=> 'Seuraavat tiedostot ovat muokattuja ja ne eivät ole kelvollisia vertailutiedostoja alkuperäisille tiedostoille. phpBB on havainnut, että nämä tiedostot aiheuttavat konflikteja, jos niiden yhdistämistä yritetään. Tutki tiedostoja ja koita ratkaista konflikteja aiheuttavat kohdat tai valitse haluamasi yhdistämistapa. Mikäli ratkaisit konfliktit. Tarkista tiedostot uudelleen sen jälkeen, kun olet muokannut niitä. Voit valita haluamasi yhdistämismenetelmän jokaiselle tiedostolle erikseen. Ensimmäinen antaa tuloksena tiedoston, jossa konfliktin aiheuttavat rivit vanhoista tiedostoista ovat poistettu ja toinen vaihtoehto antaa tiedoston, jossa uuden tiedoston muutokset menetetään.',
 	'FILES_DELETED'					=> 'Poistetut tiedostot',
@@ -532,7 +532,7 @@ $lang = array_merge($lang, array(
 	// Conversion
 	'STAGE_IN_PROGRESS'			=> 'Muunnos käynnissä',
 
-	'AUTHOR_NOTES'				=> 'Julkaisijan huomioita<br />» %s',
+	'AUTHOR_NOTES'				=> 'Tekijän huomioita<br />» %s',
 	'STARTING_CONVERT'			=> 'Aloitetaan muuntoa',
 	'CONFIG_CONVERT'			=> 'Muunnetaan asetuksia',
 	'DONE'						=> 'Valmis',
@@ -585,7 +585,7 @@ $lang = array_merge($lang, array(
 	'CONV_ERROR_PERM_SETTING'			=> 'Oikeuksien määrittelyä ei voitu lisätä/päivittää.',
 	'CONV_ERROR_PM_COUNT'				=> 'Kansion yksityisviestien lukumäärää ei voitu valita.',
 	'CONV_ERROR_REPLACE_CATEGORY'		=> 'Ei voitu lisätä uutta aluetta korvaamalla vanhaa kategoriaa.',
-	'CONV_ERROR_REPLACE_FORUM'			=> 'Ei voitu lisätä uutta aluetta korvaamaalla vanhaa aluetta.',
+	'CONV_ERROR_REPLACE_FORUM'			=> 'Ei voitu lisätä uutta aluetta korvaamalla vanhaa aluetta.',
 	'CONV_ERROR_USER_ACCESS'			=> 'Ei voitu saada käyttäjien tunnistamisen tietoja.',
 	'CONV_ERROR_WRONG_GROUP'			=> 'Väärä ryhmä “%1$s” määritelty kohteessa %2$s.',
 	'CONV_OPTIONS_BODY'					=> 'Tällä sivulla kerätään tiedot, joita tarvitaan lähteenä käytettävään keskustelufoorumiin pääsemiseksi. Anna vanhan foorumisi tietokannan tiedot; muuntaja ei muuta mitään alla annetussa tietokannassa. Lähdefoorumi tulisi poistaa käytöstä, jotta muunnos olisi yhdenmukainen.',

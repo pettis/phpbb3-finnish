@@ -37,7 +37,7 @@ $lang = array_merge($lang, array(
 	'ACP_ATTACHMENT_SETTINGS_EXPLAIN'	=> 'Täällä voit asettaa liitetiedostojen yleisimmät asetukset ja tiettyjen kategorioiden mukaan kulkevat asetukset.',
 	'ACP_EXTENSION_GROUPS_EXPLAIN'		=> 'Täällä voit lisätä, poistaa, muokata tai poistaa käytöstä tunnisteryhmiä. Muita vaihtoehtoja ovat erikoiskategorian liittäminen ryhmään, latausmekanismin muuttaminen sekä latauskuvakkeen määrittäminen, joka näytetään ryhmään kuuluvan liitetiedoston edessä.',
 	'ACP_MANAGE_EXTENSIONS_EXPLAIN'		=> 'Täällä voit hallita sallimiasi tiedoston tunnisteita. Ota tunnisteet käyttöön tunnisteryhmien hallinnassa. Suosittelemme painokkaasti, että et salli skriptien tunnisteita (kuten <code>php</code>, <code>php3</code>, <code>php4</code>, <code>phtml</code>, <code>pl</code>, <code>cgi</code>, <code>py</code>, <code>rb</code>, <code>asp</code>, <code>aspx</code> ja niin edelleen…).',
-	'ACP_ORPHAN_ATTACHMENTS_EXPLAIN'	=> 'Täällä näet liitetiedostojen hakemistossa olevat tiedostot, joita ei ole laitettu yheenkään viestiin. Tämä tapahtuu useinmiten silloin, kun käyttäjä esikatselee viestiänsä, mutta ei lähetä sitä. Voit poistaa nämä tiedostot tai liittää ne jo olemassaoleviin viesteihin. Tiedostojen liittäminen viesteihin tarvitsee toimivan id:n viestille, Joudut määrittelemään tämän id:n itse. Tämä toiminto on tarkoitettu heitä varten, jotka haluavat siirtää (yleensä ison) tiedostonsa jollain toisella tavalla palvelimelle ja liittää sen erikseen viestiinsä.',
+	'ACP_ORPHAN_ATTACHMENTS_EXPLAIN'	=> 'Täällä näet orvot tiedostot. Niitä syntyy useimmiten silloin, kun käyttäjä liittää tiedostoja mutta ei lähetä viestiä. Voit poistaa tiedostot tai liittää ne olemassa oleviin viesteihin. Viestiin liittäminen vaatii kelvollisen viestin ID:n, joka sinun täytyy selvittää itse. Toiminto liittää jo palvelimelle siirretyn liitetiedoston antamaasi viestiin.',
 	'ADD_EXTENSION'						=> 'Lisää tunniste',
 	'ADD_EXTENSION_GROUP'				=> 'Lisää tunnisteryhmä',
 	'ADMIN_UPLOAD_ERROR'				=> 'Liitetiedostoa lisättäessä tapahtuneet virheet: %s',
@@ -69,8 +69,8 @@ $lang = array_merge($lang, array(
 	'CHECK_CONTENT'				=> 'Tarkista liitetiedosto',
 	'CHECK_CONTENT_EXPLAIN'		=> 'Joitakin selaimia voi huijata olettamaan tiedoston sisältävän vääränlaisen mime-tyypin. Tämä vaihtoehto varmistaa, että tällaiset tiedostot hylätään.',
 	'CREATE_GROUP'				=> 'Luo uusi ryhmä',
-	'CREATE_THUMBNAIL'			=> 'Pienennä kuva',
-	'CREATE_THUMBNAIL_EXPLAIN'	=> 'Pienennä kuva aina, kun mahdollista.',
+	'CREATE_THUMBNAIL'			=> 'Luo pienoiskuva',
+	'CREATE_THUMBNAIL_EXPLAIN'	=> 'Luo pienoiskuva aina, kun se on mahdollista.',
 
 	'DEFINE_ALLOWED_IPS'			=> 'Määritä sallitut IP:t/isäntänimet',
 	'DEFINE_DISALLOWED_IPS'			=> 'Määritä kielletyt IP:t/isäntänimet',
@@ -81,7 +81,7 @@ $lang = array_merge($lang, array(
 	'DISPLAY_ORDER'					=> 'Liitetiedostojen näyttämisjärjestys',
 	'DISPLAY_ORDER_EXPLAIN'			=> 'Näytä liitetiedostot aikajärjestyksessä.',
 
-	'EDIT_EXTENSION_GROUP'			=> 'Näytä tunnisteryhmä',
+	'EDIT_EXTENSION_GROUP'			=> 'Muokkaa tunnisteryhmää',
 	'EXCLUDE_ENTERED_IP'			=> 'Ota tämä käyttöön jättääksesi IP-osoitteen/isäntänimen huomioimatta.',
 	'EXCLUDE_FROM_ALLOWED_IP'		=> 'Jätä IP-osoite huomioimatta sallituissa IP-osoitteissa ja isäntänimissä',
 	'EXCLUDE_FROM_DISALLOWED_IP'	=> 'Jätä IP-osoite huomioimatta kielletyissä IP-osoitteissa ja isäntänimissä',
@@ -99,7 +99,7 @@ $lang = array_merge($lang, array(
 	'EXT_GROUP_PLAIN_TEXT'			=> 'Pelkkä teksti',
 
 	'FILES_GONE'			=> 'Kaikkia poistettavia liitetiedostoja ei löydy, ne on saatettu jo poistaa. Löytyneet liitetiedostot poistettu.',
-	'FILES_STATS_WRONG'		=> 'Tiedostojen kirjanpito liian epätarkka niiden synkronointiin. Tilanne nyt: liitetiedostoja = %1$d, niiden koko yhteensä = %2$s.<br />Valitse %3$shere%4$s ja synkronoi tiedostot.',
+	'FILES_STATS_WRONG'		=> 'Tiedostotilastosi ovat todennäköisesti epätarkat, ja ne täytyy synkronoida uudelleen. Todelliset arvot: liitetiedostoja = %1$d, liitetiedostojen koko yhteensä = %2$s.<br />Synkronoi ne napsauttamalla %3$stästä%4$s.',
 
 	'GO_TO_EXTENSIONS'		=> 'Mene tunnisteiden hallintaan',
 	'GROUP_NAME'			=> 'Ryhmän nimi',
@@ -116,17 +116,17 @@ $lang = array_merge($lang, array(
 	'MAX_EXTGROUP_FILESIZE'			=> 'Tiedoston enimmäiskoko',
 	'MAX_IMAGE_SIZE'				=> 'Kuvan enimmäiskoko',
 	'MAX_IMAGE_SIZE_EXPLAIN'		=> 'Liitetiedostoina olevien kuvien enimmäismitat. phpBB voi yrittää pienentää kuvat automaattisesti ennen lähettämistä näihin enimmäismittoihin. Voit poistaa mittojen tarkistuksen ja automaattisen pienentämisen käytöstä asettamalla molemmiksi arvoiksi 0px kertaa 0px.',
-	'MAX_THUMB_WIDTH'				=> 'Pienennetyn kuvan enimmäismitat pikseleinä',
-	'MAX_THUMB_WIDTH_EXPLAIN'		=> 'Pienennetty kuva ei ylitä tätä leveyttä',
-	'MIN_THUMB_FILESIZE'			=> 'Pikkukuvien vähimmäiskoko',
-	'MIN_THUMB_FILESIZE_EXPLAIN'	=> 'Älä pienennä kuvia, jotka ovat alle tämän rajan.',
+	'MAX_THUMB_WIDTH'				=> 'Pienoiskuvan enimmäisleveys/-korkeus pikseleinä',
+	'MAX_THUMB_WIDTH_EXPLAIN'		=> 'Luotu pienoiskuva ei ylitä tässä asetettua leveyttä.',
+	'MIN_THUMB_FILESIZE'			=> 'Pienoiskuvan tiedoston vähimmäiskoko',
+	'MIN_THUMB_FILESIZE_EXPLAIN'	=> 'Älä luo pienoiskuvaa tätä pienemmille kuville.',
 	'MODE_INLINE'					=> 'Viestissä',
 	'MODE_PHYSICAL'					=> 'Fyysinen',
 
 	'NOT_ALLOWED_IN_PM'			=> 'Sallittu vain viesteissä',
 	'NOT_ALLOWED_IN_PM_POST'	=> 'Ei sallittu',
 	'NOT_ASSIGNED'				=> 'Ei määritelty',
-	'NO_ATTACHMENTS'			=> 'Ei löydy liitetiedostoja.',
+	'NO_ATTACHMENTS'			=> 'Tältä ajanjaksolta ei löytynyt liitetiedostoja.',
 	'NO_EXT_GROUP'				=> 'Ei mitään',
 	'NO_EXT_GROUP_ALLOWED_PM'	=> 'Yksityisviesteille ei ole <a href="%s">sallittuja tunnisteryhmiä</a>.',
 	'NO_EXT_GROUP_ALLOWED_POST'	=> 'Viesteille ei ole <a href="%s">sallittuja tunnisteryhmiä</a>.',
@@ -141,8 +141,8 @@ $lang = array_merge($lang, array(
 	'ORDER_ALLOW_DENY'		=> 'Salli',
 	'ORDER_DENY_ALLOW'		=> 'Kiellä',
 
-	'REMOVE_ALLOWED_IPS'			=> 'Poista tai ota huomioon IP/isäntänimi',
-	'REMOVE_DISALLOWED_IPS'			=> 'Poista tai ota huomioon kielletty IP/isäntänimi',
+	'REMOVE_ALLOWED_IPS'			=> 'Poista <em>sallittuja</em> IP-osoitteita/isäntänimiä tai kumoa niiden poissulkeminen',
+	'REMOVE_DISALLOWED_IPS'			=> 'Poista <em>kiellettyjä</em> IP-osoitteita/isäntänimiä tai kumoa niiden poissulkeminen',
 	'RESYNC_FILES_STATS_CONFIRM'	=> 'Haluatko varmasti synkronoida tiedostojen tilatiedot?',
 
 	'SECURE_ALLOW_DENY'				=> 'Sallittu/kielletty lista',
@@ -162,9 +162,9 @@ $lang = array_merge($lang, array(
 
 	'UPLOADING_FILES'				=> 'Siirrän tiedostoja palvelimelle',
 	'UPLOADING_FILE_TO'				=> 'Siirrän tiedostoa "%1$s" viestiin numero %2$d...',
-	'UPLOAD_DENIED_FORUM'			=> 'Sinulla ei ole oikeuksia isätä liitetiedostoja alueelle “%s”',
+	'UPLOAD_DENIED_FORUM'			=> 'Sinulla ei ole oikeutta lisätä liitetiedostoja alueelle “%s”.',
 	'UPLOAD_DIR'					=> 'Liitetiedostojen hakemisto',
-	'UPLOAD_DIR_EXPLAIN'			=> 'Tallennuspolku liitetiedostoille.',
+	'UPLOAD_DIR_EXPLAIN'			=> 'Tallennuspolku liitetiedostoille. Huomaa, että jos vaihdat hakemistoa, kun liitetiedostoja on jo siirretty palvelimelle, tiedostot täytyy kopioida käsin uuteen sijaintiin.',
 	'UPLOAD_ICON'					=> 'Liitetiedoston kuvake',
 	'UPLOAD_NOT_DIR'				=> 'Määrittämäsi liitetiedostojen hakemisto ei näytä olevan hakemisto.',
 ));
