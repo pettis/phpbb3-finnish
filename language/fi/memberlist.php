@@ -132,6 +132,7 @@ $lang = array_merge($lang, array(
 	'USERNAME_BEGINS_WITH'	=> 'Käyttäjätunnuksen ensimmäinen kirjain',
 	'USER_ADMIN'			=> 'Hallinnoi käyttäjää',
 	'USER_BAN'				=> 'Porttikielto',
+	'USER_BANNED'			=> 'Porttikiellossa',
 	'USER_FORUM'			=> 'Käyttäjän tilastot',
 	'USER_LAST_REMINDED'	=> array(
 		0		=> 'Ei lähetettyjä muistutuksia',

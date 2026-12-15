@@ -41,7 +41,7 @@ env:
   # Update these two when the pack moves to a new phpBB release or the
   # validator gets a new release. A release tag overrides the phpBB version:
   # v3.3.19.0 is validated against phpBB 3.3.19.
-  DEFAULT_PHPBB_VERSION: '3.3.19'
+  DEFAULT_PHPBB_VERSION: '3.3.20'
   DEFAULT_VALIDATOR_REF: release-1.6.1
   LANGUAGE_ISO: fi
   PACK_NAME: finnish

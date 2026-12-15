@@ -352,7 +352,8 @@ $lang = array_merge($lang, array(
 	'COOKIE_DOMAIN'					=> 'Evästeen verkkotunnus',
 	'COOKIE_DOMAIN_EXPLAIN'			=> 'Useimmissa tapauksissa evästeen verkkotunnus on valinnainen. Jätä se tyhjäksi, jos olet epävarma.<br><br> Jos keskustelufoorumisi on integroitu muihin sovelluksiin tai sinulla on useita verkkotunnuksia, määritä evästeen verkkotunnus seuraavasti. Jos sinulla on esimerkiksi <i>example.com</i> ja <i>forums.example.com</i> tai <i>forums.example.com</i> ja <i>blog.example.com</i>, poista aliverkkotunnuksia, kunnes jäljellä on yhteinen verkkotunnus <i>example.com</i>. Lisää sitten piste yhteisen verkkotunnuksen eteen ja kirjoita .example.com (huomaa piste alussa).',
 	'COOKIE_NAME'					=> 'Evästeen nimi',
-	'COOKIE_NAME_EXPLAIN'			=> 'Tämä voi olla mitä tahansa, mutta tee siitä yksilöllinen. Kun evästeiden asetuksia muutetaan, evästeen nimeä tulisi myös vaihtaa.',
+	'COOKIE_NAME_EXPLAIN'			=> 'Tämä voi olla mitä tahansa, mutta tee siitä yksilöllinen. Siinä saa olla vain kirjaimia a–z, numeroita, alaviivoja ja yhdysmerkkejä. Kun evästeiden asetuksia muutetaan, evästeen nimeä tulisi myös vaihtaa.',
+	'COOKIE_NAME_INVALID'			=> 'Evästeen nimessä saa olla vain kirjaimia a–z, numeroita, alaviivoja ja yhdysmerkkejä.',
 	'COOKIE_NOTICE'					=> 'Evästehuomautus',
 	'COOKIE_NOTICE_EXPLAIN'			=> 'Jos tämä on käytössä, keskustelufoorumilla vieraileville käyttäjille näytetään huomautus evästeiden käyttämisestä. Keskustelufoorumisi sisällöstä ja käytössä olevista laajennuksista riippuen tämä saattaa olla lain vaatima.',
 	'COOKIE_PATH'					=> 'Evästeen polku',
@@ -442,7 +443,7 @@ $lang = array_merge($lang, array(
 	'AUTH_PROVIDER_OAUTH_TITLE'					=> 'OAuth',
 	'AUTH_PROVIDER_OAUTH_SECRET'				=> 'Salaisuus',
 
-	'APACHE_SETUP_BEFORE_USE'	=> 'Apache-tunnistautuminen on määritettävä, ennen kuin vaihdat phpBB:n käyttämään tätä menetelmää. Huomaa, että Apache-tunnistautumisessa käyttämäsi käyttäjätunnuksen on oltava sama kuin phpBB-käyttäjätunnuksesi. Apache-tunnistautumista voi käyttää vain mod_php:n kanssa (ei CGI-version kanssa).',
+	'APACHE_SETUP_BEFORE_USE'	=> 'Verkkopalvelimen tunnistautuminen on määritettävä, ennen kuin vaihdat phpBB:n käyttämään tätä menetelmää. Verkkopalvelimen on välitettävä tunnistautuneen käyttäjän käyttäjätunnus REMOTE_USER-muuttujassa, ja sen on suojattava koko keskustelufoorumi. Huomaa, että verkkopalvelimen tunnistautumisessa käyttämäsi käyttäjätunnuksen on oltava sama kuin phpBB-käyttäjätunnuksesi.',
 
 	'LDAP'							=> 'LDAP',
 	'LDAP_DN'						=> 'LDAP base <var>dn</var>',
@@ -488,7 +489,7 @@ $lang = array_merge($lang, array(
 	'SERVER_NAME'				=> 'Verkkotunnus',
 	'SERVER_NAME_EXPLAIN'		=> 'Tämän keskustelufoorumin verkkotunnus (esimerkiksi: <samp>example.com</samp>).',
 	'SERVER_PORT'				=> 'Palvelimen portti',
-	'SERVER_PORT_EXPLAIN'		=> 'Palvelimen käyttämä portti, yleensä 80. Vaihda tätä vain, jos se ei ole oikein.',
+	'SERVER_PORT_EXPLAIN'		=> 'Palvelimen käyttämä portti (esim. ”443”, kun käytössä on <em>https</em>, tai ”80”, kun käytössä on <em>http</em>). Vaihda tätä vain, jos se ei ole oikein.',
 	'SERVER_PROTOCOL'			=> 'Palvelimen protokolla',
 	'SERVER_PROTOCOL_EXPLAIN'	=> 'Tätä protokollaa käytetään, jos asetus on pakotettu. Jos tämä on tyhjä tai protokollaa ei ole pakotettu, tämä määritellään suojatun evästeen asetuksilla (<samp>http://</samp> tai <samp>https://</samp>).',
 	'SERVER_URL_SETTINGS'		=> 'Palvelimen URL-asetukset',

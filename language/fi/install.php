@@ -229,6 +229,9 @@ $lang = array_merge($lang, array(
 	'SERVER_CONFIG'				=> 'Palvelimen määritykset',
 	'SCRIPT_PATH'				=> 'Skriptin polku',
 	'SCRIPT_PATH_EXPLAIN'		=> 'Polku, jossa phpBB sijaitsee suhteessa verkkotunnukseen, esimerkiksi <samp>/phpBB3</samp>.',
+
+	// Errors
+	'INST_ERR_MISSING_SERVER_NAME'	=> 'Sinun täytyy määrittää verkkotunnus.',
 ));
 
 // Default database schema entries...
