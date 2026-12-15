@@ -116,6 +116,7 @@ $lang = array_merge($lang, array(
 		2	=> '%d viestiä',
 	),
 	'VIEW_UNREAD_POST'		=> 'Ensimmäinen lukematon viesti',
+	'VOTE_ALREADY_CAST'		=> 'Olet jo äänestänyt tässä äänestyksessä.',
 	'VOTE_SUBMITTED'		=> 'Äänestyksesi on kirjattu.',
 	'VOTE_CONVERTED'		=> 'Äänen vaihtamista ei tueta muunnetuissa äänestyksissä.',
 

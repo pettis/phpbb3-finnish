@@ -59,6 +59,7 @@ $lang = array_merge($lang, array(
 	'GROUP_JOIN_PENDING_CONFIRM'		=> 'Haluatko varmasti pyytää jäsenyyttä valitsemaasi ryhmään?',
 	'GROUP_JOINED'						=> 'Ryhmään liittyminen onnistui.',
 	'GROUP_JOINED_PENDING'				=> 'Jäsenyyden pyytäminen onnistui. Odota, kunnes ryhmän johtaja hyväksyy jäsenyytesi.',
+	'GROUP_LEADER_RESTRICTED'			=> 'Osaa ryhmistä, joiden johtaja olet, ei näytetä tässä. Erityisryhmiä ja ryhmiä, joilla on ylläpitäjän oikeuksia, voivat hallita vain keskustelufoorumin ylläpitäjät ylläpidon hallintapaneelin kautta.',
 	'GROUP_LIST'						=> 'Hallitse käyttäjiä',
 	'GROUP_MEMBERS'						=> 'Ryhmän jäsenet',
 	'GROUP_NAME'						=> 'Ryhmän nimi',
@@ -77,6 +78,7 @@ $lang = array_merge($lang, array(
 	'LOGIN_EXPLAIN_GROUP'	=> 'Kirjaudu sisään nähdäksesi ryhmän tiedot.',
 
 	'NO_LEADERS'					=> 'Et ole yhdenkään ryhmän johtaja.',
+	'NOT_ALLOWED_MANAGE_GROUP_ACP'	=> 'Erityisryhmiä ja ryhmiä, joilla on ylläpitäjän oikeuksia, voivat hallita vain keskustelufoorumin ylläpitäjät ylläpidon hallintapaneelin kautta.',
 	'NOT_LEADER_OF_GROUP'			=> 'Pyytämääsi toimintoa ei voitu suorittaa, koska et ole tämän ryhmän johtaja.',
 	'NOT_MEMBER_OF_GROUP'			=> 'Pyytämääsi toimintoa ei voitu suorittaa, koska et ole tämän ryhmän jäsen tai jäsenyyttäsi ei ole vielä hyväksytty.',
 	'NOT_RESIGN_FROM_DEFAULT_GROUP'	=> 'Et voi erota oletusryhmästäsi.',

@@ -368,9 +368,9 @@ $lang = array_merge($lang, array(
 	'ERROR_MBSTRING_ENCODING_TRANSLATION'			=> 'Läpinäkyvää merkistökoodausta ei ole määritetty oikein',
 	'ERROR_MBSTRING_ENCODING_TRANSLATION_EXPLAIN'	=> '<var>mbstring.encoding_translation</var>-asetuksen arvon on oltava 0. Voit tarkistaa nykyisen arvon <samp>PHP:n tiedot</samp> -sivulta.',
 	'ERROR_MBSTRING_HTTP_INPUT'						=> 'HTTP-syötteen merkistömuunnosta ei ole määritetty oikein',
-	'ERROR_MBSTRING_HTTP_INPUT_EXPLAIN'				=> '<var>mbstring.http_input</var>-asetuksen arvo on jätettävä tyhjäksi. Voit tarkistaa nykyisen arvon <samp>PHP:n tiedot</samp> -sivulta.',
+	'ERROR_MBSTRING_HTTP_INPUT_EXPLAIN'				=> '<var>mbstring.http_input</var>-asetuksen arvo on jätettävä tyhjäksi tai asetettava arvoon <samp>UTF-8</samp>. Voit tarkistaa nykyisen arvon <samp>PHP:n tiedot</samp> -sivulta.',
 	'ERROR_MBSTRING_HTTP_OUTPUT'					=> 'HTTP-tulosteen merkistömuunnosta ei ole määritetty oikein',
-	'ERROR_MBSTRING_HTTP_OUTPUT_EXPLAIN'			=> '<var>mbstring.http_output</var>-asetuksen arvo on jätettävä tyhjäksi. Voit tarkistaa nykyisen arvon <samp>PHP:n tiedot</samp> -sivulta.',
+	'ERROR_MBSTRING_HTTP_OUTPUT_EXPLAIN'			=> '<var>mbstring.http_output</var>-asetuksen arvo on jätettävä tyhjäksi tai asetettava arvoon <samp>UTF-8</samp>. Voit tarkistaa nykyisen arvon <samp>PHP:n tiedot</samp> -sivulta.',
 	'ERROR_DEFAULT_CHARSET'							=> 'Oletusmerkistö on virheellisesti määritetty',
 	'ERROR_DEFAULT_CHARSET_EXPLAIN'					=> '<var>default_charset</var>-asetuksen arvon täytyy olla <samp>UTF-8</samp>. Voit tarkistaa nykyisen arvon <samp>PHP:n tiedot</samp> -sivulta.',
 

@@ -658,6 +658,7 @@ $lang = array_merge($lang, array(
 	),
 
 	'GROUPS_EXPLAIN'	=> 'Ryhmät auttavat keskustelufoorumin ylläpitäjiä hallinnoimaan käyttäjiä paremmin. Sinut sijoitetaan oletuksena johonkin tiettyyn ryhmään, ja tämä on oletusryhmäsi. Oletusryhmä määrittää, miltä näytät muille käyttäjille, esimerkiksi käyttäjätunnuksesi värin, avatarisi ja arvonimesi. Jos ylläpitäjä sallii sen, voit vaihtaa oletusryhmääsi. Sinut voidaan myös sijoittaa muihin ryhmiin tai voit saada liittyä niihin. Jotkin ryhmät voivat antaa sinulle lisäoikeuksia nähdä sisältöä tai laajentaa mahdollisuuksiasi muissa asioissa.',
+	'GROUPS_MANAGE_EXPLAIN'	=> 'Ryhmän johtajat voivat muuttaa ryhmiensä tietoja, kuten nimeä, kuvausta, väriä, arvonimeä tai avataria, sekä lisätä, poistaa ja hyväksyä jäseniä. Oikeuksistasi riippuen osa näistä toiminnoista ei ehkä ole käytettävissä.',
 	'GROUP_LEADER'		=> 'Ryhmän johtajana',
 	'GROUP_MEMBER'		=> 'Jäsenenä',
 	'GROUP_PENDING'		=> 'Odottavat jäsenyydet',
