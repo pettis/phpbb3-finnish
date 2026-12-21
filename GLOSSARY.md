@@ -134,7 +134,7 @@ in the pull request description.
 | Subscribe            | Seuraa                   |                          |                                        |
 | Support forums       | Tukifoorumi              | tukialue, tuen keskustelualue | phpBB.com's own support forums, in the singular: tukifoorumilla. The one place where forum is foorumi. |
 | Team                 | Tiimi                    | ryhmät                   | The team link. Team page: tiimisivu.   |
-| Template             | Malline                  |                          |                                        |
+| Template             | Mallipohja               | malline                  |                                        |
 | Theme                | Teema                    |                          |                                        |
 | Thumbnail            | Pienoiskuva              | esikatselukuva, pikkukuva | Esikatselu is Preview.                |
 | Timezone             | Aikavyöhyke              |                          |                                        |

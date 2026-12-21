@@ -550,8 +550,8 @@ $lang = array_merge($lang, array(
 	'REF_PATH'						=> 'Varmenna myös polku',
 	'REFERRER_VALID'				=> 'Varmenna viittaaja',
 	'REFERRER_VALID_EXPLAIN'		=> 'Jos tämä on käytössä, POST-pyynnön viittaaja tarkistetaan isännän ja skriptin polun mukaan. Tämä saattaa aiheuttaa ongelmia, jos keskustelufoorumi käyttää useaa osoitetta tai ulkopuolisia kirjautumisia.',
-	'TPL_ALLOW_PHP'					=> 'Salli PHP:n käyttö mallineissa',
-	'TPL_ALLOW_PHP_EXPLAIN'			=> 'Jos tämä vaihtoehto on käytössä, <code>PHP</code>- ja <code>INCLUDEPHP</code>-käskyt tunnistetaan mallineissa ja suoritetaan.',
+	'TPL_ALLOW_PHP'					=> 'Salli PHP:n käyttö mallipohjissa',
+	'TPL_ALLOW_PHP_EXPLAIN'			=> 'Jos tämä vaihtoehto on käytössä, <code>PHP</code>- ja <code>INCLUDEPHP</code>-käskyt tunnistetaan mallipohjissa ja suoritetaan.',
 	'UPLOAD_CERT_VALID'				=> 'Tarkista haettavan tiedoston varmenne',
 	'UPLOAD_CERT_VALID_EXPLAIN'		=> 'Jos tämä on käytössä, toiselta sivustolta haettavien tiedostojen varmenteet tarkistetaan. Tämä vaatii, että CA-nippu on määritetty php.ini-tiedostosi asetuksessa <samp>openssl.cafile</samp> tai <samp>curl.cainfo</samp>.',
 ));
