@@ -177,7 +177,7 @@ $lang = array_merge($lang, array(
 
 	'ACP_SUBMIT_CHANGES'		=> 'Lähetä muutokset',
 
-	'ACP_TEMPLATES'				=> 'Mallineet',
+	'ACP_TEMPLATES'				=> 'Mallipohjat',
 	'ACP_THEMES'				=> 'Teemat',
 
 	'ACP_UPDATE'					=> 'Päivitys',
@@ -394,7 +394,7 @@ $lang = array_merge($lang, array(
 
 	'PURGE_CACHE'			=> 'Tyhjennä välimuisti',
 	'PURGE_CACHE_CONFIRM'	=> 'Haluatko varmasti tyhjentää välimuistin?',
-	'PURGE_CACHE_EXPLAIN'	=> 'Tyhjennä kaikki välimuistiin tallennetut tiedot, myös välimuistissa olevat mallinetiedostot ja kyselyt.',
+	'PURGE_CACHE_EXPLAIN'	=> 'Tyhjennä kaikki välimuistiin tallennetut tiedot, myös välimuistissa olevat mallipohjatiedostot ja kyselyt.',
 	'PURGE_CACHE_SUCCESS'	=> 'Välimuistin tyhjennys onnistui.',
 
 	'PURGE_SESSIONS'			=> 'Tyhjennä istunnot',
@@ -746,16 +746,16 @@ $lang = array_merge($lang, array(
 	'LOG_STYLE_EXPORT'			=> '<strong>Vei tyylin</strong><br />» %s',
 
 	// @deprecated 3.1
-	'LOG_TEMPLATE_ADD_DB'			=> '<strong>Lisäsi uuden mallinepaketin tietokantaan</strong><br />» %s',
+	'LOG_TEMPLATE_ADD_DB'			=> '<strong>Lisäsi uuden mallipohjapaketin tietokantaan</strong><br />» %s',
 	// @deprecated 3.1
-	'LOG_TEMPLATE_ADD_FS'			=> '<strong>Lisäsi uuden mallinepaketin tiedostojärjestelmään</strong><br />» %s',
-	'LOG_TEMPLATE_CACHE_CLEARED'	=> '<strong>Poisti mallinepaketin <em>%1$s</em> mallinetiedostojen välimuistiversiot</strong><br />» %2$s',
-	'LOG_TEMPLATE_DELETE'			=> '<strong>Poisti mallinepaketin</strong><br />» %s',
-	'LOG_TEMPLATE_EDIT'				=> '<strong>Muokkasi mallinepakettia <em>%1$s</em></strong><br />» %2$s',
-	'LOG_TEMPLATE_EDIT_DETAILS'		=> '<strong>Muokkasi mallineen tietoja</strong><br />» %s',
-	'LOG_TEMPLATE_EXPORT'			=> '<strong>Vei mallinepaketin</strong><br />» %s',
+	'LOG_TEMPLATE_ADD_FS'			=> '<strong>Lisäsi uuden mallipohjapaketin tiedostojärjestelmään</strong><br />» %s',
+	'LOG_TEMPLATE_CACHE_CLEARED'	=> '<strong>Poisti mallipohjapaketin <em>%1$s</em> mallipohjatiedostojen välimuistiversiot</strong><br />» %2$s',
+	'LOG_TEMPLATE_DELETE'			=> '<strong>Poisti mallipohjapaketin</strong><br />» %s',
+	'LOG_TEMPLATE_EDIT'				=> '<strong>Muokkasi mallipohjapakettia <em>%1$s</em></strong><br />» %2$s',
+	'LOG_TEMPLATE_EDIT_DETAILS'		=> '<strong>Muokkasi mallipohjan tietoja</strong><br />» %s',
+	'LOG_TEMPLATE_EXPORT'			=> '<strong>Vei mallipohjapaketin</strong><br />» %s',
 	// @deprecated 3.1
-	'LOG_TEMPLATE_REFRESHED'		=> '<strong>Päivitti mallinepaketin</strong><br />» %s',
+	'LOG_TEMPLATE_REFRESHED'		=> '<strong>Päivitti mallipohjapaketin</strong><br />» %s',
 
 	// @deprecated 3.1
 	'LOG_THEME_ADD_DB'			=> '<strong>Lisäsi uuden teeman tietokantaan</strong><br />» %s',
